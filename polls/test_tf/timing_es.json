@@ -1,0 +1,158 @@
+{
+ "segments": [
+  {
+   "kind": "intro",
+   "say": "¿Verdad o mentira? Siete datos… cuenta cuántos aciertas.",
+   "cap": "¿VERDAD O MENTIRA? 7 DATOS… CUENTA CUÁNTOS ACIERTAS.",
+   "gap": 0.6,
+   "start": 0.0,
+   "end": 3.33
+  },
+  {
+   "kind": "q",
+   "n": 0,
+   "say": "Uno. Los pulpos tienen tres corazones. ¿Verdad… o mentira?",
+   "cap": "UNO. LOS PULPOS TIENEN TRES CORAZONES. ¿VERDAD… O MENTIRA?",
+   "gap": 2.8,
+   "start": 3.93,
+   "end": 7.358
+  },
+  {
+   "kind": "r",
+   "n": 0,
+   "say": "¡Verdad! Solo el treinta y ocho por ciento lo sabía: tienen tres corazones.",
+   "cap": "¡VERDAD! SOLO EL 38% LO SABÍA: TIENEN TRES CORAZONES.",
+   "gap": 0.75,
+   "start": 10.158,
+   "end": 14.387
+  },
+  {
+   "kind": "q",
+   "n": 1,
+   "say": "Dos. La Gran Muralla China se ve a simple vista desde el espacio. ¿Verdad… o mentira?",
+   "cap": "DOS. LA GRAN MURALLA CHINA SE VE A SIMPLE VISTA DESDE EL ESPACIO. ¿VERDAD… O MENTIRA?",
+   "gap": 2.8,
+   "start": 15.137,
+   "end": 19.888
+  },
+  {
+   "kind": "r",
+   "n": 1,
+   "say": "¡Mentira! El cincuenta y siete por ciento cayó: es demasiado estrecha para verla.",
+   "cap": "¡MENTIRA! EL 57% CAYÓ: ES DEMASIADO ESTRECHA PARA VERLA.",
+   "gap": 0.75,
+   "start": 22.688,
+   "end": 27.292
+  },
+  {
+   "kind": "q",
+   "n": 2,
+   "say": "Tres. El plátano es una baya, pero la fresa no. ¿Verdad… o mentira?",
+   "cap": "TRES. EL PLÁTANO ES UNA BAYA, PERO LA FRESA NO. ¿VERDAD… O MENTIRA?",
+   "gap": 2.8,
+   "start": 28.042,
+   "end": 31.768
+  },
+  {
+   "kind": "r",
+   "n": 2,
+   "say": "¡Verdad! Para la botánica, el plátano es una baya… y la fresa no.",
+   "cap": "¡VERDAD! PARA LA BOTÁNICA, EL PLÁTANO ES UNA BAYA… Y LA FRESA NO.",
+   "gap": 0.75,
+   "start": 34.568,
+   "end": 38.132
+  },
+  {
+   "kind": "q",
+   "n": 3,
+   "say": "Cuatro. En Venus, un día dura más que un año. ¿Verdad… o mentira?",
+   "cap": "CUATRO. EN VENUS, UN DÍA DURA MÁS QUE UN AÑO. ¿VERDAD… O MENTIRA?",
+   "gap": 2.8,
+   "start": 38.882,
+   "end": 42.45
+  },
+  {
+   "kind": "r",
+   "n": 3,
+   "say": "¡Verdad! Venus tarda más en girar sobre sí mismo que en dar la vuelta al Sol.",
+   "cap": "¡VERDAD! VENUS TARDA MÁS EN GIRAR SOBRE SÍ MISMO QUE EN DAR LA VUELTA AL SOL.",
+   "gap": 0.75,
+   "start": 45.25,
+   "end": 49.456
+  },
+  {
+   "kind": "q",
+   "n": 4,
+   "say": "Cinco. Los peces de colores solo recuerdan tres segundos. ¿Verdad… o mentira?",
+   "cap": "CINCO. LOS PECES DE COLORES SOLO RECUERDAN TRES SEGUNDOS. ¿VERDAD… O MENTIRA?",
+   "gap": 2.8,
+   "start": 50.206,
+   "end": 54.743
+  },
+  {
+   "kind": "r",
+   "n": 4,
+   "say": "¡Mentira! Pueden recordar cosas durante meses.",
+   "cap": "¡MENTIRA! PUEDEN RECORDAR COSAS DURANTE MESES.",
+   "gap": 0.75,
+   "start": 57.543,
+   "end": 60.255
+  },
+  {
+   "kind": "q",
+   "n": 5,
+   "say": "Seis. La miel puede durar miles de años sin estropearse. ¿Verdad… o mentira?",
+   "cap": "SEIS. LA MIEL PUEDE DURAR MILES DE AÑOS SIN ESTROPEARSE. ¿VERDAD… O MENTIRA?",
+   "gap": 2.8,
+   "start": 61.005,
+   "end": 65.232
+  },
+  {
+   "kind": "r",
+   "n": 5,
+   "say": "¡Verdad! Se ha encontrado miel comestible en tumbas del antiguo Egipto.",
+   "cap": "¡VERDAD! SE HA ENCONTRADO MIEL COMESTIBLE EN TUMBAS DEL ANTIGUO EGIPTO.",
+   "gap": 0.75,
+   "start": 68.032,
+   "end": 71.74
+  },
+  {
+   "kind": "q",
+   "n": 6,
+   "say": "Y la última. Los toros se enfurecen al ver el color rojo. ¿Verdad… o mentira?",
+   "cap": "Y LA ÚLTIMA. LOS TOROS SE ENFURECEN AL VER EL COLOR ROJO. ¿VERDAD… O MENTIRA?",
+   "gap": 2.8,
+   "start": 72.49,
+   "end": 77.048
+  },
+  {
+   "kind": "r",
+   "n": 6,
+   "say": "¡Mentira! Lo que les provoca es el movimiento de la capa, no el color.",
+   "cap": "¡MENTIRA! LO QUE LES PROVOCA ES EL MOVIMIENTO DE LA CAPA, NO EL COLOR.",
+   "gap": 0.75,
+   "start": 79.848,
+   "end": 83.562
+  },
+  {
+   "kind": "outro",
+   "n": 0,
+   "say": "¿Cuántos acertaste? Escribe tu número en los comentarios.",
+   "cap": "¿CUÁNTOS ACERTASTE? ESCRIBE TU NÚMERO EN LOS COMENTARIOS.",
+   "gap": 0.45,
+   "start": 84.312,
+   "end": 87.492
+  },
+  {
+   "kind": "outro",
+   "n": 1,
+   "say": "Y síguenos: aquí, tú decides.",
+   "cap": "Y SÍGUENOS: AQUÍ, TÚ DECIDES.",
+   "gap": 0.45,
+   "start": 87.942,
+   "end": 89.657
+  }
+ ],
+ "duration": 90.257,
+ "boundaries_without_pause": []
+}

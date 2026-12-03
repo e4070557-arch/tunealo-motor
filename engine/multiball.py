@@ -21,7 +21,9 @@ SPIKE = 40.0                 # crusher depth into the ring
 CAP = 1000
 COOL = 0.4
 KICK = 760.0
-FINALE = 6.0
+FINALE = 7.0
+NCRUSH = 1
+HUE0 = 0.55
 DEEP = 10.0
 VMAX = 1500.0                 # seconds after the ring breaks
 
@@ -31,6 +33,24 @@ TEXT = {
     "en": dict(title="HOW MANY WILL IT REACH?", sub="EVERY TIME IT GETS CRUSHED, IT MULTIPLIES", unit="BALLS",
                end1="WATCH IT AGAIN?", end2="FOLLOW · YOU DECIDE", name="MULTIPLY_01_en.mp4"),
 }
+
+
+PARAM_KEYS = ["CAP", "BR", "OMEGA", "SPAN", "COOL", "DEEP", "NCRUSH", "HUE0", "KICK"]
+
+
+def apply_params(pp):
+    g = globals()
+    for k, v in pp.items():
+        if k in PARAM_KEYS:
+            g[k] = v
+
+
+def current_params():
+    return {k: globals()[k] for k in PARAM_KEYS}
+
+
+def crusher_angles(t):
+    return [crusher_angle(t) + 2 * math.pi * j / NCRUSH for j in range(NCRUSH)]
 
 
 def crusher_angle(t):
@@ -93,8 +113,9 @@ def simulate(seed, tmax=70.0, record=True):
             dist = np.maximum(np.linalg.norm(d, axis=1), 1e-6)
             nrm = d / dist[:, None]
             a = np.arctan2(d[:, 1], d[:, 0])
-            ca = crusher_angle(ts)
-            in_arc = np.abs(angdiff(a, ca)) < SPAN / 2
+            in_arc = np.zeros(len(a), bool)
+            for ca in crusher_angles(ts):
+                in_arc |= np.abs(angdiff(a, ca)) < SPAN / 2
             lim = np.where(in_arc, RAD - SPIKE, RAD) - BR
             hit = dist > lim
             if not hit.any():
@@ -139,7 +160,7 @@ def simulate(seed, tmax=70.0, record=True):
         if record:
             frames.append(np.clip(np.round(pos), -2000, 9000).astype(np.int16))
             counts.append(len(hue))
-        if not record and fi % 30 == 0 and t > 60 and t_cap is None:
+        if not record and fi % 30 == 0 and t > 66 and t_cap is None:
             break
     return dict(frames=frames, hues=hue, events=events, bounces=bounces, t_cap=t_cap, shards_t=shards_t,
                 dur=len(frames) / FPS if record else None)
@@ -226,10 +247,39 @@ def make_audio(sim, path):
     os.remove(wav)
 
 
+def auto(out, day_seed):
+    """Pick a variant from the day seed, then find a seed whose count reaches CAP at 53-62 s (video > 61 s)."""
+    rng = np.random.default_rng(day_seed)
+    cap = int(rng.choice([1000, 1500, 2000]))
+    pp = dict(CAP=cap, BR={1000: 11.0, 1500: 9.0, 2000: 8.0}[cap], NCRUSH=int(rng.choice([1, 2])),
+              OMEGA=float(rng.uniform(1.1, 1.8)), SPAN=math.radians(float(rng.uniform(34, 48))),
+              HUE0=float(rng.uniform(0, 1)), DEEP=10.0, COOL=0.4, KICK=float(rng.uniform(650, 820)))
+    if pp["NCRUSH"] == 2:
+        pp["OMEGA"] *= 0.7
+        pp["COOL"] = 0.8
+        pp["DEEP"] = 5.0
+    for attempt in range(10):
+        apply_params(pp)
+        tcs = []
+        for seed in range(5):
+            r = simulate(seed, tmax=72, record=False)
+            t1, tc = first_split(r["events"]), r["t_cap"]
+            print(attempt, seed, {k: round(v, 2) for k, v in pp.items() if k in ("DEEP", "COOL", "OMEGA")}, t1 and round(t1, 1), tc and round(tc, 1), flush=True)
+            tcs.append(tc or 80)
+            if t1 and 2 <= t1 <= 10 and tc and 53 <= tc <= 63:
+                return run_sim(out, seed)
+        med = float(np.median(tcs))
+        f = min(1.6, max(0.6, (med / 57.5) ** 0.8))   # >1 means too slow -> speed up
+        pp["DEEP"] = float(np.clip(pp["DEEP"] * f, 2, 30))
+        pp["COOL"] = float(np.clip(pp["COOL"] / f, 0.2, 1.5))
+        pp["OMEGA"] = float(np.clip(pp["OMEGA"] * f ** 0.5, 0.6, 2.4))
+    raise SystemExit("no multiball variant found")
+
+
 def run_sim(out, seed):
     r = simulate(seed)
     np.savez_compressed(os.path.join(out, "sim.npz"), *r["frames"], hues=r["hues"])
-    meta = dict(seed=seed, dur=r["dur"], t_cap=r["t_cap"], shards_t=r["shards_t"], events=r["events"],
+    meta = dict(seed=seed, params=current_params(), dur=r["dur"], t_cap=r["t_cap"], shards_t=r["shards_t"], events=r["events"],
                 counts=[len(f) for f in r["frames"]], nframes=len(r["frames"]))
     # counts per frame = balls alive before break; after break we show the final total
     json.dump(meta, open(os.path.join(out, "sim.json"), "w"))
@@ -241,6 +291,7 @@ def run_sim(out, seed):
 
 def load(out):
     meta = json.load(open(os.path.join(out, "sim.json")))
+    apply_params(meta.get("params", {}))
     z = np.load(os.path.join(out, "sim.npz"))
     frames = [z[f"arr_{i}"] for i in range(meta["nframes"])]
     return meta, frames, z["hues"]
@@ -254,7 +305,9 @@ def renderer(out, lang):
     import colorsys
     import render as R
     from render import anton, mont, text_layer, glow_text, paste_center, clamp, ease, gradient, radial, WHITE, YEL, AMBER
-    L = TEXT[lang]
+    L = dict(TEXT[lang])
+    for k in ("title", "sub", "end1"):
+        L[k] = os.environ.get(f"MB_{k.upper()}_{lang.upper()}", L[k])
     meta, frames, hues = load(out)
     final_n = max(meta["counts"])
     ev = meta["events"]
@@ -275,7 +328,7 @@ def renderer(out, lang):
         lay = lay.resize((W, H), Image.LANCZOS)
         glow = lay.filter(ImageFilter.GaussianBlur(14))
         return Image.alpha_composite(glow, lay)
-    rings = [ring_layer(tuple(int(c * 255) for c in colorsys.hsv_to_rgb(h, 0.55, 1.0))) for h in np.linspace(0.55, 1.45, 24) % 1.0]
+    rings = [ring_layer(tuple(int(c * 255) for c in colorsys.hsv_to_rgb(h, 0.55, 1.0))) for h in np.linspace(HUE0, HUE0 + 0.9, 24) % 1.0]
     # balls: shaded sprites per hue bucket
     NB = 36
     sprites = []
@@ -297,7 +350,13 @@ def renderer(out, lang):
         S = 2
         lay = Image.new("RGBA", (W * S, H * S), (0, 0, 0, 0))
         d = ImageDraw.Draw(lay)
-        a0 = crusher_angle(t)
+        for a0 in crusher_angles(t):
+            one_crusher(d, a0, S)
+        lay = lay.resize((W, H), Image.LANCZOS)
+        glow = lay.filter(ImageFilter.GaussianBlur(12))
+        return Image.alpha_composite(glow, lay)
+
+    def one_crusher(d, a0, S):
         pts_out, pts_in = [], []
         k = 18
         for i in range(k + 1):
@@ -314,9 +373,6 @@ def renderer(out, lang):
         teeth.append((CX + (RAD - 12) * math.cos(a0 + SPAN / 2), CY + (RAD - 12) * math.sin(a0 + SPAN / 2)))
         poly = pts_out + teeth[::-1]
         d.polygon([(x * S, y * S) for x, y in poly], fill=(235, 60, 60, 255), outline=(255, 210, 210, 255))
-        lay = lay.resize((W, H), Image.LANCZOS)
-        glow = lay.filter(ImageFilter.GaussianBlur(12))
-        return Image.alpha_composite(glow, lay)
 
     st = meta["shards_t"]
     shard_rng = np.random.default_rng(9)
@@ -371,7 +427,7 @@ def renderer(out, lang):
         for (x, y), b in zip(pos, bk):
             img.alpha_composite(sprites[b], (int(x - sw / 2), int(y - sh / 2))) if -sw < x < W and -sh < y < H else None
         if broken:
-            col = tuple(int(c * 255) for c in colorsys.hsv_to_rgb((0.55 + 0.9) % 1.0, 0.55, 1.0))
+            col = tuple(int(c * 255) for c in colorsys.hsv_to_rgb((HUE0 + 0.9) % 1.0, 0.55, 1.0))
             shards(img, t, col)
             fl = clamp(1 - (t - st) / 0.25)
             if fl > 0:
@@ -474,7 +530,7 @@ def render_all(out, lang):
     subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i",
                            os.path.join(o, "list.txt"), "-c", "copy", vo])
     dur = nf / FPS
-    final = os.path.join(out, TEXT[lang]["name"])
+    final = os.path.join(out, os.environ.get("MB_NAME_" + lang.upper(), TEXT[lang]["name"]))
     tmp = final[:-4] + ".tmp.mp4"
     subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-i", vo, "-i", os.path.join(out, "audio.mp3"),
                            "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ac", "2",
@@ -496,6 +552,8 @@ if __name__ == "__main__":
     os.makedirs(out, exist_ok=True)
     if mode == "search":
         search(out)
+    elif mode == "auto":
+        auto(out, int(sys.argv[3]))
     elif mode == "sim":
         run_sim(out, int(sys.argv[3]))
     elif mode == "stills":

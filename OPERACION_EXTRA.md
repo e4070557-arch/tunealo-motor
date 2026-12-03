@@ -1,0 +1,106 @@
+# Operación extra diaria: 2 vídeos rápidos (13:00 y 21:00, Madrid)
+
+Instrucciones para Claude en la tarea programada de cada mañana. Además del episodio de Tunealo (18:00,
+lo hace otra tarea con `OPERACION_DIARIA.md`), cada día salen dos vídeos rápidos en ES y EN:
+
+| hora | hueco | formatos (se alternan) |
+|---|---|---|
+| 13:00 | física | `race` (carrera de colores) ↔ `multiball` (la bola que se multiplica) |
+| 21:00 | participación | `queprefieres` (¿Qué prefieres? con % inventados) ↔ `verdadmentira` (¿Verdad o mentira?) |
+
+Objetivo del canal: crecer en seguidores y visitas. Reglas que no se negocian:
+- **Todo vídeo dura más de 61 s** (para que cuente en TikTok Creator Rewards cuando se desbloquee).
+- **Cada vídeo es distinto de verdad** (política de YouTube contra contenido repetitivo): circuito nuevo,
+  variante nueva, preguntas nuevas. Nunca repitas una pregunta, afirmación o semilla de `state/extra.json`.
+- Nada se publica sin pasar la comprobación (`"ok": true`) y sin haber mirado tú el `review.jpg`.
+- Si algo falla y no puedes arreglarlo con seguridad, no publiques ese hueco y explícalo al final.
+
+## 0. Entorno
+1. `add_repo` (access `push`) de `e4070557-arch/tunealo-motor` y `e4070557-arch/tunealo-videos`; clónalos en
+   `/home/claude/` (`tunealo-videos` con `--depth 1 --filter=blob:none`).
+2. `pip install --break-system-packages -q kokoro-onnx soundfile scipy`
+3. Modelo de voz en `tunealo-motor/models/` (mismos comandos que en `OPERACION_DIARIA.md`, paso 0.3).
+4. Fecha de hoy en Madrid = D. Lee `state/extra.json`. Para cada hueco (13:00 y 21:00): si ya hay una entrada
+   con `date == D` y ese `slot`, ese hueco ya está hecho: sáltalo.
+5. Formato de cada hueco: el contrario del último formato usado en ese hueco (`history`, último con ese `slot`).
+6. Número del vídeo `NN` = siguiente número libre de ese formato (`counters` en `state/extra.json`), dos cifras.
+   Semilla del día `DS` = int(D sin guiones) % 100000 (+ NN, para no repetir si se rehace).
+
+## 1. Generar (cada formato, ES y EN; los textos en inglés con nombres sin tildes)
+
+### race → carpeta `race/rNN`
+```
+python3 engine/race.py race/rNN auto DS          # busca circuito + carrera emocionante, voces, audio
+python3 engine/race.py race/rNN stills es        # mira out_es/review.jpg
+RACE_NAME_ES=CARRERA_COLORES_NN_es.mp4 python3 engine/race.py race/rNN render es
+RACE_NAME_EN=COLOR_RACE_NN_en.mp4      python3 engine/race.py race/rNN render en
+```
+Si `auto` dice «no race found», prueba `DS+1`. El ganador sale en `race.json` (`order[0]`).
+
+### multiball → carpeta `satisfying/sNN`
+```
+python3 engine/multiball.py satisfying/sNN auto DS
+python3 engine/multiball.py satisfying/sNN stills es
+MB_NAME_ES=MULTIPLICA_NN_es.mp4 python3 engine/multiball.py satisfying/sNN render es
+MB_NAME_EN=MULTIPLY_NN_en.mp4   python3 engine/multiball.py satisfying/sNN render en
+```
+Títulos opcionales por variante (variables `MB_TITLE_ES`, `MB_SUB_ES`, `MB_END1_ES`, y `_EN`), p. ej. con el
+número final: «¿LLEGARÁ A 2000?». El número final está en `sim.json` → `params.CAP`.
+
+### queprefieres → carpeta `polls/qpNN`  |  verdadmentira → carpeta `polls/vmNN`
+Escribe tú `spec_es.json` y `spec_en.json` copiando la estructura de `polls/qp02/` (queprefieres) o de
+`polls/test_tf/spec_es.json` (verdadmentira, `"mode": "tf"`). Claves: `voice` (em_alex / am_adam),
+`kokoro_lang` (es / en-us), `output_name` (`QUEPREFIERES_NN_es.mp4`, `WOULDYOURATHER_NN_en.mp4`,
+`VERDADOMENTIRA_NN_es.mp4`, `TRUEORFALSE_NN_en.mp4`), `title`, `q_label` («PREGUNTA {n}/7»), `or`,
+`fake_note` («*encuesta ficticia» / «*made-up poll» / «*porcentajes ficticios» / «*made-up percentages»),
+`intro`, `questions`, `outro`, `end_big`, `end_cta`, `end_follow`.
+- **queprefieres**: 6-7 dilemas universales (sin temas de coches; nada sobre política, religión, sexo,
+  violencia ni personas reales). Cada pregunta: `q` («Uno. ¿A… o B?» con «…» antes de la B), `A`/`B`
+  (`emoji` de un solo carácter, `label` en mayúsculas ≤ 18 caracteres, `sub` opcional), `pa` (porcentaje
+  inventado de A; usa varios ajustados 48-55 y algún sorpresa), `r_say` (números en letras) y `r_cap` (con cifras).
+- **verdadmentira**: 5 afirmaciones **comprobadas** (datos curiosos de ciencia, animales, historia,
+  geografía…; si dudas de un dato, no lo uses). Mezcla verdades y mentiras (2-3 de cada). Cada una: `q`
+  («Uno. <afirmación> ¿Verdad… o mentira?»), `statement` (la afirmación, ≤ 70 caracteres), `answer` ("A" si
+  es verdad, "B" si es mentira), `A` = {"emoji":"👍","label":"VERDAD"/"TRUE"}, `B` = {"emoji":"👎",
+  "label":"MENTIRA"/"FALSE"}, `pa` (% inventado que dijo VERDAD; a menudo que la mayoría falle), `r_say`
+  («¡Verdad! / ¡Mentira!» + explicación corta y cierta) y `r_cap`.
+- Mismo contenido en ES y EN (adaptación natural, no literal).
+```
+python3 engine/wyr.py polls/XXNN es voice   # mira la duración: si avisa de < 61 s, añade una pregunta
+python3 engine/wyr.py polls/XXNN en voice
+python3 engine/wyr.py polls/XXNN es stills  # mira out_es/review.jpg (y el de en si cambian textos largos)
+python3 engine/wyr.py polls/XXNN es render
+python3 engine/wyr.py polls/XXNN en render
+```
+
+### Revisión (todos los formatos)
+Mira `review.jpg` antes de renderizar: textos cortados, solapes, nada importante por debajo de y=1500 ni pegado
+al borde derecho. Corrige el spec o los textos y vuelve a sacar stills si hace falta.
+
+## 2. Subir y programar
+1. Copia los mp4 a `tunealo-videos/<race|satisfying|polls>/`, commit y push. Comprueba con `curl -sIL` que la URL
+   `https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/<carpeta>/<archivo>` da 200.
+2. Límite de YouTube por Buffer: **3 publicaciones al día por canal**. Con `list_posts` mira cuántas hay ya hoy
+   (enviadas o programadas) en cada canal de YouTube; cuenta también la de Tunealo de las 18:00 aunque aún no
+   esté programada (la tarea de las 17:03 la añadirá). Si no cabe, no programes ese YouTube y dilo al final.
+3. Buffer (org `6b115f52f9879938bc2f334e`), `create_post`, `mode: customScheduled`, `schedulingType: automatic`,
+   `dueAt` = hoy a las 13:00 o 21:00 con el desfase de Madrid (`get_account.currentTime`):
+   - TikTok YouDecide (EN) `6b1162c58541f09ecb2f251c`: vídeo EN; texto = gancho + petición de comentario + 3-4
+     hashtags; `metadata.tiktok = {title, isAiGenerated: true}`.
+   - YouTube TuDecides (ES) `6b1162e68541f09ecb2f266b`: vídeo ES; `metadata.youtube = {type: short, title,
+     categoryId: "24", madeForKids: false, privacy: public, isAiGenerated: true}`.
+   - YouTube YouDecide (EN) `6b1163008541f09ecb2f2750`: vídeo EN, igual.
+   Títulos distintos cada día (no copies los de `history`). Si Buffer da error, no reintentes en bucle.
+4. TikTok TuDecides (ES) lo sube el usuario a mano: en el mensaje final, enlace del vídeo ES y texto listo para
+   pegar de cada hueco, con la hora a la que toca.
+
+## 3. Cerrar
+Añade a `state/extra.json` → `history` una entrada por hueco hecho:
+`{date, slot, format, folder, nn, titles{es,en}, urls{es,en}, buffer_ids[], details}` donde `details` guarda lo
+necesario para no repetir: preguntas/afirmaciones (ES) en polls, `course_seed`/`seed`/ganador en race, `params`
+y `seed` en multiball. Sube `counters[format]`. Commit y push de `tunealo-motor` (sin mp4 ni `out_*`).
+
+Mensaje final (y notificación) corto: qué formato salió en cada hueco, enlaces, qué quedó programado en Buffer
+(y qué no, y por qué) y los dos textos para el TikTok ES.
+Una vez por semana (lunes), añade 3-4 líneas con lo que dice Windsor de la semana anterior: qué formato tuvo más
+likes, comentarios y tiempo medio de visualización por vídeo, para ajustar la rotación.

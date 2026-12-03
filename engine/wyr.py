@@ -108,7 +108,7 @@ def make_voice():
     os.remove(wav)
     json.dump(dict(segments=segs, duration=round(dur, 3), boundaries_without_pause=miss),
               open(TIMING, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    print(f"voice {AUDIO}: {dur:.2f}s, boundaries without pause: {miss}")
+    print(f"voice {AUDIO}: {dur:.2f}s, boundaries without pause: {miss}" + ("  WARNING: under 61 s, add a question" if dur < 61 else ""))
 
 # ======================================================================= drawing helpers
 
@@ -156,6 +156,10 @@ PW, PH_ = 880, 380
 PX = 60                         # left edge (keeps right UI column clear)
 AY, BY = 610, 1050               # panel centres
 ORY = (AY + BY) // 2
+TF = SPEC.get("mode") == "tf"      # true/false quiz: statement card on top, smaller answer panels
+if TF:
+    PH_, AY, BY = 210, 900, 1130
+    ORY = (AY + BY) // 2
 
 
 class Panel:
@@ -169,7 +173,7 @@ class Panel:
         ImageDraw.Draw(self.border).rounded_rectangle((3, 3, PW - 4, PH_ - 4), 44, outline=col + (255,), width=8)
         self.mask = Image.new("L", (PW, PH_), 0)
         ImageDraw.Draw(self.mask).rounded_rectangle((0, 0, PW - 1, PH_ - 1), 46, fill=255)
-        self.emoji = emoji(opt["emoji"], 200)
+        self.emoji = emoji(opt["emoji"], min(200, int(PH_ * 0.62)))
         lab = opt["label"]
         f = fit(lab, 520, 96)
         self.label = text_layer(lab, f, WHITE, stroke=5, pad=10)
@@ -179,7 +183,7 @@ class Panel:
         tl = text_layer(letter, anton(64), (20, 20, 28), pad=0)
         b.alpha_composite(tl, ((96 - tl.width) // 2, (96 - tl.height) // 2 - 4))
         self.badge = b
-        self.crown = emoji("🏆", 96)
+        self.crown = emoji("✅" if TF else "🏆", 96)
         g = Image.new("RGBA", (PW + 120, PH_ + 120), (0, 0, 0, 0))
         ImageDraw.Draw(g).rounded_rectangle((60, 60, PW + 59, PH_ + 59), 50, outline=col + (255,), width=18)
         self.glow = g.filter(ImageFilter.GaussianBlur(20))
@@ -282,6 +286,8 @@ def setup_text():
     R.CAPS.clear()
     for i, sg in enumerate(SEGS):
         s, e = sg["start"], sg["end"]
+        if TF and sg["kind"] == "q":
+            continue
         nxt = SEGS[i + 1]["start"] if i + 1 < len(SEGS) else DUR
         words = sg["cap"].split()
         lens = [len(w) + 1 for w in words]
@@ -356,6 +362,28 @@ class Intro(Scene):
         return img
 
 
+def statement_card(txt):
+    f = mont(54, 850)
+    d = ImageDraw.Draw(Image.new("RGBA", (4, 4)))
+    words, lines, cur = txt.upper().split(), [], ""
+    for w in words:
+        if cur and d.textlength(cur + " " + w, font=f) > 800:
+            lines.append(cur); cur = w
+        else:
+            cur = (cur + " " + w).strip()
+    lines.append(cur)
+    lh = 70
+    h = max(260, lh * len(lines) + 90)
+    card = Image.new("RGBA", (920, h), (0, 0, 0, 0))
+    ImageDraw.Draw(card).rounded_rectangle((0, 0, 919, h - 1), 40, fill=(245, 245, 250, 255), outline=(255, 214, 10, 255), width=8)
+    y = (h - lh * len(lines)) / 2
+    for ln in lines:
+        tl = text_layer(ln, f, (20, 20, 30), pad=4)
+        card.alpha_composite(tl, (int(460 - tl.width / 2), int(y + lh / 2 - tl.height / 2)))
+        y += lh
+    return card
+
+
 class Question(Scene):
     def __init__(self, start, end, n):
         super().__init__(start, end)
@@ -366,12 +394,16 @@ class Question(Scene):
         self.seg = [s for s in SEGS if s["kind"] == "q" and s["n"] == self.n][0]
         self.A, self.B = Panel(q["A"], AMBER, "A"), Panel(q["B"], BLUE, "B")
         self.pa = q["pa"]
+        self.win = q.get("answer") or ("A" if self.pa > 50 else "B")
+        self.card = statement_card(q["statement"]) if TF else None
         txt = q["q"]
         cut = txt.find("…")
         frac = (cut + 1) / len(txt) if cut > 0 else 0.5
         s, e = self.seg["start"], self.seg["end"]
         self.tA = s + 0.05
         self.tB = s + (e - s) * frac
+        if TF:
+            self.tA, self.tB = e - 0.2, e - 0.05
 
     def frame(self, lt, t, fi):
         img = background(t)
@@ -379,8 +411,12 @@ class Question(Scene):
         fill_k = clamp((t - rs) / 0.9)
         num_k = clamp((t - rs) / 0.9)
         dec = clamp((t - rs - 0.95) / 0.3)
-        win = "A" if self.pa > 50 else "B"
+        win = self.win
         timer = self.seg["end"] <= t < rs
+        if self.card is not None:
+            ck = popk(t, self.seg["start"], 0.35)
+            if ck:
+                paste_center(img, scaled(self.card, ck), W / 2, 590)
         shake = 3 * np.sin(t * 40) if timer else 0
         for P, L, y, t0, sgn in ((self.A, "A", AY, self.tA, -1), (self.B, "B", BY, self.tB, 1)):
             k = ease((t - t0) / 0.35)

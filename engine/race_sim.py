@@ -34,7 +34,97 @@ def ramps(y, n, first_right=True, drop=175, gap=150):
     return segs, pegs, y
 
 
+COURSE_SEED = None   # None = the original fixed course (race 01)
+
+
+def _plinko(y, rows, sp, r, rng=None):
+    pegs = []
+    for row in range(rows):
+        off = sp / 2 if row % 2 else 0
+        x = 100 + off
+        while x < 1000:
+            pegs.append((x, y, r))
+            x += sp
+        y += sp * 0.88
+    return pegs, y
+
+
+def _funnel(y, gap):
+    a, b = 540 - gap / 2, 540 + gap / 2
+    return [(22, y, a, y + 230), (1058, y, b, y + 230)], y + 340
+
+
+def _spinners(y, n, rng):
+    spin, pegs = [], []
+    for k in range(n):
+        x = 300 if k % 2 == 0 else 780
+        x += rng.uniform(-40, 40)
+        w = rng.uniform(1.6, 2.8) * (1 if k % 2 == 0 else -1)
+        spin.append(((x, y + k * 215), rng.uniform(130, 165), rng.uniform(0, 3), w))
+        pegs.append((1080 - x + rng.uniform(-50, 50), y + k * 215 + 100, 14))
+    return spin, pegs, y + n * 215 + 60
+
+
+def _bumpers(y, rng):
+    pegs = []
+    for row in range(4):
+        n = 3 if row % 2 == 0 else 2
+        xs = np.linspace(230, 850, n) if n == 3 else [380, 700]
+        for x in xs:
+            pegs.append((x + rng.uniform(-40, 40), y + row * 210, rng.uniform(38, 55)))
+    return pegs, y + 4 * 210 + 40
+
+
+def _bottleneck(y, gap):
+    a, b = 540 - gap / 2, 540 + gap / 2
+    return [(22, y, a, y + 270), (1058, y, b, y + 270), (a, y + 270, a, y + 330), (b, y + 330, b, y + 270)], y + 450
+
+
 def course():
+    if COURSE_SEED is None:
+        return _course_v1()
+    rng = np.random.default_rng(COURSE_SEED)
+    segs, pegs, spin = [], [], []
+    p, y = _plinko(420, int(rng.integers(8, 11)), float(rng.choice([110, 120, 130])), 10)
+    pegs += p
+    s, y = _funnel(y + 60, float(rng.uniform(120, 160)))
+    segs += s
+    blocks = ["ramps", "spinners", "bumpers", "plinko", "bottleneck"]
+    order = list(rng.permutation(blocks))
+    if order[0] == "bottleneck":
+        order[0], order[1] = order[1], order[0]
+    extra = rng.choice(["ramps", "spinners", "bumpers"])
+    order.insert(int(rng.integers(2, 5)), extra)
+    for blk in order:
+        if blk == "ramps":
+            s, p, y = ramps(y + 60, int(rng.integers(3, 5)), first_right=bool(rng.integers(0, 2)))
+            segs += s; pegs += p
+        elif blk == "spinners":
+            sp, p, y = _spinners(y + 80, int(rng.integers(3, 6)), rng)
+            spin += sp; pegs += p
+        elif blk == "bumpers":
+            p, y = _bumpers(y + 120, rng)
+            pegs += p
+            s, y = _funnel(y, float(rng.uniform(140, 180)))
+            segs += s
+        elif blk == "plinko":
+            p, y = _plinko(y + 80, int(rng.integers(6, 9)), float(rng.choice([130, 140])), 12)
+            pegs += p
+            s, y = _funnel(y + 40, float(rng.uniform(130, 170)))
+            segs += s
+        elif blk == "bottleneck":
+            s, y = _bottleneck(y + 40, float(rng.uniform(70, 95)))
+            segs += s
+    s, p, y = ramps(y + 60, 2, first_right=bool(rng.integers(0, 2)))
+    segs += s; pegs += p
+    global FINISH_Y
+    FINISH_Y = y + 40
+    segs += [(22, FINISH_Y + 200, 540, FINISH_Y + 330), (1058, FINISH_Y + 200, 540, FINISH_Y + 330)]
+    segs += [(22, -400, 22, FINISH_Y + 400), (1058, -400, 1058, FINISH_Y + 400)]
+    return segs, pegs, spin
+
+
+def _course_v1():
     segs, pegs, spin = [], [], []
     y = 420
     # plinko A

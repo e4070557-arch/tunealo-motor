@@ -15,3 +15,7 @@ race/*/out_*
 race/*/*.mp4
 race/*/*.mp3
 race/*/frames.npy
+polls/*/*.mp3
+polls/*/*.wav
+satisfying/*/*.mp3
+satisfying/*/search.json

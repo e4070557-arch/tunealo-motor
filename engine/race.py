@@ -52,15 +52,39 @@ def tone(f, d, dec, amp, sr=44100):
     return amp * np.exp(-t / dec) * np.minimum(1, t / 0.003) * (np.sin(2 * np.pi * f * t) + 0.25 * np.sin(2 * np.pi * 2 * f * t))
 
 
-def prepare(out, seed):
+def search(day_seed, tries=12):
+    """Find a course + race seed with a 45-55 s race, a close finish, many lead changes, every ball finishing."""
+    best = None
+    for k in range(tries):
+        S.COURSE_SEED = day_seed * 100 + k
+        for rs in range(6):
+            r = S.simulate(rs, tmax=100)
+            st = S.stats(r)
+            if st["n_fin"] < S.N or st["t_win"] is None:
+                continue
+            last = max(r["finish"].values())
+            ok = 38 <= st["t_win"] <= 58 and last - st["t_win"] < 22
+            score = (st["changes"] + 4 * st["distinct_leaders"]) / (1 + st["margin"])
+            print(S.COURSE_SEED, rs, st, round(score, 1), "OK" if ok else "", flush=True)
+            if ok and (best is None or score > best[0]):
+                best = (score, S.COURSE_SEED, rs)
+        if best and best[0] > 10:
+            break
+    if best is None:
+        raise SystemExit("no race found: try another day seed")
+    return best[1], best[2]
+
+
+def prepare(out, seed, course_seed=None):
     import soundfile as sf
-    r = S.simulate(seed, tmax=70)
+    S.COURSE_SEED = course_seed
+    r = S.simulate(seed, tmax=100)
     st = S.stats(r)
     np.save(os.path.join(out, "frames.npy"), r["frames"].astype(np.float32))
     segs, pegs, spin = S.course()
     k = kokoro()
     win = r["order"][0]
-    meta = dict(seed=seed, stats=st, finish={str(a): b for a, b in r["finish"].items()}, order=r["order"],
+    meta = dict(seed=seed, course_seed=course_seed, stats=st, finish={str(a): b for a, b in r["finish"].items()}, order=r["order"],
                 FINISH_Y=S.FINISH_Y, events=[(round(a, 4), int(b), float(c), d) for a, b, c, d in r["events"]], lang={})
     for lang, T in TXT.items():
         ia = trim(k.create(T["intro"], voice=T["voice"], speed=1.0, lang=T["kl"])[0])
@@ -72,7 +96,7 @@ def prepare(out, seed):
         t_win = t_open + r["finish"][win]
         o0 = t_win + 0.9
         oe = o0 + len(oa) / SR
-        dur = round(max(oe + 2.2, t_win + 8.0), 3)
+        dur = round(max(oe + 2.2, t_win + 8.0, 61.5), 3)
         meta["lang"][lang] = dict(i0=i0, ie=round(ie, 3), t_open=round(t_open, 3), t_win=round(t_win, 3),
                                   o0=round(o0, 3), oe=round(oe, 3), dur=dur,
                                   intro_cap=T["intro"].upper(), outro_cap=T["outro"].format(n=nm, N2=nm.capitalize()).upper())
@@ -139,11 +163,14 @@ def renderer(out, lang):
     from PIL import Image, ImageDraw, ImageFilter
     import render as R
     from render import anton, mont, text_layer, glow_text, paste_center, clamp, ease, gradient, radial, WHITE, YEL, AMBER
-    T = TXT[lang]
+    T = dict(TXT[lang])
+    for k in ("title", "sub"):
+        T[k] = os.environ.get(f"RACE_{k.upper()}_{lang.upper()}", T[k])
     meta = json.load(open(os.path.join(out, "race.json"), encoding="utf-8"))
     L = meta["lang"][lang]
-    S.FINISH_Y = meta["FINISH_Y"]
+    S.COURSE_SEED = meta.get("course_seed")
     segs, pegs, spin = S.course()
+    S.FINISH_Y = meta["FINISH_Y"]
     FY = S.FINISH_Y
     frames = np.load(os.path.join(out, "frames.npy"))
     order = meta["order"]
@@ -174,7 +201,10 @@ def renderer(out, lang):
     bgc = gradient((10, 12, 28), (18, 14, 36)).resize((W, 64))
     course = Image.new("RGBA", (W, HH), (0, 0, 0, 0))
     d = ImageDraw.Draw(course)
-    CY_ = (0, 229, 255)
+    PALS = [((0, 229, 255), (255, 55, 160)), ((255, 179, 0), (0, 200, 255)), ((120, 255, 120), (255, 90, 60)),
+            ((190, 120, 255), (255, 214, 10)), ((255, 90, 120), (80, 220, 255))]
+    cs_ = meta.get("course_seed")
+    CY_, SPC = PALS[0] if cs_ is None else PALS[cs_ % len(PALS)]
     for x1, y1, x2, y2 in segs:
         d.line((x1, y1 + TOP, x2, y2 + TOP), fill=CY_ + (255,), width=12)
         for x, y in ((x1, y1), (x2, y2)):
@@ -318,7 +348,7 @@ def renderer(out, lang):
         dd = ImageDraw.Draw(img)
         for spn in spin:
             x1, y1, x2, y2, _ = S.spinner_seg(spn, max(0, ts))
-            dd.line((x1, y1 - cy, x2, y2 - cy), fill=(255, 55, 160, 255), width=14)
+            dd.line((x1, y1 - cy, x2, y2 - cy), fill=SPC + (255,), width=14)
             (cx_, cy_), *_ = spn
             dd.ellipse((cx_ - 14, cy_ - cy - 14, cx_ + 14, cy_ - cy + 14), fill=(255, 255, 255, 255))
         if ts < 0:
@@ -463,7 +493,7 @@ def render_all(out, lang):
             fh.write(f"file 'scene_{j[2]:02d}.mp4'\n")
     vo = os.path.join(o, "video_only.mp4")
     subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", os.path.join(o, "list.txt"), "-c", "copy", vo])
-    final = os.path.join(out, TXT[lang]["name"])
+    final = os.path.join(out, os.environ.get("RACE_NAME_" + lang.upper(), TXT[lang]["name"]))
     tmp = final[:-4] + ".tmp.mp4"
     subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-i", vo, "-i", os.path.join(out, f"audio_{lang}.mp3"),
                            "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ac", "2",
@@ -483,7 +513,10 @@ if __name__ == "__main__":
     out, mode = os.path.abspath(sys.argv[1]), sys.argv[2]
     os.makedirs(out, exist_ok=True)
     if mode == "prepare":
-        prepare(out, int(sys.argv[3]))
+        prepare(out, int(sys.argv[3]), int(sys.argv[4]) if len(sys.argv) > 4 else None)
+    elif mode == "auto":
+        cs, rs = search(int(sys.argv[3]))
+        prepare(out, rs, cs)
     elif mode == "stills":
         stills(out, sys.argv[3])
     elif mode == "render":

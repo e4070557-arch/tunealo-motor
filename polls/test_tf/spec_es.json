@@ -1,0 +1,159 @@
+{
+ "mode": "tf",
+ "lang": "es",
+ "voice": "em_alex",
+ "kokoro_lang": "es",
+ "speed": 1.0,
+ "output_name": "VERDADOMENTIRA_test_es.mp4",
+ "title": "¿VERDAD O MENTIRA?",
+ "q_label": "PREGUNTA {n}/7",
+ "or": "O",
+ "fake_note": "*porcentajes ficticios",
+ "intro": {
+  "say": "¿Verdad o mentira? Siete datos… cuenta cuántos aciertas.",
+  "cap": "¿VERDAD O MENTIRA? 7 DATOS… CUENTA CUÁNTOS ACIERTAS.",
+  "big": "7 DATOS",
+  "small": "¿CUÁNTOS ACIERTAS?"
+ },
+ "questions": [
+  {
+   "q": "Uno. Los pulpos tienen tres corazones. ¿Verdad… o mentira?",
+   "statement": "Los pulpos tienen tres corazones.",
+   "answer": "A",
+   "A": {
+    "emoji": "👍",
+    "label": "VERDAD",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "👎",
+    "label": "MENTIRA",
+    "sub": ""
+   },
+   "pa": 38,
+   "r_say": "¡Verdad! Solo el treinta y ocho por ciento lo sabía: tienen tres corazones.",
+   "r_cap": "¡VERDAD! SOLO EL 38% LO SABÍA: TIENEN TRES CORAZONES."
+  },
+  {
+   "q": "Dos. La Gran Muralla China se ve a simple vista desde el espacio. ¿Verdad… o mentira?",
+   "statement": "La Gran Muralla China se ve a simple vista desde el espacio.",
+   "answer": "B",
+   "A": {
+    "emoji": "👍",
+    "label": "VERDAD",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "👎",
+    "label": "MENTIRA",
+    "sub": ""
+   },
+   "pa": 43,
+   "r_say": "¡Mentira! El cincuenta y siete por ciento cayó: es demasiado estrecha para verla.",
+   "r_cap": "¡MENTIRA! EL 57% CAYÓ: ES DEMASIADO ESTRECHA PARA VERLA."
+  },
+  {
+   "q": "Tres. El plátano es una baya, pero la fresa no. ¿Verdad… o mentira?",
+   "statement": "El plátano es una baya, pero la fresa no.",
+   "answer": "A",
+   "A": {
+    "emoji": "👍",
+    "label": "VERDAD",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "👎",
+    "label": "MENTIRA",
+    "sub": ""
+   },
+   "pa": 29,
+   "r_say": "¡Verdad! Para la botánica, el plátano es una baya… y la fresa no.",
+   "r_cap": "¡VERDAD! PARA LA BOTÁNICA, EL PLÁTANO ES UNA BAYA… Y LA FRESA NO."
+  },
+  {
+   "q": "Cuatro. En Venus, un día dura más que un año. ¿Verdad… o mentira?",
+   "statement": "En Venus, un día dura más que un año.",
+   "answer": "A",
+   "A": {
+    "emoji": "👍",
+    "label": "VERDAD",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "👎",
+    "label": "MENTIRA",
+    "sub": ""
+   },
+   "pa": 33,
+   "r_say": "¡Verdad! Venus tarda más en girar sobre sí mismo que en dar la vuelta al Sol.",
+   "r_cap": "¡VERDAD! VENUS TARDA MÁS EN GIRAR SOBRE SÍ MISMO QUE EN DAR LA VUELTA AL SOL."
+  },
+  {
+   "q": "Cinco. Los peces de colores solo recuerdan tres segundos. ¿Verdad… o mentira?",
+   "statement": "Los peces de colores solo recuerdan tres segundos.",
+   "answer": "B",
+   "A": {
+    "emoji": "👍",
+    "label": "VERDAD",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "👎",
+    "label": "MENTIRA",
+    "sub": ""
+   },
+   "pa": 36,
+   "r_say": "¡Mentira! Pueden recordar cosas durante meses.",
+   "r_cap": "¡MENTIRA! PUEDEN RECORDAR COSAS DURANTE MESES."
+  },
+  {
+   "q": "Seis. La miel puede durar miles de años sin estropearse. ¿Verdad… o mentira?",
+   "statement": "La miel puede durar miles de años sin estropearse.",
+   "answer": "A",
+   "A": {
+    "emoji": "👍",
+    "label": "VERDAD",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "👎",
+    "label": "MENTIRA",
+    "sub": ""
+   },
+   "pa": 71,
+   "r_say": "¡Verdad! Se ha encontrado miel comestible en tumbas del antiguo Egipto.",
+   "r_cap": "¡VERDAD! SE HA ENCONTRADO MIEL COMESTIBLE EN TUMBAS DEL ANTIGUO EGIPTO."
+  },
+  {
+   "q": "Y la última. Los toros se enfurecen al ver el color rojo. ¿Verdad… o mentira?",
+   "statement": "Los toros se enfurecen al ver el color rojo.",
+   "answer": "B",
+   "A": {
+    "emoji": "👍",
+    "label": "VERDAD",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "👎",
+    "label": "MENTIRA",
+    "sub": ""
+   },
+   "pa": 32,
+   "r_say": "¡Mentira! Lo que les provoca es el movimiento de la capa, no el color.",
+   "r_cap": "¡MENTIRA! LO QUE LES PROVOCA ES EL MOVIMIENTO DE LA CAPA, NO EL COLOR."
+  }
+ ],
+ "outro": [
+  {
+   "say": "¿Cuántos acertaste? Escribe tu número en los comentarios.",
+   "cap": "¿CUÁNTOS ACERTASTE? ESCRIBE TU NÚMERO EN LOS COMENTARIOS."
+  },
+  {
+   "say": "Y síguenos: aquí, tú decides.",
+   "cap": "Y SÍGUENOS: AQUÍ, TÚ DECIDES."
+  }
+ ],
+ "end_big": "¿CUÁNTOS ACERTASTE?",
+ "end_cta": "¡COMENTA TU NÚMERO!",
+ "end_follow": "SÍGUENOS · TÚ DECIDES"
+}
