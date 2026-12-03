@@ -19,6 +19,8 @@ Si algo falla y no puedes arreglarlo con seguridad: **no publiques nada**. Avisa
    curl -sL -O https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
    ```
 4. Día de hoy: `N = state_es.json.day_published + 1` (debe coincidir con EN).
+   Si `history[-1].date` es la fecha de hoy en Madrid, el episodio de hoy ya salió: no hagas nada y
+   termina con una línea («Hoy ya hay episodio publicado»).
    Si `N >= 30`: no hagas nada automático; avisa al usuario de que toca la subasta (necesita plantilla especial).
 
 ## 1. Votos y presupuesto (Windsor.ai, conector «Windsor.ai for Social Media»)
