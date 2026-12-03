@@ -11,3 +11,7 @@ polls/*/chk/
 satisfying/*/out_*
 satisfying/*/*.mp4
 satisfying/*/sim.npz
+race/*/out_*
+race/*/*.mp4
+race/*/*.mp3
+race/*/frames.npy
