@@ -8,3 +8,6 @@ __pycache__/
 polls/*/out_*/
 polls/*/*.mp4
 polls/*/chk/
+satisfying/*/out_*
+satisfying/*/*.mp4
+satisfying/*/sim.npz
