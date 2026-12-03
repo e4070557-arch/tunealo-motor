@@ -1,0 +1,318 @@
+{
+ "car": {
+  "before": {
+   "body": [
+    139,
+    107,
+    74
+   ],
+   "front_door": [
+    110,
+    139,
+    61
+   ],
+   "rear_door": [
+    122,
+    90,
+    60
+   ],
+   "finish": "rusty",
+   "rust": true,
+   "dents": true,
+   "smoke": true,
+   "hubcap_missing": true,
+   "rims": "steel_rusty",
+   "tires": "normal",
+   "stance": "high",
+   "headlight": "hanging",
+   "glass": "cracked",
+   "bumper": "crooked",
+   "spoiler": "none",
+   "decal": "none",
+   "exhaust": "smoky",
+   "neon": "none",
+   "seats": "none",
+   "scoop": false,
+   "mirrors": "body",
+   "plate": "",
+   "roof": "body",
+   "number": false,
+   "calipers": "none",
+   "fog": "none",
+   "rack": false,
+   "grille": "none",
+   "engine": "none",
+   "emblem": "none",
+   "louvers": false,
+   "skirts": false,
+   "scratch": false
+  },
+  "after": {
+   "body": [
+    222,
+    56,
+    43
+   ],
+   "front_door": [
+    222,
+    56,
+    43
+   ],
+   "rear_door": [
+    222,
+    56,
+    43
+   ],
+   "finish": "matte",
+   "rust": false,
+   "dents": false,
+   "smoke": false,
+   "hubcap_missing": false,
+   "rims": "chrome",
+   "tires": "wide",
+   "stance": "low",
+   "headlight": "round",
+   "glass": "tinted",
+   "bumper": "sporty",
+   "spoiler": "big",
+   "decal": "stripes",
+   "exhaust": "double",
+   "neon": "blue",
+   "seats": "leather",
+   "scoop": true,
+   "mirrors": "chrome",
+   "plate": "LEO",
+   "roof": "black",
+   "number": true,
+   "calipers": "red",
+   "fog": "yellow",
+   "rack": true,
+   "grille": "mesh",
+   "engine": "original",
+   "emblem": "arrow",
+   "louvers": true,
+   "skirts": true,
+   "scratch": false
+  }
+ },
+ "options": {
+  "A": "RÁPIDO",
+  "B": "BONITO",
+  "zoom": "whole",
+  "A_state": {
+   "body": [
+    139,
+    107,
+    74
+   ],
+   "front_door": [
+    110,
+    139,
+    61
+   ],
+   "rear_door": [
+    122,
+    90,
+    60
+   ],
+   "finish": "rusty",
+   "rust": true,
+   "dents": true,
+   "smoke": true,
+   "hubcap_missing": true,
+   "rims": "steel_rusty",
+   "tires": "normal",
+   "stance": "high",
+   "headlight": "hanging",
+   "glass": "cracked",
+   "bumper": "crooked",
+   "spoiler": "none",
+   "decal": "none",
+   "exhaust": "smoky",
+   "neon": "none",
+   "seats": "none",
+   "scoop": false,
+   "mirrors": "body",
+   "plate": "",
+   "roof": "body",
+   "number": false,
+   "calipers": "none",
+   "fog": "none",
+   "rack": false,
+   "grille": "none",
+   "engine": "none",
+   "emblem": "none",
+   "louvers": false,
+   "skirts": false,
+   "scratch": false
+  },
+  "B_state": {
+   "body": [
+    222,
+    56,
+    43
+   ],
+   "front_door": [
+    222,
+    56,
+    43
+   ],
+   "rear_door": [
+    222,
+    56,
+    43
+   ],
+   "finish": "matte",
+   "rust": false,
+   "dents": false,
+   "smoke": false,
+   "hubcap_missing": false,
+   "rims": "chrome",
+   "tires": "wide",
+   "stance": "low",
+   "headlight": "round",
+   "glass": "tinted",
+   "bumper": "sporty",
+   "spoiler": "big",
+   "decal": "stripes",
+   "exhaust": "double",
+   "neon": "blue",
+   "seats": "leather",
+   "scoop": true,
+   "mirrors": "chrome",
+   "plate": "LEO",
+   "roof": "black",
+   "number": true,
+   "calipers": "red",
+   "fog": "yellow",
+   "rack": true,
+   "grille": "mesh",
+   "engine": "original",
+   "emblem": "arrow",
+   "louvers": true,
+   "skirts": true,
+   "scratch": false
+  }
+ },
+ "winner": {
+  "word": "",
+  "letter": "A",
+  "label": ""
+ },
+ "badges": {
+  "day": "",
+  "money": ""
+ },
+ "brief": {},
+ "day": 0,
+ "lang": "es",
+ "title": "¿QUÉ PREFIERES?",
+ "hud": "TUNEALO  ·  TÚ DECIDES",
+ "sign": "TALLER",
+ "voice": "em_alex",
+ "kokoro_lang": "es",
+ "labels": {
+  "day1": "",
+  "today": "",
+  "vote": "¡VOTA EN COMENTARIOS!"
+ },
+ "output_name": "QUEPREFIERES_01_es.mp4",
+ "phrases": [
+  "¿Qué prefieres?",
+  "Un coche feísimo… que corre más que ninguno.",
+  "O un coche precioso… que nunca arranca.",
+  "Escribe RÁPIDO o BONITO en los comentarios.",
+  "Y mañana… nuevo capítulo de Tunealo."
+ ],
+ "scenes": [
+  {
+   "type": "beat",
+   "at": 0,
+   "cam": "wide",
+   "car": "none",
+   "chars": [
+    {
+     "who": "leo",
+     "x": 360,
+     "s": 0.75,
+     "pose": "think",
+     "expr": "thinking"
+    }
+   ],
+   "props": [
+    {
+     "type": "question",
+     "x": 780,
+     "y": 600
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 1,
+   "cam": "push",
+   "car": "before",
+   "chars": [],
+   "props": [
+    {
+     "type": "badge",
+     "text": "MÁS RÁPIDO QUE NINGUNO",
+     "color": [
+      255,
+      179,
+      71
+     ],
+     "at": 1,
+     "word": 2,
+     "x": 540,
+     "y": 440
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 2,
+   "cam": "push",
+   "car": "after",
+   "chars": [
+    {
+     "who": "leo",
+     "x": 250,
+     "s": 0.6,
+     "pose": "head",
+     "expr": "surprised"
+    }
+   ],
+   "props": [
+    {
+     "type": "badge",
+     "text": "NO ARRANCA",
+     "color": [
+      64,
+      140,
+      255
+     ],
+     "at": 2,
+     "word": 4,
+     "x": 640,
+     "y": 440
+    }
+   ]
+  },
+  {
+   "type": "vote",
+   "at": 3
+  },
+  {
+   "type": "end",
+   "at": 4,
+   "props": [
+    {
+     "type": "question",
+     "x": 790,
+     "y": 610
+    }
+   ]
+  }
+ ]
+}

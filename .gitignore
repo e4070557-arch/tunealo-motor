@@ -5,3 +5,6 @@ episodes/*/*.wav
 examples/*/out_*/
 __pycache__/
 *.tmp.mp4
+polls/*/out_*/
+polls/*/*.mp4
+polls/*/chk/
