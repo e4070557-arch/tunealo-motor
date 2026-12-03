@@ -1,0 +1,7 @@
+models/
+episodes/*/out_*/
+episodes/*/*.mp4
+episodes/*/*.wav
+examples/*/out_*/
+__pycache__/
+*.tmp.mp4

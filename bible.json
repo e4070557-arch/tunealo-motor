@@ -1,0 +1,1041 @@
+{
+ "season": 1,
+ "title": {
+  "es": "CHATARRA",
+  "en": "JUNKER"
+ },
+ "series_name": {
+  "es": "Tunealo",
+  "en": "Junker"
+ },
+ "goal_usd": 10000,
+ "publish_time": "18:00",
+ "timezone": "Europe/Madrid",
+ "vote_close": "17:00",
+ "no_votes_rule": "leo",
+ "sets": {
+  "paint": {
+   "es": [
+    "ROJO",
+    "NEGRO"
+   ],
+   "en": [
+    "RED",
+    "BLACK"
+   ],
+   "patches": [
+    {
+     "finish": "gloss",
+     "body": [
+      222,
+      56,
+      43
+     ],
+     "front_door": [
+      222,
+      56,
+      43
+     ],
+     "rear_door": [
+      222,
+      56,
+      43
+     ],
+     "rust": false,
+     "dents": false
+    },
+    {
+     "finish": "gloss",
+     "body": [
+      38,
+      40,
+      46
+     ],
+     "front_door": [
+      38,
+      40,
+      46
+     ],
+     "rear_door": [
+      38,
+      40,
+      46
+     ],
+     "rust": false,
+     "dents": false
+    }
+   ],
+   "leo": 0,
+   "zoom": "whole",
+   "part_es": "color",
+   "part_en": "colour"
+  },
+  "rims": {
+   "es": [
+    "CROMO",
+    "NEGRAS"
+   ],
+   "en": [
+    "CHROME",
+    "BLACK"
+   ],
+   "patches": [
+    {
+     "rims": "chrome",
+     "hubcap_missing": false
+    },
+    {
+     "rims": "black",
+     "hubcap_missing": false
+    }
+   ],
+   "leo": 0,
+   "zoom": "wheel",
+   "part_es": "llantas",
+   "part_en": "rims"
+  }
+ },
+ "days": [
+  {
+   "day": 1,
+   "twist_es": "Leo recibe el coche y la nota del abuelo: «vale mucho más de lo que parece».",
+   "twist_en": "Leo gets the car and Grandpa's note: 'worth much more than it looks'.",
+   "vote": {
+    "es": [
+     "PINTURA",
+     "LLANTAS"
+    ],
+    "en": [
+     "PAINT",
+     "RIMS"
+    ],
+    "patches": [
+     {
+      "finish": "primer",
+      "body": [
+       150,
+       152,
+       150
+      ],
+      "front_door": [
+       150,
+       152,
+       150
+      ],
+      "rear_door": [
+       150,
+       152,
+       150
+      ],
+      "rust": false,
+      "dents": false
+     },
+     {
+      "rims": "steel",
+      "hubcap_missing": false
+     }
+    ],
+    "leo": 0,
+    "zoom": "whole",
+    "part_es": "por dónde empezar",
+    "part_en": "where to start"
+   },
+   "chars": [
+    "leo",
+    "abuelo"
+   ],
+   "twist_patch": {},
+   "branch": null
+  },
+  {
+   "day": 2,
+   "twist_es": "La zona elegida queda a medias: imprimación gris o llantas limpias pero sin brillo.",
+   "twist_en": "The chosen area is half done: grey primer, or clean rims with no shine.",
+   "vote": null,
+   "chars": [
+    "leo"
+   ],
+   "twist_patch": {},
+   "branch": {
+    "on": 1,
+    "A": "paint",
+    "B": "rims"
+   }
+  },
+  {
+   "day": 3,
+   "twist_es": "Al limpiar el interior, bajo el asiento aparece una llave antigua con el número 7.",
+   "twist_en": "Cleaning the inside, Leo finds an old key with the number 7 under the seat.",
+   "vote": null,
+   "chars": [
+    "leo"
+   ],
+   "twist_patch": {},
+   "branch": {
+    "on": 1,
+    "A": "rims",
+    "B": "paint"
+   }
+  },
+  {
+   "day": 4,
+   "twist_es": "El faro colgante se cae en mitad de la calle.",
+   "twist_en": "The hanging headlight falls off in the middle of the street.",
+   "vote": {
+    "es": [
+     "REDONDOS",
+     "LED"
+    ],
+    "en": [
+     "ROUND",
+     "LED"
+    ],
+    "patches": [
+     {
+      "headlight": "round"
+     },
+     {
+      "headlight": "led"
+     }
+    ],
+    "leo": 0,
+    "zoom": "front",
+    "part_es": "faros",
+    "part_en": "headlights"
+   },
+   "chars": [
+    "leo"
+   ],
+   "twist_patch": {},
+   "branch": null
+  },
+  {
+   "day": 5,
+   "twist_es": "Aparece Bruno, de Bruno Motors: se ríe del coche y anuncia que también irá a la subasta.",
+   "twist_en": "Bruno from Bruno Motors shows up, laughs at the car and says he is entering the auction too.",
+   "vote": {
+    "es": [
+     "TINTADOS",
+     "CLAROS"
+    ],
+    "en": [
+     "TINTED",
+     "CLEAR"
+    ],
+    "patches": [
+     {
+      "glass": "tinted"
+     },
+     {
+      "glass": "clear"
+     }
+    ],
+    "leo": 0,
+    "zoom": "glass",
+    "part_es": "cristales",
+    "part_en": "windows"
+   },
+   "chars": [
+    "leo",
+    "bruno"
+   ],
+   "twist_patch": {},
+   "branch": null
+  },
+  {
+   "day": 6,
+   "twist_es": "Bruno ofrece 300 $ por el coche. Leo dice que no.",
+   "twist_en": "Bruno offers $300 for the car. Leo says no.",
+   "vote": {
+    "es": [
+     "DEPORTIVO",
+     "CLÁSICO"
+    ],
+    "en": [
+     "SPORTY",
+     "CLASSIC"
+    ],
+    "patches": [
+     {
+      "bumper": "sporty"
+     },
+     {
+      "bumper": "classic"
+     }
+    ],
+    "leo": 0,
+    "zoom": "whole",
+    "part_es": "parachoques",
+    "part_en": "bumpers"
+   },
+   "chars": [
+    "leo",
+    "bruno"
+   ],
+   "twist_patch": {},
+   "branch": null
+  },
+  {
+   "day": 7,
+   "twist_es": "En la placa del chasis hay un número de serie raro: P-03.",
+   "twist_en": "The chassis plate has a strange serial number: P-03.",
+   "vote": {
+    "es": [
+     "GRANDE",
+     "PEQUEÑO"
+    ],
+    "en": [
+     "BIG",
+     "SMALL"
+    ],
+    "patches": [
+     {
+      "spoiler": "big"
+     },
+     {
+      "spoiler": "small"
+     }
+    ],
+    "leo": 1,
+    "zoom": "rear",
+    "part_es": "alerón",
+    "part_en": "spoiler"
+   },
+   "chars": [
+    "leo"
+   ],
+   "twist_patch": {},
+   "branch": null
+  },
+  {
+   "day": 8,
+   "twist_es": "Leo busca «P-03» en internet y no encuentra nada.",
+   "twist_en": "Leo searches 'P-03' online and finds nothing.",
+   "vote": {
+    "es": [
+     "FRANJAS",
+     "LLAMAS"
+    ],
+    "en": [
+     "STRIPES",
+     "FLAMES"
+    ],
+    "patches": [
+     {
+      "decal": "stripes"
+     },
+     {
+      "decal": "flames"
+     }
+    ],
+    "leo": 0,
+    "zoom": "whole",
+    "part_es": "vinilos",
+    "part_en": "decals"
+   },
+   "chars": [
+    "leo"
+   ],
+   "twist_patch": {},
+   "branch": null
+  },
+  {
+   "day": 9,
+   "twist_es": "El escape explota en una nube negra: hay que cambiarlo.",
+   "twist_en": "The exhaust explodes in a black cloud: it has to go.",
+   "vote": {
+    "es": [
+     "DOBLE",
+     "SIMPLE"
+    ],
+    "en": [
+     "DOUBLE",
+     "SINGLE"
+    ],
+    "patches": [
+     {
+      "exhaust": "double",
+      "smoke": false
+     },
+     {
+      "exhaust": "single",
+      "smoke": false
+     }
+    ],
+    "leo": 0,
+    "zoom": "rear",
+    "part_es": "escape",
+    "part_en": "exhaust"
+   },
+   "chars": [
+    "leo"
+   ],
+   "twist_patch": {},
+   "branch": null
+  },
+  {
+   "day": 10,
+   "twist_es": "A mitad de camino, un tasador dice que el coche vale 2.000 $.",
+   "twist_en": "Halfway there, an appraiser says the car is worth $2,000.",
+   "vote": {
+    "es": [
+     "BAJO",
+     "ALTO"
+    ],
+    "en": [
+     "LOW",
+     "HIGH"
+    ],
+    "patches": [
+     {
+      "stance": "low"
+     },
+     {
+      "stance": "high"
+     }
+    ],
+    "leo": 0,
+    "zoom": "whole",
+    "part_es": "suspensión",
+    "part_en": "suspension"
+   },
+   "chars": [
+    "leo"
+   ],
+   "twist_patch": {},
+   "branch": null
+  },
+  {
+   "day": 11,
+   "twist_es": "Aparece una foto del abuelo en el rally de 1979, junto a este coche con el dorsal 7.",
+   "twist_en": "A photo turns up: Grandpa at the 1979 rally, next to this very car with the number 7.",
+   "vote": {
+    "es": [
+     "AZUL",
+     "ROSA"
+    ],
+    "en": [
+     "BLUE",
+     "PINK"
+    ],
+    "patches": [
+     {
+      "neon": "blue"
+     },
+     {
+      "neon": "pink"
+     }
+    ],
+    "leo": 0,
+    "zoom": "underside",
+    "part_es": "neón",
+    "part_en": "neon"
+   },
+   "chars": [
+    "leo",
+    "abuelo"
+   ],
+   "twist_patch": {},
+   "branch": null
+  },
+  {
+   "day": 12,
+   "twist_es": "Bruno manda una inspección al taller para intentar cerrarlo antes de tiempo.",
+   "twist_en": "Bruno sends an inspector to the garage to try to shut it down early.",
+   "vote": {
+    "es": [
+     "CUERO",
+     "TELA"
+    ],
+    "en": [
+     "LEATHER",
+     "FABRIC"
+    ],
+    "patches": [
+     {
+      "seats": "leather"
+     },
+     {
+      "seats": "fabric"
+     }
+    ],
+    "leo": 0,
+    "zoom": "glass",
+    "part_es": "asientos",
+    "part_en": "seats"
+   },
+   "chars": [
+    "leo",
+    "bruno"
+   ],
+   "twist_patch": {},
+   "branch": null
+  },
+  {
+   "day": 13,
+   "twist_es": "Primera prueba por la calle: la gente se para a grabarlo.",
+   "twist_en": "First test drive: people stop to film it.",
+   "vote": {
+    "es": [
+     "TOMA",
+     "LISO"
+    ],
+    "en": [
+     "SCOOP",
+     "PLAIN"
+    ],
+    "patches": [
+     {
+      "scoop": true
+     },
+     {
+      "scoop": false
+     }
+    ],
+    "leo": 0,
+    "zoom": "front",
+    "part_es": "capó",
+    "part_en": "hood"
+   },
+   "chars": [
+    "leo"
+   ],
+   "twist_patch": {},
+   "branch": null
+  },
+  {
+   "day": 14,
+   "twist_es": "Goteras en el taller, justo encima del coche.",
+   "twist_en": "The garage roof leaks right above the car.",
+   "vote": {
+    "es": [
+     "CROMO",
+     "NEGROS"
+    ],
+    "en": [
+     "CHROME",
+     "BLACK"
+    ],
+    "patches": [
+     {
+      "mirrors": "chrome"
+     },
+     {
+      "mirrors": "black"
+     }
+    ],
+    "leo": 1,
+    "zoom": "door",
+    "part_es": "retrovisores",
+    "part_en": "mirrors"
+   },
+   "chars": [
+    "leo"
+   ],
+   "twist_patch": {},
+   "branch": null
+  },
+  {
+   "day": 15,
+   "twist_es": "Marta, la subastadora, viene a inscribir el coche.",
+   "twist_en": "Marta, the auctioneer, comes to register the car.",
+   "vote": {
+    "es": [
+     "LEO",
+     "RAMÓN"
+    ],
+    "en": [
+     "LEO",
+     "RAMON"
+    ],
+    "patches": [
+     {
+      "plate": "LEO"
+     },
+     {
+      "plate": "RAMON"
+     }
+    ],
+    "leo": 1,
+    "zoom": "rear",
+    "part_es": "matrícula",
+    "part_en": "number plate"
+   },
+   "chars": [
+    "leo",
+    "marta"
+   ],
+   "twist_patch": {},
+   "branch": null
+  },
+  {
+   "day": 16,
+   "twist_es": "Bruno sube su oferta a 3.000 $.",
+   "twist_en": "Bruno raises his offer to $3,000.",
+   "vote": {
+    "es": [
+     "NEGRO",
+     "IGUAL"
+    ],
+    "en": [
+     "BLACK",
+     "MATCH"
+    ],
+    "patches": [
+     {
+      "roof": "black"
+     },
+     {
+      "roof": "body"
+     }
+    ],
+    "leo": 0,
+    "zoom": "roof",
+    "part_es": "techo",
+    "part_en": "roof"
+   },
+   "chars": [
+    "leo",
+    "bruno"
+   ],
+   "twist_patch": {},
+   "branch": null
+  },
+  {
+   "day": 17,
+   "twist_es": "La llave del 7 no abre ninguna cerradura del coche.",
+   "twist_en": "The number 7 key doesn't open any lock on the car.",
+   "vote": {
+    "es": [
+     "NÚMERO",
+     "LIMPIO"
+    ],
+    "en": [
+     "NUMBER",
+     "CLEAN"
+    ],
+    "patches": [
+     {
+      "number": true
+     },
+     {
+      "number": false
+     }
+    ],
+    "leo": 0,
+    "zoom": "door",
+    "part_es": "dorsal",
+    "part_en": "racing number"
+   },
+   "chars": [
+    "leo"
+   ],
+   "twist_patch": {},
+   "branch": null
+  },
+  {
+   "day": 18,
+   "twist_es": "Detrás de una estantería del taller aparece una taquilla con el número 7.",
+   "twist_en": "Behind a shelf in the garage, Leo finds a locker with the number 7.",
+   "vote": {
+    "es": [
+     "MATE",
+     "BRILLO"
+    ],
+    "en": [
+     "MATTE",
+     "GLOSS"
+    ],
+    "patches": [
+     {
+      "finish": "matte"
+     },
+     {
+      "finish": "gloss"
+     }
+    ],
+    "leo": 1,
+    "zoom": "whole",
+    "part_es": "acabado",
+    "part_en": "finish"
+   },
+   "chars": [
+    "leo"
+   ],
+   "twist_patch": {},
+   "branch": null
+  },
+  {
+   "day": 19,
+   "twist_es": "Un fan del rally reconoce el coche por la calle.",
+   "twist_en": "A rally fan recognises the car in the street.",
+   "vote": {
+    "es": [
+     "ROJAS",
+     "AMARILLAS"
+    ],
+    "en": [
+     "RED",
+     "YELLOW"
+    ],
+    "patches": [
+     {
+      "calipers": "red"
+     },
+     {
+      "calipers": "yellow"
+     }
+    ],
+    "leo": 0,
+    "zoom": "wheel",
+    "part_es": "pinzas de freno",
+    "part_en": "brake calipers"
+   },
+   "chars": [
+    "leo"
+   ],
+   "twist_patch": {},
+   "branch": null
+  },
+  {
+   "day": 20,
+   "twist_es": "La llave abre la taquilla: dentro hay un libro de registro y una carta del abuelo.",
+   "twist_en": "The key opens the locker: inside are a logbook and a letter from Grandpa.",
+   "vote": {
+    "es": [
+     "AMARILLOS",
+     "BLANCOS"
+    ],
+    "en": [
+     "YELLOW",
+     "WHITE"
+    ],
+    "patches": [
+     {
+      "fog": "yellow"
+     },
+     {
+      "fog": "white"
+     }
+    ],
+    "leo": 0,
+    "zoom": "front",
+    "part_es": "antinieblas",
+    "part_en": "fog lights"
+   },
+   "chars": [
+    "leo",
+    "abuelo"
+   ],
+   "twist_patch": {},
+   "branch": null
+  },
+  {
+   "day": 21,
+   "twist_es": "La carta lo revela: es «La Flecha», el prototipo P-03 que ganó el rally de 1979.",
+   "twist_en": "The letter reveals it: this is 'The Arrow', prototype P-03, winner of the 1979 rally.",
+   "vote": {
+    "es": [
+     "BACA",
+     "NADA"
+    ],
+    "en": [
+     "RACK",
+     "NONE"
+    ],
+    "patches": [
+     {
+      "rack": true
+     },
+     {
+      "rack": false
+     }
+    ],
+    "leo": 1,
+    "zoom": "roof",
+    "part_es": "baca",
+    "part_en": "roof rack"
+   },
+   "chars": [
+    "leo",
+    "abuelo"
+   ],
+   "twist_patch": {},
+   "branch": null
+  },
+  {
+   "day": 22,
+   "twist_es": "Bruno ve los vídeos y descubre el secreto.",
+   "twist_en": "Bruno watches the videos and finds out the secret.",
+   "vote": {
+    "es": [
+     "ANCHAS",
+     "FINAS"
+    ],
+    "en": [
+     "WIDE",
+     "SLIM"
+    ],
+    "patches": [
+     {
+      "tires": "wide"
+     },
+     {
+      "tires": "slim"
+     }
+    ],
+    "leo": 0,
+    "zoom": "wheel",
+    "part_es": "neumáticos",
+    "part_en": "tyres"
+   },
+   "chars": [
+    "leo",
+    "bruno"
+   ],
+   "twist_patch": {},
+   "branch": null
+  },
+  {
+   "day": 23,
+   "twist_es": "Bajo una lona del taller aparece el motor original del prototipo.",
+   "twist_en": "Under a tarp in the garage, Leo finds the prototype's original engine.",
+   "vote": {
+    "es": [
+     "PANAL",
+     "BARRAS"
+    ],
+    "en": [
+     "MESH",
+     "BARS"
+    ],
+    "patches": [
+     {
+      "grille": "mesh"
+     },
+     {
+      "grille": "bars"
+     }
+    ],
+    "leo": 0,
+    "zoom": "front",
+    "part_es": "parrilla",
+    "part_en": "grille"
+   },
+   "chars": [
+    "leo"
+   ],
+   "twist_patch": {},
+   "branch": null
+  },
+  {
+   "day": 24,
+   "twist_es": "Decisión clave: montar el motor original o uno moderno.",
+   "twist_en": "Big decision: fit the original engine or a modern one.",
+   "vote": {
+    "es": [
+     "ORIGINAL",
+     "V8"
+    ],
+    "en": [
+     "ORIGINAL",
+     "V8"
+    ],
+    "patches": [
+     {
+      "engine": "original"
+     },
+     {
+      "engine": "v8"
+     }
+    ],
+    "leo": 0,
+    "zoom": "front",
+    "part_es": "motor",
+    "part_en": "engine"
+   },
+   "chars": [
+    "leo"
+   ],
+   "twist_patch": {},
+   "branch": null
+  },
+  {
+   "day": 25,
+   "twist_es": "El motor arranca y suena como en 1979.",
+   "twist_en": "The engine starts and sounds like 1979.",
+   "vote": {
+    "es": [
+     "FLECHA",
+     "RAYO"
+    ],
+    "en": [
+     "ARROW",
+     "BOLT"
+    ],
+    "patches": [
+     {
+      "emblem": "arrow"
+     },
+     {
+      "emblem": "bolt"
+     }
+    ],
+    "leo": 0,
+    "zoom": "door",
+    "part_es": "emblema",
+    "part_en": "emblem"
+   },
+   "chars": [
+    "leo"
+   ],
+   "twist_patch": {},
+   "branch": null
+  },
+  {
+   "day": 26,
+   "twist_es": "Un periodista pide hacer un reportaje sobre el coche.",
+   "twist_en": "A journalist asks to do a story on the car.",
+   "vote": {
+    "es": [
+     "PERSIANA",
+     "LIMPIO"
+    ],
+    "en": [
+     "LOUVERS",
+     "CLEAN"
+    ],
+    "patches": [
+     {
+      "louvers": true
+     },
+     {
+      "louvers": false
+     }
+    ],
+    "leo": 1,
+    "zoom": "rear",
+    "part_es": "luna trasera",
+    "part_en": "rear window"
+   },
+   "chars": [
+    "leo"
+   ],
+   "twist_patch": {},
+   "branch": null
+  },
+  {
+   "day": 27,
+   "twist_es": "Sesión de fotos para el catálogo de la subasta.",
+   "twist_en": "Photo shoot for the auction catalogue.",
+   "vote": {
+    "es": [
+     "FALDONES",
+     "NADA"
+    ],
+    "en": [
+     "SKIRTS",
+     "NONE"
+    ],
+    "patches": [
+     {
+      "skirts": true
+     },
+     {
+      "skirts": false
+     }
+    ],
+    "leo": 0,
+    "zoom": "side",
+    "part_es": "faldones",
+    "part_en": "side skirts"
+   },
+   "chars": [
+    "leo"
+   ],
+   "twist_patch": {},
+   "branch": null
+  },
+  {
+   "day": 28,
+   "twist_es": "Sabotaje: alguien raya la puerta durante la noche.",
+   "twist_en": "Sabotage: someone scratches the door overnight.",
+   "vote": {
+    "es": [
+     "ARREGLAR",
+     "DEJAR"
+    ],
+    "en": [
+     "FIX",
+     "KEEP"
+    ],
+    "patches": [
+     {
+      "scratch": false
+     },
+     {
+      "scratch": true
+     }
+    ],
+    "leo": 0,
+    "zoom": "door",
+    "part_es": "arañazo",
+    "part_en": "scratch"
+   },
+   "chars": [
+    "leo",
+    "bruno"
+   ],
+   "twist_patch": {
+    "scratch": true
+   },
+   "branch": null
+  },
+  {
+   "day": 29,
+   "twist_es": "La víspera de la subasta, Bruno presume de su deportivo.",
+   "twist_en": "On the eve of the auction, Bruno shows off his sports car.",
+   "vote": {
+    "es": [
+     "LONA",
+     "FOCOS"
+    ],
+    "en": [
+     "COVER",
+     "LIGHTS"
+    ],
+    "patches": [
+     {
+      "reveal": "cover"
+     },
+     {
+      "reveal": "lights"
+     }
+    ],
+    "leo": 1,
+    "zoom": "whole",
+    "part_es": "presentación",
+    "part_en": "reveal"
+   },
+   "chars": [
+    "leo",
+    "bruno"
+   ],
+   "twist_patch": {},
+   "branch": null
+  },
+  {
+   "day": 30,
+   "twist_es": "Subasta en directo: Marta abre la puja y la audiencia puja en comentarios.",
+   "twist_en": "Live auction: Marta opens the bidding and the audience bids in the comments.",
+   "vote": null,
+   "chars": [
+    "leo",
+    "marta",
+    "bruno"
+   ],
+   "twist_patch": {},
+   "branch": null
+  }
+ ]
+}

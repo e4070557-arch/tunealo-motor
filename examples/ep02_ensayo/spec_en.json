@@ -1,0 +1,285 @@
+{
+ "day": 2,
+ "lang": "en",
+ "title": "JUNKER",
+ "sign": "GARAGE",
+ "voice": "am_adam",
+ "kokoro_lang": "en-us",
+ "output_name": "JUNKER_ep02_en.mp4",
+ "hud": "EPISODE 2  ·  DAY 2/30  ·  $2",
+ "badges": {
+  "day": "DAY 2/30",
+  "money": "$2"
+ },
+ "labels": {
+  "day1": "DAY 1",
+  "today": "TODAY",
+  "vote": "VOTE IN THE COMMENTS!"
+ },
+ "car": {
+  "before": {
+   "body": [
+    139,
+    107,
+    74
+   ],
+   "front_door": [
+    110,
+    139,
+    61
+   ],
+   "rear_door": [
+    122,
+    90,
+    60
+   ],
+   "finish": "rusty",
+   "rust": true,
+   "dents": true,
+   "smoke": true,
+   "hubcap_missing": true,
+   "rims": "steel_rusty",
+   "tires": "normal",
+   "stance": "high",
+   "headlight": "hanging",
+   "glass": "cracked",
+   "bumper": "crooked",
+   "spoiler": "none",
+   "decal": "none",
+   "exhaust": "smoky",
+   "neon": "none",
+   "seats": "none",
+   "scoop": false,
+   "mirrors": "body",
+   "plate": "",
+   "roof": "body",
+   "number": false,
+   "calipers": "none",
+   "fog": "none",
+   "rack": false,
+   "grille": "none",
+   "engine": "none",
+   "emblem": "none",
+   "louvers": false,
+   "skirts": false,
+   "scratch": false
+  },
+  "after": {
+   "body": [
+    139,
+    107,
+    74
+   ],
+   "front_door": [
+    110,
+    139,
+    61
+   ],
+   "rear_door": [
+    122,
+    90,
+    60
+   ],
+   "finish": "rusty",
+   "rust": true,
+   "dents": true,
+   "smoke": true,
+   "hubcap_missing": false,
+   "rims": "steel",
+   "tires": "normal",
+   "stance": "high",
+   "headlight": "hanging",
+   "glass": "cracked",
+   "bumper": "crooked",
+   "spoiler": "none",
+   "decal": "none",
+   "exhaust": "smoky",
+   "neon": "none",
+   "seats": "none",
+   "scoop": false,
+   "mirrors": "body",
+   "plate": "",
+   "roof": "body",
+   "number": false,
+   "calipers": "none",
+   "fog": "none",
+   "rack": false,
+   "grille": "none",
+   "engine": "none",
+   "emblem": "none",
+   "louvers": false,
+   "skirts": false,
+   "scratch": false
+  }
+ },
+ "winner": {
+  "word": "RIMS",
+  "letter": "B",
+  "by": "votes",
+  "votes": {
+   "A": 1,
+   "B": 3
+  },
+  "label": "YOU CHOSE"
+ },
+ "brief": {
+  "days_left": 29,
+  "budget": 2,
+  "money_text": "$2",
+  "twist": "The chosen area is half done: grey primer, or clean rims with no shine.",
+  "chars": [
+   "leo"
+  ],
+  "yesterday_options": [
+   "PAINT",
+   "RIMS"
+  ],
+  "yesterday_part": "where to start",
+  "winner_word": "RIMS",
+  "today_part": "rims",
+  "today_options": [
+   "CHROME",
+   "BLACK"
+  ]
+ },
+ "phrases": [
+  "Day two of thirty.",
+  "Leo has twenty-nine days left to save the garage… and two dollars, one for every follower.",
+  "Yesterday you chose: rims.",
+  "The old steel wheels come off, and clean ones go on.",
+  "Now… the colour of the rims.",
+  "Chrome or black?",
+  "Comment CHROME or BLACK below.",
+  "Get in now while there are few votes: your vote could decide the story.",
+  "And tomorrow… Leo will find something hidden under the seat."
+ ],
+ "scenes": [
+  {
+   "type": "intro",
+   "at": 0,
+   "money_at": 1,
+   "money_word": "two"
+  },
+  {
+   "type": "chosen",
+   "at": 2,
+   "swap_at": 3
+  },
+  {
+   "type": "options",
+   "at": 4,
+   "a_at": 5,
+   "a_word": "chrome",
+   "b_at": 5,
+   "b_word": "black?"
+  },
+  {
+   "type": "vote",
+   "at": 6
+  },
+  {
+   "type": "end",
+   "at": 8
+  }
+ ],
+ "options": {
+  "A": "CHROME",
+  "B": "BLACK",
+  "zoom": "wheel",
+  "leo": 0,
+  "A_state": {
+   "body": [
+    139,
+    107,
+    74
+   ],
+   "front_door": [
+    110,
+    139,
+    61
+   ],
+   "rear_door": [
+    122,
+    90,
+    60
+   ],
+   "finish": "rusty",
+   "rust": true,
+   "dents": true,
+   "smoke": true,
+   "hubcap_missing": false,
+   "rims": "chrome",
+   "tires": "normal",
+   "stance": "high",
+   "headlight": "hanging",
+   "glass": "cracked",
+   "bumper": "crooked",
+   "spoiler": "none",
+   "decal": "none",
+   "exhaust": "smoky",
+   "neon": "none",
+   "seats": "none",
+   "scoop": false,
+   "mirrors": "body",
+   "plate": "",
+   "roof": "body",
+   "number": false,
+   "calipers": "none",
+   "fog": "none",
+   "rack": false,
+   "grille": "none",
+   "engine": "none",
+   "emblem": "none",
+   "louvers": false,
+   "skirts": false,
+   "scratch": false
+  },
+  "B_state": {
+   "body": [
+    139,
+    107,
+    74
+   ],
+   "front_door": [
+    110,
+    139,
+    61
+   ],
+   "rear_door": [
+    122,
+    90,
+    60
+   ],
+   "finish": "rusty",
+   "rust": true,
+   "dents": true,
+   "smoke": true,
+   "hubcap_missing": false,
+   "rims": "black",
+   "tires": "normal",
+   "stance": "high",
+   "headlight": "hanging",
+   "glass": "cracked",
+   "bumper": "crooked",
+   "spoiler": "none",
+   "decal": "none",
+   "exhaust": "smoky",
+   "neon": "none",
+   "seats": "none",
+   "scoop": false,
+   "mirrors": "body",
+   "plate": "",
+   "roof": "body",
+   "number": false,
+   "calipers": "none",
+   "fog": "none",
+   "rack": false,
+   "grille": "none",
+   "engine": "none",
+   "emblem": "none",
+   "louvers": false,
+   "skirts": false,
+   "scratch": false
+  }
+ }
+}

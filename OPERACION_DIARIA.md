@@ -1,0 +1,115 @@
+# Operación diaria: Tunealo (ES) / Junker (EN)
+
+Instrucciones para Claude en la tarea programada de cada día (17:03, hora de Madrid).
+Los episodios se publican a las **18:00 (Europe/Madrid)**. La historia está en `bible.json`
+(generado por `tools/make_bible.py`) y en el documento «Tunealo / Junker — Biblia de la temporada 1».
+
+Si algo falla y no puedes arreglarlo con seguridad: **no publiques nada**. Avisa al usuario
+(mensaje final + notificación) con qué ha fallado y en qué paso.
+
+## 0. Preparar el entorno
+1. Añade los dos repos con permiso de escritura (`add_repo`, access `push`):
+   `e4070557-arch/tunealo-motor` y `e4070557-arch/tunealo-videos`. Clónalos en `/home/claude/`.
+   En `tunealo-videos` usa `git clone --depth 1 --filter=blob:none` (guarda vídeos de días anteriores).
+2. `pip install --break-system-packages -q kokoro-onnx soundfile`
+3. Modelo de voz (no está en el repo):
+   ```
+   mkdir -p models && cd models
+   curl -sL -O https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
+   curl -sL -O https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
+   ```
+4. Día de hoy: `N = state_es.json.day_published + 1` (debe coincidir con EN).
+   Si `N >= 30`: no hagas nada automático; avisa al usuario de que toca la subasta (necesita plantilla especial).
+
+## 1. Votos y presupuesto (Windsor.ai, conector «Windsor.ai for Social Media»)
+Para cada idioma (`es`, `en`), el episodio que cierra la votación es la última entrada de `state_LANG.history`.
+- IDs de vídeo: si `tiktok_id` / `youtube_id` son null, búscalos con `get_data` por título
+  (`tiktok_organic`: `video_id, video_caption, account_name`; `youtube`: `video, video_title, channel_title`;
+  `date_preset: last_7dT`). El título está en `history[-1].title`. Guárdalos en el estado.
+- Comentarios (`date_preset: last_7dT`):
+  - TikTok: `account_name, comment_video_id, comment_text, comment_username`, filtro `comment_video_id eq <id>`.
+  - YouTube: `channel_title, comment_video_id, comment_text, comment_author`, filtro `comment_video_id eq <id>`.
+  Escribe `comments_LANG.json` = `[{"text","user","platform"}]` y ejecuta
+  `python3 tools/count_votes.py LANG N-1 comments_LANG.json` → JSON de votos.
+  Sin votos o empate → decide Leo (lo hace el script).
+- Presupuesto: TikTok `total_followers_count` + YouTube `subscriber_count` de ese idioma.
+  ES = TikTok TuDecides (@tudecides01011) + YouTube TuDecides. EN = TikTok YouDecide (@plantillasexcel.es) + YouTube YouDecide.
+- `python3 tools/prepare_day.py LANG N BUDGET 'VOTOS_JSON'` → crea `episodes/epNN/spec_LANG.json`
+  e imprime el `brief` (giro del día, ganador, opciones de hoy, presupuesto).
+
+## 2. Escribir el guion (`phrases`) y el montaje (`scenes`) en cada spec
+Formato obligatorio (el mismo en los dos idiomas; el inglés es una adaptación natural, no literal):
+- Narrador único en tercera persona, sin diálogos. Frases cortas; cada elemento de `phrases` es un tramo
+  de voz (se genera por separado y entre tramos hay pausa). Usa «…» para suspense.
+- 150-180 palabras (45-65 s). Números escritos con letras («dieciséis dólares», «sixteen dollars»).
+- Orden: 1) arranque fijo «Día N de treinta. A Leo le quedan X días para salvar el taller… y tiene Y dólares,
+  uno por cada seguidor.» / «Day N of thirty. Leo has X days left to save the garage… and Y dollars, one for
+  every follower.» 2) resumen de 2-3 frases para quien llega nuevo. 3) «Vosotros elegisteis…» / «You chose…»
+  (si `winner.by` es `leo`: «Ayer nadie votó… así que Leo eligió…»; si `tie`: «Hubo empate… así que decidió
+  Leo…») y cómo queda la pieza. 4) desarrollo con el giro del día (`brief.twist`). 5) la decisión entre las
+  dos palabras de `options`. 6) cierre EXACTO, en dos tramos:
+  ES «Escribe X o Y en los comentarios.» + «Aprovecha ahora que hay pocos votos: tu voto puede decidir la historia.»
+  EN «Comment X or Y below.» + «Get in now while there are few votes: your vote could decide the story.»
+  7) una frase gancho para mañana (usa el giro del día N+1 de la biblia, sin destriparlo).
+- Las dos palabras de voto, tal cual y en mayúsculas en el tramo del cierre.
+
+`scenes`: lista en orden; cada escena empieza en el tramo `at` (índice en `phrases`). Tipos:
+| type | qué hace | parámetros útiles |
+|---|---|---|
+| `intro` | taller, coche de antes, Leo, chapas de día y dinero | `pose`, `expr`, `money_at`, `money_word` (palabra o índice) |
+| `recap` | antes (día 1) / hoy | — (sáltala el día 2) |
+| `chosen` | sello del ganador y el coche cambia de antes a después | `swap_at`, `swap_word`, `swap_delay`, `cam` |
+| `beat` | escena libre de historia | `bg` (workshop, street, night, auction), `cam` (wide, left, right, push, front, rear, wheel, door, roof, glass, underside, side), `cam_from`, `cam_to`+`cam_to_at`, `car` (after/before/none), `car_patch`, `chars` [{who: leo/bruno/marta/abuelo, x, s, pose, expr, look, enter_at, from, pose_at, pose2, expr2}], `props`, `dark` |
+| `interior` | dentro del coche, guantera | `open_at`, `props` |
+| `options` | paneles A/B con el coche de cada opción | `a_at`/`a_word`, `b_at`/`b_word` |
+| `vote` | tarjetas A/B y «¡VOTA EN COMENTARIOS!» | — |
+| `end` | foco sobre el coche, mini tarjetas A/B | `props` (por defecto un «?») |
+
+Props (`props` en `beat`, `interior`, `end`; `at`/`word` = cuándo aparecen; `x`,`y` en píxeles de pantalla):
+`badge` (text, color), `stamp` (text, small, color), `banner` (text), `note`/`letter` (text, sig; se escribe sola),
+`polaroid` (year), `key` (llave del 7), `phone` (text, sub), `money` (text), `plate` (text), `question`, `exclaim`,
+`rain`, `flash`, `smokecloud`.
+Poses: stand, hips, point, shrug, think, hold, head (manos a la cabeza), cheer, phone, wave, coffee.
+Expresiones: neutral, happy, sad, worried, surprised, thinking, confused, grimace, tired, sleepy.
+Zonas seguras: nada importante por encima de y=400 (cabecera) ni por debajo de y=1290 (subtítulos en y≈1360),
+ni pegado al borde derecho (x>960). El cartel del taller ocupa x 100-500, y 490-610 en plano `wide`.
+Ejemplo completo: `examples/ep02_ensayo/spec_es.json`.
+
+## 3. Voz, revisión y render (por idioma)
+```
+python3 engine/episode.py episodes/epNN LANG voice     # Kokoro: Alex (es) / Adam (en)
+python3 engine/episode.py episodes/epNN LANG stills    # -> episodes/epNN/out_LANG/review.jpg
+```
+- `voice` imprime `boundaries without pause`: debe ser `[]`.
+- Abre `review.jpg` y revísalo: textos cortados, solapes con la cabecera o los subtítulos, props tapando caras,
+  coche equivocado. Corrige el spec y repite `stills` hasta que esté bien.
+```
+python3 engine/episode.py episodes/epNN LANG render    # escenas + mp4 final + comprobación ffprobe
+```
+- La última línea debe ser `"ok": true` (H.264 yuv420p 1080x1920 30 fps, AAC, <50 MB, duración = audio).
+
+## 4. Subir y programar
+1. Copia `CHATARRA_epNN_es.mp4` y `JUNKER_epNN_en.mp4` a `tunealo-videos/epNN/`, commit y push.
+   URL pública: `https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/epNN/<archivo>`.
+   Comprueba con `curl -sIL` que da 200 antes de usarla.
+2. Títulos (únicos, con el número): ES «Tunealo -- CAP N -- <gancho corto>», EN «Junker -- Episode N -- <hook>».
+3. Buffer (organización «My organization», id `6b115f52f9879938bc2f334e`), `create_post` con
+   `mode: customScheduled`, `dueAt` = hoy 18:00 con el desfase de Madrid (mira `get_account.currentTime`),
+   `schedulingType: automatic`, el vídeo en `assets`:
+   - TikTok YouDecide (EN), canal `6b1162c58541f09ecb2f251c`: texto = título + «Comment X or Y 👇» + 3-4 hashtags;
+     `metadata.tiktok = {title, isAiGenerated: true}`.
+   - YouTube TuDecides (ES), canal `6b1162e68541f09ecb2f266b`: vídeo ES;
+     `metadata.youtube = {type: short, title, categoryId: "24", madeForKids: false, privacy: public, isAiGenerated: true}`.
+   - YouTube YouDecide (EN), canal `6b1163008541f09ecb2f2750`: vídeo EN, igual que el anterior.
+   Si Buffer devuelve error, no reintentes en bucle: avisa al usuario.
+4. TikTok TuDecides (ES) lo publica el usuario a mano: dale en el mensaje final el enlace del vídeo ES y el texto
+   listo para pegar (título + «Escribe X o Y 👇» + hashtags), y recuérdale que es a las 18:00.
+
+## 5. Cerrar el día
+```
+python3 tools/commit_day.py es N "<título ES>" <url ES>
+python3 tools/commit_day.py en N "<título EN>" <url EN>
+```
+Commit y push de `tunealo-motor` (specs, timing, audio y estado; los mp4 y `out_*` no).
+Mensaje final (y notificación): votos de ayer y ganador en cada idioma, presupuesto, enlaces, qué queda
+programado en Buffer y el texto para el TikTok ES.

@@ -1,0 +1,349 @@
+{
+ "day": 2,
+ "lang": "es",
+ "title": "CHATARRA",
+ "sign": "TALLER",
+ "voice": "em_alex",
+ "kokoro_lang": "es",
+ "output_name": "CHATARRA_ep02_es.mp4",
+ "hud": "EPISODIO 2  ·  DÍA 2/30  ·  16 $",
+ "badges": {
+  "day": "DÍA 2/30",
+  "money": "16 $"
+ },
+ "labels": {
+  "day1": "DÍA 1",
+  "today": "HOY",
+  "vote": "¡VOTA EN COMENTARIOS!"
+ },
+ "car": {
+  "before": {
+   "body": [
+    139,
+    107,
+    74
+   ],
+   "front_door": [
+    110,
+    139,
+    61
+   ],
+   "rear_door": [
+    122,
+    90,
+    60
+   ],
+   "finish": "rusty",
+   "rust": true,
+   "dents": true,
+   "smoke": true,
+   "hubcap_missing": true,
+   "rims": "steel_rusty",
+   "tires": "normal",
+   "stance": "high",
+   "headlight": "hanging",
+   "glass": "cracked",
+   "bumper": "crooked",
+   "spoiler": "none",
+   "decal": "none",
+   "exhaust": "smoky",
+   "neon": "none",
+   "seats": "none",
+   "scoop": false,
+   "mirrors": "body",
+   "plate": "",
+   "roof": "body",
+   "number": false,
+   "calipers": "none",
+   "fog": "none",
+   "rack": false,
+   "grille": "none",
+   "engine": "none",
+   "emblem": "none",
+   "louvers": false,
+   "skirts": false,
+   "scratch": false
+  },
+  "after": {
+   "body": [
+    150,
+    152,
+    150
+   ],
+   "front_door": [
+    150,
+    152,
+    150
+   ],
+   "rear_door": [
+    150,
+    152,
+    150
+   ],
+   "finish": "primer",
+   "rust": false,
+   "dents": false,
+   "smoke": true,
+   "hubcap_missing": true,
+   "rims": "steel_rusty",
+   "tires": "normal",
+   "stance": "high",
+   "headlight": "hanging",
+   "glass": "cracked",
+   "bumper": "crooked",
+   "spoiler": "none",
+   "decal": "none",
+   "exhaust": "smoky",
+   "neon": "none",
+   "seats": "none",
+   "scoop": false,
+   "mirrors": "body",
+   "plate": "",
+   "roof": "body",
+   "number": false,
+   "calipers": "none",
+   "fog": "none",
+   "rack": false,
+   "grille": "none",
+   "engine": "none",
+   "emblem": "none",
+   "louvers": false,
+   "skirts": false,
+   "scratch": false
+  }
+ },
+ "winner": {
+  "word": "PINTURA",
+  "letter": "A",
+  "by": "leo",
+  "votes": {
+   "A": 0,
+   "B": 0
+  },
+  "label": "NADIE VOTÓ: LEO ELIGE"
+ },
+ "brief": {
+  "days_left": 29,
+  "budget": 16,
+  "money_text": "16 $",
+  "twist": "La zona elegida queda a medias: imprimación gris o llantas limpias pero sin brillo.",
+  "chars": [
+   "leo"
+  ],
+  "yesterday_options": [
+   "PINTURA",
+   "LLANTAS"
+  ],
+  "yesterday_part": "por dónde empezar",
+  "winner_word": "PINTURA",
+  "today_part": "color",
+  "today_options": [
+   "ROJO",
+   "NEGRO"
+  ]
+ },
+ "phrases": [
+  "Día dos de treinta.",
+  "A Leo le quedan veintinueve días para salvar el taller… y tiene dieciséis dólares, uno por cada seguidor.",
+  "Su misión: convertir el coche más feo de la ciudad en algo que valga diez mil dólares.",
+  "Si no lo consigue, el taller de su abuelo cierra para siempre.",
+  "Ayer nadie votó… así que Leo eligió: pintura.",
+  "Lija el óxido durante toda la noche.",
+  "Y por la mañana… el coche ya no es marrón ni verde.",
+  "Es gris. Gris imprimación.",
+  "Por primera vez, parece un coche de verdad.",
+  "Pero falta lo más importante…",
+  "el color.",
+  "En el armario del abuelo hay dos botes de pintura.",
+  "Uno rojo, brillante como un camión de bomberos…",
+  "y otro negro, elegante como la noche.",
+  "¿Rojo… o negro?",
+  "Escribe ROJO o NEGRO en los comentarios.",
+  "Aprovecha ahora que hay pocos votos: tu voto puede decidir la historia.",
+  "Y mañana… Leo encontrará algo escondido bajo el asiento."
+ ],
+ "scenes": [
+  {
+   "type": "intro",
+   "at": 0,
+   "pose": "hips",
+   "money_at": 1,
+   "money_word": "dieciséis"
+  },
+  {
+   "type": "recap",
+   "at": 2
+  },
+  {
+   "type": "chosen",
+   "at": 4,
+   "swap_at": 6,
+   "swap_delay": 0.4
+  },
+  {
+   "type": "beat",
+   "at": 9,
+   "cam": "wide",
+   "car": "after",
+   "chars": [
+    {
+     "who": "leo",
+     "x": 170,
+     "pose": "think",
+     "expr": "thinking",
+     "look": 1
+    }
+   ],
+   "props": [
+    {
+     "type": "badge",
+     "text": "ROJO",
+     "color": [
+      222,
+      56,
+      43
+     ],
+     "at": 12,
+     "x": 360,
+     "y": 440
+    },
+    {
+     "type": "badge",
+     "text": "NEGRO",
+     "color": [
+      90,
+      96,
+      110
+     ],
+     "at": 13,
+     "x": 760,
+     "y": 540
+    }
+   ]
+  },
+  {
+   "type": "options",
+   "at": 14,
+   "a_at": 14,
+   "a_word": 0,
+   "b_at": 14,
+   "b_word": 2
+  },
+  {
+   "type": "vote",
+   "at": 15
+  },
+  {
+   "type": "end",
+   "at": 17,
+   "props": [
+    {
+     "type": "key",
+     "x": 780,
+     "y": 620,
+     "s": 0.7
+    }
+   ]
+  }
+ ],
+ "options": {
+  "A": "ROJO",
+  "B": "NEGRO",
+  "zoom": "whole",
+  "leo": 0,
+  "A_state": {
+   "body": [
+    222,
+    56,
+    43
+   ],
+   "front_door": [
+    222,
+    56,
+    43
+   ],
+   "rear_door": [
+    222,
+    56,
+    43
+   ],
+   "finish": "gloss",
+   "rust": false,
+   "dents": false,
+   "smoke": true,
+   "hubcap_missing": true,
+   "rims": "steel_rusty",
+   "tires": "normal",
+   "stance": "high",
+   "headlight": "hanging",
+   "glass": "cracked",
+   "bumper": "crooked",
+   "spoiler": "none",
+   "decal": "none",
+   "exhaust": "smoky",
+   "neon": "none",
+   "seats": "none",
+   "scoop": false,
+   "mirrors": "body",
+   "plate": "",
+   "roof": "body",
+   "number": false,
+   "calipers": "none",
+   "fog": "none",
+   "rack": false,
+   "grille": "none",
+   "engine": "none",
+   "emblem": "none",
+   "louvers": false,
+   "skirts": false,
+   "scratch": false
+  },
+  "B_state": {
+   "body": [
+    38,
+    40,
+    46
+   ],
+   "front_door": [
+    38,
+    40,
+    46
+   ],
+   "rear_door": [
+    38,
+    40,
+    46
+   ],
+   "finish": "gloss",
+   "rust": false,
+   "dents": false,
+   "smoke": true,
+   "hubcap_missing": true,
+   "rims": "steel_rusty",
+   "tires": "normal",
+   "stance": "high",
+   "headlight": "hanging",
+   "glass": "cracked",
+   "bumper": "crooked",
+   "spoiler": "none",
+   "decal": "none",
+   "exhaust": "smoky",
+   "neon": "none",
+   "seats": "none",
+   "scoop": false,
+   "mirrors": "body",
+   "plate": "",
+   "roof": "body",
+   "number": false,
+   "calipers": "none",
+   "fog": "none",
+   "rack": false,
+   "grille": "none",
+   "engine": "none",
+   "emblem": "none",
+   "louvers": false,
+   "skirts": false,
+   "scratch": false
+  }
+ }
+}
