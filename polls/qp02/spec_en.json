@@ -1,0 +1,29 @@
+{
+ "lang": "en", "voice": "am_adam", "kokoro_lang": "en-us", "speed": 1.0,
+ "output_name": "WOULDYOURATHER_02_en.mp4",
+ "title": "WOULD YOU RATHER?", "q_label": "QUESTION {n}/5", "or": "OR", "fake_note": "*made-up poll",
+ "intro": {"say": "Would you rather? Five questions… and at the end, you'll know if you think like everyone else.",
+           "cap": "WOULD YOU RATHER? 5 QUESTIONS… AND AT THE END, YOU'LL KNOW IF YOU THINK LIKE EVERYONE ELSE.",
+           "big": "5 QUESTIONS", "small": "DO YOU THINK LIKE THE MAJORITY?"},
+ "questions": [
+  {"q": "One. Fly… or be invisible?",
+   "A": {"emoji": "🦅", "label": "FLY", "sub": ""}, "B": {"emoji": "👻", "label": "BE INVISIBLE", "sub": ""},
+   "pa": 58, "r_say": "Fifty-eight percent chose to fly.", "r_cap": "58% CHOSE TO FLY."},
+  {"q": "Two. See the future… or change the past?",
+   "A": {"emoji": "🔮", "label": "SEE THE FUTURE", "sub": ""}, "B": {"emoji": "⏪", "label": "CHANGE THE PAST", "sub": ""},
+   "pa": 46, "r_say": "Fifty-four percent: change the past.", "r_cap": "54%: CHANGE THE PAST."},
+  {"q": "Three. A year with no music… or a year with no phone?",
+   "A": {"emoji": "🔇", "label": "1 YEAR NO MUSIC", "sub": ""}, "B": {"emoji": "📵", "label": "1 YEAR NO PHONE", "sub": ""},
+   "pa": 61, "r_say": "Sixty-one percent: no music. Nobody touches the phone.", "r_cap": "61%: NO MUSIC. NOBODY TOUCHES THE PHONE."},
+  {"q": "Four. A job you love with normal pay… or one you hate for double?",
+   "A": {"emoji": "😍", "label": "DREAM JOB", "sub": "NORMAL PAY"}, "B": {"emoji": "💰", "label": "JOB YOU HATE", "sub": "DOUBLE PAY"},
+   "pa": 47, "r_say": "So close: fifty-three percent would take the double pay.", "r_cap": "SO CLOSE: 53% WOULD TAKE THE DOUBLE PAY."},
+  {"q": "And the last one. Free travel forever… or free food forever?",
+   "A": {"emoji": "🌍", "label": "FREE TRAVEL", "sub": "FOREVER"}, "B": {"emoji": "🍕", "label": "FREE FOOD", "sub": "FOREVER"},
+   "pa": 49, "r_say": "Fifty-one to forty-nine… food wins.", "r_cap": "51 TO 49… FOOD WINS."}
+ ],
+ "outro": [{"say": "How many did you match with the majority? Drop your number in the comments.",
+            "cap": "HOW MANY DID YOU MATCH WITH THE MAJORITY? DROP YOUR NUMBER IN THE COMMENTS."},
+           {"say": "And follow: here, you decide.", "cap": "AND FOLLOW: HERE, YOU DECIDE."}],
+ "end_big": "HOW MANY DID YOU MATCH?", "end_cta": "COMMENT YOUR NUMBER!", "end_follow": "FOLLOW · YOU DECIDE"
+}

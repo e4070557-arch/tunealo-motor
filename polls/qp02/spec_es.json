@@ -1,0 +1,29 @@
+{
+ "lang": "es", "voice": "em_alex", "kokoro_lang": "es", "speed": 1.0,
+ "output_name": "QUEPREFIERES_02_es.mp4",
+ "title": "¿QUÉ PREFIERES?", "q_label": "PREGUNTA {n}/5", "or": "O", "fake_note": "*encuesta ficticia",
+ "intro": {"say": "¿Qué prefieres? Cinco preguntas… y al final sabrás si piensas como la mayoría.",
+           "cap": "¿QUÉ PREFIERES? 5 PREGUNTAS… Y AL FINAL SABRÁS SI PIENSAS COMO LA MAYORÍA.",
+           "big": "5 PREGUNTAS", "small": "¿PIENSAS COMO LA MAYORÍA?"},
+ "questions": [
+  {"q": "Uno. ¿Poder volar… o ser invisible?",
+   "A": {"emoji": "🦅", "label": "VOLAR", "sub": ""}, "B": {"emoji": "👻", "label": "SER INVISIBLE", "sub": ""},
+   "pa": 58, "r_say": "El cincuenta y ocho por ciento eligió volar.", "r_cap": "EL 58% ELIGIÓ VOLAR."},
+  {"q": "Dos. ¿Ver el futuro… o cambiar el pasado?",
+   "A": {"emoji": "🔮", "label": "VER EL FUTURO", "sub": ""}, "B": {"emoji": "⏪", "label": "CAMBIAR EL PASADO", "sub": ""},
+   "pa": 46, "r_say": "Cincuenta y cuatro por ciento: cambiar el pasado.", "r_cap": "54%: CAMBIAR EL PASADO."},
+  {"q": "Tres. ¿Un año sin música… o un año sin móvil?",
+   "A": {"emoji": "🔇", "label": "1 AÑO SIN MÚSICA", "sub": ""}, "B": {"emoji": "📵", "label": "1 AÑO SIN MÓVIL", "sub": ""},
+   "pa": 61, "r_say": "Sesenta y uno por ciento: sin música. El móvil no se toca.", "r_cap": "61%: SIN MÚSICA. EL MÓVIL NO SE TOCA."},
+  {"q": "Cuatro. ¿Un trabajo que amas con sueldo normal… o uno que odias cobrando el doble?",
+   "A": {"emoji": "😍", "label": "TRABAJO SOÑADO", "sub": "SUELDO NORMAL"}, "B": {"emoji": "💰", "label": "TRABAJO QUE ODIAS", "sub": "DOBLE SUELDO"},
+   "pa": 47, "r_say": "Ajustadísimo: el cincuenta y tres por ciento cobraría el doble.", "r_cap": "AJUSTADÍSIMO: EL 53% COBRARÍA EL DOBLE."},
+  {"q": "Y la última. ¿Viajar gratis para siempre… o comer gratis para siempre?",
+   "A": {"emoji": "🌍", "label": "VIAJAR GRATIS", "sub": "PARA SIEMPRE"}, "B": {"emoji": "🍕", "label": "COMER GRATIS", "sub": "PARA SIEMPRE"},
+   "pa": 49, "r_say": "Cincuenta y uno contra cuarenta y nueve… gana comer.", "r_cap": "51 CONTRA 49… GANA COMER."}
+ ],
+ "outro": [{"say": "¿En cuántas coincidiste con la mayoría? Escribe tu número en los comentarios.",
+            "cap": "¿EN CUÁNTAS COINCIDISTE CON LA MAYORÍA? ESCRIBE TU NÚMERO EN LOS COMENTARIOS."},
+           {"say": "Y síguenos: aquí, tú decides.", "cap": "Y SÍGUENOS: AQUÍ, TÚ DECIDES."}],
+ "end_big": "¿CUÁNTAS COINCIDISTE?", "end_cta": "¡COMENTA TU NÚMERO!", "end_follow": "SÍGUENOS · TÚ DECIDES"
+}

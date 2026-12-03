@@ -1,0 +1,532 @@
+"""Multi-question "¿Qué prefieres? / Would you rather?" poll video on the A o B engine.
+
+usage:
+  python3 engine/wyr.py POLL_DIR LANG voice    # Kokoro voice + SFX -> audio_LANG.mp3 + timing_LANG.json
+  python3 engine/wyr.py POLL_DIR LANG stills   # contact sheet -> POLL_DIR/out_LANG/review.jpg
+  python3 engine/wyr.py POLL_DIR LANG render   # scenes + final mp4 + ffprobe check
+POLL_DIR/spec_LANG.json: title, q_label, or, fake_note, intro{say,cap,big,small},
+questions[{q, A{emoji,label,sub}, B{...}, pa (percent for A), r_say, r_cap}], outro[{say,cap}], end_*.
+"""
+import json, os, re, subprocess, sys
+from functools import lru_cache
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+POLL, LANG, MODE = os.path.abspath(sys.argv[1]), sys.argv[2], sys.argv[3]
+os.environ["AOB_OUT"] = os.path.join(POLL, f"out_{LANG}")
+os.makedirs(os.environ["AOB_OUT"], exist_ok=True)
+
+import numpy as np
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
+import render as R
+from render import W, H, FPS, anton, mont, AMBER, YEL, WHITE, clamp, ease, gradient, radial, text_layer, glow_text, paste_center, Scene
+
+SPEC = json.load(open(os.path.join(POLL, f"spec_{LANG}.json"), encoding="utf-8"))
+BLUE = (64, 140, 255)
+AUDIO = os.path.join(POLL, f"audio_{LANG}.mp3")
+TIMING = os.path.join(POLL, f"timing_{LANG}.json")
+OUT_MP4 = os.path.join(POLL, SPEC["output_name"])
+EMOJI_FONT = "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf"
+TIMER = 2.8          # silent countdown between question and reveal
+TICKS = (0.25, 1.10, 1.95)
+
+# ======================================================================= voice
+
+
+def segments():
+    s = [dict(kind="intro", say=SPEC["intro"]["say"], cap=SPEC["intro"]["cap"], gap=0.6)]
+    for i, q in enumerate(SPEC["questions"]):
+        s.append(dict(kind="q", n=i, say=q["q"], cap=q["q"].upper(), gap=TIMER))
+        s.append(dict(kind="r", n=i, say=q["r_say"], cap=q["r_cap"], gap=0.75))
+    for k, o in enumerate(SPEC["outro"]):
+        s.append(dict(kind="outro", n=k, say=o["say"], cap=o["cap"], gap=0.45))
+    return s
+
+
+def tone(freq, dur, decay, amp, sr=24000):
+    t = np.arange(int(dur * sr)) / sr
+    return (amp * np.sin(2 * np.pi * freq * t) * np.exp(-t / decay)).astype(np.float32)
+
+
+def make_voice():
+    import soundfile as sf
+    from kokoro_onnx import Kokoro
+    md = os.path.join(HERE, "..", "models")
+    k = Kokoro(os.path.join(md, "kokoro-v1.0.onnx"), os.path.join(md, "voices-v1.0.bin"))
+    SR = 24000
+    segs = segments()
+    out, t = [], 0.0
+    for i, sg in enumerate(segs):
+        a, _ = k.create(sg["say"], voice=SPEC["voice"], speed=SPEC.get("speed", 1.0), lang=SPEC["kokoro_lang"])
+        idx = np.where(np.abs(a) > 0.01)[0]
+        a = a[max(0, idx[0] - 240): idx[-1] + 480].astype(np.float32)
+        sg["start"], sg["end"] = round(t, 3), round(t + len(a) / SR, 3)
+        out.append(a)
+        t += len(a) / SR
+        if i < len(segs) - 1:
+            out.append(np.zeros(int(sg["gap"] * SR), np.float32))
+            t += sg["gap"]
+    out.append(np.zeros(int(0.6 * SR), np.float32))
+    voice = np.concatenate(out)
+    dur = len(voice) / SR
+    # silencedetect on the clean voice: each phrase boundary must be a real pause
+    wv = os.path.join(POLL, f"voice_{LANG}.wav")
+    sf.write(wv, voice, SR)
+    log = subprocess.run(["ffmpeg", "-hide_banner", "-i", wv, "-af", "silencedetect=noise=-35dB:d=0.22", "-f", "null", "-"],
+                         capture_output=True, text=True).stderr
+    sil = [float(x) for x in re.findall(r"silence_(?:start|end): ([0-9.]+)", log)]
+    pairs = list(zip(sil[0::2], sil[1::2]))
+    miss = [i for i in range(1, len(segs)) if not any(abs(s - segs[i - 1]["end"]) < 0.3 and abs(e - segs[i]["start"]) < 0.3 for s, e in pairs)]
+    os.remove(wv)
+    # sfx: whoosh on each question, 3 ticks in the countdown, ding on reveal
+    mix = voice.copy()
+    rng = np.random.default_rng(3)
+
+    def add(sig, at):
+        i0 = int(at * SR)
+        n = min(len(sig), len(mix) - i0)
+        if n > 0:
+            mix[i0:i0 + n] += sig[:n]
+    nz = rng.normal(0, 1, int(0.35 * SR)).astype(np.float32)
+    nz = np.convolve(nz, np.ones(24) / 24, "same")
+    env = np.sin(np.linspace(0, np.pi, len(nz))) ** 2
+    whoosh = (nz * env * 0.16).astype(np.float32)
+    tick = tone(1900, 0.07, 0.012, 0.22) + tone(950, 0.07, 0.02, 0.12)
+    ding = tone(1046.5, 0.9, 0.28, 0.16) + tone(1568, 0.9, 0.2, 0.08) + tone(2093, 0.9, 0.12, 0.04)
+    for sg in segs:
+        if sg["kind"] == "q":
+            add(whoosh, max(0, sg["start"] - 0.15))
+            for tk in TICKS:
+                add(tick, sg["end"] + tk)
+        if sg["kind"] == "r":
+            add(ding, max(0, sg["start"] - 0.12))
+    peak = np.abs(mix).max()
+    if peak > 0.95:
+        mix *= 0.95 / peak
+    wav = AUDIO[:-4] + ".wav"
+    sf.write(wav, mix, SR)
+    subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-i", wav, "-ar", "44100", "-b:a", "192k", AUDIO])
+    os.remove(wav)
+    json.dump(dict(segments=segs, duration=round(dur, 3), boundaries_without_pause=miss),
+              open(TIMING, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print(f"voice {AUDIO}: {dur:.2f}s, boundaries without pause: {miss}")
+
+# ======================================================================= drawing helpers
+
+
+@lru_cache(maxsize=64)
+def emoji(ch, size):
+    f = ImageFont.truetype(EMOJI_FONT, 109)
+    im = Image.new("RGBA", (180, 160), (0, 0, 0, 0))
+    ImageDraw.Draw(im).text((10, 10), ch, font=f, embedded_color=True)
+    im = im.crop(im.getbbox())
+    k = size / max(im.size)
+    return im.resize((max(1, int(im.width * k)), max(1, int(im.height * k))), Image.LANCZOS)
+
+
+def fit(txt, maxw, start, fn=anton, minsize=40):
+    s = start
+    d = ImageDraw.Draw(Image.new("RGBA", (4, 4)))
+    while s > minsize and d.textlength(txt, font=fn(s)) > maxw:
+        s -= 2
+    return fn(s)
+
+
+def scaled(layer, k):
+    if abs(k - 1) < 0.01:
+        return layer
+    return layer.resize((max(1, int(layer.width * k)), max(1, int(layer.height * k))), Image.BILINEAR)
+
+
+def alpha(layer, a):
+    if a >= 1:
+        return layer
+    l = layer.copy()
+    l.putalpha(l.getchannel("A").point(lambda v: int(v * max(0, a))))
+    return l
+
+
+def popk(t, t0, d=0.32):
+    x = clamp((t - t0) / d)
+    if x <= 0:
+        return 0.0
+    return 1 + 0.18 * np.sin(x * np.pi) if x < 1 else 1.0
+
+
+PW, PH_ = 880, 380
+PX = 60                         # left edge (keeps right UI column clear)
+AY, BY = 610, 1050               # panel centres
+ORY = (AY + BY) // 2
+
+
+class Panel:
+    def __init__(self, opt, col, letter):
+        self.col = col
+        self.base = Image.new("RGBA", (PW, PH_), (0, 0, 0, 0))
+        d = ImageDraw.Draw(self.base)
+        dark = tuple(int(c * 0.22 + 14) for c in col)
+        d.rounded_rectangle((0, 0, PW - 1, PH_ - 1), 46, fill=dark + (255,))
+        self.border = Image.new("RGBA", (PW, PH_), (0, 0, 0, 0))
+        ImageDraw.Draw(self.border).rounded_rectangle((3, 3, PW - 4, PH_ - 4), 44, outline=col + (255,), width=8)
+        self.mask = Image.new("L", (PW, PH_), 0)
+        ImageDraw.Draw(self.mask).rounded_rectangle((0, 0, PW - 1, PH_ - 1), 46, fill=255)
+        self.emoji = emoji(opt["emoji"], 200)
+        lab = opt["label"]
+        f = fit(lab, 520, 96)
+        self.label = text_layer(lab, f, WHITE, stroke=5, pad=10)
+        self.sub = text_layer(opt["sub"], mont(40, 800), col, stroke=4, pad=10) if opt.get("sub") else None
+        b = Image.new("RGBA", (96, 96), (0, 0, 0, 0))
+        ImageDraw.Draw(b).ellipse((0, 0, 95, 95), fill=col + (255,))
+        tl = text_layer(letter, anton(64), (20, 20, 28), pad=0)
+        b.alpha_composite(tl, ((96 - tl.width) // 2, (96 - tl.height) // 2 - 4))
+        self.badge = b
+        self.crown = emoji("🏆", 96)
+        g = Image.new("RGBA", (PW + 120, PH_ + 120), (0, 0, 0, 0))
+        ImageDraw.Draw(g).rounded_rectangle((60, 60, PW + 59, PH_ + 59), 50, outline=col + (255,), width=18)
+        self.glow = g.filter(ImageFilter.GaussianBlur(20))
+
+    def draw(self, pct, fill_k, num_k, win_k, lose_k):
+        im = self.base.copy()
+        if fill_k > 0:
+            w = int(PW * pct / 100 * fill_k)
+            bar = Image.new("RGBA", (PW, PH_), (0, 0, 0, 0))
+            ImageDraw.Draw(bar).rectangle((0, 0, w, PH_), fill=self.col + (150,))
+            bar.putalpha(Image.fromarray(np.minimum(np.asarray(bar.getchannel("A")), np.asarray(self.mask))))
+            im.alpha_composite(bar)
+        cx, cy = 190, PH_ // 2
+        if num_k < 1:          # emoji until the reveal
+            e = scaled(self.emoji, 1 - 0.5 * num_k)
+            im.alpha_composite(alpha(e, 1 - clamp(num_k * 3.5)), (int(cx - e.width / 2), int(cy - e.height / 2)))
+        if num_k > 0:
+            v = int(round(pct * ease(num_k)))
+            nl = text_layer(f"{v}%", anton(108), WHITE, stroke=6, pad=6)
+            nl = scaled(nl, 0.6 + 0.4 * ease(num_k))
+            im.alpha_composite(alpha(nl, min(1, num_k * 2)), (int(cx - nl.width / 2), int(cy - nl.height / 2)))
+        tx = 330 + 520 // 2
+        if self.sub:
+            im.alpha_composite(self.label, (int(tx - self.label.width / 2), int(cy - 30 - self.label.height / 2)))
+            im.alpha_composite(self.sub, (int(tx - self.sub.width / 2), int(cy + 62 - self.sub.height / 2)))
+        else:
+            im.alpha_composite(self.label, (int(tx - self.label.width / 2), int(cy - self.label.height / 2)))
+        im.alpha_composite(self.border)
+        if lose_k > 0:
+            sh = Image.new("RGBA", (PW, PH_), (0, 0, 0, int(120 * lose_k)))
+            sh.putalpha(Image.fromarray((np.asarray(self.mask) * (0.47 * lose_k)).astype(np.uint8)))
+            im.alpha_composite(sh)
+        return im
+
+
+def make_bg():
+    bg = gradient((10, 12, 26), (16, 20, 40))
+    bg = radial(bg, (W * 0.25, AY - 40), 700, (90, 60, 20), 0.55)
+    bg = radial(bg, (W * 0.8, BY + 60), 700, (20, 45, 100), 0.6)
+    bg = bg.convert("RGBA")
+    marks = Image.new("RGBA", (W, H + 400), (0, 0, 0, 0))
+    rng = np.random.default_rng(11)
+    for _ in range(26):
+        s = int(rng.uniform(60, 150))
+        q = text_layer("?", anton(s), (255, 255, 255, int(rng.uniform(10, 26))), pad=4)
+        q = q.rotate(rng.uniform(-25, 25), expand=True, resample=Image.BICUBIC)
+        marks.alpha_composite(q, (int(rng.uniform(-40, W - 40)), int(rng.uniform(0, H + 300))))
+    return bg, marks
+
+
+BG, MARKS = None, None
+
+
+def background(t):
+    img = BG.copy()
+    off = int((t * 22) % 400)
+    img.alpha_composite(MARKS.crop((0, off, W, off + H)))
+    return img
+
+
+def or_badge(t, q):
+    """OR circle, becomes a 3-2-1 countdown ring during the timer."""
+    r = 74
+    lay = Image.new("RGBA", (2 * r + 40, 2 * r + 40), (0, 0, 0, 0))
+    d = ImageDraw.Draw(lay)
+    c = r + 20
+    d.ellipse((c - r, c - r, c + r, c + r), fill=(245, 245, 245, 255), outline=(20, 20, 28, 255), width=8)
+    te, rs = q["end"], q["rs"]
+    if te <= t < rs:
+        k = clamp((t - te) / (rs - te))
+        d.arc((c - r + 10, c - r + 10, c + r - 10, c + r - 10), -90, -90 + 360 * (1 - k), fill=(255, 59, 48, 255), width=12)
+        n = 3 - sum(1 for tk in TICKS if t >= te + tk) + 1
+        n = max(1, min(3, n))
+        last = max([te + tk for tk in TICKS if t >= te + tk] or [te])
+        txt = text_layer(str(n), anton(84), (20, 20, 28), pad=0)
+        txt = scaled(txt, popk(t, last, 0.25) or 1)
+    else:
+        txt = text_layer(SPEC["or"], mont(64 if len(SPEC["or"]) < 2 else 50, 900), (20, 20, 28), pad=0)
+    lay.alpha_composite(txt, (int(c - txt.width / 2), int(c - txt.height / 2 - 6)))
+    return lay
+
+# ======================================================================= timing + text
+
+
+SEGS, DUR = None, None
+
+
+def chunks(words, limit=24):
+    out, cur = [], []
+    for w in words:
+        if cur and len(" ".join(cur + [w])) > limit:
+            out.append(cur); cur = []
+        cur.append(w)
+    if cur:
+        out.append(cur)
+    return out
+
+
+def setup_text():
+    R.CAPS.clear()
+    for i, sg in enumerate(SEGS):
+        s, e = sg["start"], sg["end"]
+        nxt = SEGS[i + 1]["start"] if i + 1 < len(SEGS) else DUR
+        words = sg["cap"].split()
+        lens = [len(w) + 1 for w in words]
+        acc, wt = 0, []
+        for L in lens:
+            wt.append(s + (e - s) * acc / sum(lens)); acc += L
+        idx = 0
+        for ch in chunks(words):
+            cs = wt[idx]
+            ce = wt[idx + len(ch)] if idx + len(ch) < len(words) else min(nxt, e + 0.5)
+            R.CAPS.append((cs, ce, ch, wt[idx: idx + len(ch)]))
+            idx += len(ch)
+    title = text_layer(SPEC["title"], anton(70), WHITE, stroke=4)
+    subs = [text_layer(SPEC["q_label"].format(n=i + 1), mont(28, 700), AMBER, stroke=3) for i in range(len(SPEC["questions"]))]
+    note = text_layer(SPEC["fake_note"], mont(22, 600), (200, 200, 210), stroke=2)
+    qs = [sg for sg in SEGS if sg["kind"] == "q"]
+    out0 = [sg for sg in SEGS if sg["kind"] == "outro"][0]["start"]
+
+    def draw_hud(img, t):
+        paste_center(img, title, W / 2, 255)
+        cur = [i for i, q in enumerate(qs) if q["start"] - 0.05 <= t]
+        if cur and t < out0:
+            i = cur[-1]
+            paste_center(img, subs[i], W / 2, 322)
+            if t >= qs[i]["rs"]:
+                paste_center(img, note, W / 2, 362, 0.8)
+    R.draw_hud = draw_hud
+
+
+def load():
+    global SEGS, DUR, BG, MARKS
+    tm = json.load(open(TIMING, encoding="utf-8"))
+    SEGS, DUR = tm["segments"], tm["duration"]
+    for i, sg in enumerate(SEGS):
+        if sg["kind"] == "q":
+            sg["rs"] = SEGS[i + 1]["start"]
+    R.DUR = DUR
+    BG, MARKS = make_bg()
+    setup_text()
+
+# ======================================================================= scenes
+
+
+class Intro(Scene):
+    def prepare(self):
+        I = SPEC["intro"]
+        self.think = emoji("🤔", 300)
+        self.big = glow_text(I["big"], fit(I["big"], 900, 140), YEL, glow_r=22)
+        self.small = text_layer(I["small"], fit(I["small"], 900, 50, lambda s: mont(s, 850)), WHITE, stroke=5)
+        self.cards = []
+        for col, L in ((AMBER, "A"), (BLUE, "B")):
+            c = Image.new("RGBA", (220, 280), (0, 0, 0, 0))
+            ImageDraw.Draw(c).rounded_rectangle((0, 0, 219, 279), 34, fill=col + (255,), outline=(255, 255, 255, 255), width=6)
+            tl = text_layer(L, anton(170), (20, 20, 28), pad=0)
+            c.alpha_composite(tl, ((220 - tl.width) // 2, (280 - tl.height) // 2 - 10))
+            self.cards.append(c)
+
+    def frame(self, lt, t, fi):
+        img = background(t)
+        k = ease(lt / 0.5)
+        for j, c in enumerate(self.cards):
+            sgn = -1 if j == 0 else 1
+            ang = sgn * (14 + 4 * np.sin(t * 2.2 + j))
+            cc = c.rotate(ang, expand=True, resample=Image.BICUBIC)
+            x = W / 2 + sgn * (330 * k + 10)
+            paste_center(img, cc, x - 40 * (j == 1) * 0, 700 + 10 * np.sin(t * 3 + j), k)
+        e = scaled(self.think, popk(lt, 0.1, 0.4) or 0.01)
+        paste_center(img, e, W / 2, 690 + 12 * np.sin(t * 2.5))
+        paste_center(img, scaled(self.big, popk(t, SEGS[0]["start"] + 0.9, 0.35) or 0.01), W / 2, 1000)
+        sk = clamp((t - (SEGS[0]["start"] + 1.6)) / 0.3)
+        paste_center(img, self.small, W / 2, 1120 + 20 * (1 - ease(sk)), sk)
+        return img
+
+
+class Question(Scene):
+    def __init__(self, start, end, n):
+        super().__init__(start, end)
+        self.n = n
+
+    def prepare(self):
+        q = SPEC["questions"][self.n]
+        self.seg = [s for s in SEGS if s["kind"] == "q" and s["n"] == self.n][0]
+        self.A, self.B = Panel(q["A"], AMBER, "A"), Panel(q["B"], BLUE, "B")
+        self.pa = q["pa"]
+        txt = q["q"]
+        cut = txt.find("…")
+        frac = (cut + 1) / len(txt) if cut > 0 else 0.5
+        s, e = self.seg["start"], self.seg["end"]
+        self.tA = s + 0.05
+        self.tB = s + (e - s) * frac
+
+    def frame(self, lt, t, fi):
+        img = background(t)
+        rs = self.seg["rs"]
+        fill_k = clamp((t - rs) / 0.9)
+        num_k = clamp((t - rs) / 0.9)
+        dec = clamp((t - rs - 0.95) / 0.3)
+        win = "A" if self.pa > 50 else "B"
+        timer = self.seg["end"] <= t < rs
+        shake = 3 * np.sin(t * 40) if timer else 0
+        for P, L, y, t0, sgn in ((self.A, "A", AY, self.tA, -1), (self.B, "B", BY, self.tB, 1)):
+            k = ease((t - t0) / 0.35)
+            if k <= 0:
+                continue
+            pct = self.pa if L == "A" else 100 - self.pa
+            won = L == win
+            pim = P.draw(pct, fill_k, num_k, dec if won else 0, 0 if won else dec)
+            if won and dec > 0:
+                s = 1 + 0.04 * ease(dec)
+                pim = scaled(pim, s)
+                paste_center(img, P.glow, PX + PW / 2, y, dec * (0.75 + 0.25 * np.sin(t * 6)))
+            x = PX + PW / 2 + sgn * (1 - k) * 1100 + (shake if L == "A" else -shake)
+            paste_center(img, pim, x, y)
+            bk = popk(t, t0 + 0.2, 0.3)
+            if bk:
+                paste_center(img, scaled(P.badge, bk), x - PW / 2 * (pim.width / PW) + 30, y - PH_ / 2 * (pim.height / PH_) + 30)
+            if won and dec > 0:
+                paste_center(img, scaled(P.crown, popk(t, rs + 0.95, 0.35) or 0.01), x + PW / 2 - 40, y - PH_ / 2 + 10)
+        ok = popk(t, self.tA + 0.15, 0.3)
+        if ok:
+            paste_center(img, scaled(or_badge(t, self.seg | {"rs": rs}), ok), PX + PW / 2, ORY)
+        return img
+
+
+class Outro(Scene):
+    def prepare(self):
+        self.big = glow_text(SPEC["end_big"], fit(SPEC["end_big"], 900, 120), YEL, glow_r=20)
+        self.cta = text_layer(SPEC["end_cta"], fit(SPEC["end_cta"], 760, 74), WHITE, stroke=5, pad=10)
+        self.fol = text_layer(SPEC["end_follow"], mont(40, 800), AMBER, stroke=4)
+        self.nums = []
+        for i in range(6):
+            col = AMBER if i % 2 == 0 else BLUE
+            c = Image.new("RGBA", (130, 130), (0, 0, 0, 0))
+            ImageDraw.Draw(c).ellipse((0, 0, 129, 129), fill=col + (255,), outline=(255, 255, 255, 255), width=6)
+            tl = text_layer(str(i), anton(80), (20, 20, 28), pad=0)
+            c.alpha_composite(tl, ((130 - tl.width) // 2, (130 - tl.height) // 2 - 6))
+            self.nums.append(c)
+
+    def frame(self, lt, t, fi):
+        img = background(t)
+        paste_center(img, scaled(self.big, popk(lt, 0.05, 0.4) or 0.01), W / 2, 560)
+        for i, c in enumerate(self.nums):
+            k = popk(lt, 0.35 + i * 0.12, 0.3)
+            if k:
+                x = W / 2 + (i - 2.5) * 148
+                paste_center(img, scaled(c, k), x, 790 + 8 * np.sin(t * 4 + i))
+        ck = popk(lt, 1.2, 0.35)
+        if ck:
+            pill = Image.new("RGBA", (self.cta.width + 60, self.cta.height + 30), (0, 0, 0, 0))
+            ImageDraw.Draw(pill).rounded_rectangle((0, 0, pill.width - 1, pill.height - 1), 40, fill=(254, 44, 85, 255))
+            pill.alpha_composite(self.cta, (30, 15))
+            pulse = 1 + 0.04 * np.sin(t * 7)
+            paste_center(img, scaled(pill, ck * pulse), W / 2, 1000)
+        fk = clamp((lt - 1.8) / 0.3)
+        paste_center(img, self.fol, W / 2, 1130, fk)
+        return img
+
+
+def wire():
+    load()
+    qs = [s for s in SEGS if s["kind"] == "q"]
+    o0 = [s for s in SEGS if s["kind"] == "outro"][0]["start"]
+    sc = [Intro(0.0, qs[0]["start"] - 0.2)]
+    for i, q in enumerate(qs):
+        end = qs[i + 1]["start"] - 0.2 if i + 1 < len(qs) else o0 - 0.1
+        sc.append(Question(sc[-1].end, end, i))
+    sc.append(Outro(sc[-1].end, DUR))
+    R.SCENES[:] = sc
+    R.NOZOOM = (Scene,)
+    return sc
+
+
+def stills(scenes):
+    out = os.environ["AOB_OUT"]
+    times = []
+    for i, sc in enumerate(scenes):
+        sc.prepare()
+        if isinstance(sc, Question):
+            s = sc.seg
+            times += [(i, s["start"] + 0.8), (i, s["end"] + 1.3), (i, s["rs"] + 0.5), (i, min(sc.end - 0.1, s["rs"] + 1.8))]
+        else:
+            times += [(i, sc.start + (sc.end - sc.start) * 0.85)]
+    shots = []
+    for i, tt in times:
+        p = f"{out}/still_{tt:06.2f}.jpg"
+        R.render_frame(i, int(tt * FPS)).save(p, quality=88)
+        shots.append(p)
+    cols, w = 6, 300
+    h = w * 16 // 9
+    rows = (len(shots) + cols - 1) // cols
+    sheet = Image.new("RGB", (cols * w, rows * h), (17, 17, 17))
+    for k, p in enumerate(shots):
+        sheet.paste(Image.open(p).resize((w, h), Image.LANCZOS), ((k % cols) * w, (k // cols) * h))
+    sheet.save(f"{out}/review.jpg", quality=88)
+    print(f"{out}/review.jpg", shots)
+
+
+def render_all(scenes):
+    from multiprocessing import Pool
+    out = os.environ["AOB_OUT"]
+    for f in os.listdir(out):
+        if f.startswith("scene_") and f.endswith(".mp4"):
+            os.remove(os.path.join(out, f))
+    with Pool(int(os.environ.get("AOB_PROCS", "3"))) as pool:
+        for f in pool.imap_unordered(R.render_scene, range(len(scenes))):
+            print("done", f, flush=True)
+    names = sorted(f for f in os.listdir(out) if f.startswith("scene_") and f.endswith(".mp4") and ".tmp" not in f)
+    assert len(names) == len(scenes), names
+    with open(os.path.join(out, "list.txt"), "w") as fh:
+        for n in names:
+            fh.write(f"file '{n}'\n")
+    vo = os.path.join(out, "video_only.mp4")
+    subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i",
+                           os.path.join(out, "list.txt"), "-c", "copy", vo])
+    tmp = OUT_MP4[:-4] + ".tmp.mp4"
+    subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-i", vo, "-i", AUDIO, "-map", "0:v", "-map", "1:a",
+                           "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ac", "2", "-t", f"{DUR:.3f}",
+                           "-movflags", "+faststart", tmp])
+    os.replace(tmp, OUT_MP4)
+    check(OUT_MP4)
+
+
+def check(path):
+    info = json.loads(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries",
+                                               "stream=codec_name,pix_fmt,width,height,r_frame_rate,bit_rate:format=duration,size",
+                                               "-of", "json", path]))
+    v = [s for s in info["streams"] if s["codec_name"] == "h264"][0]
+    a = [s for s in info["streams"] if s["codec_name"] == "aac"]
+    size_mb = int(info["format"]["size"]) / 1e6
+    dur = float(info["format"]["duration"])
+    ok = (v["width"], v["height"], v["pix_fmt"], v["r_frame_rate"]) == (1080, 1920, "yuv420p", "30/1") and a \
+        and size_mb < 50 and abs(dur - DUR) < 0.1
+    print(json.dumps(dict(file=path, ok=bool(ok), size_mb=round(size_mb, 1), duration=dur, audio_duration=DUR)))
+    if not ok:
+        sys.exit(2)
+
+
+if __name__ == "__main__":
+    if MODE == "voice":
+        make_voice()
+    else:
+        scenes = wire()
+        if MODE == "stills":
+            stills(scenes)
+        elif MODE == "render":
+            render_all(scenes)
+        elif MODE == "check":
+            load(); check(OUT_MP4)

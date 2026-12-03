@@ -1,0 +1,122 @@
+{
+ "segments": [
+  {
+   "kind": "intro",
+   "say": "Would you rather? Five questions… and at the end, you'll know if you think like everyone else.",
+   "cap": "WOULD YOU RATHER? 5 QUESTIONS… AND AT THE END, YOU'LL KNOW IF YOU THINK LIKE EVERYONE ELSE.",
+   "gap": 0.6,
+   "start": 0.0,
+   "end": 4.677
+  },
+  {
+   "kind": "q",
+   "n": 0,
+   "say": "One. Fly… or be invisible?",
+   "cap": "ONE. FLY… OR BE INVISIBLE?",
+   "gap": 2.8,
+   "start": 5.277,
+   "end": 6.851
+  },
+  {
+   "kind": "r",
+   "n": 0,
+   "say": "Fifty-eight percent chose to fly.",
+   "cap": "58% CHOSE TO FLY.",
+   "gap": 0.75,
+   "start": 9.651,
+   "end": 11.548
+  },
+  {
+   "kind": "q",
+   "n": 1,
+   "say": "Two. See the future… or change the past?",
+   "cap": "TWO. SEE THE FUTURE… OR CHANGE THE PAST?",
+   "gap": 2.8,
+   "start": 12.298,
+   "end": 14.446
+  },
+  {
+   "kind": "r",
+   "n": 1,
+   "say": "Fifty-four percent: change the past.",
+   "cap": "54%: CHANGE THE PAST.",
+   "gap": 0.75,
+   "start": 17.246,
+   "end": 19.21
+  },
+  {
+   "kind": "q",
+   "n": 2,
+   "say": "Three. A year with no music… or a year with no phone?",
+   "cap": "THREE. A YEAR WITH NO MUSIC… OR A YEAR WITH NO PHONE?",
+   "gap": 2.8,
+   "start": 19.96,
+   "end": 23.007
+  },
+  {
+   "kind": "r",
+   "n": 2,
+   "say": "Sixty-one percent: no music. Nobody touches the phone.",
+   "cap": "61%: NO MUSIC. NOBODY TOUCHES THE PHONE.",
+   "gap": 0.75,
+   "start": 25.807,
+   "end": 29.297
+  },
+  {
+   "kind": "q",
+   "n": 3,
+   "say": "Four. A job you love with normal pay… or one you hate for double?",
+   "cap": "FOUR. A JOB YOU LOVE WITH NORMAL PAY… OR ONE YOU HATE FOR DOUBLE?",
+   "gap": 2.8,
+   "start": 30.047,
+   "end": 33.788
+  },
+  {
+   "kind": "r",
+   "n": 3,
+   "say": "So close: fifty-three percent would take the double pay.",
+   "cap": "SO CLOSE: 53% WOULD TAKE THE DOUBLE PAY.",
+   "gap": 0.75,
+   "start": 36.588,
+   "end": 39.584
+  },
+  {
+   "kind": "q",
+   "n": 4,
+   "say": "And the last one. Free travel forever… or free food forever?",
+   "cap": "AND THE LAST ONE. FREE TRAVEL FOREVER… OR FREE FOOD FOREVER?",
+   "gap": 2.8,
+   "start": 40.334,
+   "end": 43.704
+  },
+  {
+   "kind": "r",
+   "n": 4,
+   "say": "Fifty-one to forty-nine… food wins.",
+   "cap": "51 TO 49… FOOD WINS.",
+   "gap": 0.75,
+   "start": 46.504,
+   "end": 48.618
+  },
+  {
+   "kind": "outro",
+   "n": 0,
+   "say": "How many did you match with the majority? Drop your number in the comments.",
+   "cap": "HOW MANY DID YOU MATCH WITH THE MAJORITY? DROP YOUR NUMBER IN THE COMMENTS.",
+   "gap": 0.45,
+   "start": 49.368,
+   "end": 52.989
+  },
+  {
+   "kind": "outro",
+   "n": 1,
+   "say": "And follow: here, you decide.",
+   "cap": "AND FOLLOW: HERE, YOU DECIDE.",
+   "gap": 0.45,
+   "start": 53.439,
+   "end": 54.915
+  }
+ ],
+ "duration": 55.515,
+ "boundaries_without_pause": []
+}

@@ -1,0 +1,122 @@
+{
+ "segments": [
+  {
+   "kind": "intro",
+   "say": "¿Qué prefieres? Cinco preguntas… y al final sabrás si piensas como la mayoría.",
+   "cap": "¿QUÉ PREFIERES? 5 PREGUNTAS… Y AL FINAL SABRÁS SI PIENSAS COMO LA MAYORÍA.",
+   "gap": 0.6,
+   "start": 0.0,
+   "end": 4.359
+  },
+  {
+   "kind": "q",
+   "n": 0,
+   "say": "Uno. ¿Poder volar… o ser invisible?",
+   "cap": "UNO. ¿PODER VOLAR… O SER INVISIBLE?",
+   "gap": 2.8,
+   "start": 4.959,
+   "end": 7.06
+  },
+  {
+   "kind": "r",
+   "n": 0,
+   "say": "El cincuenta y ocho por ciento eligió volar.",
+   "cap": "EL 58% ELIGIÓ VOLAR.",
+   "gap": 0.75,
+   "start": 9.86,
+   "end": 12.524
+  },
+  {
+   "kind": "q",
+   "n": 1,
+   "say": "Dos. ¿Ver el futuro… o cambiar el pasado?",
+   "cap": "DOS. ¿VER EL FUTURO… O CAMBIAR EL PASADO?",
+   "gap": 2.8,
+   "start": 13.274,
+   "end": 15.525
+  },
+  {
+   "kind": "r",
+   "n": 1,
+   "say": "Cincuenta y cuatro por ciento: cambiar el pasado.",
+   "cap": "54%: CAMBIAR EL PASADO.",
+   "gap": 0.75,
+   "start": 18.325,
+   "end": 21.176
+  },
+  {
+   "kind": "q",
+   "n": 2,
+   "say": "Tres. ¿Un año sin música… o un año sin móvil?",
+   "cap": "TRES. ¿UN AÑO SIN MÚSICA… O UN AÑO SIN MÓVIL?",
+   "gap": 2.8,
+   "start": 21.926,
+   "end": 24.432
+  },
+  {
+   "kind": "r",
+   "n": 2,
+   "say": "Sesenta y uno por ciento: sin música. El móvil no se toca.",
+   "cap": "61%: SIN MÚSICA. EL MÓVIL NO SE TOCA.",
+   "gap": 0.75,
+   "start": 27.232,
+   "end": 30.667
+  },
+  {
+   "kind": "q",
+   "n": 3,
+   "say": "Cuatro. ¿Un trabajo que amas con sueldo normal… o uno que odias cobrando el doble?",
+   "cap": "CUATRO. ¿UN TRABAJO QUE AMAS CON SUELDO NORMAL… O UNO QUE ODIAS COBRANDO EL DOBLE?",
+   "gap": 2.8,
+   "start": 31.417,
+   "end": 35.975
+  },
+  {
+   "kind": "r",
+   "n": 3,
+   "say": "Ajustadísimo: el cincuenta y tres por ciento cobraría el doble.",
+   "cap": "AJUSTADÍSIMO: EL 53% COBRARÍA EL DOBLE.",
+   "gap": 0.75,
+   "start": 38.775,
+   "end": 42.508
+  },
+  {
+   "kind": "q",
+   "n": 4,
+   "say": "Y la última. ¿Viajar gratis para siempre… o comer gratis para siempre?",
+   "cap": "Y LA ÚLTIMA. ¿VIAJAR GRATIS PARA SIEMPRE… O COMER GRATIS PARA SIEMPRE?",
+   "gap": 2.8,
+   "start": 43.258,
+   "end": 47.235
+  },
+  {
+   "kind": "r",
+   "n": 4,
+   "say": "Cincuenta y uno contra cuarenta y nueve… gana comer.",
+   "cap": "51 CONTRA 49… GANA COMER.",
+   "gap": 0.75,
+   "start": 50.035,
+   "end": 53.221
+  },
+  {
+   "kind": "outro",
+   "n": 0,
+   "say": "¿En cuántas coincidiste con la mayoría? Escribe tu número en los comentarios.",
+   "cap": "¿EN CUÁNTAS COINCIDISTE CON LA MAYORÍA? ESCRIBE TU NÚMERO EN LOS COMENTARIOS.",
+   "gap": 0.45,
+   "start": 53.971,
+   "end": 58.33
+  },
+  {
+   "kind": "outro",
+   "n": 1,
+   "say": "Y síguenos: aquí, tú decides.",
+   "cap": "Y SÍGUENOS: AQUÍ, TÚ DECIDES.",
+   "gap": 0.45,
+   "start": 58.78,
+   "end": 60.495
+  }
+ ],
+ "duration": 61.095,
+ "boundaries_without_pause": []
+}
