@@ -23,7 +23,8 @@ Todo con el conector **Windsor.ai for Social Media**. Las respuestas son públic
 - Ya respondidos: `state/replies.json` (`replied`: lista de `{platform, account, comment_id}`).
 
 ## 2. A qué responder
-Responde, como máximo **15 por pasada en total**, priorizando: 1) comentarios en vídeos de las últimas 24 h,
+Responde, como máximo **15 por pasada en total y como mucho 4 en YouTube** (cada respuesta gasta cuota de la API
+de YouTube; si sale un error de cuota, deja YouTube para la siguiente pasada), priorizando: 1) comentarios en vídeos de las últimas 24 h,
 2) preguntas, 3) votos de Tunealo del episodio abierto, 4) resto.
 **No respondas** a: comentarios ya en `replies.json`; YouTube con `comment_reply_count > 0`; comentarios de las propias
 cuentas; `comment_visibility` distinto de `PUBLIC`; comentarios sin contenido («a», «aa», un emoji suelto) salvo que

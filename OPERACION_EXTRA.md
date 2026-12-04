@@ -77,6 +77,28 @@ python3 engine/wyr.py polls/XXNN en render
 Mira `review.jpg` antes de renderizar: textos cortados, solapes, nada importante por debajo de y=1500 ni pegado
 al borde derecho. Corrige el spec o los textos y vuelve a sacar stills si hace falta.
 
+## Variedad (para no perder alcance en el Para ti)
+TikTok rompe a propósito los patrones repetitivos y la gente pasa antes de un vídeo que se parece al anterior. Por eso
+cada vídeo cambia **aspecto, gancho y sonido**:
+- **Tema visual** (`engine/themes.py`: neon, sunset, ocean, candy, forest, space, retro): cambia fondo, colores de A/B,
+  tipografía de títulos, dibujo de fondo y tonalidad de la música/efectos. Elige uno que **no** esté entre los 3 últimos
+  `theme` de `history`. Polls: clave `"theme"` en los dos specs. Race y multiball: variable `THEME=<nombre>` en los pasos
+  `auto`/`sim` (queda guardado y el render lo usa).
+- **Gancho de los 2 primeros segundos**: título y subtítulo nuevos cada día, distintos de los de los últimos 7 días
+  (`RACE_TITLE_ES/EN`, `RACE_SUB_ES/EN`, `MB_TITLE_*`, `MB_SUB_*`; en polls `title`, `intro.big`, `intro.small` y
+  `intro.emoji`). Frases cortas que planteen un reto o una pregunta («¿Tu color sobrevive al embudo?», «Solo el 3 %
+  acierta las 5», «¿Llegará a 2.000?»).
+- **Duración**: 61-75 s. queprefieres 6 preguntas; verdadmentira 5 afirmaciones.
+- Nunca subas dos veces el mismo archivo a la misma cuenta.
+- Guarda en `history` el `theme` y los títulos usados.
+
+## Textos de publicación (descubrimiento por búsqueda)
+- Primera línea con palabras que la gente busca (p. ej. «carrera de canicas», «quiz de cultura general», «test de
+  personalidad», «física satisfactoria») + la pregunta para comentar.
+- 3-5 hashtags del nicho (#carreradecanicas #quiz #curiosidades #satisfying…). **No uses #fyp, #parati ni #viral**:
+  no ayudan y diluyen el tema del vídeo.
+- `isAiGenerated: true` siempre (TikTok exige etiquetar el contenido hecho con IA y castiga el no etiquetado).
+
 ## 2. Subir y programar
 1. Copia los mp4 a `tunealo-videos/<race|satisfying|polls>/`, commit y push. Comprueba con `curl -sIL` que la URL
    `https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/<carpeta>/<archivo>` da 200.

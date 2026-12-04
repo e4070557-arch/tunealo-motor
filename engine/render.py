@@ -878,7 +878,7 @@ def finish(img, t, fi, sc, lt, dur):
     img = img.convert("RGB") if img.mode != "RGB" else img
     # quick fade in from black at scene start
     arr = np.asarray(img).astype(np.float32)
-    fin = clamp(lt / 0.12)
+    fin = 1.0 if t < 0.5 else clamp(lt / 0.12)   # first frame = cover: never dark
     arr = arr * VIG * (0.35 + 0.65 * fin)
     arr += GRAIN[fi % len(GRAIN)]
     img = Image.fromarray(arr.clip(0, 255).astype(np.uint8), "RGB").convert("RGBA")

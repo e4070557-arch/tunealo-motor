@@ -21,7 +21,10 @@ import render as R
 from render import W, H, FPS, anton, mont, AMBER, YEL, WHITE, clamp, ease, gradient, radial, text_layer, glow_text, paste_center, Scene
 
 SPEC = json.load(open(os.path.join(POLL, f"spec_{LANG}.json"), encoding="utf-8"))
-BLUE = (64, 140, 255)
+import themes
+TH = themes.get(SPEC.get("theme"))
+AMBER, BLUE = tuple(TH["A"]), tuple(TH["B"])
+ACCENT = tuple(TH["accent"])
 AUDIO = os.path.join(POLL, f"audio_{LANG}.mp3")
 TIMING = os.path.join(POLL, f"timing_{LANG}.json")
 OUT_MP4 = os.path.join(POLL, SPEC["output_name"])
@@ -90,8 +93,8 @@ def make_voice():
     nz = np.convolve(nz, np.ones(24) / 24, "same")
     env = np.sin(np.linspace(0, np.pi, len(nz))) ** 2
     whoosh = (nz * env * 0.16).astype(np.float32)
-    tick = tone(1900, 0.07, 0.012, 0.22) + tone(950, 0.07, 0.02, 0.12)
-    ding = tone(1046.5, 0.9, 0.28, 0.16) + tone(1568, 0.9, 0.2, 0.08) + tone(2093, 0.9, 0.12, 0.04)
+    tick = tone(themes.note(TH, 1900), 0.07, 0.012, 0.22) + tone(themes.note(TH, 950), 0.07, 0.02, 0.12)
+    ding = tone(themes.note(TH, 1046.5), 0.9, 0.28, 0.16) + tone(themes.note(TH, 1568), 0.9, 0.2, 0.08) + tone(themes.note(TH, 2093), 0.9, 0.12, 0.04)
     for sg in segs:
         if sg["kind"] == "q":
             add(whoosh, max(0, sg["start"] - 0.15))
@@ -123,7 +126,12 @@ def emoji(ch, size):
     return im.resize((max(1, int(im.width * k)), max(1, int(im.height * k))), Image.LANCZOS)
 
 
-def fit(txt, maxw, start, fn=anton, minsize=40):
+def tfont(size):
+    return themes.title_font(TH, size)
+
+
+def fit(txt, maxw, start, fn=None, minsize=40):
+    fn = fn or tfont
     s = start
     d = ImageDraw.Draw(Image.new("RGBA", (4, 4)))
     while s > minsize and d.textlength(txt, font=fn(s)) > maxw:
@@ -220,18 +228,7 @@ class Panel:
 
 
 def make_bg():
-    bg = gradient((10, 12, 26), (16, 20, 40))
-    bg = radial(bg, (W * 0.25, AY - 40), 700, (90, 60, 20), 0.55)
-    bg = radial(bg, (W * 0.8, BY + 60), 700, (20, 45, 100), 0.6)
-    bg = bg.convert("RGBA")
-    marks = Image.new("RGBA", (W, H + 400), (0, 0, 0, 0))
-    rng = np.random.default_rng(11)
-    for _ in range(26):
-        s = int(rng.uniform(60, 150))
-        q = text_layer("?", anton(s), (255, 255, 255, int(rng.uniform(10, 26))), pad=4)
-        q = q.rotate(rng.uniform(-25, 25), expand=True, resample=Image.BICUBIC)
-        marks.alpha_composite(q, (int(rng.uniform(-40, W - 40)), int(rng.uniform(0, H + 300))))
-    return bg, marks
+    return themes.background(TH, (0.25, (AY - 40) / H), (0.8, (BY + 60) / H)), themes.pattern(TH)
 
 
 BG, MARKS = None, None
@@ -300,8 +297,8 @@ def setup_text():
             ce = wt[idx + len(ch)] if idx + len(ch) < len(words) else min(nxt, e + 0.5)
             R.CAPS.append((cs, ce, ch, wt[idx: idx + len(ch)]))
             idx += len(ch)
-    title = text_layer(SPEC["title"], anton(70), WHITE, stroke=4)
-    subs = [text_layer(SPEC["q_label"].format(n=i + 1), mont(28, 700), AMBER, stroke=3) for i in range(len(SPEC["questions"]))]
+    title = text_layer(SPEC["title"], fit(SPEC["title"], 960, 70), WHITE, stroke=4)
+    subs = [text_layer(SPEC["q_label"].format(n=i + 1), mont(28, 700), ACCENT, stroke=3) for i in range(len(SPEC["questions"]))]
     note = text_layer(SPEC["fake_note"], mont(22, 600), (200, 200, 210), stroke=2)
     qs = [sg for sg in SEGS if sg["kind"] == "q"]
     out0 = [sg for sg in SEGS if sg["kind"] == "outro"][0]["start"]
@@ -334,7 +331,7 @@ def load():
 class Intro(Scene):
     def prepare(self):
         I = SPEC["intro"]
-        self.think = emoji("🤔", 300)
+        self.think = emoji(SPEC["intro"].get("emoji", "🤔"), 300)
         self.big = glow_text(I["big"], fit(I["big"], 900, 140), YEL, glow_r=22)
         self.small = text_layer(I["small"], fit(I["small"], 900, 50, lambda s: mont(s, 850)), WHITE, stroke=5)
         self.cards = []
@@ -446,7 +443,7 @@ class Outro(Scene):
     def prepare(self):
         self.big = glow_text(SPEC["end_big"], fit(SPEC["end_big"], 900, 120), YEL, glow_r=20)
         self.cta = text_layer(SPEC["end_cta"], fit(SPEC["end_cta"], 760, 74), WHITE, stroke=5, pad=10)
-        self.fol = text_layer(SPEC["end_follow"], mont(40, 800), AMBER, stroke=4)
+        self.fol = text_layer(SPEC["end_follow"], mont(40, 800), ACCENT, stroke=4)
         self.nums = []
         n = len(SPEC["questions"]) + 1               # chips 0..N
         self.cs = 130 if n <= 6 else 112                # chip size

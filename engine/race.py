@@ -11,6 +11,7 @@ import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import race_sim as S
+import themes
 
 W, H, FPS = 1080, 1920, 30
 SR = 24000
@@ -84,7 +85,8 @@ def prepare(out, seed, course_seed=None):
     segs, pegs, spin = S.course()
     k = kokoro()
     win = r["order"][0]
-    meta = dict(seed=seed, course_seed=course_seed, stats=st, finish={str(a): b for a, b in r["finish"].items()}, order=r["order"],
+    TH = themes.get()
+    meta = dict(seed=seed, course_seed=course_seed, theme=TH["name"], stats=st, finish={str(a): b for a, b in r["finish"].items()}, order=r["order"],
                 FINISH_Y=S.FINISH_Y, events=[(round(a, 4), int(b), float(c), d) for a, b, c, d in r["events"]], lang={})
     for lang, T in TXT.items():
         ia = trim(k.create(T["intro"], voice=T["voice"], speed=1.0, lang=T["kl"])[0])
@@ -121,7 +123,7 @@ def prepare(out, seed, course_seed=None):
         nz = np.random.default_rng(1).normal(0, 1, int(0.08 * A)) * np.exp(-np.arange(int(0.08 * A)) / A / 0.02) * 0.3
         add(nz, t_open)
         # collision plucks: each ball has its own note
-        notes = [261.6, 293.7, 329.6, 392.0, 440.0, 523.3, 587.3, 659.3]
+        notes = [themes.note(TH, f) for f in (261.6, 293.7, 329.6, 392.0, 440.0, 523.3, 587.3, 659.3)]
         per = {}
         for ts, i, f, kind in r["events"]:
             per.setdefault(int((t_open + ts) * FPS), []).append((ts, i, f, kind))
@@ -131,19 +133,19 @@ def prepare(out, seed, course_seed=None):
                 a = min(0.13, f / 9000) * (0.6 if kind == "peg" else 1.0)
                 add(tone(notes[i] * (2 if kind == "spin" else 1), 0.25, 0.07, a), t_open + ts)
         # driving beat during the race, swelling towards the finish
-        bpm = 128
+        bpm = TH["bpm"]
         beat = 60 / bpm
         tb = t_open
         while tb < t_win:
             sw = 0.5 + 0.5 * (tb - t_open) / max(1, t_win - t_open)
-            add(tone(55, 0.22, 0.07, 0.35 * sw), tb)
+            add(tone(themes.note(TH, 55), 0.22, 0.07, 0.35 * sw), tb)
             add(tone(110, 0.05, 0.01, 0.15 * sw), tb)
             hh = np.random.default_rng(int(tb * 100)).normal(0, 1, int(0.04 * A)) * np.exp(-np.arange(int(0.04 * A)) / A / 0.008) * 0.05 * sw
             add(hh, tb + beat / 2)
             tb += beat
         # fanfare
         for kk, f in enumerate([523.3, 659.3, 784.0, 1046.5]):
-            add(tone(f, 1.6, 0.6, 0.16), t_win + 0.09 * kk)
+            add(tone(themes.note(TH, f), 1.6, 0.6, 0.16), t_win + 0.09 * kk)
         add(tone(65.4, 1.5, 0.5, 0.35), t_win)
         mix = np.tanh(mix * 1.2) / np.tanh(1.2)
         mix = mix[:int(dur * A)]
@@ -167,6 +169,7 @@ def renderer(out, lang):
     for k in ("title", "sub"):
         T[k] = os.environ.get(f"RACE_{k.upper()}_{lang.upper()}", T[k])
     meta = json.load(open(os.path.join(out, "race.json"), encoding="utf-8"))
+    TH = themes.get(meta.get("theme"))
     L = meta["lang"][lang]
     S.COURSE_SEED = meta.get("course_seed")
     segs, pegs, spin = S.course()
@@ -256,8 +259,8 @@ def renderer(out, lang):
         pass
 
     # ---------- HUD + captions
-    title = text_layer(T["title"], anton(70), WHITE, stroke=4)
-    sub = text_layer(T["sub"], mont(28, 700), AMBER, stroke=3)
+    title = text_layer(T["title"], themes.title_font(TH, 70), WHITE, stroke=4)
+    sub = text_layer(T["sub"], mont(28, 700), tuple(TH["accent"]), stroke=3)
 
     def hud(img, t):
         paste_center(img, title, W / 2, 255)
@@ -333,8 +336,8 @@ def renderer(out, lang):
     rng = np.random.default_rng(4)
     conf = [(rng.uniform(0, W), rng.uniform(-400, 0), rng.uniform(-120, 120), rng.uniform(250, 520), rng.integers(0, S.N), rng.uniform(0, 6)) for _ in range(140)]
 
-    bgfull = gradient((10, 12, 28), (20, 14, 40))
-    bgfull = radial(bgfull, (W / 2, H * 0.45), 900, (40, 30, 90), 0.5).convert("RGBA")
+    bgfull = themes.background(TH, (0.3, 0.35), (0.75, 0.7))
+    bgfull.alpha_composite(themes.pattern(TH, height=H).crop((0, 0, W, H)))
 
     def frame(fi):
         t = fi / FPS
@@ -427,8 +430,6 @@ def renderer(out, lang):
         R.draw_hud(im2, t)
         R.draw_caption(im2, t)
         out_ = np.asarray(im2.convert("RGB")).astype(np.float32)
-        if fi < 6:
-            out_ *= fi / 6
         if t > dur - 0.5:
             out_ *= clamp((dur - t) / 0.5)
         return out_.clip(0, 255).astype(np.uint8)

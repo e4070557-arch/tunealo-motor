@@ -9,6 +9,8 @@ usage:
 import json, math, os, subprocess, sys
 import numpy as np
 from scipy.spatial import cKDTree
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import themes
 
 W, H, FPS = 1080, 1920, 30
 CX, CY, RAD = 540.0, 905.0, 440.0
@@ -189,7 +191,7 @@ PENTA = [0, 2, 4, 7, 9]
 
 def note_freq(k):
     o, s = divmod(k, 5)
-    return 220.0 * 2 ** ((12 * o + PENTA[s]) / 12)
+    return themes.note(themes.get(), 220.0) * 2 ** ((12 * o + PENTA[s]) / 12)
 
 
 def tone(f, d, dec, amp):
@@ -279,7 +281,7 @@ def auto(out, day_seed):
 def run_sim(out, seed):
     r = simulate(seed)
     np.savez_compressed(os.path.join(out, "sim.npz"), *r["frames"], hues=r["hues"])
-    meta = dict(seed=seed, params=current_params(), dur=r["dur"], t_cap=r["t_cap"], shards_t=r["shards_t"], events=r["events"],
+    meta = dict(seed=seed, params=current_params(), theme=themes.get()["name"], dur=r["dur"], t_cap=r["t_cap"], shards_t=r["shards_t"], events=r["events"],
                 counts=[len(f) for f in r["frames"]], nframes=len(r["frames"]))
     # counts per frame = balls alive before break; after break we show the final total
     json.dump(meta, open(os.path.join(out, "sim.json"), "w"))
@@ -314,10 +316,11 @@ def renderer(out, lang):
     ev_t = np.array([e[0] for e in ev]) if ev else np.array([])
     ev_n = np.array([e[1] for e in ev]) if ev else np.array([])
 
-    bg = gradient((8, 9, 20), (14, 12, 30))
-    bg = radial(bg, (CX, CY), 700, (40, 30, 80), 0.55).convert("RGBA")
-    title = text_layer(L["title"], anton(70), WHITE, stroke=4)
-    sub = text_layer(L["sub"], mont(28, 700), AMBER, stroke=3)
+    TH = themes.get(meta.get("theme"))
+    bg = themes.background(TH, (0.5, CY / H), (0.5, 0.85))
+    bg.alpha_composite(themes.pattern(TH, height=H).crop((0, 0, W, H)))
+    title = text_layer(L["title"], themes.title_font(TH, 70), WHITE, stroke=4)
+    sub = text_layer(L["sub"], mont(28, 700), tuple(TH["accent"]), stroke=3)
     # ring
     def ring_layer(col):
         S = 2
@@ -455,8 +458,6 @@ def renderer(out, lang):
             paste_center(img, unit, W / 2, 1495)
         arr = np.asarray(img.convert("RGB")).astype(np.float32)
         arr = arr * R.VIG + R.GRAIN[0] * 0.6
-        if fi < 6:
-            arr *= fi / 6
         dur = meta["nframes"] / FPS
         if t > dur - 0.4:
             arr *= clamp((dur - t) / 0.4)
