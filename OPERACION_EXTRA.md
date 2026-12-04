@@ -86,7 +86,7 @@ al borde derecho. Corrige el spec o los textos y vuelve a sacar stills si hace f
 3. Buffer (org `6b115f52f9879938bc2f334e`), `create_post`, `mode: customScheduled`, `schedulingType: automatic`,
    `dueAt` = hoy a las 13:00 o 21:00 con el desfase de Madrid (`get_account.currentTime`):
    - TikTok: con `list_channels` mira qué cuentas de TikTok hay en Buffer y programa en las que estén: TikTok TuDecides
-     (@tudecides01011) → vídeo ES; TikTok YouDecide (@plantillasexcel.es, antes `6b1162c58541f09ecb2f251c`) → vídeo EN.
+     (@tudecides01011, canal `6b12a7bf8541f09ecb41cb38`, conectado el 4-dic) → vídeo ES; TikTok YouDecide (@plantillasexcel.es, antes `6b1162c58541f09ecb2f251c`) → vídeo EN.
      Texto = gancho + petición de comentario + 3-4 hashtags; `metadata.tiktok = {title, isAiGenerated: true}`.
    - YouTube TuDecides (ES) `6b1162e68541f09ecb2f266b`: vídeo ES; `metadata.youtube = {type: short, title,
      categoryId: "24", madeForKids: false, privacy: public, isAiGenerated: true}`.
