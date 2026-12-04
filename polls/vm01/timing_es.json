@@ -1,0 +1,158 @@
+{
+ "segments": [
+  {
+   "kind": "intro",
+   "say": "¿Verdad o mentira? Siete datos que casi todo el mundo falla… cuenta cuántos aciertas.",
+   "cap": "¿VERDAD O MENTIRA? 7 DATOS QUE CASI TODO EL MUNDO FALLA… CUENTA CUÁNTOS ACIERTAS.",
+   "gap": 0.6,
+   "start": 0.0,
+   "end": 4.929
+  },
+  {
+   "kind": "q",
+   "n": 0,
+   "say": "Uno. Los murciélagos son ciegos. ¿Verdad… o mentira?",
+   "cap": "UNO. LOS MURCIÉLAGOS SON CIEGOS. ¿VERDAD… O MENTIRA?",
+   "gap": 2.8,
+   "start": 5.529,
+   "end": 8.48
+  },
+  {
+   "kind": "r",
+   "n": 0,
+   "say": "¡Mentira! El sesenta y cuatro por ciento cayó: todos los murciélagos pueden ver.",
+   "cap": "¡MENTIRA! EL 64% CAYÓ: TODOS LOS MURCIÉLAGOS PUEDEN VER.",
+   "gap": 0.75,
+   "start": 11.28,
+   "end": 15.789
+  },
+  {
+   "kind": "q",
+   "n": 1,
+   "say": "Dos. Los koalas tienen huellas dactilares casi iguales a las nuestras. ¿Verdad… o mentira?",
+   "cap": "DOS. LOS KOALAS TIENEN HUELLAS DACTILARES CASI IGUALES A LAS NUESTRAS. ¿VERDAD… O MENTIRA?",
+   "gap": 2.8,
+   "start": 16.539,
+   "end": 21.747
+  },
+  {
+   "kind": "r",
+   "n": 1,
+   "say": "¡Verdad! Solo el treinta y uno por ciento lo sabía: se parecen muchísimo a las humanas.",
+   "cap": "¡VERDAD! SOLO EL 31% LO SABÍA: SE PARECEN MUCHÍSIMO A LAS HUMANAS.",
+   "gap": 0.75,
+   "start": 24.547,
+   "end": 29.475
+  },
+  {
+   "kind": "q",
+   "n": 2,
+   "say": "Tres. Un rayo nunca cae dos veces en el mismo sitio. ¿Verdad… o mentira?",
+   "cap": "TRES. UN RAYO NUNCA CAE DOS VECES EN EL MISMO SITIO. ¿VERDAD… O MENTIRA?",
+   "gap": 2.8,
+   "start": 30.225,
+   "end": 34.55
+  },
+  {
+   "kind": "r",
+   "n": 2,
+   "say": "¡Mentira! Al Empire State de Nueva York le caen rayos unas veinte veces al año.",
+   "cap": "¡MENTIRA! AL EMPIRE STATE LE CAEN RAYOS UNAS 20 VECES AL AÑO.",
+   "gap": 0.75,
+   "start": 37.35,
+   "end": 41.977
+  },
+  {
+   "kind": "q",
+   "n": 3,
+   "say": "Cuatro. La Torre Eiffel es más alta en verano que en invierno. ¿Verdad… o mentira?",
+   "cap": "CUATRO. LA TORRE EIFFEL ES MÁS ALTA EN VERANO QUE EN INVIERNO. ¿VERDAD… O MENTIRA?",
+   "gap": 2.8,
+   "start": 42.727,
+   "end": 47.246
+  },
+  {
+   "kind": "r",
+   "n": 3,
+   "say": "¡Verdad! Con el calor, el hierro se dilata y la torre crece hasta unos quince centímetros.",
+   "cap": "¡VERDAD! CON EL CALOR EL HIERRO SE DILATA: CRECE HASTA UNOS 15 CM.",
+   "gap": 0.75,
+   "start": 50.046,
+   "end": 54.926
+  },
+  {
+   "kind": "q",
+   "n": 4,
+   "say": "Cinco. Los camellos guardan agua en la joroba. ¿Verdad… o mentira?",
+   "cap": "CINCO. LOS CAMELLOS GUARDAN AGUA EN LA JOROBA. ¿VERDAD… O MENTIRA?",
+   "gap": 2.8,
+   "start": 55.676,
+   "end": 59.427
+  },
+  {
+   "kind": "r",
+   "n": 4,
+   "say": "¡Mentira! Casi siete de cada diez cayeron: la joroba guarda grasa, no agua.",
+   "cap": "¡MENTIRA! CASI 7 DE CADA 10 CAYERON: LA JOROBA GUARDA GRASA, NO AGUA.",
+   "gap": 0.75,
+   "start": 62.227,
+   "end": 66.604
+  },
+  {
+   "kind": "q",
+   "n": 5,
+   "say": "Seis. Hay más árboles en la Tierra que estrellas en la Vía Láctea. ¿Verdad… o mentira?",
+   "cap": "SEIS. HAY MÁS ÁRBOLES EN LA TIERRA QUE ESTRELLAS EN LA VÍA LÁCTEA. ¿VERDAD… O MENTIRA?",
+   "gap": 2.8,
+   "start": 67.354,
+   "end": 71.93
+  },
+  {
+   "kind": "r",
+   "n": 5,
+   "say": "¡Verdad! Hay unos tres billones de árboles, y la Vía Láctea tiene unos cuatrocientos mil millones de estrellas como mucho.",
+   "cap": "¡VERDAD! UNOS 3 BILLONES DE ÁRBOLES CONTRA UNOS 400.000 MILLONES DE ESTRELLAS.",
+   "gap": 0.75,
+   "start": 74.73,
+   "end": 81.356
+  },
+  {
+   "kind": "q",
+   "n": 6,
+   "say": "Y la última. Solo usamos el diez por ciento del cerebro. ¿Verdad… o mentira?",
+   "cap": "Y LA ÚLTIMA. SOLO USAMOS EL DIEZ POR CIENTO DEL CEREBRO. ¿VERDAD… O MENTIRA?",
+   "gap": 2.8,
+   "start": 82.106,
+   "end": 86.541
+  },
+  {
+   "kind": "r",
+   "n": 6,
+   "say": "¡Mentira! Usamos prácticamente todo el cerebro, aunque no todo a la vez.",
+   "cap": "¡MENTIRA! USAMOS PRÁCTICAMENTE TODO EL CEREBRO, AUNQUE NO TODO A LA VEZ.",
+   "gap": 0.75,
+   "start": 89.341,
+   "end": 93.33
+  },
+  {
+   "kind": "outro",
+   "n": 0,
+   "say": "¿Cuántos acertaste? Escribe tu número en los comentarios.",
+   "cap": "¿CUÁNTOS ACERTASTE? ESCRIBE TU NÚMERO EN LOS COMENTARIOS.",
+   "gap": 0.45,
+   "start": 94.08,
+   "end": 97.26
+  },
+  {
+   "kind": "outro",
+   "n": 1,
+   "say": "Y síguenos: aquí, tú decides.",
+   "cap": "Y SÍGUENOS: AQUÍ, TÚ DECIDES.",
+   "gap": 0.45,
+   "start": 97.71,
+   "end": 99.425
+  }
+ ],
+ "duration": 100.025,
+ "boundaries_without_pause": []
+}

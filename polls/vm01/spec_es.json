@@ -1,0 +1,159 @@
+{
+ "mode": "tf",
+ "lang": "es",
+ "voice": "em_alex",
+ "kokoro_lang": "es",
+ "speed": 1.0,
+ "output_name": "VERDADOMENTIRA_01_es.mp4",
+ "title": "¿VERDAD O MENTIRA?",
+ "q_label": "PREGUNTA {n}/7",
+ "or": "O",
+ "fake_note": "*porcentajes ficticios",
+ "intro": {
+  "say": "¿Verdad o mentira? Siete datos que casi todo el mundo falla… cuenta cuántos aciertas.",
+  "cap": "¿VERDAD O MENTIRA? 7 DATOS QUE CASI TODO EL MUNDO FALLA… CUENTA CUÁNTOS ACIERTAS.",
+  "big": "7 DATOS",
+  "small": "¿CUÁNTOS ACIERTAS?"
+ },
+ "questions": [
+  {
+   "q": "Uno. Los murciélagos son ciegos. ¿Verdad… o mentira?",
+   "statement": "Los murciélagos son ciegos.",
+   "answer": "B",
+   "A": {
+    "emoji": "👍",
+    "label": "VERDAD",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "👎",
+    "label": "MENTIRA",
+    "sub": ""
+   },
+   "pa": 64,
+   "r_say": "¡Mentira! El sesenta y cuatro por ciento cayó: todos los murciélagos pueden ver.",
+   "r_cap": "¡MENTIRA! EL 64% CAYÓ: TODOS LOS MURCIÉLAGOS PUEDEN VER."
+  },
+  {
+   "q": "Dos. Los koalas tienen huellas dactilares casi iguales a las nuestras. ¿Verdad… o mentira?",
+   "statement": "Los koalas tienen huellas dactilares casi iguales a las nuestras.",
+   "answer": "A",
+   "A": {
+    "emoji": "👍",
+    "label": "VERDAD",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "👎",
+    "label": "MENTIRA",
+    "sub": ""
+   },
+   "pa": 31,
+   "r_say": "¡Verdad! Solo el treinta y uno por ciento lo sabía: se parecen muchísimo a las humanas.",
+   "r_cap": "¡VERDAD! SOLO EL 31% LO SABÍA: SE PARECEN MUCHÍSIMO A LAS HUMANAS."
+  },
+  {
+   "q": "Tres. Un rayo nunca cae dos veces en el mismo sitio. ¿Verdad… o mentira?",
+   "statement": "Un rayo nunca cae dos veces en el mismo sitio.",
+   "answer": "B",
+   "A": {
+    "emoji": "👍",
+    "label": "VERDAD",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "👎",
+    "label": "MENTIRA",
+    "sub": ""
+   },
+   "pa": 47,
+   "r_say": "¡Mentira! Al Empire State de Nueva York le caen rayos unas veinte veces al año.",
+   "r_cap": "¡MENTIRA! AL EMPIRE STATE LE CAEN RAYOS UNAS 20 VECES AL AÑO."
+  },
+  {
+   "q": "Cuatro. La Torre Eiffel es más alta en verano que en invierno. ¿Verdad… o mentira?",
+   "statement": "La Torre Eiffel es más alta en verano que en invierno.",
+   "answer": "A",
+   "A": {
+    "emoji": "👍",
+    "label": "VERDAD",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "👎",
+    "label": "MENTIRA",
+    "sub": ""
+   },
+   "pa": 26,
+   "r_say": "¡Verdad! Con el calor, el hierro se dilata y la torre crece hasta unos quince centímetros.",
+   "r_cap": "¡VERDAD! CON EL CALOR EL HIERRO SE DILATA: CRECE HASTA UNOS 15 CM."
+  },
+  {
+   "q": "Cinco. Los camellos guardan agua en la joroba. ¿Verdad… o mentira?",
+   "statement": "Los camellos guardan agua en la joroba.",
+   "answer": "B",
+   "A": {
+    "emoji": "👍",
+    "label": "VERDAD",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "👎",
+    "label": "MENTIRA",
+    "sub": ""
+   },
+   "pa": 69,
+   "r_say": "¡Mentira! Casi siete de cada diez cayeron: la joroba guarda grasa, no agua.",
+   "r_cap": "¡MENTIRA! CASI 7 DE CADA 10 CAYERON: LA JOROBA GUARDA GRASA, NO AGUA."
+  },
+  {
+   "q": "Seis. Hay más árboles en la Tierra que estrellas en la Vía Láctea. ¿Verdad… o mentira?",
+   "statement": "Hay más árboles en la Tierra que estrellas en la Vía Láctea.",
+   "answer": "A",
+   "A": {
+    "emoji": "👍",
+    "label": "VERDAD",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "👎",
+    "label": "MENTIRA",
+    "sub": ""
+   },
+   "pa": 41,
+   "r_say": "¡Verdad! Hay unos tres billones de árboles, y la Vía Láctea tiene unos cuatrocientos mil millones de estrellas como mucho.",
+   "r_cap": "¡VERDAD! UNOS 3 BILLONES DE ÁRBOLES CONTRA UNOS 400.000 MILLONES DE ESTRELLAS."
+  },
+  {
+   "q": "Y la última. Solo usamos el diez por ciento del cerebro. ¿Verdad… o mentira?",
+   "statement": "Solo usamos el diez por ciento del cerebro.",
+   "answer": "B",
+   "A": {
+    "emoji": "👍",
+    "label": "VERDAD",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "👎",
+    "label": "MENTIRA",
+    "sub": ""
+   },
+   "pa": 52,
+   "r_say": "¡Mentira! Usamos prácticamente todo el cerebro, aunque no todo a la vez.",
+   "r_cap": "¡MENTIRA! USAMOS PRÁCTICAMENTE TODO EL CEREBRO, AUNQUE NO TODO A LA VEZ."
+  }
+ ],
+ "outro": [
+  {
+   "say": "¿Cuántos acertaste? Escribe tu número en los comentarios.",
+   "cap": "¿CUÁNTOS ACERTASTE? ESCRIBE TU NÚMERO EN LOS COMENTARIOS."
+  },
+  {
+   "say": "Y síguenos: aquí, tú decides.",
+   "cap": "Y SÍGUENOS: AQUÍ, TÚ DECIDES."
+  }
+ ],
+ "end_big": "¿CUÁNTOS ACERTASTE?",
+ "end_cta": "¡COMENTA TU NÚMERO!",
+ "end_follow": "SÍGUENOS · TÚ DECIDES"
+}

@@ -1,19 +1,111 @@
 {
- "counters": {"race": 1, "multiball": 1, "queprefieres": 2, "verdadmentira": 0},
+ "counters": {
+  "race": 1,
+  "multiball": 1,
+  "queprefieres": 2,
+  "verdadmentira": 1
+ },
  "history": [
-  {"date": "2026-12-03", "slot": "13:00", "format": "multiball", "folder": "satisfying/s01", "nn": 1,
-   "titles": {"es": "Cada vez que la aplasta, se multiplica… ¿hasta cuántas llegará? 😌", "en": "Every time it gets crushed, it multiplies… how many will it reach? 😌"},
-   "urls": {"es": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/satisfying/MULTIPLICA_01_es.mp4", "en": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/satisfying/MULTIPLY_01_en.mp4"},
-   "details": {"seed": 4, "params": {"CAP": 1000, "NCRUSH": 1}}, "note": "publicado a mano el 3-dic por la tarde"},
-  {"date": "2026-12-03", "slot": "21:00", "format": "queprefieres", "folder": "polls/qp02", "nn": 2,
-   "titles": {"es": "¿Qué prefieres? 5 preguntas: ¿piensas como la mayoría?", "en": "Would You Rather? 5 questions: do you think like the majority?"},
-   "details": {"questions": ["volar o ser invisible", "ver el futuro o cambiar el pasado", "un año sin música o sin móvil", "trabajo soñado con sueldo normal o trabajo odiado con doble sueldo", "viajar gratis o comer gratis para siempre"]},
-   "note": "publicado a mano el 3-dic; qp01 fue la encuesta del coche (rápido o bonito)"},
-  {"date": "2026-12-04", "slot": "13:00", "format": "race", "folder": "race/r01", "nn": 1,
-   "titles": {"es": "¿Qué color gana? 🏁 Comenta el tuyo antes de la salida", "en": "Which color wins? 🏁 Comment yours before the start"},
-   "urls": {"es": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/race/CARRERA_COLORES_01_es.mp4", "en": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/race/COLOR_RACE_01_en.mp4"},
-   "buffer_ids": ["6b11b8929500881264b2037e", "6b11b8929500881264b203be", "6b11b876f0936f6ae6943949"],
-   "details": {"course_seed": null, "seed": 14, "winner": "VERDE"},
-   "note": "YouTube programado para el 4-dic 13:00; TikTok EN publicado ya el 3-dic"}
+  {
+   "date": "2026-12-03",
+   "slot": "13:00",
+   "format": "multiball",
+   "folder": "satisfying/s01",
+   "nn": 1,
+   "titles": {
+    "es": "Cada vez que la aplasta, se multiplica… ¿hasta cuántas llegará? 😌",
+    "en": "Every time it gets crushed, it multiplies… how many will it reach? 😌"
+   },
+   "urls": {
+    "es": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/satisfying/MULTIPLICA_01_es.mp4",
+    "en": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/satisfying/MULTIPLY_01_en.mp4"
+   },
+   "details": {
+    "seed": 4,
+    "params": {
+     "CAP": 1000,
+     "NCRUSH": 1
+    }
+   },
+   "note": "publicado a mano el 3-dic por la tarde"
+  },
+  {
+   "date": "2026-12-03",
+   "slot": "21:00",
+   "format": "queprefieres",
+   "folder": "polls/qp02",
+   "nn": 2,
+   "titles": {
+    "es": "¿Qué prefieres? 5 preguntas: ¿piensas como la mayoría?",
+    "en": "Would You Rather? 5 questions: do you think like the majority?"
+   },
+   "details": {
+    "questions": [
+     "volar o ser invisible",
+     "ver el futuro o cambiar el pasado",
+     "un año sin música o sin móvil",
+     "trabajo soñado con sueldo normal o trabajo odiado con doble sueldo",
+     "viajar gratis o comer gratis para siempre"
+    ]
+   },
+   "note": "publicado a mano el 3-dic; qp01 fue la encuesta del coche (rápido o bonito)"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "13:00",
+   "format": "race",
+   "folder": "race/r01",
+   "nn": 1,
+   "titles": {
+    "es": "¿Qué color gana? 🏁 Comenta el tuyo antes de la salida",
+    "en": "Which color wins? 🏁 Comment yours before the start"
+   },
+   "urls": {
+    "es": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/race/CARRERA_COLORES_01_es.mp4",
+    "en": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/race/COLOR_RACE_01_en.mp4"
+   },
+   "buffer_ids": [
+    "6b11b8929500881264b2037e",
+    "6b11b8929500881264b203be",
+    "6b11b876f0936f6ae6943949"
+   ],
+   "details": {
+    "course_seed": null,
+    "seed": 14,
+    "winner": "VERDE"
+   },
+   "note": "YouTube programado para el 4-dic 13:00; TikTok EN publicado ya el 3-dic"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "21:00",
+   "format": "verdadmentira",
+   "folder": "polls/vm01",
+   "nn": 1,
+   "titles": {
+    "es": "¿Verdad o mentira? 7 datos que casi todos fallan 🤔 ¿Cuántos aciertas?",
+    "en": "True or False? 7 facts almost everyone gets wrong 🤔 How many can you get?"
+   },
+   "urls": {
+    "es": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/polls/VERDADOMENTIRA_01_es.mp4",
+    "en": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/polls/TRUEORFALSE_01_en.mp4"
+   },
+   "buffer_ids": [
+    "6b127edff7e4c2b6c3036fab",
+    "6b127ee01f7dc009b2e04128",
+    "6b127ee04176f049f216f08f"
+   ],
+   "details": {
+    "statements": [
+     "Los murciélagos son ciegos. (M)",
+     "Los koalas tienen huellas dactilares casi iguales a las nuestras. (V)",
+     "Un rayo nunca cae dos veces en el mismo sitio. (M)",
+     "La Torre Eiffel es más alta en verano que en invierno. (V)",
+     "Los camellos guardan agua en la joroba. (M)",
+     "Hay más árboles en la Tierra que estrellas en la Vía Láctea. (V)",
+     "Solo usamos el diez por ciento del cerebro. (M)"
+    ]
+   }
+  }
  ]
 }

@@ -448,12 +448,16 @@ class Outro(Scene):
         self.cta = text_layer(SPEC["end_cta"], fit(SPEC["end_cta"], 760, 74), WHITE, stroke=5, pad=10)
         self.fol = text_layer(SPEC["end_follow"], mont(40, 800), AMBER, stroke=4)
         self.nums = []
-        for i in range(6):
+        n = len(SPEC["questions"]) + 1               # chips 0..N
+        self.cs = 130 if n <= 6 else 112                # chip size
+        self.sp = 148 if n <= 6 else 124                # chip spacing (fits 1080 wide)
+        for i in range(n):
             col = AMBER if i % 2 == 0 else BLUE
-            c = Image.new("RGBA", (130, 130), (0, 0, 0, 0))
-            ImageDraw.Draw(c).ellipse((0, 0, 129, 129), fill=col + (255,), outline=(255, 255, 255, 255), width=6)
-            tl = text_layer(str(i), anton(80), (20, 20, 28), pad=0)
-            c.alpha_composite(tl, ((130 - tl.width) // 2, (130 - tl.height) // 2 - 6))
+            cs = self.cs
+            c = Image.new("RGBA", (cs, cs), (0, 0, 0, 0))
+            ImageDraw.Draw(c).ellipse((0, 0, cs - 1, cs - 1), fill=col + (255,), outline=(255, 255, 255, 255), width=6)
+            tl = text_layer(str(i), anton(int(80 * cs / 130)), (20, 20, 28), pad=0)
+            c.alpha_composite(tl, ((cs - tl.width) // 2, (cs - tl.height) // 2 - 6))
             self.nums.append(c)
 
     def frame(self, lt, t, fi):
@@ -462,7 +466,7 @@ class Outro(Scene):
         for i, c in enumerate(self.nums):
             k = popk(lt, 0.35 + i * 0.12, 0.3)
             if k:
-                x = W / 2 + (i - 2.5) * 148
+                x = W / 2 + (i - (len(self.nums) - 1) / 2) * self.sp
                 paste_center(img, scaled(c, k), x, 790 + 8 * np.sin(t * 4 + i))
         ck = popk(lt, 1.2, 0.35)
         if ck:

@@ -1,0 +1,159 @@
+{
+ "mode": "tf",
+ "lang": "en",
+ "voice": "am_adam",
+ "kokoro_lang": "en-us",
+ "speed": 1.0,
+ "output_name": "TRUEORFALSE_01_en.mp4",
+ "title": "TRUE OR FALSE?",
+ "q_label": "QUESTION {n}/7",
+ "or": "OR",
+ "fake_note": "*made-up percentages",
+ "intro": {
+  "say": "True or false? Seven facts almost everyone gets wrong… count how many you get right.",
+  "cap": "TRUE OR FALSE? 7 FACTS ALMOST EVERYONE GETS WRONG… COUNT HOW MANY YOU GET RIGHT.",
+  "big": "7 FACTS",
+  "small": "HOW MANY CAN YOU GET?"
+ },
+ "questions": [
+  {
+   "q": "One. Bats are blind. True… or false?",
+   "statement": "Bats are blind.",
+   "answer": "B",
+   "A": {
+    "emoji": "👍",
+    "label": "TRUE",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "👎",
+    "label": "FALSE",
+    "sub": ""
+   },
+   "pa": 64,
+   "r_say": "False! Sixty-four percent fell for it: every bat can see.",
+   "r_cap": "FALSE! 64% FELL FOR IT: EVERY BAT CAN SEE."
+  },
+  {
+   "q": "Two. Koalas have fingerprints almost identical to ours. True… or false?",
+   "statement": "Koalas have fingerprints almost identical to ours.",
+   "answer": "A",
+   "A": {
+    "emoji": "👍",
+    "label": "TRUE",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "👎",
+    "label": "FALSE",
+    "sub": ""
+   },
+   "pa": 31,
+   "r_say": "True! Only thirty-one percent knew it: they look incredibly human.",
+   "r_cap": "TRUE! ONLY 31% KNEW IT: THEY LOOK INCREDIBLY HUMAN."
+  },
+  {
+   "q": "Three. Lightning never strikes the same place twice. True… or false?",
+   "statement": "Lightning never strikes the same place twice.",
+   "answer": "B",
+   "A": {
+    "emoji": "👍",
+    "label": "TRUE",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "👎",
+    "label": "FALSE",
+    "sub": ""
+   },
+   "pa": 47,
+   "r_say": "False! The Empire State Building gets hit about twenty times a year.",
+   "r_cap": "FALSE! THE EMPIRE STATE BUILDING GETS HIT ABOUT 20 TIMES A YEAR."
+  },
+  {
+   "q": "Four. The Eiffel Tower is taller in summer than in winter. True… or false?",
+   "statement": "The Eiffel Tower is taller in summer than in winter.",
+   "answer": "A",
+   "A": {
+    "emoji": "👍",
+    "label": "TRUE",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "👎",
+    "label": "FALSE",
+    "sub": ""
+   },
+   "pa": 26,
+   "r_say": "True! Heat makes the iron expand, and the tower grows up to about six inches.",
+   "r_cap": "TRUE! HEAT EXPANDS THE IRON: IT GROWS UP TO ABOUT 6 INCHES."
+  },
+  {
+   "q": "Five. Camels store water in their humps. True… or false?",
+   "statement": "Camels store water in their humps.",
+   "answer": "B",
+   "A": {
+    "emoji": "👍",
+    "label": "TRUE",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "👎",
+    "label": "FALSE",
+    "sub": ""
+   },
+   "pa": 69,
+   "r_say": "False! Almost seven in ten fell for it: the hump stores fat, not water.",
+   "r_cap": "FALSE! ALMOST 7 IN 10 FELL FOR IT: THE HUMP STORES FAT, NOT WATER."
+  },
+  {
+   "q": "Six. There are more trees on Earth than stars in the Milky Way. True… or false?",
+   "statement": "There are more trees on Earth than stars in the Milky Way.",
+   "answer": "A",
+   "A": {
+    "emoji": "👍",
+    "label": "TRUE",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "👎",
+    "label": "FALSE",
+    "sub": ""
+   },
+   "pa": 41,
+   "r_say": "True! Earth has about three trillion trees, and the Milky Way has a few hundred billion stars at most.",
+   "r_cap": "TRUE! ABOUT 3 TRILLION TREES VS. A FEW HUNDRED BILLION STARS."
+  },
+  {
+   "q": "And the last one. We only use ten percent of our brain. True… or false?",
+   "statement": "We only use ten percent of our brain.",
+   "answer": "B",
+   "A": {
+    "emoji": "👍",
+    "label": "TRUE",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "👎",
+    "label": "FALSE",
+    "sub": ""
+   },
+   "pa": 52,
+   "r_say": "False! We use virtually all of our brain, just not all at once.",
+   "r_cap": "FALSE! WE USE VIRTUALLY ALL OF OUR BRAIN, JUST NOT ALL AT ONCE."
+  }
+ ],
+ "outro": [
+  {
+   "say": "How many did you get right? Drop your number in the comments.",
+   "cap": "HOW MANY DID YOU GET RIGHT? DROP YOUR NUMBER IN THE COMMENTS."
+  },
+  {
+   "say": "And follow: here, you decide.",
+   "cap": "AND FOLLOW: HERE, YOU DECIDE."
+  }
+ ],
+ "end_big": "HOW MANY DID YOU GET?",
+ "end_cta": "COMMENT YOUR NUMBER!",
+ "end_follow": "FOLLOW · YOU DECIDE"
+}

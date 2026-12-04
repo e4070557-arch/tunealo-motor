@@ -1,0 +1,158 @@
+{
+ "segments": [
+  {
+   "kind": "intro",
+   "say": "True or false? Seven facts almost everyone gets wrong… count how many you get right.",
+   "cap": "TRUE OR FALSE? 7 FACTS ALMOST EVERYONE GETS WRONG… COUNT HOW MANY YOU GET RIGHT.",
+   "gap": 0.6,
+   "start": 0.0,
+   "end": 4.785
+  },
+  {
+   "kind": "q",
+   "n": 0,
+   "say": "One. Bats are blind. True… or false?",
+   "cap": "ONE. BATS ARE BLIND. TRUE… OR FALSE?",
+   "gap": 2.8,
+   "start": 5.385,
+   "end": 7.463
+  },
+  {
+   "kind": "r",
+   "n": 0,
+   "say": "False! Sixty-four percent fell for it: every bat can see.",
+   "cap": "FALSE! 64% FELL FOR IT: EVERY BAT CAN SEE.",
+   "gap": 0.75,
+   "start": 10.263,
+   "end": 13.528
+  },
+  {
+   "kind": "q",
+   "n": 1,
+   "say": "Two. Koalas have fingerprints almost identical to ours. True… or false?",
+   "cap": "TWO. KOALAS HAVE FINGERPRINTS ALMOST IDENTICAL TO OURS. TRUE… OR FALSE?",
+   "gap": 2.8,
+   "start": 14.278,
+   "end": 18.645
+  },
+  {
+   "kind": "r",
+   "n": 1,
+   "say": "True! Only thirty-one percent knew it: they look incredibly human.",
+   "cap": "TRUE! ONLY 31% KNEW IT: THEY LOOK INCREDIBLY HUMAN.",
+   "gap": 0.75,
+   "start": 21.445,
+   "end": 24.963
+  },
+  {
+   "kind": "q",
+   "n": 2,
+   "say": "Three. Lightning never strikes the same place twice. True… or false?",
+   "cap": "THREE. LIGHTNING NEVER STRIKES THE SAME PLACE TWICE. TRUE… OR FALSE?",
+   "gap": 2.8,
+   "start": 25.713,
+   "end": 29.409
+  },
+  {
+   "kind": "r",
+   "n": 2,
+   "say": "False! The Empire State Building gets hit about twenty times a year.",
+   "cap": "FALSE! THE EMPIRE STATE BUILDING GETS HIT ABOUT 20 TIMES A YEAR.",
+   "gap": 0.75,
+   "start": 32.209,
+   "end": 35.767
+  },
+  {
+   "kind": "q",
+   "n": 3,
+   "say": "Four. The Eiffel Tower is taller in summer than in winter. True… or false?",
+   "cap": "FOUR. THE EIFFEL TOWER IS TALLER IN SUMMER THAN IN WINTER. TRUE… OR FALSE?",
+   "gap": 2.8,
+   "start": 36.517,
+   "end": 40.585
+  },
+  {
+   "kind": "r",
+   "n": 3,
+   "say": "True! Heat makes the iron expand, and the tower grows up to about six inches.",
+   "cap": "TRUE! HEAT EXPANDS THE IRON: IT GROWS UP TO ABOUT 6 INCHES.",
+   "gap": 0.75,
+   "start": 43.385,
+   "end": 47.782
+  },
+  {
+   "kind": "q",
+   "n": 4,
+   "say": "Five. Camels store water in their humps. True… or false?",
+   "cap": "FIVE. CAMELS STORE WATER IN THEIR HUMPS. TRUE… OR FALSE?",
+   "gap": 2.8,
+   "start": 48.532,
+   "end": 51.607
+  },
+  {
+   "kind": "r",
+   "n": 4,
+   "say": "False! Almost seven in ten fell for it: the hump stores fat, not water.",
+   "cap": "FALSE! ALMOST 7 IN 10 FELL FOR IT: THE HUMP STORES FAT, NOT WATER.",
+   "gap": 0.75,
+   "start": 54.407,
+   "end": 58.291
+  },
+  {
+   "kind": "q",
+   "n": 5,
+   "say": "Six. There are more trees on Earth than stars in the Milky Way. True… or false?",
+   "cap": "SIX. THERE ARE MORE TREES ON EARTH THAN STARS IN THE MILKY WAY. TRUE… OR FALSE?",
+   "gap": 2.8,
+   "start": 59.041,
+   "end": 63.317
+  },
+  {
+   "kind": "r",
+   "n": 5,
+   "say": "True! Earth has about three trillion trees, and the Milky Way has a few hundred billion stars at most.",
+   "cap": "TRUE! ABOUT 3 TRILLION TREES VS. A FEW HUNDRED BILLION STARS.",
+   "gap": 0.75,
+   "start": 66.117,
+   "end": 71.873
+  },
+  {
+   "kind": "q",
+   "n": 6,
+   "say": "And the last one. We only use ten percent of our brain. True… or false?",
+   "cap": "AND THE LAST ONE. WE ONLY USE TEN PERCENT OF OUR BRAIN. TRUE… OR FALSE?",
+   "gap": 2.8,
+   "start": 72.623,
+   "end": 76.405
+  },
+  {
+   "kind": "r",
+   "n": 6,
+   "say": "False! We use virtually all of our brain, just not all at once.",
+   "cap": "FALSE! WE USE VIRTUALLY ALL OF OUR BRAIN, JUST NOT ALL AT ONCE.",
+   "gap": 0.75,
+   "start": 79.205,
+   "end": 82.586
+  },
+  {
+   "kind": "outro",
+   "n": 0,
+   "say": "How many did you get right? Drop your number in the comments.",
+   "cap": "HOW MANY DID YOU GET RIGHT? DROP YOUR NUMBER IN THE COMMENTS.",
+   "gap": 0.45,
+   "start": 83.336,
+   "end": 86.123
+  },
+  {
+   "kind": "outro",
+   "n": 1,
+   "say": "And follow: here, you decide.",
+   "cap": "AND FOLLOW: HERE, YOU DECIDE.",
+   "gap": 0.45,
+   "start": 86.573,
+   "end": 88.05
+  }
+ ],
+ "duration": 88.65,
+ "boundaries_without_pause": []
+}
