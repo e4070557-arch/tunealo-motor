@@ -58,7 +58,7 @@ Escribe tú `spec_es.json` y `spec_en.json` copiando la estructura de `polls/qp0
   violencia ni personas reales). Cada pregunta: `q` («Uno. ¿A… o B?» con «…» antes de la B), `A`/`B`
   (`emoji` de un solo carácter, `label` en mayúsculas ≤ 18 caracteres, `sub` opcional), `pa` (porcentaje
   inventado de A; usa varios ajustados 48-55 y algún sorpresa), `r_say` (números en letras) y `r_cap` (con cifras).
-- **verdadmentira**: 5 afirmaciones **comprobadas** (datos curiosos de ciencia, animales, historia,
+- **verdadmentira**: exactamente 5 afirmaciones **comprobadas** (con 7 el vídeo pasa de 90 s y se pierde retención; objetivo 61-80 s) (datos curiosos de ciencia, animales, historia,
   geografía…; si dudas de un dato, no lo uses). Mezcla verdades y mentiras (2-3 de cada). Cada una: `q`
   («Uno. <afirmación> ¿Verdad… o mentira?»), `statement` (la afirmación, ≤ 70 caracteres), `answer` ("A" si
   es verdad, "B" si es mentira), `A` = {"emoji":"👍","label":"VERDAD"/"TRUE"}, `B` = {"emoji":"👎",
