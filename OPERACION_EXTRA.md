@@ -85,13 +85,14 @@ al borde derecho. Corrige el spec o los textos y vuelve a sacar stills si hace f
    esté programada (la tarea de las 17:03 la añadirá). Si no cabe, no programes ese YouTube y dilo al final.
 3. Buffer (org `6b115f52f9879938bc2f334e`), `create_post`, `mode: customScheduled`, `schedulingType: automatic`,
    `dueAt` = hoy a las 13:00 o 21:00 con el desfase de Madrid (`get_account.currentTime`):
-   - TikTok YouDecide (EN) `6b1162c58541f09ecb2f251c`: vídeo EN; texto = gancho + petición de comentario + 3-4
-     hashtags; `metadata.tiktok = {title, isAiGenerated: true}`.
+   - TikTok: con `list_channels` mira qué cuentas de TikTok hay en Buffer y programa en las que estén: TikTok TuDecides
+     (@tudecides01011) → vídeo ES; TikTok YouDecide (@plantillasexcel.es, antes `6b1162c58541f09ecb2f251c`) → vídeo EN.
+     Texto = gancho + petición de comentario + 3-4 hashtags; `metadata.tiktok = {title, isAiGenerated: true}`.
    - YouTube TuDecides (ES) `6b1162e68541f09ecb2f266b`: vídeo ES; `metadata.youtube = {type: short, title,
      categoryId: "24", madeForKids: false, privacy: public, isAiGenerated: true}`.
    - YouTube YouDecide (EN) `6b1163008541f09ecb2f2750`: vídeo EN, igual.
    Títulos distintos cada día (no copies los de `history`). Si Buffer da error, no reintentes en bucle.
-4. TikTok TuDecides (ES) lo sube el usuario a mano: en el mensaje final, enlace del vídeo ES y texto listo para
+4. Solo si TikTok TuDecides **no** está conectado en Buffer, lo sube el usuario a mano: en el mensaje final, enlace del vídeo ES y texto listo para
    pegar de cada hueco, con la hora a la que toca.
 
 ## 3. Cerrar
@@ -102,5 +103,7 @@ y `seed` en multiball. Sube `counters[format]`. Commit y push de `tunealo-motor`
 
 Mensaje final (y notificación) corto: qué formato salió en cada hueco, enlaces, qué quedó programado en Buffer
 (y qué no, y por qué) y los dos textos para el TikTok ES.
-Una vez por semana (lunes), añade 3-4 líneas con lo que dice Windsor de la semana anterior: qué formato tuvo más
+Una vez por semana (lunes): guarda en `state/metrics.json` (lista `weekly`) seguidores de cada TikTok, suscriptores de
+cada YouTube y visitas de la semana (Windsor: `tiktok_organic` `total_followers_count`; `youtube` `subscriber_count`,
+`views`), y añade 3-4 líneas con lo que dice Windsor de la semana anterior: qué formato tuvo más
 likes, comentarios y tiempo medio de visualización por vídeo, para ajustar la rotación.

@@ -1,0 +1,9 @@
+{
+ "goals": {
+  "tiktok_es": "TikTok Shop afiliados (~2.000 seguidores, confirmar en la app) -> Creator Rewards (10.000 seguidores + 100.000 visitas/30 días, vídeos > 1 min)",
+  "youtube": "YPP nivel 1: 500 suscriptores + 3 vídeos/90 días + 3M visitas de Shorts/90 días; anuncios: 1.000 + 10M Shorts/90 días (20M desde el 1-feb-2027)"
+ },
+ "weekly": [
+  {"date": "2026-12-04", "tiktok_es_followers": 7, "tiktok_en_followers": 4, "yt_es_subs": 26, "yt_en_subs": 1, "yt_es_views_7d": 1052, "yt_en_views_7d": 23, "note": "línea base"}
+ ]
+}

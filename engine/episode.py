@@ -870,8 +870,9 @@ def check(path):
     size_mb = int(info["format"]["size"]) / 1e6
     dur = float(info["format"]["duration"])
     ok = (v["width"], v["height"], v["pix_fmt"], v["r_frame_rate"]) == (1080, 1920, "yuv420p", "30/1") and a \
-        and size_mb < 50 and abs(dur - DUR) < 0.1
-    print(json.dumps(dict(file=path, ok=bool(ok), size_mb=round(size_mb, 1), duration=dur, audio_duration=DUR)))
+        and size_mb < 50 and abs(dur - DUR) < 0.1 and dur >= 61
+    print(json.dumps(dict(file=path, ok=bool(ok), size_mb=round(size_mb, 1), duration=dur, audio_duration=DUR,
+                          note="" if dur >= 61 else "under 61 s: lengthen the script")))
     if not ok:
         sys.exit(2)
 

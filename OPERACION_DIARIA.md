@@ -43,7 +43,9 @@ Para cada idioma (`es`, `en`), el episodio que cierra la votación es la última
 Formato obligatorio (el mismo en los dos idiomas; el inglés es una adaptación natural, no literal):
 - Narrador único en tercera persona, sin diálogos. Frases cortas; cada elemento de `phrases` es un tramo
   de voz (se genera por separado y entre tramos hay pausa). Usa «…» para suspense.
-- 150-180 palabras (45-65 s). Números escritos con letras («dieciséis dólares», «sixteen dollars»).
+- 190-220 palabras (62-75 s). **El vídeo tiene que pasar de 61 s** (TikTok Creator Rewards no paga vídeos de menos de
+  1 minuto): tras generar la voz mira `duration` en `timing_LANG.json`; si es menor de 61,5 s, alarga el desarrollo con
+  una o dos frases y vuelve a generarla. Números escritos con letras («dieciséis dólares», «sixteen dollars»).
 - Orden: 1) arranque fijo «Día N de treinta. A Leo le quedan X días para salvar el taller… y tiene Y dólares,
   uno por cada seguidor.» / «Day N of thirty. Leo has X days left to save the garage… and Y dollars, one for
   every follower.» 2) resumen de 2-3 frases para quien llega nuevo. 3) «Vosotros elegisteis…» / «You chose…»
@@ -98,13 +100,15 @@ python3 engine/episode.py episodes/epNN LANG render    # escenas + mp4 final + c
 3. Buffer (organización «My organization», id `6b115f52f9879938bc2f334e`), `create_post` con
    `mode: customScheduled`, `dueAt` = hoy 18:00 con el desfase de Madrid (mira `get_account.currentTime`),
    `schedulingType: automatic`, el vídeo en `assets`:
-   - TikTok YouDecide (EN), canal `6b1162c58541f09ecb2f251c`: texto = título + «Comment X or Y 👇» + 3-4 hashtags;
-     `metadata.tiktok = {title, isAiGenerated: true}`.
+   - TikTok: con `list_channels` mira qué cuentas de TikTok hay conectadas en Buffer y programa en las que estén:
+     TikTok TuDecides (@tudecides01011) → vídeo ES, texto = título + «Escribe X o Y 👇» + 3-4 hashtags;
+     TikTok YouDecide (@plantillasexcel.es, antes canal `6b1162c58541f09ecb2f251c`) → vídeo EN, texto = título +
+     «Comment X or Y 👇» + 3-4 hashtags. En ambos `metadata.tiktok = {title, isAiGenerated: true}`.
    - YouTube TuDecides (ES), canal `6b1162e68541f09ecb2f266b`: vídeo ES;
      `metadata.youtube = {type: short, title, categoryId: "24", madeForKids: false, privacy: public, isAiGenerated: true}`.
    - YouTube YouDecide (EN), canal `6b1163008541f09ecb2f2750`: vídeo EN, igual que el anterior.
    Si Buffer devuelve error, no reintentes en bucle: avisa al usuario.
-4. TikTok TuDecides (ES) lo publica el usuario a mano: dale en el mensaje final el enlace del vídeo ES y el texto
+4. Solo si TikTok TuDecides **no** está conectado en Buffer, lo publica el usuario a mano: dale en el mensaje final el enlace del vídeo ES y el texto
    listo para pegar (título + «Escribe X o Y 👇» + hashtags), y recuérdale que es a las 18:00.
 
 ## 5. Cerrar el día
