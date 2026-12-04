@@ -1,0 +1,35 @@
+{
+ "after_patches": [
+  {
+   "finish": "primer",
+   "body": [
+    150,
+    152,
+    150
+   ],
+   "front_door": [
+    150,
+    152,
+    150
+   ],
+   "rear_door": [
+    150,
+    152,
+    150
+   ],
+   "rust": false,
+   "dents": false
+  }
+ ],
+ "winner_letter": "A",
+ "votes": {
+  "A": 3,
+  "B": 1,
+  "letter": "A",
+  "by": "votes"
+ },
+ "options": [
+  "ROJO",
+  "NEGRO"
+ ]
+}

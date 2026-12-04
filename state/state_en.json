@@ -1,6 +1,27 @@
 {
- "day_published": 1,
- "patches": [],
+ "day_published": 2,
+ "patches": [
+  {
+   "finish": "primer",
+   "body": [
+    150,
+    152,
+    150
+   ],
+   "front_door": [
+    150,
+    152,
+    150
+   ],
+   "rear_door": [
+    150,
+    152,
+    150
+   ],
+   "rust": false,
+   "dents": false
+  }
+ ],
  "history": [
   {
    "day": 1,
@@ -10,10 +31,29 @@
    ],
    "title": "Junker -- Episode 1",
    "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/ep01/JUNKER_ep1_en.mp4",
-   "winner_letter": null,
+   "winner_letter": "A",
    "tiktok_id": "7715044263393873174",
    "youtube_id": "yjW9W83UWnM",
-   "date": "2026-12-03"
+   "date": "2026-12-03",
+   "votes": {
+    "A": 0,
+    "B": 0,
+    "letter": "A",
+    "by": "leo"
+   }
+  },
+  {
+   "day": 2,
+   "date": "2026-12-04",
+   "options": [
+    "RED",
+    "BLACK"
+   ],
+   "title": "Junker -- Episode 2 -- Red or black?",
+   "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/ep02/JUNKER_ep02_en.mp4",
+   "winner_letter": null,
+   "tiktok_id": null,
+   "youtube_id": null
   }
  ]
 }

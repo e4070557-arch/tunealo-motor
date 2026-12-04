@@ -1,0 +1,396 @@
+{
+ "day": 2,
+ "lang": "es",
+ "title": "CHATARRA",
+ "sign": "TALLER",
+ "voice": "em_alex",
+ "kokoro_lang": "es",
+ "output_name": "CHATARRA_ep02_es.mp4",
+ "hud": "EPISODIO 2  ·  DÍA 2/30  ·  33 $",
+ "badges": {
+  "day": "DÍA 2/30",
+  "money": "33 $"
+ },
+ "labels": {
+  "day1": "DÍA 1",
+  "today": "HOY",
+  "vote": "¡VOTA EN COMENTARIOS!"
+ },
+ "car": {
+  "before": {
+   "body": [
+    139,
+    107,
+    74
+   ],
+   "front_door": [
+    110,
+    139,
+    61
+   ],
+   "rear_door": [
+    122,
+    90,
+    60
+   ],
+   "finish": "rusty",
+   "rust": true,
+   "dents": true,
+   "smoke": true,
+   "hubcap_missing": true,
+   "rims": "steel_rusty",
+   "tires": "normal",
+   "stance": "high",
+   "headlight": "hanging",
+   "glass": "cracked",
+   "bumper": "crooked",
+   "spoiler": "none",
+   "decal": "none",
+   "exhaust": "smoky",
+   "neon": "none",
+   "seats": "none",
+   "scoop": false,
+   "mirrors": "body",
+   "plate": "",
+   "roof": "body",
+   "number": false,
+   "calipers": "none",
+   "fog": "none",
+   "rack": false,
+   "grille": "none",
+   "engine": "none",
+   "emblem": "none",
+   "louvers": false,
+   "skirts": false,
+   "scratch": false
+  },
+  "after": {
+   "body": [
+    150,
+    152,
+    150
+   ],
+   "front_door": [
+    150,
+    152,
+    150
+   ],
+   "rear_door": [
+    150,
+    152,
+    150
+   ],
+   "finish": "primer",
+   "rust": false,
+   "dents": false,
+   "smoke": true,
+   "hubcap_missing": true,
+   "rims": "steel_rusty",
+   "tires": "normal",
+   "stance": "high",
+   "headlight": "hanging",
+   "glass": "cracked",
+   "bumper": "crooked",
+   "spoiler": "none",
+   "decal": "none",
+   "exhaust": "smoky",
+   "neon": "none",
+   "seats": "none",
+   "scoop": false,
+   "mirrors": "body",
+   "plate": "",
+   "roof": "body",
+   "number": false,
+   "calipers": "none",
+   "fog": "none",
+   "rack": false,
+   "grille": "none",
+   "engine": "none",
+   "emblem": "none",
+   "louvers": false,
+   "skirts": false,
+   "scratch": false
+  }
+ },
+ "winner": {
+  "word": "PINTURA",
+  "letter": "A",
+  "by": "votes",
+  "votes": {
+   "A": 3,
+   "B": 1
+  },
+  "label": "VOSOTROS ELEGISTEIS"
+ },
+ "brief": {
+  "days_left": 29,
+  "budget": 33,
+  "money_text": "33 $",
+  "twist": "La zona elegida queda a medias: imprimación gris o llantas limpias pero sin brillo.",
+  "chars": [
+   "leo"
+  ],
+  "yesterday_options": [
+   "PINTURA",
+   "LLANTAS"
+  ],
+  "yesterday_part": "por dónde empezar",
+  "winner_word": "PINTURA",
+  "today_part": "color",
+  "today_options": [
+   "ROJO",
+   "NEGRO"
+  ]
+ },
+ "phrases": [
+  "Día dos de treinta.",
+  "A Leo le quedan veintinueve días para salvar el taller… y tiene treinta y tres dólares, uno por cada seguidor.",
+  "Si llegas nuevo: el abuelo de Leo le dejó el coche más feo de la ciudad.",
+  "Si no lo vende por diez mil dólares en la subasta, el taller del abuelo cierra.",
+  "Y una nota: vale mucho más de lo que parece.",
+  "Vosotros elegisteis… pintura. Tres votos contra uno.",
+  "Leo pasa la noche lijando el óxido, puerta por puerta.",
+  "Adiós al marrón. Adiós a la puerta verde.",
+  "Y por la mañana… el coche entero es gris. Gris imprimación.",
+  "Pero el trabajo se ha quedado a medias.",
+  "La imprimación protege la chapa… pero no brilla, y nadie paga diez mil dólares por un coche gris.",
+  "Leo saca el móvil y hace cuentas.",
+  "Con treinta y tres dólares solo le llega para un bote de pintura buena.",
+  "Uno solo. No hay segunda oportunidad.",
+  "En el armario del abuelo quedan dos colores.",
+  "Rojo, brillante como un camión de bomberos… se ve desde lejos.",
+  "O negro, elegante como la noche… de coche de coleccionista.",
+  "¿Rojo… o negro?",
+  "Escribe ROJO o NEGRO en los comentarios.",
+  "Aprovecha ahora que hay pocos votos: tu voto puede decidir la historia.",
+  "Y mañana…",
+  "Leo encontrará bajo el asiento algo que no debería estar ahí."
+ ],
+ "scenes": [
+  {
+   "type": "intro",
+   "at": 0,
+   "pose": "hips",
+   "money_at": 1,
+   "money_word": "treinta"
+  },
+  {
+   "type": "beat",
+   "at": 2,
+   "cam": "wide",
+   "car": "before",
+   "chars": [
+    {
+     "who": "leo",
+     "x": 170,
+     "pose": "stand",
+     "expr": "worried",
+     "look": 1
+    }
+   ],
+   "props": [
+    {
+     "type": "note",
+     "at": 4,
+     "text": "Vale mucho más de lo que parece",
+     "sig": "El abuelo",
+     "x": 540,
+     "y": 800
+    }
+   ]
+  },
+  {
+   "type": "chosen",
+   "at": 5,
+   "swap_at": 8,
+   "swap_word": "gris",
+   "swap_delay": 0.3
+  },
+  {
+   "type": "beat",
+   "at": 9,
+   "cam": "wide",
+   "car": "after",
+   "chars": [
+    {
+     "who": "leo",
+     "x": 170,
+     "pose": "think",
+     "expr": "thinking",
+     "look": 1,
+     "pose_at": 11,
+     "pose2": "phone",
+     "expr2": "worried"
+    }
+   ],
+   "props": [
+    {
+     "type": "phone",
+     "at": 12,
+     "text": "33 $",
+     "sub": "= 1 bote",
+     "x": 700,
+     "y": 760,
+     "s": 0.7
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 14,
+   "cam": "wide",
+   "car": "after",
+   "chars": [
+    {
+     "who": "leo",
+     "x": 170,
+     "pose": "point",
+     "expr": "happy",
+     "look": 1
+    }
+   ],
+   "props": [
+    {
+     "type": "badge",
+     "text": "ROJO",
+     "color": [
+      222,
+      56,
+      43
+     ],
+     "at": 15,
+     "x": 620,
+     "y": 470
+    },
+    {
+     "type": "badge",
+     "text": "NEGRO",
+     "color": [
+      90,
+      96,
+      110
+     ],
+     "at": 16,
+     "x": 820,
+     "y": 590
+    }
+   ]
+  },
+  {
+   "type": "options",
+   "at": 17,
+   "a_at": 17,
+   "a_word": 0,
+   "b_at": 17,
+   "b_word": 2
+  },
+  {
+   "type": "vote",
+   "at": 18
+  },
+  {
+   "type": "end",
+   "at": 20
+  }
+ ],
+ "options": {
+  "A": "ROJO",
+  "B": "NEGRO",
+  "zoom": "whole",
+  "leo": 0,
+  "A_state": {
+   "body": [
+    222,
+    56,
+    43
+   ],
+   "front_door": [
+    222,
+    56,
+    43
+   ],
+   "rear_door": [
+    222,
+    56,
+    43
+   ],
+   "finish": "gloss",
+   "rust": false,
+   "dents": false,
+   "smoke": true,
+   "hubcap_missing": true,
+   "rims": "steel_rusty",
+   "tires": "normal",
+   "stance": "high",
+   "headlight": "hanging",
+   "glass": "cracked",
+   "bumper": "crooked",
+   "spoiler": "none",
+   "decal": "none",
+   "exhaust": "smoky",
+   "neon": "none",
+   "seats": "none",
+   "scoop": false,
+   "mirrors": "body",
+   "plate": "",
+   "roof": "body",
+   "number": false,
+   "calipers": "none",
+   "fog": "none",
+   "rack": false,
+   "grille": "none",
+   "engine": "none",
+   "emblem": "none",
+   "louvers": false,
+   "skirts": false,
+   "scratch": false
+  },
+  "B_state": {
+   "body": [
+    38,
+    40,
+    46
+   ],
+   "front_door": [
+    38,
+    40,
+    46
+   ],
+   "rear_door": [
+    38,
+    40,
+    46
+   ],
+   "finish": "gloss",
+   "rust": false,
+   "dents": false,
+   "smoke": true,
+   "hubcap_missing": true,
+   "rims": "steel_rusty",
+   "tires": "normal",
+   "stance": "high",
+   "headlight": "hanging",
+   "glass": "cracked",
+   "bumper": "crooked",
+   "spoiler": "none",
+   "decal": "none",
+   "exhaust": "smoky",
+   "neon": "none",
+   "seats": "none",
+   "scoop": false,
+   "mirrors": "body",
+   "plate": "",
+   "roof": "body",
+   "number": false,
+   "calipers": "none",
+   "fog": "none",
+   "rack": false,
+   "grille": "none",
+   "engine": "none",
+   "emblem": "none",
+   "louvers": false,
+   "skirts": false,
+   "scratch": false
+  }
+ }
+}
