@@ -1,7 +1,7 @@
 {
  "counters": {
   "race": 1,
-  "multiball": 1,
+  "multiball": 2,
   "queprefieres": 2,
   "verdadmentira": 1
  },
@@ -106,6 +106,57 @@
      "Solo usamos el diez por ciento del cerebro. (M)"
     ]
    }
+  },
+  {
+   "date": "2026-12-05",
+   "slot": "13:00",
+   "format": "multiball",
+   "folder": "satisfying/s02",
+   "nn": 2,
+   "theme": "space",
+   "titles": {
+    "es": "¿Llegará a 1.000? Adivina en qué segundo lo consigue 🔴 #satisfying",
+    "en": "Will it hit 1,000? Guess the second this ball gets there 🔴 #satisfying"
+   },
+   "hooks": {
+    "es": {
+     "title": "¿LLEGARÁ A 1.000?",
+     "sub": "ADIVINA EN QUÉ SEGUNDO LO CONSIGUE",
+     "end1": "¿ACERTASTE EL SEGUNDO?"
+    },
+    "en": {
+     "title": "WILL IT HIT 1,000?",
+     "sub": "GUESS THE SECOND IT GETS THERE",
+     "end1": "DID YOU GUESS THE SECOND?"
+    }
+   },
+   "urls": {
+    "es": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/satisfying/MULTIPLICA_02_es.mp4",
+    "en": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/satisfying/MULTIPLY_02_en.mp4"
+   },
+   "buffer_ids": [
+    "6b13d423a9e9f3efc01b7b99",
+    "6b13d424440ea314297a463a",
+    "6b13d425791eaf0af26b8f04"
+   ],
+   "details": {
+    "seed": 3,
+    "day_seed": 61207,
+    "params": {
+     "CAP": 1000,
+     "BR": 11.0,
+     "OMEGA": 1.2667948864948826,
+     "SPAN": 0.6808926247409238,
+     "COOL": 0.4,
+     "DEEP": 10.0,
+     "NCRUSH": 1,
+     "HUE0": 0.42862020325512973,
+     "KICK": 771.5980790307754
+    },
+    "t_cap": 55.29,
+    "duration": 63.53
+   },
+   "notes": "TikTok YouDecide (EN) no está en Buffer (límite de 3 canales): no programado"
   }
  ]
 }
