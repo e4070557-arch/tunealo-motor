@@ -38,8 +38,18 @@ RACE_NAME_EN=COLOR_RACE_NN_en.mp4      python3 engine/race.py race/rNN render en
 Si `auto` dice «no race found», prueba `DS+1`. El ganador sale en `race.json` (`order[0]`).
 
 ### multiball → carpeta `satisfying/sNN`
+**Cada vídeo cambia de escenario** (petición del usuario: dos vídeos seguidos no pueden parecer el mismo). La regla es
+siempre «si la bola toca el obstáculo, se multiplica», pero el escenario rota con la variable `ARENA`:
+- `poly`: el recipiente es un polígono que gira entero (5, 6 u 8 lados) con 1-2 lados de pinchos.
+- `blade`: círculo con 1 o 2 sierras girando por el centro.
+- `pegs`: círculo con 3-6 pivotes redondos orbitando dentro (a veces uno fijo en el centro).
+- `ring`: el original (círculo + pinchos que giran por la pared; s01-s02).
+Elige el `ARENA` que más tiempo lleve sin usarse (mira `details.params.ARENA` de los últimos `multiball` de `history`;
+los que no tienen `ARENA` son `ring`). No repitas nunca el mismo escenario dos veces seguidas. La semilla del día
+cambia además lados, sierras, pivotes, velocidad, número final (1000/1500/2000) y colores.
+El subtítulo por defecto ya explica el escenario («SI TOCA LA SIERRA, SE MULTIPLICA»…); el título/gancho lo pones tú.
 ```
-python3 engine/multiball.py satisfying/sNN auto DS
+ARENA=<escenario> THEME=<tema> python3 engine/multiball.py satisfying/sNN auto DS
 python3 engine/multiball.py satisfying/sNN stills es
 MB_NAME_ES=MULTIPLICA_NN_es.mp4 python3 engine/multiball.py satisfying/sNN render es
 MB_NAME_EN=MULTIPLY_NN_en.mp4   python3 engine/multiball.py satisfying/sNN render en
@@ -121,7 +131,7 @@ cada vídeo cambia **aspecto, gancho y sonido**:
 Añade a `state/extra.json` → `history` una entrada por hueco hecho:
 `{date, slot, format, folder, nn, titles{es,en}, urls{es,en}, buffer_ids[], details}` donde `details` guarda lo
 necesario para no repetir: preguntas/afirmaciones (ES) en polls, `course_seed`/`seed`/ganador en race, `params`
-y `seed` en multiball. Sube `counters[format]`. Commit y push de `tunealo-motor` (sin mp4 ni `out_*`).
+y `seed` en multiball (los `params` ya incluyen `ARENA` y su variante). Sube `counters[format]`. Commit y push de `tunealo-motor` (sin mp4 ni `out_*`).
 
 Mensaje final (y notificación) corto: qué formato salió en cada hueco, enlaces, qué quedó programado en Buffer
 (y qué no, y por qué) y los dos textos para el TikTok ES.

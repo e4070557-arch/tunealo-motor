@@ -37,7 +37,33 @@ TEXT = {
 }
 
 
-PARAM_KEYS = ["CAP", "BR", "OMEGA", "SPAN", "COOL", "DEEP", "NCRUSH", "HUE0", "KICK"]
+# ---- arenas: same "touch it and it multiplies" rule, different stage each video
+#   ring  : circle + rotating spiked arc(s) on the wall (videos s01-s02)
+#   poly  : the whole container is a rotating polygon (5/6/8 sides); 1-2 of its sides carry spikes
+#   blade : plain circle + 1-2 saw blades spinning through the centre
+#   pegs  : plain circle + 3-6 round pegs orbiting inside (optionally one fixed peg in the centre)
+ARENAS = ["ring", "poly", "blade", "pegs"]
+ARENA = "ring"
+NSIDES = 6
+SPIKED = 1
+POLY_RC = 450.0              # polygon circumradius
+NBLADE = 1
+LB = RAD - 70                # blade half length
+TB = 13.0                    # blade half thickness
+NPEG = 4
+PRING = 0.55                 # peg orbit radius (fraction of RAD)
+PEGR = 28.0
+CPEG = 0                     # 1 = extra fixed peg in the centre
+
+SUBS = {   # default subtitle per arena (override with MB_SUB_ES / MB_SUB_EN)
+    "ring": ("CADA VEZ QUE LA APLASTA, SE MULTIPLICA", "EVERY TIME IT GETS CRUSHED, IT MULTIPLIES"),
+    "poly": ("SI TOCA LOS PINCHOS, SE MULTIPLICA", "IF IT TOUCHES THE SPIKES, IT MULTIPLIES"),
+    "blade": ("SI TOCA LA SIERRA, SE MULTIPLICA", "IF IT TOUCHES THE SAW, IT MULTIPLIES"),
+    "pegs": ("SI TOCA UN PIVOTE, SE MULTIPLICA", "IF IT HITS A PEG, IT MULTIPLIES"),
+}
+
+PARAM_KEYS = ["CAP", "BR", "OMEGA", "SPAN", "COOL", "DEEP", "NCRUSH", "HUE0", "KICK",
+              "ARENA", "NSIDES", "SPIKED", "NBLADE", "NPEG", "PRING", "PEGR", "CPEG"]
 
 
 def apply_params(pp):
@@ -63,12 +89,183 @@ def angdiff(a, b):
     return (a - b + np.pi) % (2 * np.pi) - np.pi
 
 
+# ======================================================================= arena geometry
+
+def poly_apothem():
+    return POLY_RC * math.cos(math.pi / NSIDES)
+
+
+def poly_angles(t):
+    """Outward normal angle of each side (side 0 starts at the top)."""
+    return -math.pi / 2 + OMEGA * t + 2 * math.pi * np.arange(NSIDES) / NSIDES
+
+
+def spiked_sides():
+    m = np.zeros(NSIDES, bool)
+    m[0] = True
+    if SPIKED >= 2 and NSIDES % 2 == 0:
+        m[NSIDES // 2] = True
+    return m
+
+
+def poly_area():
+    return 0.5 * NSIDES * POLY_RC ** 2 * math.sin(2 * math.pi / NSIDES)
+
+
+def blade_angles(t):
+    return [OMEGA * t + math.pi * j / NBLADE for j in range(NBLADE)]
+
+
+def peg_centres(t):
+    c = [(CX + PRING * RAD * math.cos(OMEGA * t + 2 * math.pi * j / NPEG),
+          CY + PRING * RAD * math.sin(OMEGA * t + 2 * math.pi * j / NPEG), PRING * RAD, OMEGA * t + 2 * math.pi * j / NPEG)
+         for j in range(NPEG)]
+    if CPEG:
+        c.append((CX, CY, 0.0, 0.0))
+    return c
+
+
+def _uniq(sp, inw):
+    """Merge split candidates from several obstacles: keep the first hit of each ball."""
+    if not sp:
+        return np.zeros(0, int), np.zeros((0, 2))
+    sp = np.concatenate(sp)
+    inw = np.concatenate(inw)
+    u, first = np.unique(sp, return_index=True)
+    return u, inw[first]
+
+
+def wall_circle(pos, vel, ts, bounces):
+    d = pos - (CX, CY)
+    dist = np.maximum(np.linalg.norm(d, axis=1), 1e-6)
+    lim = RAD - BR
+    idx = np.where(dist > lim)[0]
+    if not len(idx):
+        return
+    nrm = d[idx] / dist[idx, None]
+    pos[idx] = (CX, CY) + nrm * lim
+    vn = np.einsum("ij,ij->i", vel[idx], nrm)
+    out = vn > 0
+    vel[idx[out]] -= (2.0 * vn[out])[:, None] * nrm[out]
+    if len(pos) <= 6:
+        for v in vn[out]:
+            bounces.append((ts, float(abs(v))))
+
+
+def step_ring(pos, vel, ts, cool, bounces):
+    d = pos - (CX, CY)
+    dist = np.maximum(np.linalg.norm(d, axis=1), 1e-6)
+    nrm = d / dist[:, None]
+    a = np.arctan2(d[:, 1], d[:, 0])
+    in_arc = np.zeros(len(a), bool)
+    for ca in crusher_angles(ts):
+        in_arc |= np.abs(angdiff(a, ca)) < SPAN / 2
+    lim = np.where(in_arc, RAD - SPIKE, RAD) - BR
+    hit = dist > lim
+    if not hit.any():
+        return np.zeros(0, int), np.zeros((0, 2))
+    idx = np.where(hit)[0]
+    pos[idx] = (CX, CY) + nrm[idx] * lim[idx, None]
+    vn = np.einsum("ij,ij->i", vel[idx], nrm[idx])
+    out = vn > 0
+    vel[idx[out]] -= (2.0 * vn[out])[:, None] * nrm[idx[out]]
+    if len(pos) <= 6:
+        for k in idx[out & ~in_arc[idx]]:
+            bounces.append((ts, float(abs(vn[np.where(idx == k)[0][0]]))))
+    # crush -> split (the crush zone gets deeper as the pile grows, so the end accelerates)
+    reach = BR * (0.5 + DEEP * math.log2(max(1, len(pos))) / math.log2(CAP))
+    zone = np.where(in_arc & (dist > lim - reach) & (cool <= 0))[0]
+    sp = np.union1d(idx[in_arc[idx] & (cool[idx] <= 0)], zone)
+    return sp, -nrm[sp]
+
+
+def step_poly(pos, vel, ts, cool, bounces):
+    a = poly_angles(ts)
+    nv = np.stack([np.cos(a), np.sin(a)], 1)
+    spk = spiked_sides()
+    d = pos - (CX, CY)
+    s = d @ nv.T
+    lim = poly_apothem() - BR - np.where(spk, SPIKE, 0.0)
+    pen = s - lim
+    k = np.argmax(pen, 1)
+    p = pen[np.arange(len(pos)), k]
+    idx = np.where(p > 0)[0]
+    if len(idx):
+        nn = nv[k[idx]]
+        pos[idx] -= nn * p[idx, None]
+        r = pos[idx] - (CX, CY)
+        vw = OMEGA * np.stack([-r[:, 1], r[:, 0]], 1)
+        vn = np.einsum("ij,ij->i", vel[idx] - vw, nn)
+        out = vn > 0
+        vel[idx[out]] -= (1.9 * vn[out])[:, None] * nn[out]
+        if len(pos) <= 6:
+            for v in vn[out & ~spk[k[idx]]]:
+                bounces.append((ts, float(abs(v))))
+    reach = BR * (0.5 + DEEP * math.log2(max(1, len(pos))) / math.log2(CAP))
+    sides = np.where(spk)[0]
+    cand = (pen[:, sides] > -reach) & (cool <= 0)[:, None]
+    rows, cols = np.where(cand)
+    return _uniq([rows], [-nv[sides[cols]]])
+
+
+def _round_obstacle(pos, vel, cool, qx, qy, wx, wy, lim, reach, fallback):
+    """Push balls out of a round obstacle at (qx, qy) moving at (wx, wy); return split candidates."""
+    dv = pos - np.stack([qx, qy], -1) if np.ndim(qx) else pos - (qx, qy)
+    dist = np.linalg.norm(dv, axis=1)
+    nrm = np.where(dist[:, None] > 1e-3, dv / np.maximum(dist, 1e-6)[:, None], fallback)
+    idx = np.where(dist < lim)[0]
+    if len(idx):
+        base = np.stack([qx, qy], -1)[idx] if np.ndim(qx) else np.array([qx, qy])
+        pos[idx] = base + nrm[idx] * lim
+        w = np.stack([wx, wy], -1)[idx] if np.ndim(wx) else np.array([wx, wy])
+        vn = np.einsum("ij,ij->i", vel[idx] - w, nrm[idx])
+        inn = vn < 0
+        vel[idx[inn]] -= (1.9 * vn[inn])[:, None] * nrm[idx[inn]]
+    cand = np.where((dist < lim + reach) & (cool <= 0))[0]
+    return cand, nrm[cand]
+
+
+def step_blade(pos, vel, ts, cool, bounces):
+    wall_circle(pos, vel, ts, bounces)
+    reach = BR * (0.5 + DEEP * math.log2(max(1, len(pos))) / math.log2(CAP))
+    sps, inws = [], []
+    for phi in blade_angles(ts):
+        u = np.array([math.cos(phi), math.sin(phi)])
+        perp = np.array([-u[1], u[0]])
+        d = pos - (CX, CY)
+        p = np.clip(d @ u, -LB, LB)
+        qx, qy = CX + p * u[0], CY + p * u[1]
+        wx, wy = OMEGA * p * perp[0], OMEGA * p * perp[1]
+        c, n = _round_obstacle(pos, vel, cool, qx, qy, wx, wy, TB + BR, reach, perp)
+        sps.append(c)
+        inws.append(n)
+    return _uniq(sps, inws)
+
+
+def step_pegs(pos, vel, ts, cool, bounces):
+    wall_circle(pos, vel, ts, bounces)
+    reach = BR * (0.5 + DEEP * math.log2(max(1, len(pos))) / math.log2(CAP))
+    sps, inws = [], []
+    for px, py, pr, pa in peg_centres(ts):
+        wx, wy = -OMEGA * pr * math.sin(pa), OMEGA * pr * math.cos(pa)
+        c, n = _round_obstacle(pos, vel, cool, px, py, wx, wy, PEGR + BR, reach, np.array([0.0, -1.0]))
+        sps.append(c)
+        inws.append(n)
+    return _uniq(sps, inws)
+
+
+STEP = {"ring": step_ring, "poly": step_poly, "blade": step_blade, "pegs": step_pegs}
+
+
 def simulate(seed, tmax=70.0, record=True):
     rng = np.random.default_rng(seed)
     ang = rng.uniform(-0.6, 0.6)
-    pos = np.array([[CX + rng.uniform(-60, 60), CY - 120]])
+    x0 = rng.uniform(-60, 60)
+    if ARENA == "blade":   # keep the first ball off the vertical blade
+        x0 = math.copysign(90 + abs(x0), x0 if x0 else 1.0)
+    pos = np.array([[CX + x0, CY - 120]])
     vel = np.array([[520 * math.sin(ang), -380 * math.cos(ang)]])
-    cool = np.array([0.0])
+    cool = np.array([0.0 if ARENA == "ring" else 2.2])   # interior obstacles: no split in the first 2 s
     hue = np.array([0.0])
     events, bounces, frames, counts = [], [], [], []
     t_cap, broken = None, False
@@ -111,35 +308,12 @@ def simulate(seed, tmax=70.0, record=True):
                     np.add.at(vel, j[m], imp)
             if broken:
                 continue
-            d = pos - (CX, CY)
-            dist = np.maximum(np.linalg.norm(d, axis=1), 1e-6)
-            nrm = d / dist[:, None]
-            a = np.arctan2(d[:, 1], d[:, 0])
-            in_arc = np.zeros(len(a), bool)
-            for ca in crusher_angles(ts):
-                in_arc |= np.abs(angdiff(a, ca)) < SPAN / 2
-            lim = np.where(in_arc, RAD - SPIKE, RAD) - BR
-            hit = dist > lim
-            if not hit.any():
-                continue
-            idx = np.where(hit)[0]
-            pos[idx] = (CX, CY) + nrm[idx] * lim[idx, None]
-            vn = np.einsum("ij,ij->i", vel[idx], nrm[idx])
-            out = vn > 0
-            vel[idx[out]] -= (2.0 * vn[out])[:, None] * nrm[idx[out]]
-            if len(pos) <= 6:
-                for k in idx[out & ~in_arc[idx]]:
-                    bounces.append((ts, float(abs(vn[np.where(idx == k)[0][0]]))))
-            # crush -> split (the crush zone gets deeper as the pile grows, so the end accelerates)
-            reach = BR * (0.5 + DEEP * math.log2(max(1, len(pos))) / math.log2(CAP))
-            zone = np.where(in_arc & (dist > lim - reach) & (cool <= 0))[0]
-            sp = np.union1d(idx[in_arc[idx] & (cool[idx] <= 0)], zone)
+            sp, inw = STEP[ARENA](pos, vel, ts, cool, bounces)
             if len(sp) and t_cap is None:
                 room = CAP - len(pos)
-                sp = sp[:max(0, room)]
+                sp, inw = sp[:max(0, room)], inw[:max(0, room)]
                 newp, newv = [], []
-                for k in sp:
-                    inward = -nrm[k]
+                for k, inward in zip(sp, inw):
                     tang = np.array([-inward[1], inward[0]])
                     spd = KICK * rng.uniform(0.85, 1.1)
                     v1 = (inward * 0.9 + tang * 0.45) * spd
@@ -148,11 +322,15 @@ def simulate(seed, tmax=70.0, record=True):
                     pos[k] += inward * 4 + tang * BR * 0.6
                     newp.append(pos[k] - tang * BR * 1.2)
                     newv.append(v2)
-                    cool[k] = COOL
+                    cool[k] = COOL if ARENA == "ring" else COOL * rng.uniform(0.6, 1.4)
                 if newp:
                     pos = np.vstack([pos, newp])
                     vel = np.vstack([vel, newv])
-                    cool = np.concatenate([cool, np.full(len(newp), COOL)])
+                    if ARENA == "ring":
+                        newc = np.full(len(newp), COOL)
+                    else:   # jittered cooldown: interior obstacles are touched all the time, the cooldown sets the pace
+                        newc = COOL * rng.uniform(0.6, 1.4, len(newp))
+                    cool = np.concatenate([cool, newc])
                     base = len(hue)
                     hue = np.concatenate([hue, (np.arange(len(newp)) + base) * 0.61803 % 1.0])
                     events.append((ts, len(pos), len(newp)))
@@ -249,17 +427,44 @@ def make_audio(sim, path):
     os.remove(wav)
 
 
+def arena_params(rng, arena):
+    """Random variant of an arena (sides, blades, pegs, speed...) from the day seed."""
+    pp = dict(ARENA=arena)
+    if arena == "ring":
+        pp.update(NCRUSH=int(rng.choice([1, 2])), OMEGA=float(rng.uniform(1.1, 1.8)), SPAN=math.radians(float(rng.uniform(34, 48))))
+        if pp["NCRUSH"] == 2:
+            pp["OMEGA"] *= 0.7
+    elif arena == "poly":
+        n = int(rng.choice([5, 6, 8]))
+        pp.update(NSIDES=n, SPIKED=1 if n == 5 else int(rng.choice([1, 2])), OMEGA=float(rng.uniform(0.6, 1.1)))
+    elif arena == "blade":
+        pp.update(NBLADE=int(rng.choice([1, 2])), OMEGA=float(rng.uniform(0.9, 1.5)))
+    elif arena == "pegs":
+        pp.update(NPEG=int(rng.choice([3, 4, 5, 6])), PRING=float(rng.uniform(0.62, 0.72)), PEGR=float(rng.uniform(26, 34)),
+                  CPEG=int(rng.choice([0, 1])), OMEGA=float(rng.uniform(0.6, 1.2)))
+    return pp
+
+
+OMEGA_MAX = {"ring": 2.4, "poly": 1.5, "blade": 2.0, "pegs": 1.8}
+PACE = {"ring": dict(DEEP=10.0, COOL=0.4), "poly": dict(DEEP=3.0, COOL=3.0),
+        "blade": dict(DEEP=2.0, COOL=4.5), "pegs": dict(DEEP=2.0, COOL=4.5)}   # starting point of the tuning loop
+
+
 def auto(out, day_seed):
-    """Pick a variant from the day seed, then find a seed whose count reaches CAP at 53-62 s (video > 61 s)."""
+    """Pick a variant from the day seed (arena from ARENA env, else random), then find a seed whose count reaches CAP
+    at 53-62 s (video > 61 s)."""
     rng = np.random.default_rng(day_seed)
     cap = int(rng.choice([1000, 1500, 2000]))
-    pp = dict(CAP=cap, BR={1000: 11.0, 1500: 9.0, 2000: 8.0}[cap], NCRUSH=int(rng.choice([1, 2])),
-              OMEGA=float(rng.uniform(1.1, 1.8)), SPAN=math.radians(float(rng.uniform(34, 48))),
-              HUE0=float(rng.uniform(0, 1)), DEEP=10.0, COOL=0.4, KICK=float(rng.uniform(650, 820)))
-    if pp["NCRUSH"] == 2:
-        pp["OMEGA"] *= 0.7
-        pp["COOL"] = 0.8
-        pp["DEEP"] = 5.0
+    arena = os.environ.get("ARENA") or str(rng.choice(ARENAS[1:]))
+    assert arena in ARENAS, arena
+    pp = dict(CAP=cap, BR={1000: 11.0, 1500: 9.0, 2000: 8.0}[cap], NCRUSH=1,
+              HUE0=float(rng.uniform(0, 1)), KICK=float(rng.uniform(650, 820)), **PACE[arena])
+    pp.update(arena_params(rng, arena))
+    if arena == "ring" and pp["NCRUSH"] == 2:
+        pp["COOL"], pp["DEEP"] = 0.8, 5.0
+    if arena == "poly":   # smaller container than the circle: shrink balls so the final pile fits the same way
+        apply_params(pp)
+        pp["BR"] = round(pp["BR"] * min(1.0, math.sqrt(poly_area() / (math.pi * RAD ** 2))), 2)
     for attempt in range(10):
         apply_params(pp)
         tcs = []
@@ -273,8 +478,8 @@ def auto(out, day_seed):
         med = float(np.median(tcs))
         f = min(1.6, max(0.6, (med / 57.5) ** 0.8))   # >1 means too slow -> speed up
         pp["DEEP"] = float(np.clip(pp["DEEP"] * f, 2, 30))
-        pp["COOL"] = float(np.clip(pp["COOL"] / f, 0.2, 1.5))
-        pp["OMEGA"] = float(np.clip(pp["OMEGA"] * f ** 0.5, 0.6, 2.4))
+        pp["COOL"] = float(np.clip(pp["COOL"] / f, 0.2, 1.5 if arena == "ring" else 9.0))
+        pp["OMEGA"] = float(np.clip(pp["OMEGA"] * f ** 0.5, 0.6, OMEGA_MAX[arena]))
     raise SystemExit("no multiball variant found")
 
 
@@ -311,6 +516,8 @@ def renderer(out, lang):
     for k in ("title", "sub", "end1"):
         L[k] = os.environ.get(f"MB_{k.upper()}_{lang.upper()}", L[k])
     meta, frames, hues = load(out)
+    if not os.environ.get(f"MB_SUB_{lang.upper()}"):
+        L["sub"] = SUBS[ARENA][0 if lang == "es" else 1]
     final_n = max(meta["counts"])
     ev = meta["events"]
     ev_t = np.array([e[0] for e in ev]) if ev else np.array([])
@@ -377,6 +584,91 @@ def renderer(out, lang):
         poly = pts_out + teeth[::-1]
         d.polygon([(x * S, y * S) for x, y in poly], fill=(235, 60, 60, 255), outline=(255, 210, 210, 255))
 
+    RED, RED_HI = (235, 60, 60, 255), (255, 210, 210, 255)
+
+    def prog_col(prog):
+        h = (HUE0 + 0.9 * round(prog * 23) / 23) % 1.0
+        return tuple(int(c * 255) for c in colorsys.hsv_to_rgb(h, 0.55, 1.0))
+
+    def poly_pts(t, apo):
+        a = poly_angles(t)
+        rc = apo / math.cos(math.pi / NSIDES)
+        return [(CX + rc * math.cos(x - math.pi / NSIDES), CY + rc * math.sin(x - math.pi / NSIDES)) for x in a]
+
+    def draw_poly(d, t, col, S):
+        apo = poly_apothem()
+        pts = poly_pts(t, apo + 9)
+        d.line([(x * S, y * S) for x, y in pts + pts[:2]], fill=col + (255,), width=12 * S, joint="curve")
+        hl = apo * math.tan(math.pi / NSIDES) * 0.97
+        for k in np.where(spiked_sides())[0]:
+            a = poly_angles(t)[k]
+            n = np.array([math.cos(a), math.sin(a)])
+            tv = np.array([-n[1], n[0]])
+            P = lambda dist, along: (CX + n[0] * dist + tv[0] * along, CY + n[1] * dist + tv[1] * along)
+            nt = 7
+            teeth = []
+            for i in range(nt):
+                s1 = -hl + 2 * hl * i / nt
+                teeth += [P(apo - 12, s1), P(apo - SPIKE - 6, s1 + hl / nt)]
+            teeth.append(P(apo - 12, hl))
+            poly = [P(apo + 2, -hl), P(apo + 2, hl)] + teeth[::-1]
+            d.polygon([(x * S, y * S) for x, y in poly], fill=RED, outline=RED_HI)
+
+    def draw_blades(d, t, S):
+        for phi in blade_angles(t):
+            u = np.array([math.cos(phi), math.sin(phi)])
+            pp_ = np.array([-u[1], u[0]])
+            P = lambda along, off: ((CX + u[0] * along + pp_[0] * off) * S, (CY + u[1] * along + pp_[1] * off) * S)
+            nt = 26
+            top, bot = [], []
+            for i in range(nt + 1):
+                a1 = -LB + 2 * LB * i / nt
+                top.append(P(a1, TB - 2))
+                bot.append(P(a1, -(TB - 2)))
+                if i < nt:
+                    top.append(P(a1 + LB / nt, TB + 7))
+                    bot.append(P(a1 + LB / nt, -(TB + 7)))
+            d.polygon(top + bot[::-1], fill=RED, outline=RED_HI)
+            d.line([P(-LB, 0), P(LB, 0)], fill=(255, 235, 235, 255), width=3 * S)
+            for e in (-LB, LB):
+                x, y = P(e, 0)
+                d.ellipse((x - TB * S, y - TB * S, x + TB * S, y + TB * S), fill=RED, outline=RED_HI)
+        r = 26
+        d.ellipse(((CX - r) * S, (CY - r) * S, (CX + r) * S, (CY + r) * S), fill=(60, 60, 70, 255), outline=(230, 230, 240, 255), width=4 * S)
+        d.ellipse(((CX - 7) * S, (CY - 7) * S, (CX + 7) * S, (CY + 7) * S), fill=(230, 230, 240, 255))
+
+    peg_fill = tuple(TH["accent"]) + (255,)
+
+    def draw_pegs(d, t, S):
+        for px, py, _, _ in peg_centres(t):
+            r = PEGR
+            d.ellipse(((px - r) * S, (py - r) * S, (px + r) * S, (py + r) * S), fill=peg_fill, outline=(255, 255, 255, 255), width=4 * S)
+            r2 = PEGR * 0.38
+            d.ellipse(((px - r2 - 4) * S, (py - r2 - 6) * S, (px + r2 - 4) * S, (py + r2 - 6) * S), fill=(255, 255, 255, 150))
+
+    def obstacles(t, prog):
+        """Per-frame layer: everything that moves (crusher, polygon, blades, pegs)."""
+        if ARENA == "ring":
+            return crusher(t)
+        S = 2
+        lay = Image.new("RGBA", (W * S, H * S), (0, 0, 0, 0))
+        d = ImageDraw.Draw(lay)
+        if ARENA == "poly":
+            draw_poly(d, t, prog_col(prog), S)
+        elif ARENA == "blade":
+            draw_blades(d, t, S)
+        elif ARENA == "pegs":
+            draw_pegs(d, t, S)
+        lay = lay.resize((W, H), Image.LANCZOS)
+        glow = lay.filter(ImageFilter.GaussianBlur(12))
+        return Image.alpha_composite(glow, lay)
+
+    def rad_at(am):
+        if ARENA != "poly":
+            return RAD + 9
+        a = poly_angles(st)
+        return (poly_apothem() + 9) / max(math.cos(float(angdiff(am, x))) for x in a)
+
     st = meta["shards_t"]
     shard_rng = np.random.default_rng(9)
     NS = 28
@@ -388,9 +680,10 @@ def renderer(out, lang):
         for i, sp, rot, up in shard:
             a1 = 2 * math.pi * i / NS
             am = a1 + math.pi / NS
-            cx = CX + (RAD + 9) * math.cos(am) + math.cos(am) * sp * k
-            cy = CY + (RAD + 9) * math.sin(am) + math.sin(am) * sp * k + up * k + 0.5 * G * 0.6 * k * k
-            L2 = 2 * math.pi * (RAD + 9) / NS * 0.45
+            ra = rad_at(am)
+            cx = CX + ra * math.cos(am) + math.cos(am) * sp * k
+            cy = CY + ra * math.sin(am) + math.sin(am) * sp * k + up * k + 0.5 * G * 0.6 * k * k
+            L2 = 2 * math.pi * ra / NS * 0.45
             ang = am + math.pi / 2 + rot * k
             dx, dy = math.cos(ang) * L2, math.sin(ang) * L2
             d.line((cx - dx, cy - dy, cx + dx, cy + dy), fill=col + (255,), width=12)
@@ -419,10 +712,14 @@ def renderer(out, lang):
         ring = rings[int(prog * (len(rings) - 1))]
         if not broken:
             pulse = clamp(1 - (t - last_event(t)) / 0.25)
-            img.alpha_composite(ring)
+            ob = obstacles(t, prog)
+            if ARENA == "poly":     # the polygon is the container: it pulses instead of the ring
+                ring = ob
+            else:
+                img.alpha_composite(ring)
             if pulse > 0:
                 img.alpha_composite(R.with_alpha(ring, 0.6 * pulse))
-            img.alpha_composite(crusher(t))
+            img.alpha_composite(ob)
         pos = frames[min(fi, len(frames) - 1)]
         alive = len(pos)
         # after the break the arrays are filtered, so hues no longer line up; keep colours stable by index
