@@ -1,0 +1,140 @@
+{
+ "segments": [
+  {
+   "kind": "intro",
+   "say": "Would you rather? Six impossible choices… and almost nobody matches the majority on all of them.",
+   "cap": "WOULD YOU RATHER? 6 IMPOSSIBLE CHOICES… AND ALMOST NOBODY MATCHES THE MAJORITY ON ALL OF THEM.",
+   "gap": 0.6,
+   "start": 0.0,
+   "end": 5.532
+  },
+  {
+   "kind": "q",
+   "n": 0,
+   "say": "One. Live in summer forever… or in winter forever?",
+   "cap": "ONE. LIVE IN SUMMER FOREVER… OR IN WINTER FOREVER?",
+   "gap": 2.8,
+   "start": 6.132,
+   "end": 8.849
+  },
+  {
+   "kind": "r",
+   "n": 0,
+   "say": "Sixty-three percent: endless summer.",
+   "cap": "63%: ENDLESS SUMMER.",
+   "gap": 0.75,
+   "start": 11.649,
+   "end": 13.637
+  },
+  {
+   "kind": "q",
+   "n": 1,
+   "say": "Two. Speak every language in the world… or talk to animals?",
+   "cap": "TWO. SPEAK EVERY LANGUAGE IN THE WORLD… OR TALK TO ANIMALS?",
+   "gap": 2.8,
+   "start": 14.387,
+   "end": 17.583
+  },
+  {
+   "kind": "r",
+   "n": 1,
+   "say": "By a hair: fifty-two percent picked every language.",
+   "cap": "BY A HAIR: 52% PICKED EVERY LANGUAGE.",
+   "gap": 0.75,
+   "start": 20.383,
+   "end": 23.157
+  },
+  {
+   "kind": "q",
+   "n": 2,
+   "say": "Three. Read minds… or teleport?",
+   "cap": "THREE. READ MINDS… OR TELEPORT?",
+   "gap": 2.8,
+   "start": 23.907,
+   "end": 25.787
+  },
+  {
+   "kind": "r",
+   "n": 2,
+   "say": "Fifty-nine percent: teleport. Goodbye, traffic.",
+   "cap": "59%: TELEPORT. GOODBYE, TRAFFIC.",
+   "gap": 0.75,
+   "start": 28.587,
+   "end": 31.424
+  },
+  {
+   "kind": "q",
+   "n": 3,
+   "say": "Four. Never use social media again… or never watch movies or shows again?",
+   "cap": "FOUR. NEVER USE SOCIAL MEDIA AGAIN… OR NEVER WATCH MOVIES OR SHOWS AGAIN?",
+   "gap": 2.8,
+   "start": 32.174,
+   "end": 36.637
+  },
+  {
+   "kind": "r",
+   "n": 3,
+   "say": "So close: fifty-two percent would give up movies.",
+   "cap": "SO CLOSE: 52% WOULD GIVE UP MOVIES.",
+   "gap": 0.75,
+   "start": 39.437,
+   "end": 42.185
+  },
+  {
+   "kind": "q",
+   "n": 4,
+   "say": "Five. A house on the beach… or a cabin in the mountains?",
+   "cap": "FIVE. A HOUSE ON THE BEACH… OR A CABIN IN THE MOUNTAINS?",
+   "gap": 2.8,
+   "start": 42.935,
+   "end": 45.866
+  },
+  {
+   "kind": "r",
+   "n": 4,
+   "say": "Fifty-four percent: the beach.",
+   "cap": "54%: THE BEACH.",
+   "gap": 0.75,
+   "start": 48.666,
+   "end": 50.268
+  },
+  {
+   "kind": "q",
+   "n": 5,
+   "say": "And the last one. Be the smartest person in the room… or the funniest?",
+   "cap": "AND THE LAST ONE. BE THE SMARTEST PERSON IN THE ROOM… OR THE FUNNIEST?",
+   "gap": 2.8,
+   "start": 51.018,
+   "end": 54.651
+  },
+  {
+   "kind": "r",
+   "n": 5,
+   "say": "Surprise: fifty-six percent would rather make people laugh.",
+   "cap": "SURPRISE: 56% WOULD RATHER MAKE PEOPLE LAUGH.",
+   "gap": 0.75,
+   "start": 57.451,
+   "end": 60.55
+  },
+  {
+   "kind": "outro",
+   "n": 0,
+   "say": "How many did you match with the majority? Drop your number, zero to six, in the comments.",
+   "cap": "HOW MANY DID YOU MATCH WITH THE MAJORITY? DROP YOUR NUMBER, 0 TO 6, IN THE COMMENTS.",
+   "gap": 0.45,
+   "start": 61.3,
+   "end": 65.8
+  },
+  {
+   "kind": "outro",
+   "n": 1,
+   "say": "And follow: here, you decide.",
+   "cap": "AND FOLLOW: HERE, YOU DECIDE.",
+   "gap": 0.45,
+   "start": 66.25,
+   "end": 67.727
+  }
+ ],
+ "duration": 68.327,
+ "boundaries_without_pause": []
+}

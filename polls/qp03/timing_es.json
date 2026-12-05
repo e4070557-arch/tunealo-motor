@@ -1,0 +1,140 @@
+{
+ "segments": [
+  {
+   "kind": "intro",
+   "say": "¿Qué prefieres? Seis dilemas imposibles… y casi nadie coincide con la mayoría en todos.",
+   "cap": "¿QUÉ PREFIERES? 6 DILEMAS IMPOSIBLES… Y CASI NADIE COINCIDE CON LA MAYORÍA EN TODOS.",
+   "gap": 0.6,
+   "start": 0.0,
+   "end": 5.053
+  },
+  {
+   "kind": "q",
+   "n": 0,
+   "say": "Uno. ¿Vivir siempre en verano… o siempre en invierno?",
+   "cap": "UNO. ¿VIVIR SIEMPRE EN VERANO… O SIEMPRE EN INVIERNO?",
+   "gap": 2.8,
+   "start": 5.653,
+   "end": 8.38
+  },
+  {
+   "kind": "r",
+   "n": 0,
+   "say": "Sesenta y tres por ciento: verano para siempre.",
+   "cap": "63%: VERANO PARA SIEMPRE.",
+   "gap": 0.75,
+   "start": 11.18,
+   "end": 13.989
+  },
+  {
+   "kind": "q",
+   "n": 1,
+   "say": "Dos. ¿Hablar todos los idiomas del mundo… o poder hablar con los animales?",
+   "cap": "DOS. ¿HABLAR TODOS LOS IDIOMAS DEL MUNDO… O PODER HABLAR CON LOS ANIMALES?",
+   "gap": 2.8,
+   "start": 14.739,
+   "end": 18.771
+  },
+  {
+   "kind": "r",
+   "n": 1,
+   "say": "Por los pelos: el cincuenta y dos por ciento, todos los idiomas.",
+   "cap": "POR LOS PELOS: 52%, TODOS LOS IDIOMAS.",
+   "gap": 0.75,
+   "start": 21.571,
+   "end": 25.128
+  },
+  {
+   "kind": "q",
+   "n": 2,
+   "say": "Tres. ¿Leer la mente… o teletransportarte?",
+   "cap": "TRES. ¿LEER LA MENTE… O TELETRANSPORTARTE?",
+   "gap": 2.8,
+   "start": 25.878,
+   "end": 28.361
+  },
+  {
+   "kind": "r",
+   "n": 2,
+   "say": "Cincuenta y nueve por ciento: teletransporte. Adiós atascos.",
+   "cap": "59%: TELETRANSPORTE. ADIÓS ATASCOS.",
+   "gap": 0.75,
+   "start": 31.161,
+   "end": 34.744
+  },
+  {
+   "kind": "q",
+   "n": 3,
+   "say": "Cuatro. ¿No volver a usar redes sociales… o no volver a ver pelis ni series?",
+   "cap": "CUATRO. ¿NO VOLVER A USAR REDES SOCIALES… O NO VOLVER A VER PELIS NI SERIES?",
+   "gap": 2.8,
+   "start": 35.494,
+   "end": 39.766
+  },
+  {
+   "kind": "r",
+   "n": 3,
+   "say": "Ajustadísimo: el cincuenta y dos por ciento dejaría las pelis.",
+   "cap": "AJUSTADÍSIMO: EL 52% DEJARÍA LAS PELIS.",
+   "gap": 0.75,
+   "start": 42.566,
+   "end": 46.275
+  },
+  {
+   "kind": "q",
+   "n": 4,
+   "say": "Cinco. ¿Una casa en la playa… o una cabaña en la montaña?",
+   "cap": "CINCO. ¿UNA CASA EN LA PLAYA… O UNA CABAÑA EN LA MONTAÑA?",
+   "gap": 2.8,
+   "start": 47.025,
+   "end": 50.201
+  },
+  {
+   "kind": "r",
+   "n": 4,
+   "say": "Cincuenta y cuatro por ciento: la playa.",
+   "cap": "54%: LA PLAYA.",
+   "gap": 0.75,
+   "start": 53.001,
+   "end": 55.485
+  },
+  {
+   "kind": "q",
+   "n": 5,
+   "say": "Y la última. ¿Ser la persona más lista de la sala… o la más graciosa?",
+   "cap": "Y LA ÚLTIMA. ¿SER LA PERSONA MÁS LISTA DE LA SALA… O LA MÁS GRACIOSA?",
+   "gap": 2.8,
+   "start": 56.235,
+   "end": 60.061
+  },
+  {
+   "kind": "r",
+   "n": 5,
+   "say": "Sorpresa: el cincuenta y seis por ciento prefiere hacer reír.",
+   "cap": "SORPRESA: EL 56% PREFIERE HACER REÍR.",
+   "gap": 0.75,
+   "start": 62.861,
+   "end": 66.268
+  },
+  {
+   "kind": "outro",
+   "n": 0,
+   "say": "¿En cuántos coincidiste con la mayoría? Escribe tu número, del cero al seis, en los comentarios.",
+   "cap": "¿EN CUÁNTOS COINCIDISTE CON LA MAYORÍA? ESCRIBE TU NÚMERO, DEL 0 AL 6, EN LOS COMENTARIOS.",
+   "gap": 0.45,
+   "start": 67.018,
+   "end": 72.473
+  },
+  {
+   "kind": "outro",
+   "n": 1,
+   "say": "Y síguenos: aquí, tú decides.",
+   "cap": "Y SÍGUENOS: AQUÍ, TÚ DECIDES.",
+   "gap": 0.45,
+   "start": 72.923,
+   "end": 74.638
+  }
+ ],
+ "duration": 75.239,
+ "boundaries_without_pause": []
+}

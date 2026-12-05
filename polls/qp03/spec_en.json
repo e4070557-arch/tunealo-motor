@@ -1,0 +1,32 @@
+{
+ "lang": "en", "voice": "am_adam", "kokoro_lang": "en-us", "speed": 1.0, "theme": "candy",
+ "output_name": "WOULDYOURATHER_03_en.mp4",
+ "title": "WHAT WOULD YOU PICK?", "q_label": "DILEMMA {n}/6", "or": "OR", "fake_note": "*made-up poll",
+ "intro": {"say": "Would you rather? Six impossible choices… and almost nobody matches the majority on all of them.",
+           "cap": "WOULD YOU RATHER? 6 IMPOSSIBLE CHOICES… AND ALMOST NOBODY MATCHES THE MAJORITY ON ALL OF THEM.",
+           "big": "6 DILEMMAS", "small": "CAN YOU MATCH ALL 6?", "emoji": "🤯"},
+ "questions": [
+  {"q": "One. Live in summer forever… or in winter forever?",
+   "A": {"emoji": "🌞", "label": "ALWAYS SUMMER", "sub": ""}, "B": {"emoji": "⛄", "label": "ALWAYS WINTER", "sub": ""},
+   "pa": 63, "r_say": "Sixty-three percent: endless summer.", "r_cap": "63%: ENDLESS SUMMER."},
+  {"q": "Two. Speak every language in the world… or talk to animals?",
+   "A": {"emoji": "🌐", "label": "EVERY LANGUAGE", "sub": ""}, "B": {"emoji": "🐶", "label": "TALK TO ANIMALS", "sub": ""},
+   "pa": 52, "r_say": "By a hair: fifty-two percent picked every language.", "r_cap": "BY A HAIR: 52% PICKED EVERY LANGUAGE."},
+  {"q": "Three. Read minds… or teleport?",
+   "A": {"emoji": "🧠", "label": "READ MINDS", "sub": ""}, "B": {"emoji": "🌀", "label": "TELEPORT", "sub": ""},
+   "pa": 41, "r_say": "Fifty-nine percent: teleport. Goodbye, traffic.", "r_cap": "59%: TELEPORT. GOODBYE, TRAFFIC."},
+  {"q": "Four. Never use social media again… or never watch movies or shows again?",
+   "A": {"emoji": "📱", "label": "NO SOCIAL MEDIA", "sub": "EVER AGAIN"}, "B": {"emoji": "🎬", "label": "NO MOVIES", "sub": "OR SHOWS"},
+   "pa": 48, "r_say": "So close: fifty-two percent would give up movies.", "r_cap": "SO CLOSE: 52% WOULD GIVE UP MOVIES."},
+  {"q": "Five. A house on the beach… or a cabin in the mountains?",
+   "A": {"emoji": "🌊", "label": "BEACH HOUSE", "sub": ""}, "B": {"emoji": "🌲", "label": "MOUNTAIN CABIN", "sub": ""},
+   "pa": 54, "r_say": "Fifty-four percent: the beach.", "r_cap": "54%: THE BEACH."},
+  {"q": "And the last one. Be the smartest person in the room… or the funniest?",
+   "A": {"emoji": "🤓", "label": "THE SMARTEST", "sub": ""}, "B": {"emoji": "😂", "label": "THE FUNNIEST", "sub": ""},
+   "pa": 44, "r_say": "Surprise: fifty-six percent would rather make people laugh.", "r_cap": "SURPRISE: 56% WOULD RATHER MAKE PEOPLE LAUGH."}
+ ],
+ "outro": [{"say": "How many did you match with the majority? Drop your number, zero to six, in the comments.",
+            "cap": "HOW MANY DID YOU MATCH WITH THE MAJORITY? DROP YOUR NUMBER, 0 TO 6, IN THE COMMENTS."},
+           {"say": "And follow: here, you decide.", "cap": "AND FOLLOW: HERE, YOU DECIDE."}],
+ "end_big": "YOUR NUMBER, 0 TO 6?", "end_cta": "DROP IT IN THE COMMENTS!", "end_follow": "FOLLOW · YOU DECIDE"
+}

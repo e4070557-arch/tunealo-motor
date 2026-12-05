@@ -1,0 +1,32 @@
+{
+ "lang": "es", "voice": "em_alex", "kokoro_lang": "es", "speed": 1.0, "theme": "candy",
+ "output_name": "QUEPREFIERES_03_es.mp4",
+ "title": "¿QUÉ PREFIERES TÚ?", "q_label": "DILEMA {n}/6", "or": "O", "fake_note": "*encuesta ficticia",
+ "intro": {"say": "¿Qué prefieres? Seis dilemas imposibles… y casi nadie coincide con la mayoría en todos.",
+           "cap": "¿QUÉ PREFIERES? 6 DILEMAS IMPOSIBLES… Y CASI NADIE COINCIDE CON LA MAYORÍA EN TODOS.",
+           "big": "6 DILEMAS", "small": "¿COINCIDES EN TODOS?", "emoji": "🤯"},
+ "questions": [
+  {"q": "Uno. ¿Vivir siempre en verano… o siempre en invierno?",
+   "A": {"emoji": "🌞", "label": "SIEMPRE VERANO", "sub": ""}, "B": {"emoji": "⛄", "label": "SIEMPRE INVIERNO", "sub": ""},
+   "pa": 63, "r_say": "Sesenta y tres por ciento: verano para siempre.", "r_cap": "63%: VERANO PARA SIEMPRE."},
+  {"q": "Dos. ¿Hablar todos los idiomas del mundo… o poder hablar con los animales?",
+   "A": {"emoji": "🌐", "label": "TODOS LOS IDIOMAS", "sub": ""}, "B": {"emoji": "🐶", "label": "IDIOMA ANIMAL", "sub": ""},
+   "pa": 52, "r_say": "Por los pelos: el cincuenta y dos por ciento, todos los idiomas.", "r_cap": "POR LOS PELOS: 52%, TODOS LOS IDIOMAS."},
+  {"q": "Tres. ¿Leer la mente… o teletransportarte?",
+   "A": {"emoji": "🧠", "label": "LEER LA MENTE", "sub": ""}, "B": {"emoji": "🌀", "label": "TELETRANSPORTE", "sub": ""},
+   "pa": 41, "r_say": "Cincuenta y nueve por ciento: teletransporte. Adiós atascos.", "r_cap": "59%: TELETRANSPORTE. ADIÓS ATASCOS."},
+  {"q": "Cuatro. ¿No volver a usar redes sociales… o no volver a ver pelis ni series?",
+   "A": {"emoji": "📱", "label": "SIN REDES", "sub": "PARA SIEMPRE"}, "B": {"emoji": "🎬", "label": "SIN PELIS", "sub": "NI SERIES"},
+   "pa": 48, "r_say": "Ajustadísimo: el cincuenta y dos por ciento dejaría las pelis.", "r_cap": "AJUSTADÍSIMO: EL 52% DEJARÍA LAS PELIS."},
+  {"q": "Cinco. ¿Una casa en la playa… o una cabaña en la montaña?",
+   "A": {"emoji": "🌊", "label": "CASA EN LA PLAYA", "sub": ""}, "B": {"emoji": "🌲", "label": "CABAÑA EN MONTAÑA", "sub": ""},
+   "pa": 54, "r_say": "Cincuenta y cuatro por ciento: la playa.", "r_cap": "54%: LA PLAYA."},
+  {"q": "Y la última. ¿Ser la persona más lista de la sala… o la más graciosa?",
+   "A": {"emoji": "🤓", "label": "LA MÁS LISTA", "sub": ""}, "B": {"emoji": "😂", "label": "LA MÁS GRACIOSA", "sub": ""},
+   "pa": 44, "r_say": "Sorpresa: el cincuenta y seis por ciento prefiere hacer reír.", "r_cap": "SORPRESA: EL 56% PREFIERE HACER REÍR."}
+ ],
+ "outro": [{"say": "¿En cuántos coincidiste con la mayoría? Escribe tu número, del cero al seis, en los comentarios.",
+            "cap": "¿EN CUÁNTOS COINCIDISTE CON LA MAYORÍA? ESCRIBE TU NÚMERO, DEL 0 AL 6, EN LOS COMENTARIOS."},
+           {"say": "Y síguenos: aquí, tú decides.", "cap": "Y SÍGUENOS: AQUÍ, TÚ DECIDES."}],
+ "end_big": "¿TU NÚMERO DEL 0 AL 6?", "end_cta": "¡DÉJALO EN COMENTARIOS!", "end_follow": "SÍGUENOS · TÚ DECIDES"
+}
