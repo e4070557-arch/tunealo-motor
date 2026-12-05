@@ -43,6 +43,8 @@ siempre «si la bola toca el obstáculo, se multiplica», pero el escenario rota
 - `poly`: el recipiente es un polígono que gira entero (5, 6 u 8 lados) con 1-2 lados de pinchos.
 - `blade`: círculo con 1 o 2 sierras girando por el centro.
 - `pegs`: círculo con 3-6 pivotes redondos orbitando dentro (a veces uno fijo en el centro).
+- `pincers`: 1 o 2 pinzas dentadas con bisagra en el centro que se abren y cierran mientras giran.
+- `pistons`: 2-4 pistones que salen de golpe de la pared hacia dentro y vuelven a meterse.
 - `ring`: el original (círculo + pinchos que giran por la pared; s01-s02).
 Elige el `ARENA` que más tiempo lleve sin usarse (mira `details.params.ARENA` de los últimos `multiball` de `history`;
 los que no tienen `ARENA` son `ring`). No repitas nunca el mismo escenario dos veces seguidas. La semilla del día

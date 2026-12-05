@@ -42,7 +42,9 @@ TEXT = {
 #   poly  : the whole container is a rotating polygon (5/6/8 sides); 1-2 of its sides carry spikes
 #   blade : plain circle + 1-2 saw blades spinning through the centre
 #   pegs  : plain circle + 3-6 round pegs orbiting inside (optionally one fixed peg in the centre)
-ARENAS = ["ring", "poly", "blade", "pegs"]
+#   pincers: 1-2 pairs of toothed jaws hinged at the centre that open and close while turning
+#   pistons: 2-4 pistons that punch in from the wall and pull back
+ARENAS = ["ring", "poly", "blade", "pegs", "pincers", "pistons"]
 ARENA = "ring"
 NSIDES = 6
 SPIKED = 1
@@ -54,16 +56,29 @@ NPEG = 4
 PRING = 0.55                 # peg orbit radius (fraction of RAD)
 PEGR = 28.0
 CPEG = 0                     # 1 = extra fixed peg in the centre
+NPINZ = 1                    # pincers (pairs of jaws)
+PER = 2.0                    # open/close (pincers) or punch (pistons) period, s
+AMAX = math.radians(60)      # pincers: max opening angle
+AMIN = math.radians(3)
+LJ = RAD - 75                # jaw length
+TJ = 14.0                    # jaw half thickness
+NPIST = 3
+PD = 0.55 * RAD              # piston stroke
+TP = 26.0                    # piston half thickness
+PFR = 0.4                    # fraction of the period the piston is out
 
 SUBS = {   # default subtitle per arena (override with MB_SUB_ES / MB_SUB_EN)
     "ring": ("CADA VEZ QUE LA APLASTA, SE MULTIPLICA", "EVERY TIME IT GETS CRUSHED, IT MULTIPLIES"),
     "poly": ("SI TOCA LOS PINCHOS, SE MULTIPLICA", "IF IT TOUCHES THE SPIKES, IT MULTIPLIES"),
     "blade": ("SI TOCA LA SIERRA, SE MULTIPLICA", "IF IT TOUCHES THE SAW, IT MULTIPLIES"),
     "pegs": ("SI TOCA UN PIVOTE, SE MULTIPLICA", "IF IT HITS A PEG, IT MULTIPLIES"),
+    "pincers": ("SI LA PILLAN LAS PINZAS, SE MULTIPLICA", "IF THE PINCERS CATCH IT, IT MULTIPLIES"),
+    "pistons": ("SI LA GOLPEA UN PISTÓN, SE MULTIPLICA", "IF A PISTON HITS IT, IT MULTIPLIES"),
 }
 
 PARAM_KEYS = ["CAP", "BR", "OMEGA", "SPAN", "COOL", "DEEP", "NCRUSH", "HUE0", "KICK",
-              "ARENA", "NSIDES", "SPIKED", "NBLADE", "NPEG", "PRING", "PEGR", "CPEG"]
+              "ARENA", "NSIDES", "SPIKED", "NBLADE", "NPEG", "PRING", "PEGR", "CPEG",
+              "NPINZ", "PER", "AMAX", "NPIST", "PD"]
 
 
 def apply_params(pp):
@@ -254,7 +269,73 @@ def step_pegs(pos, vel, ts, cool, bounces):
     return _uniq(sps, inws)
 
 
-STEP = {"ring": step_ring, "poly": step_poly, "blade": step_blade, "pegs": step_pegs}
+def pincer_arms(t):
+    """(angle, angular speed, side) of every jaw. Jaws of a pair sit at base +/- opening/2."""
+    ph = 2 * math.pi * t / PER
+    a = AMIN + (AMAX - AMIN) * (0.5 - 0.5 * math.cos(ph))
+    da = (AMAX - AMIN) * 0.5 * math.sin(ph) * 2 * math.pi / PER
+    arms = []
+    for j in range(NPINZ):
+        base = OMEGA * t + math.pi * j - math.pi / 2
+        for sd in (1, -1):
+            arms.append((base + sd * a / 2, OMEGA + sd * da / 2, sd))
+    return arms
+
+
+def piston_state(t):
+    """(angle, tip radius, radial speed) of every piston: quick punch in, back out, rest."""
+    out = []
+    for j in range(NPIST):
+        ang = OMEGA * t + 2 * math.pi * j / NPIST + math.pi / 2
+        ph = (t / PER + j / NPIST) % 1.0
+        if ph < PFR:
+            ext = math.sin(math.pi * ph / PFR)
+            dext = math.cos(math.pi * ph / PFR) * math.pi / (PFR * PER)
+        else:
+            ext = dext = 0.0
+        out.append((ang, RAD + TP + 2 - PD * ext, -PD * dext))
+    return out
+
+
+def _segment(pos, vel, cool, ax, ay, bx, by, wvel, lim, reach, fallback):
+    """Capsule obstacle from (ax, ay) to (bx, by); wvel(qx, qy) gives the obstacle speed at the closest points."""
+    abx, aby = bx - ax, by - ay
+    p = np.clip(((pos[:, 0] - ax) * abx + (pos[:, 1] - ay) * aby) / (abx * abx + aby * aby), 0, 1)
+    qx, qy = ax + p * abx, ay + p * aby
+    wx, wy = wvel(qx, qy)
+    return _round_obstacle(pos, vel, cool, qx, qy, wx, wy, lim, reach, fallback)
+
+
+def step_pincers(pos, vel, ts, cool, bounces):
+    wall_circle(pos, vel, ts, bounces)
+    reach = BR * (0.5 + DEEP * math.log2(max(1, len(pos))) / math.log2(CAP))
+    sps, inws = [], []
+    for ang, w, sd in pincer_arms(ts):
+        u = (math.cos(ang), math.sin(ang))
+        wv = lambda qx, qy, w=w: (-w * (qy - CY), w * (qx - CX))
+        c, n = _segment(pos, vel, cool, CX, CY, CX + LJ * u[0], CY + LJ * u[1], wv, TJ + BR, reach,
+                        np.array([-u[1] * sd, u[0] * sd]))
+        sps.append(c)
+        inws.append(n)
+    return _uniq(sps, inws)
+
+
+def step_pistons(pos, vel, ts, cool, bounces):
+    wall_circle(pos, vel, ts, bounces)
+    reach = BR * (0.5 + DEEP * math.log2(max(1, len(pos))) / math.log2(CAP))
+    sps, inws = [], []
+    for ang, rt, vr in piston_state(ts):
+        u = (math.cos(ang), math.sin(ang))
+        wv = lambda qx, qy, u=u, vr=vr: (vr * u[0] - OMEGA * (qy - CY), vr * u[1] + OMEGA * (qx - CX))
+        c, n = _segment(pos, vel, cool, CX + rt * u[0], CY + rt * u[1], CX + (RAD + 80) * u[0], CY + (RAD + 80) * u[1],
+                        wv, TP + BR, reach, np.array([-u[0], -u[1]]))
+        sps.append(c)
+        inws.append(n)
+    return _uniq(sps, inws)
+
+
+STEP = {"ring": step_ring, "poly": step_poly, "blade": step_blade, "pegs": step_pegs,
+        "pincers": step_pincers, "pistons": step_pistons}
 
 
 def simulate(seed, tmax=70.0, record=True):
@@ -439,15 +520,23 @@ def arena_params(rng, arena):
         pp.update(NSIDES=n, SPIKED=1 if n == 5 else int(rng.choice([1, 2])), OMEGA=float(rng.uniform(0.6, 1.1)))
     elif arena == "blade":
         pp.update(NBLADE=int(rng.choice([1, 2])), OMEGA=float(rng.uniform(0.9, 1.5)))
+    elif arena == "pincers":
+        pp.update(NPINZ=int(rng.choice([1, 2])), PER=float(rng.uniform(1.6, 2.6)), AMAX=math.radians(float(rng.uniform(45, 80))),
+                  OMEGA=float(rng.uniform(0.5, 1.1)))
+    elif arena == "pistons":
+        pp.update(NPIST=int(rng.choice([2, 3, 4])), PER=float(rng.uniform(1.4, 2.4)), PD=float(RAD * rng.uniform(0.45, 0.65)),
+                  OMEGA=float(rng.uniform(0.2, 0.5)) * float(rng.choice([-1, 1])))
     elif arena == "pegs":
         pp.update(NPEG=int(rng.choice([3, 4, 5, 6])), PRING=float(rng.uniform(0.62, 0.72)), PEGR=float(rng.uniform(26, 34)),
                   CPEG=int(rng.choice([0, 1])), OMEGA=float(rng.uniform(0.6, 1.2)))
     return pp
 
 
-OMEGA_MAX = {"ring": 2.4, "poly": 1.5, "blade": 2.0, "pegs": 1.8}
+OMEGA_MAX = {"ring": 2.4, "poly": 1.5, "blade": 2.0, "pegs": 1.8, "pincers": 1.6, "pistons": 0.9}
+OMEGA_MIN = {"pistons": 0.15}
 PACE = {"ring": dict(DEEP=10.0, COOL=0.4), "poly": dict(DEEP=3.0, COOL=3.0),
-        "blade": dict(DEEP=2.0, COOL=4.5), "pegs": dict(DEEP=2.0, COOL=4.5)}   # starting point of the tuning loop
+        "blade": dict(DEEP=2.0, COOL=4.5), "pegs": dict(DEEP=2.0, COOL=4.5),
+        "pincers": dict(DEEP=2.0, COOL=4.5), "pistons": dict(DEEP=3.0, COOL=3.0)}   # starting point of the tuning loop
 
 
 def auto(out, day_seed):
@@ -473,13 +562,14 @@ def auto(out, day_seed):
             t1, tc = first_split(r["events"]), r["t_cap"]
             print(attempt, seed, {k: round(v, 2) for k, v in pp.items() if k in ("DEEP", "COOL", "OMEGA")}, t1 and round(t1, 1), tc and round(tc, 1), flush=True)
             tcs.append(tc or 80)
-            if t1 and 2 <= t1 <= 10 and tc and 53 <= tc <= 63:
+            if t1 and 2 <= t1 <= 10 and tc and 54 <= tc <= 63:     # video = t_cap + 8.2 s -> always > 62 s
                 return run_sim(out, seed)
         med = float(np.median(tcs))
         f = min(1.6, max(0.6, (med / 57.5) ** 0.8))   # >1 means too slow -> speed up
         pp["DEEP"] = float(np.clip(pp["DEEP"] * f, 2, 30))
         pp["COOL"] = float(np.clip(pp["COOL"] / f, 0.2, 1.5 if arena == "ring" else 9.0))
-        pp["OMEGA"] = float(np.clip(pp["OMEGA"] * f ** 0.5, 0.6, OMEGA_MAX[arena]))
+        sg = 1.0 if pp["OMEGA"] >= 0 else -1.0
+        pp["OMEGA"] = sg * float(np.clip(abs(pp["OMEGA"]) * f ** 0.5, OMEGA_MIN.get(arena, 0.6), OMEGA_MAX[arena]))
     raise SystemExit("no multiball variant found")
 
 
@@ -646,6 +736,42 @@ def renderer(out, lang):
             r2 = PEGR * 0.38
             d.ellipse(((px - r2 - 4) * S, (py - r2 - 6) * S, (px + r2 - 4) * S, (py + r2 - 6) * S), fill=(255, 255, 255, 150))
 
+    def draw_pincers(d, t, S):
+        for ang, _, sd in pincer_arms(t):
+            u = np.array([math.cos(ang), math.sin(ang)])
+            n = np.array([-u[1], u[0]]) * sd          # outer side; the partner jaw is on -n
+            P = lambda along, off: ((CX + u[0] * along + n[0] * off) * S, (CY + u[1] * along + n[1] * off) * S)
+            nt = 11
+            p0 = 30
+            outer = [P(p0 + (LJ - p0) * i / nt, TJ) for i in range(nt + 1)]
+            inner = []
+            for i in range(nt):
+                a1 = p0 + (LJ - p0) * i / nt
+                inner += [P(a1, -(TJ - 3)), P(a1 + (LJ - p0) / (2 * nt), -(TJ + 9))]
+            inner.append(P(LJ, -(TJ - 3)))
+            d.polygon(outer + inner[::-1], fill=RED, outline=RED_HI)
+            x, y = P(LJ, 0)
+            d.ellipse((x - TJ * S, y - TJ * S, x + TJ * S, y + TJ * S), fill=RED, outline=RED_HI)
+        r = 32
+        d.ellipse(((CX - r) * S, (CY - r) * S, (CX + r) * S, (CY + r) * S), fill=(60, 60, 70, 255), outline=(230, 230, 240, 255), width=4 * S)
+        d.ellipse(((CX - 9) * S, (CY - 9) * S, (CX + 9) * S, (CY + 9) * S), fill=(230, 230, 240, 255))
+
+    def draw_pistons(d, t, S):
+        for ang, rt, _ in piston_state(t):
+            u = np.array([math.cos(ang), math.sin(ang)])
+            n = np.array([-u[1], u[0]])
+            P = lambda r, off: ((CX + u[0] * r + n[0] * off) * S, (CY + u[1] * r + n[1] * off) * S)
+            w = TP - 3
+            d.polygon([P(rt, -w), P(RAD + 20, -w), P(RAD + 20, w), P(rt, w)], fill=(195, 200, 215, 255), outline=(250, 250, 255, 255))
+            for k in range(1, 4):        # rings on the rod
+                rr = rt + (RAD + 20 - rt) * k / 4
+                d.line([P(rr, -w), P(rr, w)], fill=(120, 125, 140, 255), width=3 * S)
+            x, y = P(rt, 0)
+            d.ellipse((x - TP * S, y - TP * S, x + TP * S, y + TP * S), fill=RED, outline=RED_HI, width=2 * S)
+            hw = TP + 10              # cylinder mounted on the wall: hides the red cap when the piston is retracted
+            d.polygon([P(RAD - 8, -hw), P(RAD + 60, -hw), P(RAD + 60, hw), P(RAD - 8, hw)], fill=(55, 58, 70, 255), outline=(200, 205, 220, 255))
+            d.line([P(RAD + 4, -hw), P(RAD + 4, hw)], fill=(200, 205, 220, 255), width=2 * S)
+
     def obstacles(t, prog):
         """Per-frame layer: everything that moves (crusher, polygon, blades, pegs)."""
         if ARENA == "ring":
@@ -659,6 +785,10 @@ def renderer(out, lang):
             draw_blades(d, t, S)
         elif ARENA == "pegs":
             draw_pegs(d, t, S)
+        elif ARENA == "pincers":
+            draw_pincers(d, t, S)
+        elif ARENA == "pistons":
+            draw_pistons(d, t, S)
         lay = lay.resize((W, H), Image.LANCZOS)
         glow = lay.filter(ImageFilter.GaussianBlur(12))
         return Image.alpha_composite(glow, lay)
