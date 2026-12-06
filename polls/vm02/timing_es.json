@@ -1,0 +1,122 @@
+{
+ "segments": [
+  {
+   "kind": "intro",
+   "say": "¿Verdad o mentira? Cinco datos que suenan a cuento… ¿aciertas los cinco?",
+   "cap": "¿VERDAD O MENTIRA? 5 DATOS QUE SUENAN A CUENTO… ¿ACIERTAS LOS 5?",
+   "gap": 0.6,
+   "start": 0.0,
+   "end": 4.104
+  },
+  {
+   "kind": "q",
+   "n": 0,
+   "say": "Uno. Los pulpos tienen tres corazones. ¿Verdad… o mentira?",
+   "cap": "UNO. LOS PULPOS TIENEN TRES CORAZONES. ¿VERDAD… O MENTIRA?",
+   "gap": 2.8,
+   "start": 4.704,
+   "end": 8.131
+  },
+  {
+   "kind": "r",
+   "n": 0,
+   "say": "¡Verdad! Solo el treinta y cuatro por ciento acertó: dos bombean sangre a las branquias y uno al resto del cuerpo.",
+   "cap": "¡VERDAD! SOLO EL 34% ACERTÓ: DOS CORAZONES PARA LAS BRANQUIAS Y UNO PARA EL CUERPO.",
+   "gap": 0.75,
+   "start": 10.931,
+   "end": 17.231
+  },
+  {
+   "kind": "q",
+   "n": 1,
+   "say": "Dos. Los peces de colores solo recuerdan tres segundos. ¿Verdad… o mentira?",
+   "cap": "DOS. LOS PECES DE COLORES SOLO RECUERDAN TRES SEGUNDOS. ¿VERDAD… O MENTIRA?",
+   "gap": 2.8,
+   "start": 17.981,
+   "end": 22.357
+  },
+  {
+   "kind": "r",
+   "n": 1,
+   "say": "¡Mentira! El sesenta y seis por ciento cayó: pueden recordar cosas durante meses.",
+   "cap": "¡MENTIRA! EL 66% CAYÓ: PUEDEN RECORDAR COSAS DURANTE MESES.",
+   "gap": 0.75,
+   "start": 25.157,
+   "end": 29.911
+  },
+  {
+   "kind": "q",
+   "n": 2,
+   "say": "Tres. En Venus, un día dura más que un año. ¿Verdad… o mentira?",
+   "cap": "TRES. EN VENUS, UN DÍA DURA MÁS QUE UN AÑO. ¿VERDAD… O MENTIRA?",
+   "gap": 2.8,
+   "start": 30.661,
+   "end": 34.137
+  },
+  {
+   "kind": "r",
+   "n": 2,
+   "say": "¡Verdad! Venus tarda unos doscientos cuarenta y tres días en girar sobre sí mismo, y solo doscientos veinticinco en dar la vuelta al Sol.",
+   "cap": "¡VERDAD! GIRA SOBRE SÍ MISMO EN 243 DÍAS Y DA LA VUELTA AL SOL EN 225.",
+   "gap": 0.75,
+   "start": 36.937,
+   "end": 44.668
+  },
+  {
+   "kind": "q",
+   "n": 3,
+   "say": "Cuatro. La Gran Muralla China se ve desde la Luna a simple vista. ¿Verdad… o mentira?",
+   "cap": "CUATRO. LA GRAN MURALLA CHINA SE VE DESDE LA LUNA A SIMPLE VISTA. ¿VERDAD… O MENTIRA?",
+   "gap": 2.8,
+   "start": 45.418,
+   "end": 50.265
+  },
+  {
+   "kind": "r",
+   "n": 3,
+   "say": "¡Mentira! Desde la Luna no se ve a simple vista ninguna construcción humana.",
+   "cap": "¡MENTIRA! DESDE LA LUNA NO SE VE A SIMPLE VISTA NINGUNA CONSTRUCCIÓN HUMANA.",
+   "gap": 0.75,
+   "start": 53.065,
+   "end": 57.249
+  },
+  {
+   "kind": "q",
+   "n": 4,
+   "say": "Y la última. Para la botánica, el plátano es una baya. ¿Verdad… o mentira?",
+   "cap": "Y LA ÚLTIMA. PARA LA BOTÁNICA, EL PLÁTANO ES UNA BAYA. ¿VERDAD… O MENTIRA?",
+   "gap": 2.8,
+   "start": 57.999,
+   "end": 62.276
+  },
+  {
+   "kind": "r",
+   "n": 4,
+   "say": "¡Verdad! Y la fresa, curiosamente, no lo es.",
+   "cap": "¡VERDAD! Y LA FRESA, CURIOSAMENTE, NO LO ES.",
+   "gap": 0.75,
+   "start": 65.076,
+   "end": 67.684
+  },
+  {
+   "kind": "outro",
+   "n": 0,
+   "say": "¿Cuántos acertaste? Escribe tu número en los comentarios.",
+   "cap": "¿CUÁNTOS ACERTASTE? ESCRIBE TU NÚMERO EN LOS COMENTARIOS.",
+   "gap": 0.45,
+   "start": 68.434,
+   "end": 71.614
+  },
+  {
+   "kind": "outro",
+   "n": 1,
+   "say": "Y síguenos: aquí, tú decides.",
+   "cap": "Y SÍGUENOS: AQUÍ, TÚ DECIDES.",
+   "gap": 0.45,
+   "start": 72.064,
+   "end": 73.779
+  }
+ ],
+ "duration": 74.379,
+ "boundaries_without_pause": []
+}

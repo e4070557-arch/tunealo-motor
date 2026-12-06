@@ -1,0 +1,122 @@
+{
+ "segments": [
+  {
+   "kind": "intro",
+   "say": "True or false? Five facts that sound made up… can you get all five?",
+   "cap": "TRUE OR FALSE? 5 FACTS THAT SOUND MADE UP… CAN YOU GET ALL 5?",
+   "gap": 0.6,
+   "start": 0.0,
+   "end": 3.84
+  },
+  {
+   "kind": "q",
+   "n": 0,
+   "say": "One. Octopuses have three hearts. True… or false?",
+   "cap": "ONE. OCTOPUSES HAVE THREE HEARTS. TRUE… OR FALSE?",
+   "gap": 2.8,
+   "start": 4.44,
+   "end": 7.277
+  },
+  {
+   "kind": "r",
+   "n": 0,
+   "say": "True! Only thirty-four percent knew it: two hearts pump blood to the gills and one to the rest of the body.",
+   "cap": "TRUE! ONLY 34% KNEW IT: TWO HEARTS FOR THE GILLS, ONE FOR THE BODY.",
+   "gap": 0.75,
+   "start": 10.077,
+   "end": 15.564
+  },
+  {
+   "kind": "q",
+   "n": 1,
+   "say": "Two. Goldfish only remember things for three seconds. True… or false?",
+   "cap": "TWO. GOLDFISH ONLY REMEMBER THINGS FOR THREE SECONDS. TRUE… OR FALSE?",
+   "gap": 2.8,
+   "start": 16.314,
+   "end": 20.12
+  },
+  {
+   "kind": "r",
+   "n": 1,
+   "say": "False! Sixty-six percent fell for it: goldfish can remember things for months.",
+   "cap": "FALSE! 66% FELL FOR IT: GOLDFISH CAN REMEMBER THINGS FOR MONTHS.",
+   "gap": 0.75,
+   "start": 22.92,
+   "end": 27.125
+  },
+  {
+   "kind": "q",
+   "n": 2,
+   "say": "Three. On Venus, a day lasts longer than a year. True… or false?",
+   "cap": "THREE. ON VENUS, A DAY LASTS LONGER THAN A YEAR. TRUE… OR FALSE?",
+   "gap": 2.8,
+   "start": 27.875,
+   "end": 31.355
+  },
+  {
+   "kind": "r",
+   "n": 2,
+   "say": "True! Venus takes about two hundred forty-three days to spin once, but only two hundred twenty-five to orbit the Sun.",
+   "cap": "TRUE! ONE SPIN TAKES 243 DAYS, ONE ORBIT ONLY 225.",
+   "gap": 0.75,
+   "start": 34.155,
+   "end": 40.469
+  },
+  {
+   "kind": "q",
+   "n": 3,
+   "say": "Four. You can see the Great Wall of China from the Moon with the naked eye. True… or false?",
+   "cap": "FOUR. YOU CAN SEE THE GREAT WALL OF CHINA FROM THE MOON WITH THE NAKED EYE. TRUE… OR FALSE?",
+   "gap": 2.8,
+   "start": 41.219,
+   "end": 46.225
+  },
+  {
+   "kind": "r",
+   "n": 3,
+   "say": "False! No human-made structure is visible to the naked eye from the Moon.",
+   "cap": "FALSE! NO HUMAN-MADE STRUCTURE IS VISIBLE FROM THE MOON WITH THE NAKED EYE.",
+   "gap": 0.75,
+   "start": 49.025,
+   "end": 52.816
+  },
+  {
+   "kind": "q",
+   "n": 4,
+   "say": "And the last one. To a botanist, a banana is a berry. True… or false?",
+   "cap": "AND THE LAST ONE. TO A BOTANIST, A BANANA IS A BERRY. TRUE… OR FALSE?",
+   "gap": 2.8,
+   "start": 53.566,
+   "end": 57.555
+  },
+  {
+   "kind": "r",
+   "n": 4,
+   "say": "True! And funnily enough, a strawberry is not.",
+   "cap": "TRUE! AND FUNNILY ENOUGH, A STRAWBERRY IS NOT.",
+   "gap": 0.75,
+   "start": 60.355,
+   "end": 62.701
+  },
+  {
+   "kind": "outro",
+   "n": 0,
+   "say": "How many did you get right? Drop your number in the comments.",
+   "cap": "HOW MANY DID YOU GET RIGHT? DROP YOUR NUMBER IN THE COMMENTS.",
+   "gap": 0.45,
+   "start": 63.451,
+   "end": 66.238
+  },
+  {
+   "kind": "outro",
+   "n": 1,
+   "say": "And follow: here, you decide.",
+   "cap": "AND FOLLOW: HERE, YOU DECIDE.",
+   "gap": 0.45,
+   "start": 66.688,
+   "end": 68.164
+  }
+ ],
+ "duration": 68.764,
+ "boundaries_without_pause": []
+}

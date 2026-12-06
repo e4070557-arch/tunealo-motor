@@ -1,9 +1,9 @@
 {
  "counters": {
-  "race": 1,
+  "race": 2,
   "multiball": 2,
   "queprefieres": 3,
-  "verdadmentira": 1
+  "verdadmentira": 2
  },
  "history": [
   {
@@ -204,6 +204,105 @@
     "durations": {
      "es": 75.24,
      "en": 68.33
+    }
+   },
+   "notes": "TikTok YouDecide (EN) no está en Buffer (límite de 3 canales): no programado"
+  },
+  {
+   "date": "2026-12-06",
+   "slot": "13:00",
+   "format": "race",
+   "folder": "race/r02",
+   "nn": 2,
+   "theme": "sunset",
+   "titles": {
+    "es": "Carrera de canicas: ¿tu color llega primero? 🏁 Elige antes de la salida",
+    "en": "Marble race: can your color win? 🏁 Pick before the start"
+   },
+   "hooks": {
+    "es": {
+     "title": "¿TU COLOR LLEGA PRIMERO?",
+     "sub": "ELIGE UNO Y COMÉNTALO YA"
+    },
+    "en": {
+     "title": "CAN YOUR COLOR WIN?",
+     "sub": "PICK ONE AND COMMENT NOW"
+    }
+   },
+   "urls": {
+    "es": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/race/CARRERA_COLORES_02_es.mp4",
+    "en": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/race/COLOR_RACE_02_en.mp4"
+   },
+   "buffer_ids": [
+    "6b152270b4760ec00e6063c3",
+    "6b1522718f3fff7d72d5568c",
+    "6b152272b4760ec00e606473"
+   ],
+   "details": {
+    "course_seed": 6120800,
+    "seed": 5,
+    "day_seed": 61208,
+    "winner": "ROJO",
+    "stats": {
+     "t_win": 46.45,
+     "n_fin": 8,
+     "changes": 28,
+     "margin": 0.22,
+     "distinct_leaders": 5,
+     "winner": 0
+    },
+    "durations": {
+     "es": 61.67,
+     "en": 61.5
+    }
+   },
+   "notes": "TikTok YouDecide (EN) no está en Buffer (límite de 3 canales): no programado"
+  },
+  {
+   "date": "2026-12-06",
+   "slot": "21:00",
+   "format": "verdadmentira",
+   "folder": "polls/vm02",
+   "nn": 2,
+   "theme": "ocean",
+   "titles": {
+    "es": "¿Verdad o mentira? 5 datos que suenan a cuento 🧐 ¿Aciertas los 5?",
+    "en": "True or False? 5 facts that sound made up 🧐 Can you get all 5?"
+   },
+   "hooks": {
+    "es": {
+     "title": "¿TE LO CREES O NO?",
+     "big": "5 DATOS",
+     "small": "¿ACIERTAS LOS 5?",
+     "emoji": "🧐"
+    },
+    "en": {
+     "title": "REAL FACT OR FAKE?",
+     "big": "5 FACTS",
+     "small": "CAN YOU GET ALL 5?",
+     "emoji": "🧐"
+    }
+   },
+   "urls": {
+    "es": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/polls/VERDADOMENTIRA_02_es.mp4",
+    "en": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/polls/TRUEORFALSE_02_en.mp4"
+   },
+   "buffer_ids": [
+    "6b152272917a597feba3dae8",
+    "6b1522736f7991d6c52ac8c3",
+    "6b152274b4760ec00e6064eb"
+   ],
+   "details": {
+    "statements": [
+     "Los pulpos tienen tres corazones. (V)",
+     "Los peces de colores solo recuerdan tres segundos. (M)",
+     "En Venus, un día dura más que un año. (V)",
+     "La Gran Muralla China se ve desde la Luna a simple vista. (M)",
+     "Para la botánica, el plátano es una baya. (V)"
+    ],
+    "durations": {
+     "es": 74.38,
+     "en": 68.77
     }
    },
    "notes": "TikTok YouDecide (EN) no está en Buffer (límite de 3 canales): no programado"

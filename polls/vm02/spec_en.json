@@ -1,0 +1,125 @@
+{
+ "mode": "tf",
+ "lang": "en",
+ "voice": "am_adam",
+ "kokoro_lang": "en-us",
+ "speed": 1.0,
+ "theme": "ocean",
+ "output_name": "TRUEORFALSE_02_en.mp4",
+ "title": "REAL FACT OR FAKE?",
+ "q_label": "QUESTION {n}/5",
+ "or": "OR",
+ "fake_note": "*made-up percentages",
+ "intro": {
+  "say": "True or false? Five facts that sound made up… can you get all five?",
+  "cap": "TRUE OR FALSE? 5 FACTS THAT SOUND MADE UP… CAN YOU GET ALL 5?",
+  "big": "5 FACTS",
+  "small": "CAN YOU GET ALL 5?",
+  "emoji": "🧐"
+ },
+ "outro": [
+  {
+   "say": "How many did you get right? Drop your number in the comments.",
+   "cap": "HOW MANY DID YOU GET RIGHT? DROP YOUR NUMBER IN THE COMMENTS."
+  },
+  {
+   "say": "And follow: here, you decide.",
+   "cap": "AND FOLLOW: HERE, YOU DECIDE."
+  }
+ ],
+ "end_big": "HOW MANY DID YOU GET?",
+ "end_cta": "COMMENT YOUR NUMBER!",
+ "end_follow": "FOLLOW · YOU DECIDE",
+ "questions": [
+  {
+   "q": "One. Octopuses have three hearts. True… or false?",
+   "statement": "Octopuses have three hearts.",
+   "answer": "A",
+   "A": {
+    "emoji": "👍",
+    "label": "TRUE",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "👎",
+    "label": "FALSE",
+    "sub": ""
+   },
+   "pa": 34,
+   "r_say": "True! Only thirty-four percent knew it: two hearts pump blood to the gills and one to the rest of the body.",
+   "r_cap": "TRUE! ONLY 34% KNEW IT: TWO HEARTS FOR THE GILLS, ONE FOR THE BODY."
+  },
+  {
+   "q": "Two. Goldfish only remember things for three seconds. True… or false?",
+   "statement": "Goldfish only remember things for three seconds.",
+   "answer": "B",
+   "A": {
+    "emoji": "👍",
+    "label": "TRUE",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "👎",
+    "label": "FALSE",
+    "sub": ""
+   },
+   "pa": 66,
+   "r_say": "False! Sixty-six percent fell for it: goldfish can remember things for months.",
+   "r_cap": "FALSE! 66% FELL FOR IT: GOLDFISH CAN REMEMBER THINGS FOR MONTHS."
+  },
+  {
+   "q": "Three. On Venus, a day lasts longer than a year. True… or false?",
+   "statement": "On Venus, a day lasts longer than a year.",
+   "answer": "A",
+   "A": {
+    "emoji": "👍",
+    "label": "TRUE",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "👎",
+    "label": "FALSE",
+    "sub": ""
+   },
+   "pa": 28,
+   "r_say": "True! Venus takes about two hundred forty-three days to spin once, but only two hundred twenty-five to orbit the Sun.",
+   "r_cap": "TRUE! ONE SPIN TAKES 243 DAYS, ONE ORBIT ONLY 225."
+  },
+  {
+   "q": "Four. You can see the Great Wall of China from the Moon with the naked eye. True… or false?",
+   "statement": "You can see the Great Wall of China from the Moon with the naked eye.",
+   "answer": "B",
+   "A": {
+    "emoji": "👍",
+    "label": "TRUE",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "👎",
+    "label": "FALSE",
+    "sub": ""
+   },
+   "pa": 58,
+   "r_say": "False! No human-made structure is visible to the naked eye from the Moon.",
+   "r_cap": "FALSE! NO HUMAN-MADE STRUCTURE IS VISIBLE FROM THE MOON WITH THE NAKED EYE."
+  },
+  {
+   "q": "And the last one. To a botanist, a banana is a berry. True… or false?",
+   "statement": "To a botanist, a banana is a berry.",
+   "answer": "A",
+   "A": {
+    "emoji": "👍",
+    "label": "TRUE",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "👎",
+    "label": "FALSE",
+    "sub": ""
+   },
+   "pa": 37,
+   "r_say": "True! And funnily enough, a strawberry is not.",
+   "r_cap": "TRUE! AND FUNNILY ENOUGH, A STRAWBERRY IS NOT."
+  }
+ ]
+}
