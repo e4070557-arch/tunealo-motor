@@ -1,0 +1,422 @@
+{
+ "day": 4,
+ "lang": "en",
+ "title": "JUNKER",
+ "sign": "GARAGE",
+ "voice": "am_adam",
+ "kokoro_lang": "en-us",
+ "output_name": "JUNKER_ep04_en.mp4",
+ "hud": "EPISODE 4  ·  DAY 4/30  ·  $10",
+ "badges": {
+  "day": "DAY 4/30",
+  "money": "$10"
+ },
+ "labels": {
+  "day1": "DAY 1",
+  "today": "TODAY",
+  "vote": "VOTE IN THE COMMENTS!"
+ },
+ "car": {
+  "before": {
+   "body": [
+    38,
+    40,
+    46
+   ],
+   "front_door": [
+    38,
+    40,
+    46
+   ],
+   "rear_door": [
+    38,
+    40,
+    46
+   ],
+   "finish": "gloss",
+   "rust": false,
+   "dents": false,
+   "smoke": true,
+   "hubcap_missing": true,
+   "rims": "steel_rusty",
+   "tires": "normal",
+   "stance": "high",
+   "headlight": "hanging",
+   "glass": "cracked",
+   "bumper": "crooked",
+   "spoiler": "none",
+   "decal": "none",
+   "exhaust": "smoky",
+   "neon": "none",
+   "seats": "none",
+   "scoop": false,
+   "mirrors": "body",
+   "plate": "",
+   "roof": "body",
+   "number": false,
+   "calipers": "none",
+   "fog": "none",
+   "rack": false,
+   "grille": "none",
+   "engine": "none",
+   "emblem": "none",
+   "louvers": false,
+   "skirts": false,
+   "scratch": false
+  },
+  "after": {
+   "body": [
+    38,
+    40,
+    46
+   ],
+   "front_door": [
+    38,
+    40,
+    46
+   ],
+   "rear_door": [
+    38,
+    40,
+    46
+   ],
+   "finish": "gloss",
+   "rust": false,
+   "dents": false,
+   "smoke": true,
+   "hubcap_missing": false,
+   "rims": "chrome",
+   "tires": "normal",
+   "stance": "high",
+   "headlight": "hanging",
+   "glass": "cracked",
+   "bumper": "crooked",
+   "spoiler": "none",
+   "decal": "none",
+   "exhaust": "smoky",
+   "neon": "none",
+   "seats": "none",
+   "scoop": false,
+   "mirrors": "body",
+   "plate": "",
+   "roof": "body",
+   "number": false,
+   "calipers": "none",
+   "fog": "none",
+   "rack": false,
+   "grille": "none",
+   "engine": "none",
+   "emblem": "none",
+   "louvers": false,
+   "skirts": false,
+   "scratch": false
+  }
+ },
+ "winner": {
+  "word": "CHROME",
+  "letter": "A",
+  "by": "leo",
+  "votes": {
+   "A": 0,
+   "B": 0
+  },
+  "label": "NO VOTES: LEO PICKS"
+ },
+ "brief": {
+  "days_left": 27,
+  "budget": 10,
+  "money_text": "$10",
+  "twist": "The hanging headlight falls off in the middle of the street.",
+  "chars": [
+   "leo"
+  ],
+  "yesterday_options": [
+   "CHROME",
+   "BLACK"
+  ],
+  "yesterday_part": "rims",
+  "winner_word": "CHROME",
+  "today_part": "headlights",
+  "today_options": [
+   "ROUND",
+   "LED"
+  ]
+ },
+ "phrases": [
+  "Day four of thirty.",
+  "Leo has twenty-seven days left to save the garage… and ten dollars, one for every follower.",
+  "If you're new: Leo's grandfather left him the ugliest car in town.",
+  "If it doesn't sell for ten thousand dollars at the auction, the garage closes.",
+  "Yesterday nobody voted… so Leo chose… chrome.",
+  "He bolts on the used rims and polishes them one by one.",
+  "And when he's done… they shine like a mirror. Chrome on black.",
+  "Leo takes the car out for a test drive, proud.",
+  "But at the very first pothole… there's a loud clunk.",
+  "The headlight that was hanging by a wire… snaps loose.",
+  "It rolls across the asphalt… and smashes into pieces.",
+  "Leo grabs his head with both hands.",
+  "Without a headlight he can't drive at night.",
+  "He limps back to the garage with only one eye lit.",
+  "Ten dollars only buys one cheap pair from the scrapyard.",
+  "Round, classic, like the old days… warm and yellow.",
+  "Or LED, thin and white… a modern stare that cuts through the night.",
+  "Round… or LED?",
+  "Comment ROUND or LED below.",
+  "Get in now while there are few votes: your vote could decide the story.",
+  "Tomorrow… an unwelcome visitor."
+ ],
+ "scenes": [
+  {
+   "type": "intro",
+   "at": 0,
+   "pose": "hips",
+   "money_at": 1,
+   "money_word": "ten"
+  },
+  {
+   "type": "recap",
+   "at": 2
+  },
+  {
+   "type": "chosen",
+   "at": 4,
+   "swap_at": 6,
+   "swap_word": 5,
+   "swap_delay": 0.3
+  },
+  {
+   "type": "beat",
+   "at": 7,
+   "bg": "street",
+   "cam": "wide",
+   "car": "after",
+   "chars": [
+    {
+     "who": "leo",
+     "x": 170,
+     "pose": "cheer",
+     "expr": "happy",
+     "look": 1
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 8,
+   "bg": "street",
+   "cam": "front",
+   "car": "after",
+   "props": [
+    {
+     "type": "exclaim",
+     "at": 8,
+     "x": 800,
+     "y": 520
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 10,
+   "bg": "street",
+   "cam": "front",
+   "car": "after",
+   "car_patch": {
+    "headlight": "missing"
+   },
+   "props": [
+    {
+     "type": "smokecloud",
+     "at": 10,
+     "x": 640,
+     "y": 1050
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 11,
+   "bg": "street",
+   "cam": "wide",
+   "car": "after",
+   "car_patch": {
+    "headlight": "missing"
+   },
+   "chars": [
+    {
+     "who": "leo",
+     "x": 170,
+     "pose": "head",
+     "expr": "worried",
+     "look": 1
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 13,
+   "bg": "night",
+   "cam": "wide",
+   "car": "after",
+   "car_patch": {
+    "headlight": "missing"
+   },
+   "chars": [
+    {
+     "who": "leo",
+     "x": 170,
+     "pose": "stand",
+     "expr": "tired",
+     "look": 1
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 14,
+   "cam": "wide",
+   "cam_to": "front",
+   "cam_to_at": 15,
+   "car": "after",
+   "car_patch": {
+    "headlight": "missing"
+   },
+   "chars": [
+    {
+     "who": "leo",
+     "x": 170,
+     "pose": "think",
+     "expr": "thinking",
+     "look": 1
+    }
+   ],
+   "props": [
+    {
+     "type": "phone",
+     "at": 14,
+     "text": "$10",
+     "sub": "= 2 lights",
+     "x": 820,
+     "y": 650,
+     "s": 0.6
+    }
+   ]
+  },
+  {
+   "type": "options",
+   "at": 15,
+   "a_at": 15,
+   "a_word": 0,
+   "b_at": 16,
+   "b_word": 1
+  },
+  {
+   "type": "vote",
+   "at": 18
+  },
+  {
+   "type": "end",
+   "at": 20
+  }
+ ],
+ "options": {
+  "A": "ROUND",
+  "B": "LED",
+  "zoom": "front",
+  "leo": 0,
+  "A_state": {
+   "body": [
+    38,
+    40,
+    46
+   ],
+   "front_door": [
+    38,
+    40,
+    46
+   ],
+   "rear_door": [
+    38,
+    40,
+    46
+   ],
+   "finish": "gloss",
+   "rust": false,
+   "dents": false,
+   "smoke": true,
+   "hubcap_missing": false,
+   "rims": "chrome",
+   "tires": "normal",
+   "stance": "high",
+   "headlight": "round",
+   "glass": "cracked",
+   "bumper": "crooked",
+   "spoiler": "none",
+   "decal": "none",
+   "exhaust": "smoky",
+   "neon": "none",
+   "seats": "none",
+   "scoop": false,
+   "mirrors": "body",
+   "plate": "",
+   "roof": "body",
+   "number": false,
+   "calipers": "none",
+   "fog": "none",
+   "rack": false,
+   "grille": "none",
+   "engine": "none",
+   "emblem": "none",
+   "louvers": false,
+   "skirts": false,
+   "scratch": false
+  },
+  "B_state": {
+   "body": [
+    38,
+    40,
+    46
+   ],
+   "front_door": [
+    38,
+    40,
+    46
+   ],
+   "rear_door": [
+    38,
+    40,
+    46
+   ],
+   "finish": "gloss",
+   "rust": false,
+   "dents": false,
+   "smoke": true,
+   "hubcap_missing": false,
+   "rims": "chrome",
+   "tires": "normal",
+   "stance": "high",
+   "headlight": "led",
+   "glass": "cracked",
+   "bumper": "crooked",
+   "spoiler": "none",
+   "decal": "none",
+   "exhaust": "smoky",
+   "neon": "none",
+   "seats": "none",
+   "scoop": false,
+   "mirrors": "body",
+   "plate": "",
+   "roof": "body",
+   "number": false,
+   "calipers": "none",
+   "fog": "none",
+   "rack": false,
+   "grille": "none",
+   "engine": "none",
+   "emblem": "none",
+   "louvers": false,
+   "skirts": false,
+   "scratch": false
+  }
+ }
+}

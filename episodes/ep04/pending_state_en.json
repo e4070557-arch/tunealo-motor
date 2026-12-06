@@ -1,0 +1,59 @@
+{
+ "after_patches": [
+  {
+   "finish": "primer",
+   "body": [
+    150,
+    152,
+    150
+   ],
+   "front_door": [
+    150,
+    152,
+    150
+   ],
+   "rear_door": [
+    150,
+    152,
+    150
+   ],
+   "rust": false,
+   "dents": false
+  },
+  {
+   "finish": "gloss",
+   "body": [
+    38,
+    40,
+    46
+   ],
+   "front_door": [
+    38,
+    40,
+    46
+   ],
+   "rear_door": [
+    38,
+    40,
+    46
+   ],
+   "rust": false,
+   "dents": false
+  },
+  {
+   "rims": "chrome",
+   "hubcap_missing": false
+  }
+ ],
+ "winner_letter": "A",
+ "votes": {
+  "A": 0,
+  "B": 0,
+  "letter": "A",
+  "by": "leo"
+ },
+ "options": [
+  "ROUND",
+  "LED"
+ ]
+}

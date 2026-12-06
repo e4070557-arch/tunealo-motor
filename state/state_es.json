@@ -1,5 +1,5 @@
 {
- "day_published": 3,
+ "day_published": 4,
  "patches": [
   {
    "finish": "primer",
@@ -40,6 +40,10 @@
    ],
    "rust": false,
    "dents": false
+  },
+  {
+   "rims": "chrome",
+   "hubcap_missing": false
   }
  ],
  "history": [
@@ -90,6 +94,25 @@
    ],
    "title": "Tunealo -- CAP 3 -- La llave del 7",
    "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/ep03/CHATARRA_ep03_es.mp4",
+   "winner_letter": "A",
+   "tiktok_id": "7715866009973886241",
+   "youtube_id": "1zZjR8lQ9Qk",
+   "votes": {
+    "A": 7,
+    "B": 1,
+    "letter": "A",
+    "by": "votes"
+   }
+  },
+  {
+   "day": 4,
+   "date": "2026-12-06",
+   "options": [
+    "REDONDOS",
+    "LED"
+   ],
+   "title": "Tunealo -- CAP 4 -- El faro",
+   "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/ep04/CHATARRA_ep04_es.mp4",
    "winner_letter": null,
    "tiktok_id": null,
    "youtube_id": null
