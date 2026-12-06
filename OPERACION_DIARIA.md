@@ -47,7 +47,7 @@ Formato obligatorio (el mismo en los dos idiomas; el inglés es una adaptación 
   1 minuto): tras generar la voz mira `duration` en `timing_LANG.json`; si es menor de 61,5 s, alarga el desarrollo con
   una o dos frases y vuelve a generarla. Números escritos con letras («dieciséis dólares», «sixteen dollars»).
 - **El arranque no se repite nunca, ni en texto ni en imagen** (para que TikTok y YouTube no lo traten como el mismo
-  vídeo). Lo vigila `tools/check_opening.py`: `voice` no genera la voz y `render` no genera el vídeo si el arranque se
+  vídeo). Es una regla de todos los vídeos del canal (también Reinicio/Reboot y los de las 21:00). Lo vigila `tools/check_opening.py`: `voice` no genera la voz y `render` no genera el vídeo si el arranque se
   parece al de cualquier episodio anterior. Si salta, cambia el arranque; no lo esquives.
 - Orden: 1) **apertura en frío** (`phrases[0]`): una frase distinta cada día que mete al espectador en plena acción
   del día (el giro, un sonido, una pregunta, una imagen rara, un número…), escrita para ese episodio. Nunca
@@ -55,7 +55,8 @@ Formato obligatorio (el mismo en los dos idiomas; el inglés es una adaptación 
   palabras que ningún `phrases[0]` anterior). 2) en la 2.ª-3.ª frase, el día, los días que quedan y el presupuesto
   («uno por cada seguidor» / «one for every follower»), con palabras distintas cada día. 3) resumen de 1-2 frases
   para quien llega nuevo (el abuelo, la chatarra, los diez mil dólares de la subasta), **reescrito cada día**: las
-  cuatro primeras frases no pueden repetir literalmente ninguna de las cuatro primeras de un episodio anterior.
+  frases del arranque (las primeras ~35 palabras) no pueden repetir literalmente ninguna del arranque de un episodio
+  anterior.
   4) «Vosotros elegisteis…» / «You chose…»
   (si `winner.by` es `leo`: «Ayer nadie votó… así que Leo eligió…»; si `tie`: «Hubo empate… así que decidió
   Leo…») y cómo queda la pieza. 5) desarrollo con el giro del día (`brief.twist`). 6) la decisión entre las
@@ -91,7 +92,7 @@ Poses: stand, hips, point, shrug, think, hold, head (manos a la cabeza), cheer, 
 Expresiones: neutral, happy, sad, worried, surprised, thinking, confused, grimace, tired, sleepy.
 Zonas seguras: nada importante por encima de y=400 (cabecera) ni por debajo de y=1290 (subtítulos en y≈1360),
 ni pegado al borde derecho (x>960). El cartel del taller ocupa x 100-500, y 490-610 en plano `wide`.
-Ejemplo completo: `examples/ep02_ensayo/spec_es.json` (su arranque es el antiguo, fijo: no copies `phrases[0..3]` ni `scenes[0]`).
+Ejemplo completo: `examples/ep02_ensayo/spec_es.json` (su arranque es el antiguo, fijo: no copies sus primeras frases ni `scenes[0]`).
 
 ## 3. Voz, revisión y render (por idioma)
 ```

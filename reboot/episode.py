@@ -710,8 +710,17 @@ def stills(scenes):
     print(f"{OUTD}/review.jpg")
 
 
+def opening(scenes):
+    sys.path.insert(0, os.path.join(HERE, "..", "tools"))
+    import check_opening as CO
+    return CO.run_opening(EP_DIR, LANG, scenes, R.render_frame, DUR, FPS)
+
+
 def render_all(scenes):
     from multiprocessing import Pool
+    if opening(scenes):
+        print("El arranque (texto o imagen) se parece a uno anterior: cámbialo antes de renderizar.")
+        sys.exit(1)
     for f in os.listdir(OUTD):
         if f.startswith("scene_") and f.endswith(".mp4"):
             os.remove(os.path.join(OUTD, f))
@@ -752,11 +761,17 @@ def check(path):
 
 if __name__ == "__main__":
     if MODE == "voice":
+        sys.path.insert(0, os.path.join(HERE, "..", "tools"))
+        import check_opening as CO
+        CO.gate_voice(EP_DIR, LANG)
         make_voice()
     else:
         scenes = wire()
         if MODE == "stills":
             stills(scenes)
+            opening(scenes)
+        elif MODE == "opening":
+            sys.exit(1 if opening(scenes) else 0)
         elif MODE == "render":
             render_all(scenes)
         elif MODE == "check":

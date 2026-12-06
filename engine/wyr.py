@@ -4,7 +4,7 @@ usage:
   python3 engine/wyr.py POLL_DIR LANG voice    # Kokoro voice + SFX -> audio_LANG.mp3 + timing_LANG.json
   python3 engine/wyr.py POLL_DIR LANG stills   # contact sheet -> POLL_DIR/out_LANG/review.jpg
   python3 engine/wyr.py POLL_DIR LANG render   # scenes + final mp4 + ffprobe check
-POLL_DIR/spec_LANG.json: title, q_label, or, fake_note, intro{say,cap,big,small},
+POLL_DIR/spec_LANG.json: title, q_label, or, fake_note, intro{say,cap,big,small,emoji,layout: cards|stack|split|spotlight},
 questions[{q, A{emoji,label,sub}, B{...}, pa (percent for A), r_say, r_cap}], outro[{say,cap}], end_*.
 """
 import json, os, re, subprocess, sys
@@ -343,6 +343,9 @@ class Intro(Scene):
             self.cards.append(c)
 
     def frame(self, lt, t, fi):
+        lay = SPEC["intro"].get("layout", "cards")
+        if lay != "cards":
+            return getattr(self, "f_" + lay)(lt, t)
         img = background(t)
         k = ease(lt / 0.5)
         for j, c in enumerate(self.cards):
@@ -356,6 +359,63 @@ class Intro(Scene):
         paste_center(img, scaled(self.big, popk(t, SEGS[0]["start"] + 0.9, 0.35) or 0.01), W / 2, 1000)
         sk = clamp((t - (SEGS[0]["start"] + 1.6)) / 0.3)
         paste_center(img, self.small, W / 2, 1120 + 20 * (1 - ease(sk)), sk)
+        return img
+
+    # ---- other intro layouts (spec intro.layout), so two openings never look the same
+    def f_stack(self, lt, t):
+        """Big text first, at the top; huge bouncing emoji in the middle; small A/B cards rising from the bottom."""
+        img = background(t)
+        paste_center(img, scaled(self.big, popk(lt, 0.05, 0.35) or 0.01), W / 2, 520)
+        sk = clamp((t - (SEGS[0]["start"] + 1.2)) / 0.3)
+        paste_center(img, self.small, W / 2, 615 - 20 * (1 - ease(sk)), sk)
+        e = scaled(self.think, 1.25 * (popk(lt, 0.35, 0.45) or 0.01))
+        paste_center(img, e, W / 2, 900 - 26 * abs(np.sin(t * 3.4)))
+        k = ease(clamp((lt - 0.6) / 0.5))
+        for j, c in enumerate(self.cards):
+            cc = scaled(c, 0.6)
+            paste_center(img, cc, W / 2 + (-1 if j == 0 else 1) * 230, 1195 + 260 * (1 - k), k)
+        return img
+
+    def f_split(self, lt, t):
+        """Screen split diagonally in the A and B colours, the big text on a dark band in the middle."""
+        img = background(t)
+        k = ease(lt / 0.45)
+        layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        d = ImageDraw.Draw(layer)
+        off = int(70 * np.sin(t * 1.3))
+        d.polygon([(0, 400), (int(W * 0.62 * k) + off, 400), (int(W * 0.38 * k) - off, 1290), (0, 1290)], fill=AMBER + (215,))
+        d.polygon([(W, 400), (W - int(W * 0.38 * k) + off, 400), (W - int(W * 0.62 * k) - off, 1290), (W, 1290)], fill=BLUE + (215,))
+        img.alpha_composite(layer)
+        band = Image.new("RGBA", (W, 230), (12, 12, 20, 225))
+        paste_center(img, band, W / 2, 850, clamp((lt - 0.2) / 0.3))
+        for j, L in enumerate(("A", "B")):
+            tl = text_layer(L, anton(210), (20, 20, 28), pad=0)
+            paste_center(img, tl, (230 if j == 0 else W - 230), 560 + 8 * np.sin(t * 3 + j), k)
+        paste_center(img, scaled(self.big, popk(t, SEGS[0]["start"] + 0.5, 0.35) or 0.01), W / 2, 840)
+        e = scaled(self.think, 0.7 * (popk(lt, 0.9, 0.4) or 0.01))
+        paste_center(img, e, W / 2, 1110 + 10 * np.sin(t * 2.5))
+        sk = clamp((t - (SEGS[0]["start"] + 1.4)) / 0.3)
+        paste_center(img, self.small, W / 2, 940, sk)
+        return img
+
+    def f_spotlight(self, lt, t):
+        """Dark stage: the emoji zooms in from far away under a spotlight, the big text types itself below."""
+        img = background(t)
+        dark = Image.new("RGBA", (W, H), (0, 0, 0, 175))
+        hole = Image.new("L", (W, H), 175)
+        r = int(240 + 40 * np.sin(t * 2))
+        ImageDraw.Draw(hole).ellipse((W / 2 - r, 760 - r, W / 2 + r, 760 + r), fill=0)
+        dark.putalpha(hole.filter(ImageFilter.GaussianBlur(40)))
+        img.alpha_composite(dark)
+        z = 0.15 + 1.25 * ease(clamp(lt / 1.1))
+        paste_center(img, scaled(self.think, z), W / 2, 760)
+        I = SPEC["intro"]
+        n = int(len(I["big"]) * clamp((t - (SEGS[0]["start"] + 0.4)) / 1.0))
+        if n:
+            part = I["big"][:n]
+            paste_center(img, glow_text(part, fit(I["big"], 900, 120), YEL, glow_r=18), W / 2, 1080)
+        sk = clamp((t - (SEGS[0]["start"] + 1.6)) / 0.3)
+        paste_center(img, self.small, W / 2, 1200, sk)
         return img
 
 
@@ -516,8 +576,17 @@ def stills(scenes):
     print(f"{out}/review.jpg", shots)
 
 
+def opening(scenes):
+    sys.path.insert(0, os.path.join(HERE, "..", "tools"))
+    import check_opening as CO
+    return CO.run_opening(POLL, LANG, scenes, R.render_frame, DUR, FPS)
+
+
 def render_all(scenes):
     from multiprocessing import Pool
+    if opening(scenes):
+        print("El arranque (texto o imagen) se parece a uno anterior: cámbialo antes de renderizar.")
+        sys.exit(1)
     out = os.environ["AOB_OUT"]
     for f in os.listdir(out):
         if f.startswith("scene_") and f.endswith(".mp4"):
@@ -558,11 +627,17 @@ def check(path):
 
 if __name__ == "__main__":
     if MODE == "voice":
+        sys.path.insert(0, os.path.join(HERE, "..", "tools"))
+        import check_opening as CO
+        CO.gate_voice(POLL, LANG)
         make_voice()
     else:
         scenes = wire()
         if MODE == "stills":
             stills(scenes)
+            opening(scenes)
+        elif MODE == "opening":
+            sys.exit(1 if opening(scenes) else 0)
         elif MODE == "render":
             render_all(scenes)
         elif MODE == "check":

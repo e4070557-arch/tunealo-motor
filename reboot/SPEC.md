@@ -1,7 +1,8 @@
 # Formato del spec de Reinicio / Reboot (`reboot/episodes/epNN/spec_LANG.json`)
 
 `tools/reboot_tools.py prepare` rellena: `lang, episode, title, hud, voice, kokoro_lang, output_name, options`.
-El guionista escribe `phrases`, `scenes` y `texts`. Ejemplos completos: `episodes/ep01`, `ep02`, `ep03`.
+El guionista escribe `phrases`, `scenes` y `texts`. El arranque (primeras frases y primera escena) tiene que ser
+distinto del de todos los episodios anteriores: ver `OPERACION_REBOOT.md` §2 y `tools/check_opening.py`. Ejemplos completos: `episodes/ep01`, `ep02`, `ep03`.
 
 ## phrases
 Lista de tramos de voz (cada uno se genera por separado y entre tramos hay una pausa). Frases cortas,

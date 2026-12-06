@@ -14,13 +14,13 @@
  ],
  "draft": "BORRADOR escrito para el caso de que gane A (LUCÍA/LUCIA) en el episodio 1. Si ganó B o nadie votó, adáptalo según OPERACION_REBOOT.md antes de generar la voz.",
  "phrases": [
-  "Siete y catorce.",
-  "Martes, uno de diciembre.",
-  "Por tercera vez.",
-  "Daniel está atrapado en el mismo día.",
-  "Cada vez que se duerme,",
-  "todo vuelve a empezar…",
-  "y alguien desaparece.",
+  "Un sobre con el nombre de Daniel… escrito con la letra de un amigo que ya no existe.",
+  "Suena la alarma: siete y catorce del martes, uno de diciembre.",
+  "Es la tercera vez que Daniel vive este día.",
+  "Está atrapado en un bucle.",
+  "Si se queda dormido,",
+  "el martes vuelve a empezar…",
+  "y alguien se borra del mundo.",
   "Primero fue Marcos, su mejor amigo.",
   "Ya nadie le recuerda.",
   "Vosotros elegisteis que hablara con Lucía,",
@@ -50,8 +50,42 @@
  ],
  "scenes": [
   {
-   "type": "wake",
+   "type": "beat",
    "at": 0,
+   "bg": "dark_warm",
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 290,
+     "s": 0.82,
+     "pose": "think",
+     "expr": "worried",
+     "look": 1
+    }
+   ],
+   "props": [
+    {
+     "kind": "envelope",
+     "name": true,
+     "x": 720,
+     "y": 780,
+     "at": 0,
+     "s": 0.7
+    },
+    {
+     "kind": "question",
+     "x": 860,
+     "y": 500,
+     "at": [
+      0,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "type": "wake",
+   "at": 1,
    "badge": "× 3",
    "badge_at": 2
   },

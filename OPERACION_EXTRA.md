@@ -84,7 +84,8 @@ Escribe tú `spec_es.json` y `spec_en.json` copiando la estructura de `polls/qp0
 ```
 python3 engine/wyr.py polls/XXNN es voice   # mira la duración: si avisa de < 61 s, añade una pregunta
 python3 engine/wyr.py polls/XXNN en voice
-python3 engine/wyr.py polls/XXNN es stills  # mira out_es/review.jpg (y el de en si cambian textos largos)
+python3 engine/wyr.py polls/XXNN es stills  # mira out_es/review.jpg y opening_es.jpg; "opening_ok" tiene que ser true
+python3 engine/wyr.py polls/XXNN en stills  # idem en inglés
 python3 engine/wyr.py polls/XXNN es render
 python3 engine/wyr.py polls/XXNN en render
 ```
@@ -100,13 +101,26 @@ cada vídeo cambia **aspecto, gancho y sonido**:
   tipografía de títulos, dibujo de fondo y tonalidad de la música/efectos. Elige uno que **no** esté entre los 3 últimos
   `theme` de `history`. Polls: clave `"theme"` en los dos specs. Race y multiball: variable `THEME=<nombre>` en los pasos
   `auto`/`sim` (queda guardado y el render lo usa).
+- **Arranque nunca igual, en texto y en imagen** (regla de todos los vídeos del canal; lo vigila
+  `tools/check_opening.py`: `voice` no genera la voz y `render` no renderiza si falla):
+  - `intro.say` no puede empezar con las mismas tres palabras que el de ningún poll anterior (nada de abrir siempre
+    con «¿Verdad o mentira?» / «¿Qué prefieres?»: dilo después o de otra forma), y ni `intro.say` ni la primera
+    pregunta pueden repetir literalmente las de otro poll.
+  - `intro.layout` (composición de la intro: `cards` tarjetas A/B giradas, `stack` texto arriba + emoji gigante +
+    tarjetas abajo, `split` pantalla partida en diagonal con los colores A/B, `spotlight` escenario oscuro con foco
+    y texto que se escribe solo) + `theme`: la pareja no puede repetir la de ninguno de los 7 polls anteriores. Elige
+    el `layout` que más tiempo lleve sin usarse (los polls sin `layout` son `cards`) y ponlo igual en los dos specs.
+  - `stills` imprime `opening_ok`: compara los primeros 3 s con los de todos los polls anteriores
+    (`opening_LANG.npy`, diferencia mínima 0,10). Si sale `false`, cambia `layout`, `theme`, `intro.emoji` o los
+    textos de la intro y repite. Saca `stills` en los dos idiomas y mira también `opening_LANG.jpg`.
+    Sube `opening_LANG.npy/.jpg` con el commit de `tunealo-motor`.
 - **Gancho de los 2 primeros segundos**: título y subtítulo nuevos cada día, distintos de los de los últimos 7 días
   (`RACE_TITLE_ES/EN`, `RACE_SUB_ES/EN`, `MB_TITLE_*`, `MB_SUB_*`; en polls `title`, `intro.big`, `intro.small` y
   `intro.emoji`). Frases cortas que planteen un reto o una pregunta («¿Tu color sobrevive al embudo?», «Solo el 3 %
   acierta las 5», «¿Llegará a 2.000?»).
 - **Duración**: 61-75 s. queprefieres 6 preguntas; verdadmentira 5 afirmaciones.
 - Nunca subas dos veces el mismo archivo a la misma cuenta.
-- Guarda en `history` el `theme` y los títulos usados.
+- Guarda en `history` el `theme`, el `layout` de la intro y los títulos usados.
 
 ## Textos de publicación (descubrimiento por búsqueda)
 - Primera línea con palabras que la gente busca (p. ej. «carrera de canicas», «quiz de cultura general», «test de

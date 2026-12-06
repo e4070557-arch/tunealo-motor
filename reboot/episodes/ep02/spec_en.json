@@ -14,13 +14,13 @@
  ],
  "draft": "BORRADOR escrito para el caso de que gane A (LUCÍA/LUCIA) en el episodio 1. Si ganó B o nadie votó, adáptalo según OPERACION_REBOOT.md antes de generar la voz.",
  "phrases": [
-  "Seven fourteen.",
-  "Tuesday, December first.",
-  "For the third time.",
-  "Daniel is trapped in the same day.",
-  "Every time he falls asleep,",
-  "everything starts over…",
-  "and someone disappears.",
+  "An envelope with Daniel's name… in the handwriting of a friend who no longer exists.",
+  "The alarm rings: seven fourteen, Tuesday, December first.",
+  "It's the third time Daniel has lived this day.",
+  "He's stuck in a loop.",
+  "If he falls asleep,",
+  "Tuesday starts over…",
+  "and someone is erased from the world.",
   "First it was Marcos, his best friend.",
   "Now no one remembers him.",
   "You chose for him to talk to Lucia,",
@@ -50,8 +50,42 @@
  ],
  "scenes": [
   {
-   "type": "wake",
+   "type": "beat",
    "at": 0,
+   "bg": "dark_warm",
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 290,
+     "s": 0.82,
+     "pose": "think",
+     "expr": "worried",
+     "look": 1
+    }
+   ],
+   "props": [
+    {
+     "kind": "envelope",
+     "name": true,
+     "x": 720,
+     "y": 780,
+     "at": 0,
+     "s": 0.7
+    },
+    {
+     "kind": "question",
+     "x": 860,
+     "y": 500,
+     "at": [
+      0,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "type": "wake",
+   "at": 1,
    "badge": "× 3",
    "badge_at": 2
   },

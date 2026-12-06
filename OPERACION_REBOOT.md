@@ -34,9 +34,13 @@ Solo si `N > 1`. Para cada idioma, el episodio que cierra la votación es `histo
   `chose` de `texts` por «DECIDIÓ EL BUCLE» / «THE LOOP DECIDED». Borra la clave `draft` al terminar.
 - **Episodios nuevos (4+)**: escribe `phrases` y `scenes` desde cero, con este formato (igual en los dos idiomas; el
   inglés es una adaptación natural):
-  1. Arranque fijo: «Siete y catorce.» / «Martes, uno de diciembre.» / «Por N-ésima vez.» (bucle = N+1; «quinta vez»…)
-     — EN «Seven fourteen.» / «Tuesday, December first.» / «For the fifth time.»
-  2. Resumen de 2-3 frases para quien llega nuevo (el bucle, las desapariciones, lo último importante).
+  1. **Apertura en frío, distinta cada día** (regla de todos los vídeos del canal, para que TikTok y YouTube no los
+     traten como el mismo vídeo): una frase que mete al espectador en plena escena del giro de hoy (un objeto, un
+     sonido, una pregunta, algo imposible…). Nunca «Siete y catorce…» ni las mismas tres primeras palabras que otro
+     episodio. El motivo del bucle (las siete y catorce, el martes uno de diciembre, la vez N+1) va después, en la 2.ª-3.ª
+     frase y dicho cada día de otra forma.
+  2. Resumen de 2-3 frases para quien llega nuevo (el bucle, las desapariciones, lo último importante), **reescrito
+     cada día**: ninguna frase de las primeras ~35 palabras puede repetir literalmente una del arranque de otro episodio.
   3. «Vosotros elegisteis…» / «You chose…» con la palabra ganadora (o «Esta vez decidió el bucle…», «Hubo empate…»).
   4. Desarrollo con el `twist_today` (sin contradecir lo ya contado en episodios anteriores: lee sus specs).
   5. Si toca (mínimo un episodio de cada dos), una frase de la mecánica de seguidores con la cifra real: «Ya sois
@@ -47,7 +51,9 @@ Solo si `N > 1`. Para cada idioma, el episodio que cierra la votación es `histo
      decide the story.»
   8. Gancho para mañana (inspirado en `twist_tomorrow`, sin destriparlo).
   190-230 palabras. **Más de 61,5 s de voz**: si `voice` avisa de que es más corto, añade una o dos frases al desarrollo.
-- Escenas: empieza con `wake` (`badge` «× N+1»), `loop` o `recap`, `voted`, luego 4-6 `beat` con los escenarios y
+- Escenas: **la primera es una escena de la acción de hoy** (`beat` u otra del giro), con una combinación (tipo, `bg`)
+  que no repita la primera escena de ninguno de los 7 episodios anteriores; después `wake` (`badge` «× N+1»), `loop`
+  o `recap`, `voted`, luego 4-6 `beat` con los escenarios y
   personajes del giro, `memories` si toca, `choice` y termina con `sleep` o `threat`. Un cambio de escena cada 4-8 s.
   Los personajes son siempre los mismos (`reboot/chars.py`); no inventes personajes nuevos sin añadirlos a la biblia.
 
@@ -58,6 +64,11 @@ python3 reboot/episode.py reboot/episodes/epNN LANG stills    # -> reboot/episod
 python3 reboot/episode.py reboot/episodes/epNN LANG render    # escenas + mp4 + comprobación
 ```
 - `voice` imprime `boundaries without pause`: debe ser `[]`.
+- `voice` comprueba antes el arranque (texto y primera escena) con `tools/check_opening.py` y no genera nada si se
+  repite. `stills` imprime `opening_ok`: compara los primeros 3 s con los de todos los episodios anteriores
+  (`opening_LANG.npy`, sin cabecera ni subtítulos, diferencia mínima 0,10); si es `false`, cambia la primera escena
+  (fondo, personajes, props) y repite. `render` se niega si falla. Mira también `opening_LANG.jpg` y sube
+  `opening_LANG.npy/.jpg` con el commit.
 - Mira `review.jpg`: textos cortados, solapes con la cabecera o los subtítulos, personajes tapados, escena que no
   corresponde a lo que se narra. Corrige y repite `stills`.
 - La última línea de `render` debe ser `"ok": true`.

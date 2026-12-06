@@ -848,27 +848,9 @@ def stills(scenes):
 
 
 def opening(scenes):
-    """Render the first seconds, save opening_LANG.npy/.jpg in EP_DIR and compare them with earlier episodes.
-    Returns the list of problems (empty = the opening looks different from every earlier one)."""
     sys.path.insert(0, os.path.join(HERE, "..", "tools"))
     import check_opening as CO
-    frames, prepared = [], set()
-    for ts in CO.OPENING_TIMES:
-        ts = min(ts, DUR - 0.1)
-        i = next(k for k, sc in enumerate(scenes) if sc.start <= ts < sc.end or k == len(scenes) - 1)
-        if i not in prepared:
-            scenes[i].prepare(); prepared.add(i)
-        frames.append(R.render_frame(i, int(ts * FPS)).convert("RGB"))
-    vec = CO.opening_vector(frames)
-    np.save(os.path.join(EP_DIR, f"opening_{LANG}.npy"), vec)
-    strip = Image.new("RGB", (len(frames) * 270, 480))
-    for k, f in enumerate(frames):
-        strip.paste(f.resize((270, 480), Image.LANCZOS), (k * 270, 0))
-    strip.save(os.path.join(EP_DIR, f"opening_{LANG}.jpg"), quality=85)
-    probs, scores = CO.visual_check(EP_DIR, LANG, vec, SPEC["day"])
-    probs = CO.check(EP_DIR, LANG) + probs
-    print(json.dumps({"opening_ok": not probs, "diff_vs_day": scores, "problems": probs}, ensure_ascii=False))
-    return probs
+    return CO.run_opening(EP_DIR, LANG, scenes, R.render_frame, DUR, FPS)
 
 
 def render_all(scenes):
@@ -918,12 +900,8 @@ def check(path):
 if __name__ == "__main__":
     if MODE == "voice":
         sys.path.insert(0, os.path.join(HERE, "..", "tools"))
-        from check_opening import check as check_opening
-        probs = check_opening(EP_DIR, LANG)
-        if probs:
-            print(json.dumps({"ok": False, "opening": probs}, ensure_ascii=False))
-            print("El arranque repite uno anterior: cambia phrases[0..3] / scenes[0] y vuelve a lanzar voice.")
-            sys.exit(1)
+        import check_opening as CO
+        CO.gate_voice(EP_DIR, LANG)
         make_voice()
     else:
         scenes = wire()
