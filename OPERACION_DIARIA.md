@@ -46,21 +46,35 @@ Formato obligatorio (el mismo en los dos idiomas; el inglés es una adaptación 
 - 190-220 palabras (62-75 s). **El vídeo tiene que pasar de 61 s** (TikTok Creator Rewards no paga vídeos de menos de
   1 minuto): tras generar la voz mira `duration` en `timing_LANG.json`; si es menor de 61,5 s, alarga el desarrollo con
   una o dos frases y vuelve a generarla. Números escritos con letras («dieciséis dólares», «sixteen dollars»).
-- Orden: 1) arranque fijo «Día N de treinta. A Leo le quedan X días para salvar el taller… y tiene Y dólares,
-  uno por cada seguidor.» / «Day N of thirty. Leo has X days left to save the garage… and Y dollars, one for
-  every follower.» 2) resumen de 2-3 frases para quien llega nuevo. 3) «Vosotros elegisteis…» / «You chose…»
+- **El arranque no se repite nunca, ni en texto ni en imagen** (para que TikTok y YouTube no lo traten como el mismo
+  vídeo). Lo vigila `tools/check_opening.py`: `voice` no genera la voz y `render` no genera el vídeo si el arranque se
+  parece al de cualquier episodio anterior. Si salta, cambia el arranque; no lo esquives.
+- Orden: 1) **apertura en frío** (`phrases[0]`): una frase distinta cada día que mete al espectador en plena acción
+  del día (el giro, un sonido, una pregunta, una imagen rara, un número…), escrita para ese episodio. Nunca
+  «Día N de treinta…», nunca la misma estructura que los días anteriores (no puede empezar con las mismas tres
+  palabras que ningún `phrases[0]` anterior). 2) en la 2.ª-3.ª frase, el día, los días que quedan y el presupuesto
+  («uno por cada seguidor» / «one for every follower»), con palabras distintas cada día. 3) resumen de 1-2 frases
+  para quien llega nuevo (el abuelo, la chatarra, los diez mil dólares de la subasta), **reescrito cada día**: las
+  cuatro primeras frases no pueden repetir literalmente ninguna de las cuatro primeras de un episodio anterior.
+  4) «Vosotros elegisteis…» / «You chose…»
   (si `winner.by` es `leo`: «Ayer nadie votó… así que Leo eligió…»; si `tie`: «Hubo empate… así que decidió
-  Leo…») y cómo queda la pieza. 4) desarrollo con el giro del día (`brief.twist`). 5) la decisión entre las
-  dos palabras de `options`. 6) cierre EXACTO, en dos tramos:
+  Leo…») y cómo queda la pieza. 5) desarrollo con el giro del día (`brief.twist`). 6) la decisión entre las
+  dos palabras de `options`. 7) cierre EXACTO, en dos tramos:
   ES «Escribe X o Y en los comentarios.» + «Aprovecha ahora que hay pocos votos: tu voto puede decidir la historia.»
   EN «Comment X or Y below.» + «Get in now while there are few votes: your vote could decide the story.»
-  7) una frase gancho para mañana (usa el giro del día N+1 de la biblia, sin destriparlo).
+  8) una frase gancho para mañana (usa el giro del día N+1 de la biblia, sin destriparlo).
+- **Arranque visual distinto cada día**: `scenes[0]` nunca es `intro`; es una escena de la acción del día (`beat`
+  o `interior`) con su fondo, cámara, coche, personajes y props, y su combinación (tipo, `bg`, `cam`) no puede
+  repetir la primera escena de ninguno de los 7 días anteriores. Varía también lo demás (zoom con `cam_from`/`cam_to`,
+  props, `dark`, personaje y pose). La `intro` (chapas de día y dinero) va después, en el tramo del día/presupuesto
+  (`at` 1 o 2), y también se varía: `bg`, `cam_from`/`cam`, `car` (before/after), `x`, `pose`, `expr`, `day_at`,
+  `day_xy`, `money_xy`.
 - Las dos palabras de voto, tal cual y en mayúsculas en el tramo del cierre.
 
 `scenes`: lista en orden; cada escena empieza en el tramo `at` (índice en `phrases`). Tipos:
 | type | qué hace | parámetros útiles |
 |---|---|---|
-| `intro` | taller, coche de antes, Leo, chapas de día y dinero | `pose`, `expr`, `money_at`, `money_word` (palabra o índice) |
+| `intro` | chapas de día y dinero sobre Leo y el coche (nunca la primera escena) | `bg`, `cam_from`, `cam`, `car`, `x`, `pose`, `expr`, `day_at`/`day_word`, `day_xy`, `money_at`/`money_word` (palabra o índice), `money_xy` |
 | `recap` | antes (día 1) / hoy | — (sáltala el día 2) |
 | `chosen` | sello del ganador y el coche cambia de antes a después | `swap_at`, `swap_word`, `swap_delay`, `cam` |
 | `beat` | escena libre de historia | `bg` (workshop, street, night, auction), `cam` (wide, left, right, push, front, rear, wheel, door, roof, glass, underside, side), `cam_from`, `cam_to`+`cam_to_at`, `car` (after/before/none), `car_patch`, `chars` [{who: leo/bruno/marta/abuelo, x, s, pose, expr, look, enter_at, from, pose_at, pose2, expr2}], `props`, `dark` |
@@ -77,14 +91,19 @@ Poses: stand, hips, point, shrug, think, hold, head (manos a la cabeza), cheer, 
 Expresiones: neutral, happy, sad, worried, surprised, thinking, confused, grimace, tired, sleepy.
 Zonas seguras: nada importante por encima de y=400 (cabecera) ni por debajo de y=1290 (subtítulos en y≈1360),
 ni pegado al borde derecho (x>960). El cartel del taller ocupa x 100-500, y 490-610 en plano `wide`.
-Ejemplo completo: `examples/ep02_ensayo/spec_es.json`.
+Ejemplo completo: `examples/ep02_ensayo/spec_es.json` (su arranque es el antiguo, fijo: no copies `phrases[0..3]` ni `scenes[0]`).
 
 ## 3. Voz, revisión y render (por idioma)
 ```
 python3 engine/episode.py episodes/epNN LANG voice     # Kokoro: Alex (es) / Adam (en)
 python3 engine/episode.py episodes/epNN LANG stills    # -> episodes/epNN/out_LANG/review.jpg
 ```
+- `voice` comprueba antes el arranque de texto y la primera escena; si falla, imprime los problemas y no genera nada.
 - `voice` imprime `boundaries without pause`: debe ser `[]`.
+- `stills` imprime también `opening_ok`: renderiza los primeros 3 s, los guarda en `opening_LANG.npy/.jpg` y los
+  compara con los de todos los episodios anteriores (sin cabecera ni subtítulos; diferencia mínima 0,10). Si sale
+  `false`, cambia la primera escena (fondo, cámara, props, personajes) y repite `stills`. `render` hace la misma
+  comprobación y se niega a renderizar si falla. Sube `opening_LANG.npy` y `opening_LANG.jpg` con el commit del día.
 - Abre `review.jpg` y revísalo: textos cortados, solapes con la cabecera o los subtítulos, props tapando caras,
   coche equivocado. Corrige el spec y repite `stills` hasta que esté bien.
 ```

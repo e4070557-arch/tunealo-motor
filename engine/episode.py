@@ -541,18 +541,29 @@ def S_car(name):
 
 
 class IntroS(Scene):
-    """Fixed opening: workshop, today's car, day + budget badges."""
+    """Day + budget badges over a scene. Never the first scene (tools/check_opening.py): it goes after the cold open.
+    Optional: bg, cam_from/cam (named cams; default slow zoom-out), car (before/after), x/look (Leo), day_at/day_word,
+    day_xy, money_xy."""
     def prepare(self):
         self.bday = rotated(pill(SPEC["badges"]["day"], anton(66), (27, 27, 36), (250, 250, 250)), 3)
         self.bmoney = rotated(pill(SPEC["badges"]["money"], anton(66), (27, 27, 36), (120, 230, 140)), -3)
 
     def frame(self, lt, t, fi):
         o = self.o
-        cam = cam_lerp(Cam(560, 1000, 1.32), Cam(545, 990, 1.08), lt / max(0.1, self.end - self.start))
-        leo = dict(who="leo", x=170, pose=o.get("pose", "hips"), expr=o.get("expr", "neutral"), s=0.6)
-        img = world(cam, t, fi, car=S_car("before"), chars=[leo], flies=S_car("before").get("rust", False))
-        paste_scaled(img, self.bday, 330, 520, popk(t, self.start + 0.2))
-        paste_scaled(img, self.bmoney, 720, 640, popk(t, T(o.get("money_at", 1), o.get("money_word"))))
+        k = lt / max(0.1, self.end - self.start)
+        if "cam" in o or "cam_from" in o:
+            cam = cam_lerp(get_cam(o.get("cam_from", o.get("cam", "wide"))), get_cam(o.get("cam", "wide")), k)
+        else:
+            cam = cam_lerp(Cam(560, 1000, 1.32), Cam(545, 990, 1.08), k)
+        car = S_car(o.get("car", "before"))
+        leo = dict(who="leo", x=o.get("x", 170), pose=o.get("pose", "hips"), expr=o.get("expr", "neutral"), s=0.6,
+                   look=o.get("look", 1))
+        img = world(cam, t, fi, bg=o.get("bg", "workshop"), car=car, chars=[leo], flies=car.get("rust", False))
+        dx, dy = o.get("day_xy", (330, 520))
+        mx, my = o.get("money_xy", (720, 640))
+        t_day = T(o["day_at"], o.get("day_word")) if "day_at" in o else self.start + 0.2
+        paste_scaled(img, self.bday, dx, dy, popk(t, t_day))
+        paste_scaled(img, self.bmoney, mx, my, popk(t, T(o.get("money_at", 1), o.get("money_word"))))
         return img
 
 
@@ -836,8 +847,35 @@ def stills(scenes):
     print(f"{out}/review.jpg")
 
 
+def opening(scenes):
+    """Render the first seconds, save opening_LANG.npy/.jpg in EP_DIR and compare them with earlier episodes.
+    Returns the list of problems (empty = the opening looks different from every earlier one)."""
+    sys.path.insert(0, os.path.join(HERE, "..", "tools"))
+    import check_opening as CO
+    frames, prepared = [], set()
+    for ts in CO.OPENING_TIMES:
+        ts = min(ts, DUR - 0.1)
+        i = next(k for k, sc in enumerate(scenes) if sc.start <= ts < sc.end or k == len(scenes) - 1)
+        if i not in prepared:
+            scenes[i].prepare(); prepared.add(i)
+        frames.append(R.render_frame(i, int(ts * FPS)).convert("RGB"))
+    vec = CO.opening_vector(frames)
+    np.save(os.path.join(EP_DIR, f"opening_{LANG}.npy"), vec)
+    strip = Image.new("RGB", (len(frames) * 270, 480))
+    for k, f in enumerate(frames):
+        strip.paste(f.resize((270, 480), Image.LANCZOS), (k * 270, 0))
+    strip.save(os.path.join(EP_DIR, f"opening_{LANG}.jpg"), quality=85)
+    probs, scores = CO.visual_check(EP_DIR, LANG, vec, SPEC["day"])
+    probs = CO.check(EP_DIR, LANG) + probs
+    print(json.dumps({"opening_ok": not probs, "diff_vs_day": scores, "problems": probs}, ensure_ascii=False))
+    return probs
+
+
 def render_all(scenes):
     from multiprocessing import Pool
+    if opening(scenes):
+        print("El arranque (texto o imagen) se parece a uno anterior: cámbialo antes de renderizar.")
+        sys.exit(1)
     out = os.environ["AOB_OUT"]
     for f in os.listdir(out):
         if f.startswith("scene_") and f.endswith(".mp4"):
@@ -879,11 +917,21 @@ def check(path):
 
 if __name__ == "__main__":
     if MODE == "voice":
+        sys.path.insert(0, os.path.join(HERE, "..", "tools"))
+        from check_opening import check as check_opening
+        probs = check_opening(EP_DIR, LANG)
+        if probs:
+            print(json.dumps({"ok": False, "opening": probs}, ensure_ascii=False))
+            print("El arranque repite uno anterior: cambia phrases[0..3] / scenes[0] y vuelve a lanzar voice.")
+            sys.exit(1)
         make_voice()
     else:
         scenes = wire()
         if MODE == "stills":
             stills(scenes)
+            opening(scenes)
+        elif MODE == "opening":
+            sys.exit(1 if opening(scenes) else 0)
         elif MODE == "render":
             render_all(scenes)
         elif MODE == "check":
