@@ -19,3 +19,7 @@ polls/*/*.mp3
 polls/*/*.wav
 satisfying/*/*.mp3
 satisfying/*/search.json
+reboot/episodes/*/out_*/
+reboot/episodes/*/*.mp4
+reboot/episodes/*/*.wav
+reboot/__pycache__/

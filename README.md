@@ -14,3 +14,6 @@ Motor de vídeo de la serie interactiva **Tunealo** (TikTok/YouTube TuDecides, e
 
 Los vídeos publicados se alojan en `e4070557-arch/tunealo-videos` (público) para que Buffer pueda descargarlos.
 Procedimiento completo de cada día: **[OPERACION_DIARIA.md](OPERACION_DIARIA.md)**.
+
+## Reinicio / Reboot (13:00)
+Serie de misterio en bucle (Daniel revive el martes 1 de diciembre). Motor propio en `reboot/` (`episode.py`, escenas, personajes, biblia en `reboot/bible.json`, formato en `reboot/SPEC.md`), estado en `state/reboot_LANG.json`, herramientas en `tools/reboot_tools.py`. Procedimiento: **[OPERACION_REBOOT.md](OPERACION_REBOOT.md)**.

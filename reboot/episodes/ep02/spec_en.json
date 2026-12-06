@@ -1,0 +1,186 @@
+{
+ "lang": "en",
+ "title": "REBOOT",
+ "voice": "am_adam",
+ "kokoro_lang": "en-us",
+ "hud_color": "cyan",
+ "speed": 1.0,
+ "episode": 2,
+ "hud": "EPISODE 2  ·  LOOP 3",
+ "output_name": "REBOOT_ep02_en.mp4",
+ "options": [
+  "KEY",
+  "AWAKE"
+ ],
+ "draft": "BORRADOR escrito para el caso de que gane A (LUCÍA/LUCIA) en el episodio 1. Si ganó B o nadie votó, adáptalo según OPERACION_REBOOT.md antes de generar la voz.",
+ "phrases": [
+  "Seven fourteen.",
+  "Tuesday, December first.",
+  "For the third time.",
+  "Daniel is trapped in the same day.",
+  "Every time he falls asleep,",
+  "everything starts over…",
+  "and someone disappears.",
+  "First it was Marcos, his best friend.",
+  "Now no one remembers him.",
+  "You chose for him to talk to Lucia,",
+  "Marcos's sister.",
+  "Daniel knocked on her door at eight.",
+  "Lucia opened it with red eyes.",
+  "She hadn't slept.",
+  "She did remember Marcos.",
+  "She had called him forty times.",
+  "The number no longer existed.",
+  "Her mother didn't know who she was talking about.",
+  "In the family photos, there was a gap where he used to be.",
+  "But Lucia was keeping something.",
+  "An envelope that appeared in her mailbox.",
+  "With Daniel's name on it.",
+  "In Marcos's handwriting.",
+  "Inside was a key…",
+  "and a note:",
+  "“It has already begun.",
+  "Don't sleep.”",
+  "Should Daniel use the key to get into Marcos's apartment…",
+  "or stay awake all night to break the loop?",
+  "Comment KEY or AWAKE below.",
+  "Get in now while there are few votes: your vote could decide the story.",
+  "Because if Daniel falls asleep…",
+  "tomorrow, Lucia might be gone."
+ ],
+ "scenes": [
+  {
+   "type": "wake",
+   "at": 0,
+   "badge": "× 3",
+   "badge_at": 2
+  },
+  {
+   "type": "loop",
+   "at": 3,
+   "sleep_at": 4,
+   "spin_at": 5,
+   "vanish_at": 6
+  },
+  {
+   "type": "recap",
+   "at": 7,
+   "vanish_at": 8
+  },
+  {
+   "type": "voted",
+   "at": 9,
+   "check_at": [
+    9,
+    2
+   ],
+   "sub_at": 10
+  },
+  {
+   "type": "door",
+   "at": 11,
+   "knock_at": [
+    11,
+    3
+   ],
+   "open_at": 12
+  },
+  {
+   "type": "lucia_phone",
+   "at": 14,
+   "count_at": 15,
+   "dead_at": 16
+  },
+  {
+   "type": "mother",
+   "at": 17
+  },
+  {
+   "type": "photo",
+   "at": 18,
+   "vanish_at": [
+    18,
+    5
+   ],
+   "tag_at": [
+    18,
+    7
+   ]
+  },
+  {
+   "type": "envelope",
+   "at": 19,
+   "out_at": 20,
+   "name_at": 21,
+   "hand_at": 22
+  },
+  {
+   "type": "keynote",
+   "at": 23,
+   "note_at": 24,
+   "line1_at": 25,
+   "line2_at": 26
+  },
+  {
+   "type": "choice",
+   "at": 27,
+   "b_at": 28,
+   "vote_at": 29,
+   "tom_at": 30
+  },
+  {
+   "type": "threat",
+   "at": 31,
+   "glitch_at": 32,
+   "next_at": [
+    32,
+    3
+   ]
+  }
+ ],
+ "texts": {
+  "marcos": "MARCOS",
+  "lucia": "LUCIA",
+  "knock": "KNOCK  KNOCK",
+  "door": "3B",
+  "calling": "Calling",
+  "calls": "Calls",
+  "nonum1": "Number",
+  "nonum2": "unavailable",
+  "mother": "HER MOTHER",
+  "gap": "A GAP",
+  "hand": "MARCOS'S HANDWRITING",
+  "note1_size": 60,
+  "note2_size": 100,
+  "q": "WHAT SHOULD DANIEL DO?",
+  "vote": "VOTE IN THE COMMENTS!",
+  "tom": "YOUR VOTE DECIDES!",
+  "chose": "YOU CHOSE",
+  "chosen": "a",
+  "a1": "LUCIA",
+  "a1s": [
+   "Tell his",
+   "sister"
+  ],
+  "b1": "ALONE",
+  "b1s": [
+   "Investigate",
+   "on his own"
+  ],
+  "sister": "MARCOS'S SISTER",
+  "note1": "It has already begun.",
+  "note2": "Don't sleep.",
+  "luq": "LUCIA?",
+  "ep3": "EPISODE 3 · TOMORROW",
+  "a_word": "KEY",
+  "a_sub": [
+   "Get into",
+   "Marcos's place"
+  ],
+  "b_word": "AWAKE",
+  "b_sub": [
+   "Stay up",
+   "all night"
+  ]
+ }
+}

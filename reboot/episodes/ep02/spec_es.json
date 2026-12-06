@@ -1,0 +1,186 @@
+{
+ "lang": "es",
+ "title": "REINICIO",
+ "voice": "em_alex",
+ "kokoro_lang": "es",
+ "hud_color": "cyan",
+ "speed": 1.0,
+ "episode": 2,
+ "hud": "EPISODIO 2  ·  BUCLE 3",
+ "output_name": "REINICIO_ep02_es.mp4",
+ "options": [
+  "LLAVE",
+  "DESPIERTO"
+ ],
+ "draft": "BORRADOR escrito para el caso de que gane A (LUCÍA/LUCIA) en el episodio 1. Si ganó B o nadie votó, adáptalo según OPERACION_REBOOT.md antes de generar la voz.",
+ "phrases": [
+  "Siete y catorce.",
+  "Martes, uno de diciembre.",
+  "Por tercera vez.",
+  "Daniel está atrapado en el mismo día.",
+  "Cada vez que se duerme,",
+  "todo vuelve a empezar…",
+  "y alguien desaparece.",
+  "Primero fue Marcos, su mejor amigo.",
+  "Ya nadie le recuerda.",
+  "Vosotros elegisteis que hablara con Lucía,",
+  "la hermana de Marcos.",
+  "Daniel llamó a su puerta a las ocho.",
+  "Lucía abrió con los ojos rojos.",
+  "No había dormido.",
+  "Ella sí recordaba a Marcos.",
+  "Le había llamado cuarenta veces.",
+  "El número ya no existía.",
+  "Su madre no sabía de quién le hablaba.",
+  "En las fotos familiares, había un hueco donde antes estaba él.",
+  "Pero Lucía guardaba algo.",
+  "Un sobre que apareció en su buzón.",
+  "Con el nombre de Daniel.",
+  "Con la letra de Marcos.",
+  "Dentro había una llave…",
+  "y una nota:",
+  "«Ya ha empezado.",
+  "No duermas.»",
+  "¿Daniel debe usar la llave para entrar en el piso de Marcos…",
+  "o quedarse despierto toda la noche para romper el bucle?",
+  "Escribe LLAVE o DESPIERTO en los comentarios.",
+  "Aprovecha ahora que hay pocos votos: tu voto puede decidir la historia.",
+  "Porque si Daniel se duerme…",
+  "mañana puede faltar Lucía."
+ ],
+ "scenes": [
+  {
+   "type": "wake",
+   "at": 0,
+   "badge": "× 3",
+   "badge_at": 2
+  },
+  {
+   "type": "loop",
+   "at": 3,
+   "sleep_at": 4,
+   "spin_at": 5,
+   "vanish_at": 6
+  },
+  {
+   "type": "recap",
+   "at": 7,
+   "vanish_at": 8
+  },
+  {
+   "type": "voted",
+   "at": 9,
+   "check_at": [
+    9,
+    2
+   ],
+   "sub_at": 10
+  },
+  {
+   "type": "door",
+   "at": 11,
+   "knock_at": [
+    11,
+    3
+   ],
+   "open_at": 12
+  },
+  {
+   "type": "lucia_phone",
+   "at": 14,
+   "count_at": 15,
+   "dead_at": 16
+  },
+  {
+   "type": "mother",
+   "at": 17
+  },
+  {
+   "type": "photo",
+   "at": 18,
+   "vanish_at": [
+    18,
+    4
+   ],
+   "tag_at": [
+    18,
+    6
+   ]
+  },
+  {
+   "type": "envelope",
+   "at": 19,
+   "out_at": 20,
+   "name_at": 21,
+   "hand_at": 22
+  },
+  {
+   "type": "keynote",
+   "at": 23,
+   "note_at": 24,
+   "line1_at": 25,
+   "line2_at": 26
+  },
+  {
+   "type": "choice",
+   "at": 27,
+   "b_at": 28,
+   "vote_at": 29,
+   "tom_at": 30
+  },
+  {
+   "type": "threat",
+   "at": 31,
+   "glitch_at": 32,
+   "next_at": [
+    32,
+    3
+   ]
+  }
+ ],
+ "texts": {
+  "marcos": "MARCOS",
+  "lucia": "LUCÍA",
+  "knock": "TOC  TOC",
+  "door": "3ºB",
+  "calling": "Llamando",
+  "calls": "Llamadas",
+  "nonum1": "Número no",
+  "nonum2": "disponible",
+  "mother": "SU MADRE",
+  "gap": "UN HUECO",
+  "hand": "LA LETRA DE MARCOS",
+  "note1_size": 78,
+  "note2_size": 104,
+  "q": "¿QUÉ HACE DANIEL?",
+  "vote": "¡VOTA EN COMENTARIOS!",
+  "tom": "¡TU VOTO DECIDE!",
+  "chose": "VOSOTROS ELEGISTEIS",
+  "chosen": "a",
+  "a1": "LUCÍA",
+  "a1s": [
+   "Contárselo",
+   "a su hermana"
+  ],
+  "b1": "SOLO",
+  "b1s": [
+   "Investigar",
+   "sin nadie"
+  ],
+  "sister": "LA HERMANA DE MARCOS",
+  "note1": "Ya ha empezado.",
+  "note2": "No duermas.",
+  "luq": "¿LUCÍA?",
+  "ep3": "EPISODIO 3 · MAÑANA",
+  "a_word": "LLAVE",
+  "a_sub": [
+   "Entrar en el",
+   "piso de Marcos"
+  ],
+  "b_word": "DESPIERTO",
+  "b_sub": [
+   "No dormir en",
+   "toda la noche"
+  ]
+ }
+}

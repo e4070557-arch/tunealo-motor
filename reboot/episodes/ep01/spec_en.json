@@ -1,0 +1,260 @@
+{
+ "episode": 1,
+ "options": [
+  "LUCIA",
+  "ALONE"
+ ],
+ "hud_color": "cyan",
+ "speed": 1.0,
+ "scenes": [
+  {
+   "type": "hook",
+   "at": 0,
+   "x2_at": [
+    0,
+    6
+   ],
+   "marcos_at": 1,
+   "vanish_at": 2
+  },
+  {
+   "type": "alarm",
+   "at": 3,
+   "ring_at": 4
+  },
+  {
+   "type": "kitchen",
+   "at": 5,
+   "grim_at": [
+    5,
+    2
+   ]
+  },
+  {
+   "type": "metro",
+   "at": 6
+  },
+  {
+   "type": "office_meet",
+   "at": 7
+  },
+  {
+   "type": "night",
+   "at": 10
+  },
+  {
+   "type": "again",
+   "at": 11,
+   "ring_at": 12
+  },
+  {
+   "type": "calendar",
+   "at": 13,
+   "stamp_at": 14
+  },
+  {
+   "type": "kitchen",
+   "at": 15,
+   "again": true
+  },
+  {
+   "type": "metro",
+   "at": 16,
+   "again": true
+  },
+  {
+   "type": "radio",
+   "at": 17,
+   "badge_at": 18
+  },
+  {
+   "type": "empty_desk",
+   "at": 19,
+   "items_at": [
+    20,
+    21,
+    22,
+    [
+     22,
+     0,
+     0.7
+    ]
+   ],
+   "surp_at": 20,
+   "head_at": [
+    22,
+    0,
+    1.0
+   ]
+  },
+  {
+   "type": "nobody",
+   "at": 23,
+   "nb_at": 24
+  },
+  {
+   "type": "phone_chat",
+   "at": 25,
+   "gone_at": 26,
+   "empty_at": 27
+  },
+  {
+   "type": "lucia_frame",
+   "at": 28,
+   "bub_at": [
+    28,
+    2
+   ],
+   "frame_at": [
+    28,
+    5
+   ],
+   "sub_at": 29,
+   "name_at": 30
+  },
+  {
+   "type": "choice",
+   "at": 31,
+   "b_at": 32,
+   "vote_at": 34,
+   "tom_at": 36
+  }
+ ],
+ "lang": "en",
+ "title": "REBOOT",
+ "hud": "EPISODE 1",
+ "voice": "am_adam",
+ "kokoro_lang": "en-us",
+ "output_name": "REBOOT_ep01_en.mp4",
+ "phrases": [
+  "Daniel has lived the same Tuesday twice.",
+  "And the second time,",
+  "someone had disappeared.",
+  "It all started normally.",
+  "The alarm at seven fourteen.",
+  "The same burnt coffee.",
+  "The crowded train.",
+  "At the office, Marcos, his best friend since school,",
+  "was waiting for him by the coffee machine,",
+  "like every morning.",
+  "That night, Daniel went to bed early.",
+  "And at seven fourteen…",
+  "the alarm went off again.",
+  "Tuesday, December first.",
+  "Again.",
+  "The same coffee.",
+  "The same train.",
+  "The same news on the radio,",
+  "word for word.",
+  "But Marcos's desk was empty.",
+  "No computer.",
+  "No photos.",
+  "No mug.",
+  "Daniel asked everyone about him.",
+  "No one had ever heard that name.",
+  "That night, he searched his phone for seven years of messages with Marcos.",
+  "The chat",
+  "was empty.",
+  "Only one person knew Marcos as well as he did:",
+  "his sister,",
+  "Lucia.",
+  "Should Daniel tell Lucia…",
+  "or investigate alone,",
+  "in case she's forgotten him too?",
+  "Comment LUCIA or ALONE below.",
+  "Get in now while there are few votes: your vote could decide the story.",
+  "Tomorrow, the story continues."
+ ],
+ "texts": {
+  "tuesday": "TUESDAY",
+  "bestfriend": "HIS BEST FRIEND",
+  "same": "SAME AS YESTERDAY",
+  "who": "MARCOS?",
+  "years": "7 years of messages",
+  "nomsg": "No messages",
+  "lucia": "LUCIA",
+  "sister": "HIS SISTER",
+  "cal_day": "TUESDAY",
+  "cal_month": "DECEMBER",
+  "stamp": "AGAIN",
+  "q": "WHAT SHOULD DANIEL DO?",
+  "vote": "VOTE IN THE COMMENTS!",
+  "tom": "TOMORROW · EPISODE 2",
+  "a_word": "LUCIA",
+  "a_sub": [
+   "Tell his",
+   "sister"
+  ],
+  "b_word": "ALONE",
+  "b_sub": [
+   "Investigate",
+   "on his own"
+  ],
+  "msgs": [
+   [
+    "l",
+    "coffee at 9?"
+   ],
+   [
+    "r",
+    "omw"
+   ],
+   [
+    "l",
+    "save me a seat"
+   ],
+   [
+    "r",
+    "haha"
+   ],
+   [
+    "l",
+    "game on saturday?"
+   ],
+   [
+    "r",
+    "obviously"
+   ],
+   [
+    "l",
+    "happy bday bro"
+   ],
+   [
+    "r",
+    "i owe you one"
+   ],
+   [
+    "l",
+    "did you see this?"
+   ],
+   [
+    "r",
+    "running late"
+   ],
+   [
+    "l",
+    "legend"
+   ],
+   [
+    "r",
+    "talk tomorrow"
+   ],
+   [
+    "l",
+    "dinner friday?"
+   ],
+   [
+    "r",
+    "sure"
+   ],
+   [
+    "l",
+    "just like school"
+   ],
+   [
+    "r",
+    "lol"
+   ]
+  ]
+ }
+}

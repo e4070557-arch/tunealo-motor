@@ -18,14 +18,15 @@ Todo con el conector **Windsor.ai for Social Media**. Las respuestas son públic
 - YouTube: connector `youtube`, fields `channel_title, comment_id, comment_video_id, comment_text, comment_author,
   comment_published_at, comment_reply_count` (una consulta por `accounts`), y `video, video_title` para los títulos.
 - Para saber qué contenido es cada vídeo: `state/extra.json` (`history`: formato, títulos, ganador de la carrera,
-  preguntas) y `state/state_es.json` / `state_en.json` (Tunealo: día, opciones de voto de cada episodio en
-  `episodes/epNN/spec_LANG.json` → `options`).
+  preguntas), `state/state_es.json` / `state_en.json` (Tunealo: día, opciones de voto de cada episodio en
+  `episodes/epNN/spec_LANG.json` → `options`) y `state/reboot_es.json` / `reboot_en.json` (Reinicio/Reboot, 13:00:
+  episodio, título y `options`; guion en `reboot/episodes/epNN/spec_LANG.json`).
 - Ya respondidos: `state/replies.json` (`replied`: lista de `{platform, account, comment_id}`).
 
 ## 2. A qué responder
 Responde, como máximo **15 por pasada en total y como mucho 4 en YouTube** (cada respuesta gasta cuota de la API
 de YouTube; si sale un error de cuota, deja YouTube para la siguiente pasada), priorizando: 1) comentarios en vídeos de las últimas 24 h,
-2) preguntas, 3) votos de Tunealo del episodio abierto, 4) resto.
+2) preguntas, 3) votos de Tunealo o de Reinicio/Reboot del episodio abierto, 4) resto.
 **No respondas** a: comentarios ya en `replies.json`; YouTube con `comment_reply_count > 0`; comentarios de las propias
 cuentas; `comment_visibility` distinto de `PUBLIC`; comentarios sin contenido («a», «aa», un emoji suelto) salvo que
 sean el único comentario del vídeo; más de un comentario del mismo usuario en el mismo vídeo.
@@ -37,6 +38,9 @@ sean el único comentario del vídeo; más de un comentario del mismo usuario en
   - **Tunealo / Junker** (votos): confirma que el voto cuenta con la palabra que eligió («¡PINTURA anotada! 🎨») y
     recuerda que mañana a las 18:00 se ve si gana. Si el episodio ya se cerró (hay un episodio más nuevo), cuéntale
     lo que salió sin destripar lo que viene. Si votó algo que no es una de las dos opciones, dile cuáles son.
+  - **Reinicio / Reboot** (votos, misterio): igual que Tunealo, pero el siguiente episodio sale a las 13:00. Puedes
+    jugar con el misterio («¿Y si Lucía es la siguiente? 👀») sin destripar la biblia. Si preguntan por los
+    «recuerdos»: cada seguidor es un recuerdo de Marcos.
   - **Carrera**: si acertó el ganador, felicítalo; si no, di cuál ganó y anímale a probar en la próxima.
   - **¿Qué prefieres? / ¿Verdad o mentira?**: reacciona a su elección o a su número de aciertos y pregunta algo
     que invite a seguir hablando.

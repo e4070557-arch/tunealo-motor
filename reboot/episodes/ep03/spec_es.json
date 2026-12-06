@@ -1,0 +1,182 @@
+{
+ "lang": "es",
+ "title": "REINICIO",
+ "voice": "em_alex",
+ "kokoro_lang": "es",
+ "hud_color": "cyan",
+ "speed": 1.0,
+ "episode": 3,
+ "hud": "EPISODIO 3  ·  BUCLE 4",
+ "output_name": "REINICIO_ep03_es.mp4",
+ "options": [
+  "NOTAS",
+  "LUCÍA"
+ ],
+ "draft": "BORRADOR escrito para el caso de que gane A (LLAVE/KEY) en el episodio 2. Si ganó B o nadie votó, adáptalo según OPERACION_REBOOT.md. 'memories.count' = seguidores reales de ese idioma.",
+ "phrases": [
+  "Siete y catorce.",
+  "Martes, uno de diciembre.",
+  "Por cuarta vez.",
+  "Daniel vive atrapado en el mismo día.",
+  "Cada vez que se duerme,",
+  "todo vuelve a empezar…",
+  "y alguien desaparece.",
+  "Primero fue Marcos, su mejor amigo.",
+  "Solo su hermana Lucía le recuerda.",
+  "Vosotros elegisteis la llave:",
+  "Daniel usó la llave que dejó Marcos.",
+  "El piso estaba vacío.",
+  "Como si nunca hubiera vivido nadie.",
+  "Solo una habitación cerrada.",
+  "Dentro,",
+  "cientos de notas.",
+  "Todas con la misma fecha:",
+  "martes,",
+  "uno de diciembre.",
+  "Marcos llevaba en el bucle mucho más tiempo que Daniel.",
+  "La última nota decía:",
+  "«Cada persona que me recuerda me mantiene aquí un poco más.»",
+  "Cada nuevo seguidor de este canal es alguien que recuerda a Marcos.",
+  "Si llegamos a cien…",
+  "quizá vuelva.",
+  "¿Daniel debe leer las notas…",
+  "o correr a ver si Lucía sigue existiendo?",
+  "Escribe NOTAS o LUCÍA en los comentarios.",
+  "Aprovecha ahora que hay pocos votos: tu voto puede decidir la historia.",
+  "Porque esta noche…",
+  "Daniel tendrá que dormir."
+ ],
+ "scenes": [
+  {
+   "type": "wake",
+   "at": 0,
+   "badge": "× 4",
+   "badge_at": 2
+  },
+  {
+   "type": "loop",
+   "at": 3,
+   "sleep_at": 4,
+   "spin_at": 5,
+   "vanish_at": 6
+  },
+  {
+   "type": "recap",
+   "at": 7,
+   "vanish_at": [
+    7,
+    4
+   ],
+   "lucia_at": 8
+  },
+  {
+   "type": "voted",
+   "at": 9,
+   "check_at": [
+    9,
+    2
+   ],
+   "sub_at": 10
+  },
+  {
+   "type": "flat",
+   "at": 11
+  },
+  {
+   "type": "closed_room",
+   "at": 13
+  },
+  {
+   "type": "notes",
+   "at": 14,
+   "big_at": 16
+  },
+  {
+   "type": "tally",
+   "at": 19
+  },
+  {
+   "type": "last_note",
+   "at": 20,
+   "write_at": 21
+  },
+  {
+   "type": "memories",
+   "at": 22,
+   "count": 0,
+   "goal": 100,
+   "goal_at": 23,
+   "rule1": "1 SEGUIDOR",
+   "rule2": "= 1 RECUERDO",
+   "follow": "+ SEGUIR"
+  },
+  {
+   "type": "choice",
+   "at": 25,
+   "b_at": 26,
+   "vote_at": 27,
+   "tom_at": 28
+  },
+  {
+   "type": "sleep",
+   "at": 29,
+   "sink_at": 30,
+   "next_at": [
+    30,
+    2
+   ]
+  }
+ ],
+ "texts": {
+  "marcos": "MARCOS",
+  "lucia": "LUCÍA",
+  "knock": "TOC  TOC",
+  "door": "3ºB",
+  "calling": "Llamando",
+  "calls": "Llamadas",
+  "nonum1": "Número no",
+  "nonum2": "disponible",
+  "mother": "SU MADRE",
+  "gap": "UN HUECO",
+  "hand": "LA LETRA DE MARCOS",
+  "note1_size": 78,
+  "note2_size": 104,
+  "remembers": "LE RECUERDA",
+  "date_small": "1 dic.",
+  "date_big": "Martes, 1 dic.",
+  "days": "DÍAS",
+  "note": [
+   "Cada persona",
+   "que me recuerda",
+   "me mantiene aquí",
+   "un poco más."
+  ],
+  "q": "¿QUÉ HACE DANIEL?",
+  "vote": "¡VOTA EN COMENTARIOS!",
+  "tom": "¡TU VOTO DECIDE!",
+  "chose": "VOSOTROS ELEGISTEIS",
+  "chosen": "a",
+  "a1": "LLAVE",
+  "a1s": [
+   "Entrar en el",
+   "piso de Marcos"
+  ],
+  "b1": "DESPIERTO",
+  "b1s": [
+   "No dormir en",
+   "toda la noche"
+  ],
+  "sister": "LA LLAVE DE MARCOS",
+  "ep_next": "EPISODIO 4 · MAÑANA",
+  "a_word": "NOTAS",
+  "a_sub": [
+   "Leer todas",
+   "las notas"
+  ],
+  "b_word": "LUCÍA",
+  "b_sub": [
+   "Ver si sigue",
+   "existiendo"
+  ]
+ }
+}

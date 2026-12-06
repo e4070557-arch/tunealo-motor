@@ -1,11 +1,15 @@
-# Operación extra diaria: 2 vídeos rápidos (13:00 y 21:00, Madrid)
+# Operación extra diaria: vídeo rápido de las 21:00 (Madrid)
 
 Instrucciones para Claude en la tarea programada de cada mañana. Además del episodio de Tunealo (18:00,
-lo hace otra tarea con `OPERACION_DIARIA.md`), cada día salen dos vídeos rápidos en ES y EN:
+`OPERACION_DIARIA.md`) y del episodio de Reinicio/Reboot (13:00, `OPERACION_REBOOT.md`, otra tarea), cada día sale
+**un** vídeo rápido en ES y EN a las 21:00 (participación).
+
+**Desde el 7 de diciembre el hueco de las 13:00 es de Reinicio/Reboot: no generes ni programes `race` ni `multiball`.**
+Las secciones de `race` y `multiball` se quedan solo como referencia.
 
 | hora | hueco | formatos (se alternan) |
 |---|---|---|
-| 13:00 | física | `race` (carrera de colores) ↔ `multiball` (la bola que se multiplica) |
+| ~~13:00~~ | ~~física~~ | ~~`race` ↔ `multiball`~~ (sustituido por Reinicio/Reboot) |
 | 21:00 | participación | `queprefieres` (¿Qué prefieres? con % inventados) ↔ `verdadmentira` (¿Verdad o mentira?) |
 
 Objetivo del canal: crecer en seguidores y visitas. Reglas que no se negocian:
@@ -20,7 +24,7 @@ Objetivo del canal: crecer en seguidores y visitas. Reglas que no se negocian:
    `/home/claude/` (`tunealo-videos` con `--depth 1 --filter=blob:none`).
 2. `pip install --break-system-packages -q kokoro-onnx soundfile scipy`
 3. Modelo de voz en `tunealo-motor/models/` (mismos comandos que en `OPERACION_DIARIA.md`, paso 0.3).
-4. Fecha de hoy en Madrid = D. Lee `state/extra.json`. Para cada hueco (13:00 y 21:00): si ya hay una entrada
+4. Fecha de hoy en Madrid = D. Lee `state/extra.json`. Solo el hueco de las 21:00: si ya hay una entrada
    con `date == D` y ese `slot`, ese hueco ya está hecho: sáltalo.
 5. Formato de cada hueco: el contrario del último formato usado en ese hueco (`history`, último con ese `slot`).
 6. Número del vídeo `NN` = siguiente número libre de ese formato (`counters` en `state/extra.json`), dos cifras.
@@ -115,8 +119,8 @@ cada vídeo cambia **aspecto, gancho y sonido**:
 1. Copia los mp4 a `tunealo-videos/<race|satisfying|polls>/`, commit y push. Comprueba con `curl -sIL` que la URL
    `https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/<carpeta>/<archivo>` da 200.
 2. Límite de YouTube por Buffer: **3 publicaciones al día por canal**. Con `list_posts` mira cuántas hay ya hoy
-   (enviadas o programadas) en cada canal de YouTube; cuenta también la de Tunealo de las 18:00 aunque aún no
-   esté programada (la tarea de las 17:03 la añadirá). Si no cabe, no programes ese YouTube y dilo al final.
+   (enviadas o programadas) en cada canal de YouTube; cuenta también la de Reinicio/Reboot de las 13:00 y la de Tunealo
+   de las 18:00 aunque aún no estén programadas. Si no cabe, no programes ese YouTube y dilo al final.
 3. Buffer (org `6b115f52f9879938bc2f334e`), `create_post`, `mode: customScheduled`, `schedulingType: automatic`,
    `dueAt` = hoy a las 13:00 o 21:00 con el desfase de Madrid (`get_account.currentTime`):
    - TikTok: con `list_channels` mira qué cuentas de TikTok hay en Buffer y programa en las que estén: TikTok TuDecides
