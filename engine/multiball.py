@@ -44,7 +44,8 @@ TEXT = {
 #   pegs  : plain circle + 3-6 round pegs orbiting inside (optionally one fixed peg in the centre)
 #   pincers: 1-2 pairs of toothed jaws hinged at the centre that open and close while turning
 #   pistons: 2-4 pistons that punch in from the wall and pull back
-ARENAS = ["ring", "poly", "blade", "pegs", "pincers", "pistons"]
+#   hole  : black hole in the centre: gravity pulls to the centre (with a swirl), touching the horizon splits the ball
+ARENAS = ["ring", "poly", "blade", "pegs", "pincers", "pistons", "hole"]
 ARENA = "ring"
 NSIDES = 6
 SPIKED = 1
@@ -66,6 +67,9 @@ NPIST = 3
 PD = 0.55 * RAD              # piston stroke
 TP = 26.0                    # piston half thickness
 PFR = 0.4                    # fraction of the period the piston is out
+HR = 62.0                    # black hole: event horizon radius
+GH = 1250.0                  # black hole: pull towards the centre (px/s^2)
+SWIRL = 0.32                 # black hole: swirl (target tangential speed = SWIRL * 600 px/s; sign = direction)
 
 SUBS = {   # default subtitle per arena (override with MB_SUB_ES / MB_SUB_EN)
     "ring": ("CADA VEZ QUE LA APLASTA, SE MULTIPLICA", "EVERY TIME IT GETS CRUSHED, IT MULTIPLIES"),
@@ -74,11 +78,12 @@ SUBS = {   # default subtitle per arena (override with MB_SUB_ES / MB_SUB_EN)
     "pegs": ("SI TOCA UN PIVOTE, SE MULTIPLICA", "IF IT HITS A PEG, IT MULTIPLIES"),
     "pincers": ("SI LA PILLAN LAS PINZAS, SE MULTIPLICA", "IF THE PINCERS CATCH IT, IT MULTIPLIES"),
     "pistons": ("SI LA GOLPEA UN PISTÓN, SE MULTIPLICA", "IF A PISTON HITS IT, IT MULTIPLIES"),
+    "hole": ("SI TOCA EL AGUJERO NEGRO, SE MULTIPLICA", "IF IT TOUCHES THE BLACK HOLE, IT MULTIPLIES"),
 }
 
 PARAM_KEYS = ["CAP", "BR", "OMEGA", "SPAN", "COOL", "DEEP", "NCRUSH", "HUE0", "KICK",
               "ARENA", "NSIDES", "SPIKED", "NBLADE", "NPEG", "PRING", "PEGR", "CPEG",
-              "NPINZ", "PER", "AMAX", "NPIST", "PD"]
+              "NPINZ", "PER", "AMAX", "NPIST", "PD", "HR", "GH", "SWIRL"]
 
 
 def apply_params(pp):
@@ -334,7 +339,13 @@ def step_pistons(pos, vel, ts, cool, bounces):
     return _uniq(sps, inws)
 
 
-STEP = {"ring": step_ring, "poly": step_poly, "blade": step_blade, "pegs": step_pegs,
+def step_hole(pos, vel, ts, cool, bounces):
+    wall_circle(pos, vel, ts, bounces)
+    reach = BR * (0.5 + DEEP * math.log2(max(1, len(pos))) / math.log2(CAP))
+    return _round_obstacle(pos, vel, cool, CX, CY, 0.0, 0.0, HR + BR, reach, np.array([0.0, -1.0]))
+
+
+STEP = {"hole": step_hole, "ring": step_ring, "poly": step_poly, "blade": step_blade, "pegs": step_pegs,
         "pincers": step_pincers, "pistons": step_pistons}
 
 
@@ -364,7 +375,15 @@ def simulate(seed, tmax=70.0, record=True):
             break
         for s in range(SUB):
             ts = t + s * dt
-            vel[:, 1] += G * dt
+            if ARENA == "hole" and not broken:   # pull to the centre plus a swirl: the pile becomes a spinning disk
+                dc = (CX, CY) - pos
+                r_ = np.maximum(np.linalg.norm(dc, axis=1), 1e-6)[:, None]
+                u_ = dc / r_
+                td = np.stack([u_[:, 1], -u_[:, 0]], 1)
+                vt = np.einsum("ij,ij->i", vel, td)[:, None]
+                vel += u_ * GH * dt + td * (SWIRL * 600.0 - vt) * 1.2 * dt
+            else:
+                vel[:, 1] += G * dt
             sp_ = np.linalg.norm(vel, axis=1)
             fast = sp_ > VMAX
             if fast.any():
@@ -526,17 +545,20 @@ def arena_params(rng, arena):
     elif arena == "pistons":
         pp.update(NPIST=int(rng.choice([2, 3, 4])), PER=float(rng.uniform(1.4, 2.4)), PD=float(RAD * rng.uniform(0.45, 0.65)),
                   OMEGA=float(rng.uniform(0.2, 0.5)) * float(rng.choice([-1, 1])))
+    elif arena == "hole":
+        pp.update(HR=float(rng.uniform(55, 72)), SWIRL=float(rng.uniform(0.22, 0.42)) * float(rng.choice([-1, 1])),
+                  GH=float(rng.uniform(1100, 1400)), OMEGA=float(rng.uniform(0.8, 1.4)))
     elif arena == "pegs":
         pp.update(NPEG=int(rng.choice([3, 4, 5, 6])), PRING=float(rng.uniform(0.62, 0.72)), PEGR=float(rng.uniform(26, 34)),
                   CPEG=int(rng.choice([0, 1])), OMEGA=float(rng.uniform(0.6, 1.2)))
     return pp
 
 
-OMEGA_MAX = {"ring": 2.4, "poly": 1.5, "blade": 2.0, "pegs": 1.8, "pincers": 1.6, "pistons": 0.9}
+OMEGA_MAX = {"hole": 2.0, "ring": 2.4, "poly": 1.5, "blade": 2.0, "pegs": 1.8, "pincers": 1.6, "pistons": 0.9}
 OMEGA_MIN = {"pistons": 0.15}
 PACE = {"ring": dict(DEEP=10.0, COOL=0.4), "poly": dict(DEEP=3.0, COOL=3.0),
         "blade": dict(DEEP=2.0, COOL=4.5), "pegs": dict(DEEP=2.0, COOL=4.5),
-        "pincers": dict(DEEP=2.0, COOL=4.5), "pistons": dict(DEEP=3.0, COOL=3.0)}   # starting point of the tuning loop
+        "pincers": dict(DEEP=2.0, COOL=4.5), "pistons": dict(DEEP=3.0, COOL=3.0), "hole": dict(DEEP=2.0, COOL=4.0)}   # starting point of the tuning loop
 
 
 def auto(out, day_seed):
@@ -544,7 +566,7 @@ def auto(out, day_seed):
     at 53-62 s (video > 61 s)."""
     rng = np.random.default_rng(day_seed)
     cap = int(rng.choice([1000, 1500, 2000]))
-    arena = os.environ.get("ARENA") or str(rng.choice(ARENAS[1:]))
+    arena = os.environ.get("ARENA") or str(rng.choice([a for a in ARENAS[1:] if a != "hole"]))   # hole: only on request
     assert arena in ARENAS, arena
     pp = dict(CAP=cap, BR={1000: 11.0, 1500: 9.0, 2000: 8.0}[cap], NCRUSH=1,
               HUE0=float(rng.uniform(0, 1)), KICK=float(rng.uniform(650, 820)), **PACE[arena])
@@ -772,6 +794,19 @@ def renderer(out, lang):
             d.polygon([P(RAD - 8, -hw), P(RAD + 60, -hw), P(RAD + 60, hw), P(RAD - 8, hw)], fill=(55, 58, 70, 255), outline=(200, 205, 220, 255))
             d.line([P(RAD + 4, -hw), P(RAD + 4, hw)], fill=(200, 205, 220, 255), width=2 * S)
 
+    def draw_hole(d, t, S):
+        spin = math.copysign(1.0, SWIRL) * OMEGA
+        for k in range(7):          # accretion disk: glowing arcs that turn
+            r = HR + 16 + k * 11
+            col = (255, int(150 + 12 * k), int(60 + 20 * k), int(230 - 26 * k))
+            for j in range(3):
+                a0 = math.degrees(-spin * t * (1.6 - k * 0.12)) + j * 120 + k * 23
+                d.arc(((CX - r) * S, (CY - r) * S, (CX + r) * S, (CY + r) * S), a0, a0 + 70, fill=col, width=int(5 * S))
+        r = HR + 8
+        d.ellipse(((CX - r) * S, (CY - r) * S, (CX + r) * S, (CY + r) * S), outline=(255, 210, 140, 255), width=int(5 * S))
+        r = HR + 2
+        d.ellipse(((CX - r) * S, (CY - r) * S, (CX + r) * S, (CY + r) * S), fill=(0, 0, 0, 255))
+
     def obstacles(t, prog):
         """Per-frame layer: everything that moves (crusher, polygon, blades, pegs)."""
         if ARENA == "ring":
@@ -789,6 +824,8 @@ def renderer(out, lang):
             draw_pincers(d, t, S)
         elif ARENA == "pistons":
             draw_pistons(d, t, S)
+        elif ARENA == "hole":
+            draw_hole(d, t, S)
         lay = lay.resize((W, H), Image.LANCZOS)
         glow = lay.filter(ImageFilter.GaussianBlur(12))
         return Image.alpha_composite(glow, lay)
