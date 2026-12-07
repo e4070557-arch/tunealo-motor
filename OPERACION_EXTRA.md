@@ -5,14 +5,14 @@ Instrucciones para Claude en la tarea programada de cada mañana. Además del ep
 **un** vídeo rápido en ES y EN a las 21:00 (participación).
 
 **Desde el 7 de diciembre el hueco de las 13:00 es de Reinicio/Reboot.**
-**Desde el 8 de diciembre (petición del usuario) el hueco de las 21:00 alterna `queprefieres` ↔ `multiball`
-(la bola que se multiplica): `multiball` sustituye a `verdadmentira`. No generes `verdadmentira` ni `race`**
-(la carrera retenía poco en TikTok; su sección y la de `verdadmentira` se quedan solo como referencia).
+**Desde el 8 de diciembre (petición del usuario) el hueco de las 21:00 alterna `multiball` (la bola que se
+multiplica) con un poll, y los polls alternan entre sí: bola → ¿Verdad o mentira? → bola → ¿Qué prefieres? → …
+No generes `race`** (la carrera retenía poco en TikTok; su sección se queda solo como referencia).
 
 | hora | hueco | formatos (se alternan) |
 |---|---|---|
 | ~~13:00~~ | ~~física~~ | ~~`race` ↔ `multiball`~~ (sustituido por Reinicio/Reboot) |
-| 21:00 | participación + física | `queprefieres` (¿Qué prefieres? con % inventados) ↔ `multiball` (la bola que se multiplica) |
+| 21:00 | física + participación | `multiball` ↔ poll; los polls alternan `verdadmentira` (¿Verdad o mentira?) ↔ `queprefieres` (¿Qué prefieres? con % inventados) |
 
 Objetivo del canal: crecer en seguidores y visitas. Reglas que no se negocian:
 - **Todo vídeo dura más de 61 s** (para que cuente en TikTok Creator Rewards cuando se desbloquee).
@@ -28,8 +28,10 @@ Objetivo del canal: crecer en seguidores y visitas. Reglas que no se negocian:
 3. Modelo de voz en `tunealo-motor/models/` (mismos comandos que en `OPERACION_DIARIA.md`, paso 0.3).
 4. Fecha de hoy en Madrid = D. Lee `state/extra.json`. Solo el hueco de las 21:00: si ya hay una entrada
    con `date == D` y ese `slot`, ese hueco ya está hecho: sáltalo.
-5. Formato de cada hueco: el contrario del último formato usado en ese hueco (`history`, último con ese `slot`):
-   tras `queprefieres` toca `multiball`, y tras `multiball` o `verdadmentira` toca `queprefieres`.
+5. Formato del hueco de las 21:00 (mira las entradas de `history` con `slot` 21:00):
+   - si la última fue un poll (`queprefieres` o `verdadmentira`), hoy toca `multiball`;
+   - si la última fue `multiball`, hoy toca un poll: el contrario del último poll de ese hueco
+     (tras `queprefieres` toca `verdadmentira`, y tras `verdadmentira` toca `queprefieres`).
 6. Número del vídeo `NN` = siguiente número libre de ese formato (`counters` en `state/extra.json`), dos cifras.
    Semilla del día `DS` = int(D sin guiones) % 100000 (+ NN, para no repetir si se rehace).
 
@@ -121,7 +123,7 @@ cada vídeo cambia **aspecto, gancho y sonido**:
   (`RACE_TITLE_ES/EN`, `RACE_SUB_ES/EN`, `MB_TITLE_*`, `MB_SUB_*`; en polls `title`, `intro.big`, `intro.small` y
   `intro.emoji`). Frases cortas que planteen un reto o una pregunta («¿Tu color sobrevive al embudo?», «Solo el 3 %
   acierta las 5», «¿Llegará a 2.000?»).
-- **Duración**: 61-75 s. queprefieres 6 preguntas; multiball más de 61 s (compruébalo en el `ffprobe`).
+- **Duración**: 61-75 s. queprefieres 6 preguntas; verdadmentira 5 afirmaciones; multiball más de 61 s (compruébalo en el `ffprobe`).
 - **multiball no pasa por `tools/check_opening.py`** (no tiene voz ni intro de texto): su arranque cambia con un
   `ARENA` distinto del último multiball, un `THEME` que no esté entre los 3 últimos de `history` y un título
   (`MB_TITLE_*`) y subtítulo nuevos, distintos de los de los últimos 7 días. Mira el primer fotograma en `review.jpg`
