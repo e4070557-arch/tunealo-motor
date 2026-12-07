@@ -1,0 +1,32 @@
+{
+ "lang": "en", "voice": "am_adam", "kokoro_lang": "en-us", "speed": 1.0, "theme": "forest",
+ "output_name": "WOULDYOURATHER_04_en.mp4",
+ "title": "WHICH ONE IS YOURS?", "q_label": "DILEMMA {n}/6", "or": "OR", "fake_note": "*made-up poll",
+ "intro": {"say": "Careful, there's no easy answer here: six everyday dilemmas. Which one do you keep?",
+           "cap": "CAREFUL, THERE'S NO EASY ANSWER HERE: SIX EVERYDAY DILEMMAS. WHICH ONE DO YOU KEEP?",
+           "big": "PICK ONE", "small": "NO CHEATING: JUST ONE", "emoji": "🎯", "layout": "split"},
+ "questions": [
+  {"q": "One. Cook like a top chef… or play any instrument?",
+   "A": {"emoji": "🍝", "label": "CHEF-LEVEL COOKING", "sub": ""}, "B": {"emoji": "🎸", "label": "PLAY ANYTHING", "sub": ""},
+   "pa": 51, "r_say": "Basically a tie: fifty-one percent would cook like a chef.", "r_cap": "BASICALLY A TIE: 51% WOULD COOK LIKE A CHEF."},
+  {"q": "Two. Phone battery always at a hundred… or free wifi anywhere in the world?",
+   "A": {"emoji": "🔋", "label": "INFINITE BATTERY", "sub": ""}, "B": {"emoji": "📶", "label": "FREE WIFI", "sub": "EVERYWHERE"},
+   "pa": 55, "r_say": "Fifty-five percent: infinite battery.", "r_cap": "55%: INFINITE BATTERY."},
+  {"q": "Three. Live in a huge city… or in a tiny village?",
+   "A": {"emoji": "🌆", "label": "BIG CITY", "sub": ""}, "B": {"emoji": "🏡", "label": "TINY VILLAGE", "sub": ""},
+   "pa": 47, "r_say": "Fifty-three percent: the tiny village wins by a hair.", "r_cap": "53%: THE VILLAGE WINS BY A HAIR."},
+  {"q": "Four. Sweet breakfast… or savory breakfast, for the rest of your life?",
+   "A": {"emoji": "🥐", "label": "ALWAYS SWEET", "sub": ""}, "B": {"emoji": "🥓", "label": "ALWAYS SAVORY", "sub": ""},
+   "pa": 46, "r_say": "Fifty-four percent: savory, no doubt.", "r_cap": "54%: SAVORY, NO DOUBT."},
+  {"q": "Five. Remember everything you read… or read twice as fast?",
+   "A": {"emoji": "📚", "label": "REMEMBER IT ALL", "sub": ""}, "B": {"emoji": "⚡", "label": "READ 2X FASTER", "sub": ""},
+   "pa": 68, "r_say": "Sixty-eight percent: remember it all. Easy call.", "r_cap": "68%: REMEMBER IT ALL. EASY CALL."},
+  {"q": "And the last one. Travel to space once… or to the bottom of the ocean?",
+   "A": {"emoji": "🚀", "label": "GO TO SPACE", "sub": ""}, "B": {"emoji": "🐙", "label": "OCEAN FLOOR", "sub": ""},
+   "pa": 38, "r_say": "Plot twist: sixty-two percent pick the ocean floor.", "r_cap": "PLOT TWIST: 62% PICK THE OCEAN FLOOR."}
+ ],
+ "outro": [{"say": "Count how many times you picked the same as the majority and drop your number in the comments. Did you get all six?",
+            "cap": "COUNT HOW MANY TIMES YOU PICKED THE SAME AS THE MAJORITY AND DROP YOUR NUMBER IN THE COMMENTS. ALL 6?"},
+           {"say": "Follow for tomorrow's dilemma: here, you decide.", "cap": "FOLLOW FOR TOMORROW'S DILEMMA: HERE, YOU DECIDE."}],
+ "end_big": "HOW MANY OUT OF 6?", "end_cta": "DROP IT BELOW!", "end_follow": "FOLLOW · YOU DECIDE"
+}

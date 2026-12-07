@@ -2,7 +2,7 @@
  "counters": {
   "race": 2,
   "multiball": 2,
-  "queprefieres": 3,
+  "queprefieres": 4,
   "verdadmentira": 2
  },
  "history": [
@@ -306,6 +306,58 @@
     }
    },
    "notes": "TikTok YouDecide (EN) no está en Buffer (límite de 3 canales): no programado"
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "21:00",
+   "format": "queprefieres",
+   "folder": "polls/qp04",
+   "nn": 4,
+   "theme": "forest",
+   "layout": "split",
+   "titles": {
+    "es": "¿Qué prefieres? 6 dilemas del día a día 🎯 ¿Eliges como la mayoría?",
+    "en": "Would You Rather? 6 everyday dilemmas 🎯 Do you pick like the majority?"
+   },
+   "hooks": {
+    "es": {
+     "title": "¿TÚ QUÉ ELEGIRÍAS?",
+     "big": "ELIGE UNO",
+     "small": "SIN TRAMPAS: SOLO UNO",
+     "emoji": "🎯"
+    },
+    "en": {
+     "title": "WHICH ONE IS YOURS?",
+     "big": "PICK ONE",
+     "small": "NO CHEATING: JUST ONE",
+     "emoji": "🎯"
+    }
+   },
+   "urls": {
+    "es": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/polls/QUEPREFIERES_04_es.mp4",
+    "en": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/polls/WOULDYOURATHER_04_en.mp4"
+   },
+   "buffer_ids": [
+    "6b1672ff72c41cb275c787b4",
+    "6b167300935e81f7e1d17728",
+    "6b167302863ea2ef98d4deb3"
+   ],
+   "details": {
+    "questions": [
+     "cocinar como un chef o tocar cualquier instrumento",
+     "batería del móvil siempre al cien o wifi gratis en todo el mundo",
+     "ciudad enorme o pueblo pequeño",
+     "desayuno dulce o salado para siempre",
+     "recordar todo lo que lees o leer el doble de rápido",
+     "viajar al espacio o al fondo del mar"
+    ],
+    "durations": {
+     "es": 78.73,
+     "en": 72.63
+    },
+    "theme": "forest",
+    "layout": "split"
+   }
   }
  ]
 }

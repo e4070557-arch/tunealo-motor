@@ -1,0 +1,140 @@
+{
+ "segments": [
+  {
+   "kind": "intro",
+   "say": "Atento, que aquí no hay respuesta fácil: seis dilemas del día a día. ¿Con cuál te quedas?",
+   "cap": "ATENTO, QUE AQUÍ NO HAY RESPUESTA FÁCIL: SEIS DILEMAS DEL DÍA A DÍA. ¿CON CUÁL TE QUEDAS?",
+   "gap": 0.6,
+   "start": 0.0,
+   "end": 4.959
+  },
+  {
+   "kind": "q",
+   "n": 0,
+   "say": "Uno. ¿Cocinar como un gran chef… o saber tocar cualquier instrumento?",
+   "cap": "UNO. ¿COCINAR COMO UN GRAN CHEF… O SABER TOCAR CUALQUIER INSTRUMENTO?",
+   "gap": 2.8,
+   "start": 5.559,
+   "end": 9.484
+  },
+  {
+   "kind": "r",
+   "n": 0,
+   "say": "Empate técnico: cincuenta y uno por ciento, cocinar como un chef.",
+   "cap": "EMPATE TÉCNICO: 51%, COCINAR COMO UN CHEF.",
+   "gap": 0.75,
+   "start": 12.284,
+   "end": 16.137
+  },
+  {
+   "kind": "q",
+   "n": 1,
+   "say": "Dos. ¿La batería del móvil siempre al cien… o wifi gratis en todo el mundo?",
+   "cap": "DOS. ¿LA BATERÍA DEL MÓVIL SIEMPRE AL CIEN… O WIFI GRATIS EN TODO EL MUNDO?",
+   "gap": 2.8,
+   "start": 16.887,
+   "end": 21.031
+  },
+  {
+   "kind": "r",
+   "n": 1,
+   "say": "Cincuenta y cinco por ciento: batería infinita.",
+   "cap": "55%: BATERÍA INFINITA.",
+   "gap": 0.75,
+   "start": 23.831,
+   "end": 26.692
+  },
+  {
+   "kind": "q",
+   "n": 2,
+   "say": "Tres. ¿Vivir en una ciudad enorme… o en un pueblo pequeño?",
+   "cap": "TRES. ¿VIVIR EN UNA CIUDAD ENORME… O EN UN PUEBLO PEQUEÑO?",
+   "gap": 2.8,
+   "start": 27.442,
+   "end": 30.525
+  },
+  {
+   "kind": "r",
+   "n": 2,
+   "say": "Cincuenta y tres por ciento: el pueblo pequeño gana por poco.",
+   "cap": "53%: EL PUEBLO GANA POR POCO.",
+   "gap": 0.75,
+   "start": 33.325,
+   "end": 37.059
+  },
+  {
+   "kind": "q",
+   "n": 3,
+   "say": "Cuatro. ¿Desayuno dulce… o desayuno salado, el resto de tu vida?",
+   "cap": "CUATRO. ¿DESAYUNO DULCE… O DESAYUNO SALADO, EL RESTO DE TU VIDA?",
+   "gap": 2.8,
+   "start": 37.809,
+   "end": 41.528
+  },
+  {
+   "kind": "r",
+   "n": 3,
+   "say": "Cincuenta y cuatro por ciento: salado, sin dudarlo.",
+   "cap": "54%: SALADO, SIN DUDARLO.",
+   "gap": 0.75,
+   "start": 44.328,
+   "end": 47.355
+  },
+  {
+   "kind": "q",
+   "n": 4,
+   "say": "Cinco. ¿Recordar todo lo que lees… o leer el doble de rápido?",
+   "cap": "CINCO. ¿RECORDAR TODO LO QUE LEES… O LEER EL DOBLE DE RÁPIDO?",
+   "gap": 2.8,
+   "start": 48.105,
+   "end": 51.608
+  },
+  {
+   "kind": "r",
+   "n": 4,
+   "say": "Sesenta y ocho por ciento: recordarlo todo. Ni se lo pensaron.",
+   "cap": "68%: RECORDARLO TODO. NI SE LO PENSARON.",
+   "gap": 0.75,
+   "start": 54.408,
+   "end": 58.141
+  },
+  {
+   "kind": "q",
+   "n": 5,
+   "say": "Y la última. ¿Viajar una vez al espacio… o al fondo del mar?",
+   "cap": "Y LA ÚLTIMA. ¿VIAJAR UNA VEZ AL ESPACIO… O AL FONDO DEL MAR?",
+   "gap": 2.8,
+   "start": 58.891,
+   "end": 62.166
+  },
+  {
+   "kind": "r",
+   "n": 5,
+   "say": "Sorpresa: el sesenta y dos por ciento elige el fondo del mar.",
+   "cap": "SORPRESA: EL 62% ELIGE EL FONDO DEL MAR.",
+   "gap": 0.75,
+   "start": 64.966,
+   "end": 68.424
+  },
+  {
+   "kind": "outro",
+   "n": 0,
+   "say": "Cuenta las veces que elegiste lo mismo que la mayoría y escribe tu número en comentarios. ¿Llegaste a seis?",
+   "cap": "CUENTA LAS VECES QUE ELEGISTE LO MISMO QUE LA MAYORÍA Y ESCRIBE TU NÚMERO EN COMENTARIOS. ¿LLEGASTE A 6?",
+   "gap": 0.45,
+   "start": 69.174,
+   "end": 74.907
+  },
+  {
+   "kind": "outro",
+   "n": 1,
+   "say": "Síguenos para el dilema de mañana: aquí, tú decides.",
+   "cap": "SÍGUENOS PARA EL DILEMA DE MAÑANA: AQUÍ, TÚ DECIDES.",
+   "gap": 0.45,
+   "start": 75.357,
+   "end": 78.121
+  }
+ ],
+ "duration": 78.721,
+ "boundaries_without_pause": []
+}

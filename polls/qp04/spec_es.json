@@ -1,0 +1,32 @@
+{
+ "lang": "es", "voice": "em_alex", "kokoro_lang": "es", "speed": 1.0, "theme": "forest",
+ "output_name": "QUEPREFIERES_04_es.mp4",
+ "title": "¿TÚ QUÉ ELEGIRÍAS?", "q_label": "DILEMA {n}/6", "or": "O", "fake_note": "*encuesta ficticia",
+ "intro": {"say": "Atento, que aquí no hay respuesta fácil: seis dilemas del día a día. ¿Con cuál te quedas?",
+           "cap": "ATENTO, QUE AQUÍ NO HAY RESPUESTA FÁCIL: SEIS DILEMAS DEL DÍA A DÍA. ¿CON CUÁL TE QUEDAS?",
+           "big": "ELIGE UNO", "small": "SIN TRAMPAS: SOLO UNO", "emoji": "🎯", "layout": "split"},
+ "questions": [
+  {"q": "Uno. ¿Cocinar como un gran chef… o saber tocar cualquier instrumento?",
+   "A": {"emoji": "🍝", "label": "COCINAR DE CHEF", "sub": ""}, "B": {"emoji": "🎸", "label": "TOCAR DE TODO", "sub": ""},
+   "pa": 51, "r_say": "Empate técnico: cincuenta y uno por ciento, cocinar como un chef.", "r_cap": "EMPATE TÉCNICO: 51%, COCINAR COMO UN CHEF."},
+  {"q": "Dos. ¿La batería del móvil siempre al cien… o wifi gratis en todo el mundo?",
+   "A": {"emoji": "🔋", "label": "BATERÍA INFINITA", "sub": ""}, "B": {"emoji": "📶", "label": "WIFI GRATIS", "sub": "EN TODO EL MUNDO"},
+   "pa": 55, "r_say": "Cincuenta y cinco por ciento: batería infinita.", "r_cap": "55%: BATERÍA INFINITA."},
+  {"q": "Tres. ¿Vivir en una ciudad enorme… o en un pueblo pequeño?",
+   "A": {"emoji": "🌆", "label": "GRAN CIUDAD", "sub": ""}, "B": {"emoji": "🏡", "label": "PUEBLO PEQUEÑO", "sub": ""},
+   "pa": 47, "r_say": "Cincuenta y tres por ciento: el pueblo pequeño gana por poco.", "r_cap": "53%: EL PUEBLO GANA POR POCO."},
+  {"q": "Cuatro. ¿Desayuno dulce… o desayuno salado, el resto de tu vida?",
+   "A": {"emoji": "🥐", "label": "SIEMPRE DULCE", "sub": ""}, "B": {"emoji": "🥓", "label": "SIEMPRE SALADO", "sub": ""},
+   "pa": 46, "r_say": "Cincuenta y cuatro por ciento: salado, sin dudarlo.", "r_cap": "54%: SALADO, SIN DUDARLO."},
+  {"q": "Cinco. ¿Recordar todo lo que lees… o leer el doble de rápido?",
+   "A": {"emoji": "📚", "label": "RECORDARLO TODO", "sub": ""}, "B": {"emoji": "⚡", "label": "LEER AL DOBLE", "sub": ""},
+   "pa": 68, "r_say": "Sesenta y ocho por ciento: recordarlo todo. Ni se lo pensaron.", "r_cap": "68%: RECORDARLO TODO. NI SE LO PENSARON."},
+  {"q": "Y la última. ¿Viajar una vez al espacio… o al fondo del mar?",
+   "A": {"emoji": "🚀", "label": "IR AL ESPACIO", "sub": ""}, "B": {"emoji": "🐙", "label": "FONDO DEL MAR", "sub": ""},
+   "pa": 38, "r_say": "Sorpresa: el sesenta y dos por ciento elige el fondo del mar.", "r_cap": "SORPRESA: EL 62% ELIGE EL FONDO DEL MAR."}
+ ],
+ "outro": [{"say": "Cuenta las veces que elegiste lo mismo que la mayoría y escribe tu número en comentarios. ¿Llegaste a seis?",
+            "cap": "CUENTA LAS VECES QUE ELEGISTE LO MISMO QUE LA MAYORÍA Y ESCRIBE TU NÚMERO EN COMENTARIOS. ¿LLEGASTE A 6?"},
+           {"say": "Síguenos para el dilema de mañana: aquí, tú decides.", "cap": "SÍGUENOS PARA EL DILEMA DE MAÑANA: AQUÍ, TÚ DECIDES."}],
+ "end_big": "¿CUÁNTOS DE 6?", "end_cta": "¡ESCRÍBELO ABAJO!", "end_follow": "SÍGUENOS · TÚ DECIDES"
+}

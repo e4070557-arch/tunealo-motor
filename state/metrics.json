@@ -4,6 +4,25 @@
   "youtube": "YPP nivel 1: 500 suscriptores + 3 vídeos/90 días + 3M visitas de Shorts/90 días; anuncios: 1.000 + 10M Shorts/90 días (20M desde el 1-feb-2027)"
  },
  "weekly": [
-  {"date": "2026-12-04", "tiktok_es_followers": 7, "tiktok_en_followers": 4, "yt_es_subs": 26, "yt_en_subs": 1, "yt_es_views_7d": 1052, "yt_en_views_7d": 23, "note": "línea base"}
+  {
+   "date": "2026-12-04",
+   "tiktok_es_followers": 7,
+   "tiktok_en_followers": 4,
+   "yt_es_subs": 26,
+   "yt_en_subs": 1,
+   "yt_es_views_7d": 1052,
+   "yt_en_views_7d": 23,
+   "note": "línea base"
+  },
+  {
+   "date": "2026-12-07",
+   "tiktok_es_followers": 21,
+   "tiktok_en_followers": 12,
+   "yt_es_subs": 43,
+   "yt_en_subs": 3,
+   "yt_es_views_7d": 6862,
+   "yt_en_views_7d": 89,
+   "note": "Semana 30-nov a 6-dic (Windsor). TikTok ES: la bola que se multiplica tuvo el mayor tiempo medio (14,7-17,9 s) y el vídeo con más likes (37); Reinicio 9-10 s y 20-30 likes; polls 7-10 s (vm02 10,1 s el mejor poll) y el ¿Qué prefieres? del 3-dic, 23 comentarios (récord); Tunealo ~6,5 s pero 3-9 comentarios fijos por sus votos; carrera 6-7,6 s y 7-10 comentarios. YouTube ES: Tunealo CAP1 1.355 visitas/45 s, Reinicio ~1.150 visitas/31-36 s, polls ~1.000 visitas con la mejor retención (Verdad o mentira 7 datos: 61 s de media, 31 likes). EN casi sin tracción (YT EN 89 visitas). Objetivos: TikTok ES 21 seguidores (lejos de ~2.000 Shop y 10.000 Creator Rewards); YT ES 43 suscriptores de 500 para YPP; ritmo ~6.900 visitas/semana en YT ES frente a 3M/90 días. Ajuste: los polls retienen bien en YouTube; en TikTok el gancho visual de física retenía más, así que los arranques de los polls deben ser más visuales (layouts nuevos)."
+  }
  ]
 }

@@ -1,0 +1,140 @@
+{
+ "segments": [
+  {
+   "kind": "intro",
+   "say": "Careful, there's no easy answer here: six everyday dilemmas. Which one do you keep?",
+   "cap": "CAREFUL, THERE'S NO EASY ANSWER HERE: SIX EVERYDAY DILEMMAS. WHICH ONE DO YOU KEEP?",
+   "gap": 0.6,
+   "start": 0.0,
+   "end": 4.36
+  },
+  {
+   "kind": "q",
+   "n": 0,
+   "say": "One. Cook like a top chef… or play any instrument?",
+   "cap": "ONE. COOK LIKE A TOP CHEF… OR PLAY ANY INSTRUMENT?",
+   "gap": 2.8,
+   "start": 4.96,
+   "end": 7.646
+  },
+  {
+   "kind": "r",
+   "n": 0,
+   "say": "Basically a tie: fifty-one percent would cook like a chef.",
+   "cap": "BASICALLY A TIE: 51% WOULD COOK LIKE A CHEF.",
+   "gap": 0.75,
+   "start": 10.446,
+   "end": 13.649
+  },
+  {
+   "kind": "q",
+   "n": 1,
+   "say": "Two. Phone battery always at a hundred… or free wifi anywhere in the world?",
+   "cap": "TWO. PHONE BATTERY ALWAYS AT A HUNDRED… OR FREE WIFI ANYWHERE IN THE WORLD?",
+   "gap": 2.8,
+   "start": 14.399,
+   "end": 18.684
+  },
+  {
+   "kind": "r",
+   "n": 1,
+   "say": "Fifty-five percent: infinite battery.",
+   "cap": "55%: INFINITE BATTERY.",
+   "gap": 0.75,
+   "start": 21.484,
+   "end": 23.675
+  },
+  {
+   "kind": "q",
+   "n": 2,
+   "say": "Three. Live in a huge city… or in a tiny village?",
+   "cap": "THREE. LIVE IN A HUGE CITY… OR IN A TINY VILLAGE?",
+   "gap": 2.8,
+   "start": 24.425,
+   "end": 27.166
+  },
+  {
+   "kind": "r",
+   "n": 2,
+   "say": "Fifty-three percent: the tiny village wins by a hair.",
+   "cap": "53%: THE VILLAGE WINS BY A HAIR.",
+   "gap": 0.75,
+   "start": 29.966,
+   "end": 32.996
+  },
+  {
+   "kind": "q",
+   "n": 3,
+   "say": "Four. Sweet breakfast… or savory breakfast, for the rest of your life?",
+   "cap": "FOUR. SWEET BREAKFAST… OR SAVORY BREAKFAST, FOR THE REST OF YOUR LIFE?",
+   "gap": 2.8,
+   "start": 33.746,
+   "end": 37.427
+  },
+  {
+   "kind": "r",
+   "n": 3,
+   "say": "Fifty-four percent: savory, no doubt.",
+   "cap": "54%: SAVORY, NO DOUBT.",
+   "gap": 0.75,
+   "start": 40.227,
+   "end": 42.505
+  },
+  {
+   "kind": "q",
+   "n": 4,
+   "say": "Five. Remember everything you read… or read twice as fast?",
+   "cap": "FIVE. REMEMBER EVERYTHING YOU READ… OR READ TWICE AS FAST?",
+   "gap": 2.8,
+   "start": 43.255,
+   "end": 46.364
+  },
+  {
+   "kind": "r",
+   "n": 4,
+   "say": "Sixty-eight percent: remember it all. Easy call.",
+   "cap": "68%: REMEMBER IT ALL. EASY CALL.",
+   "gap": 0.75,
+   "start": 49.164,
+   "end": 51.733
+  },
+  {
+   "kind": "q",
+   "n": 5,
+   "say": "And the last one. Travel to space once… or to the bottom of the ocean?",
+   "cap": "AND THE LAST ONE. TRAVEL TO SPACE ONCE… OR TO THE BOTTOM OF THE OCEAN?",
+   "gap": 2.8,
+   "start": 52.483,
+   "end": 56.327
+  },
+  {
+   "kind": "r",
+   "n": 5,
+   "say": "Plot twist: sixty-two percent pick the ocean floor.",
+   "cap": "PLOT TWIST: 62% PICK THE OCEAN FLOOR.",
+   "gap": 0.75,
+   "start": 59.127,
+   "end": 62.138
+  },
+  {
+   "kind": "outro",
+   "n": 0,
+   "say": "Count how many times you picked the same as the majority and drop your number in the comments. Did you get all six?",
+   "cap": "COUNT HOW MANY TIMES YOU PICKED THE SAME AS THE MAJORITY AND DROP YOUR NUMBER IN THE COMMENTS. ALL 6?",
+   "gap": 0.45,
+   "start": 62.888,
+   "end": 68.913
+  },
+  {
+   "kind": "outro",
+   "n": 1,
+   "say": "Follow for tomorrow's dilemma: here, you decide.",
+   "cap": "FOLLOW FOR TOMORROW'S DILEMMA: HERE, YOU DECIDE.",
+   "gap": 0.45,
+   "start": 69.363,
+   "end": 72.024
+  }
+ ],
+ "duration": 72.624,
+ "boundaries_without_pause": []
+}
