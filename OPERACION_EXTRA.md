@@ -65,7 +65,7 @@ número final: «¿LLEGARÁ A 2000?». El número final está en `sim.json` → 
 
 ### queprefieres → carpeta `polls/qpNN`  |  verdadmentira → carpeta `polls/vmNN`
 Escribe tú `spec_es.json` y `spec_en.json` copiando la estructura de `polls/qp02/` (queprefieres) o de
-`polls/test_tf/spec_es.json` (verdadmentira, `"mode": "tf"`). Claves: `voice` (em_alex / am_adam),
+`polls/test_tf/spec_es.json` (verdadmentira, `"mode": "tf"`). Claves: `voice` (em_santa / am_santa),
 `kokoro_lang` (es / en-us), `output_name` (`QUEPREFIERES_NN_es.mp4`, `WOULDYOURATHER_NN_en.mp4`,
 `VERDADOMENTIRA_NN_es.mp4`, `TRUEORFALSE_NN_en.mp4`), `title`, `q_label` («PREGUNTA {n}/7»), `or`,
 `fake_note` («*encuesta ficticia» / «*made-up poll» / «*porcentajes ficticios» / «*made-up percentages»),

@@ -2,12 +2,12 @@ import json, os, unicodedata
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BIBLE = json.load(open(os.path.join(ROOT, "bible.json"), encoding="utf-8"))
 LANG_CFG = {
-    "es": dict(voice="em_alex", kokoro_lang="es", sign="TALLER", prefix="CHATARRA", series="Tunealo",
+    "es": dict(voice="em_santa", kokoro_lang="es", sign="TALLER", prefix="CHATARRA", series="Tunealo",
                day="DÍA {n}/30", money="{m} $", hud="EPISODIO {n}  ·  DÍA {n}/30  ·  {m} $",
                day1="DÍA 1", today="HOY", vote="¡VOTA EN COMENTARIOS!",
                chose="VOSOTROS ELEGISTEIS", leo="NADIE VOTÓ: LEO ELIGE", tie="EMPATE: LEO ELIGE",
                yt_title="Tunealo -- CAP {n} -- {hook}", own_users=["tudecides01011", "TuDecides"]),
-    "en": dict(voice="am_adam", kokoro_lang="en-us", sign="GARAGE", prefix="JUNKER", series="Junker",
+    "en": dict(voice="am_santa", kokoro_lang="en-us", sign="GARAGE", prefix="JUNKER", series="Junker",
                day="DAY {n}/30", money="${m}", hud="EPISODE {n}  ·  DAY {n}/30  ·  ${m}",
                day1="DAY 1", today="TODAY", vote="VOTE IN THE COMMENTS!",
                chose="YOU CHOSE", leo="NO VOTES: LEO PICKS", tie="TIE: LEO PICKS",

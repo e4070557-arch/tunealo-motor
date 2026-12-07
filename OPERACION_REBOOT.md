@@ -59,7 +59,7 @@ Solo si `N > 1`. Para cada idioma, el episodio que cierra la votación es `histo
 
 ## 3. Voz, revisión y render (por idioma)
 ```
-python3 reboot/episode.py reboot/episodes/epNN LANG voice     # Kokoro: em_alex (es) / am_adam (en)
+python3 reboot/episode.py reboot/episodes/epNN LANG voice     # Kokoro: em_santa (es) / am_santa (en)
 python3 reboot/episode.py reboot/episodes/epNN LANG stills    # -> reboot/episodes/epNN/out_LANG/review.jpg
 python3 reboot/episode.py reboot/episodes/epNN LANG render    # escenas + mp4 + comprobación
 ```
