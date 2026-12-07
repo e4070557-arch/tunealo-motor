@@ -1,0 +1,62 @@
+{
+ "after_patches": [
+  {
+   "finish": "primer",
+   "body": [
+    150,
+    152,
+    150
+   ],
+   "front_door": [
+    150,
+    152,
+    150
+   ],
+   "rear_door": [
+    150,
+    152,
+    150
+   ],
+   "rust": false,
+   "dents": false
+  },
+  {
+   "finish": "gloss",
+   "body": [
+    38,
+    40,
+    46
+   ],
+   "front_door": [
+    38,
+    40,
+    46
+   ],
+   "rear_door": [
+    38,
+    40,
+    46
+   ],
+   "rust": false,
+   "dents": false
+  },
+  {
+   "rims": "chrome",
+   "hubcap_missing": false
+  },
+  {
+   "headlight": "round"
+  }
+ ],
+ "winner_letter": "A",
+ "votes": {
+  "A": 4,
+  "B": 2,
+  "letter": "A",
+  "by": "votes"
+ },
+ "options": [
+  "TINTADOS",
+  "CLAROS"
+ ]
+}
