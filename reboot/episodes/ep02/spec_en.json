@@ -12,7 +12,6 @@
   "KEY",
   "AWAKE"
  ],
- "draft": "BORRADOR escrito para el caso de que gane A (LUCÍA/LUCIA) en el episodio 1. Si ganó B o nadie votó, adáptalo según OPERACION_REBOOT.md antes de generar la voz.",
  "phrases": [
   "An envelope with Daniel's name… in the handwriting of a friend who no longer exists.",
   "The alarm rings: seven fourteen, Tuesday, December first.",
@@ -23,7 +22,7 @@
   "and someone is erased from the world.",
   "First it was Marcos, his best friend.",
   "Now no one remembers him.",
-  "You chose for him to talk to Lucia,",
+  "This time, the loop decided: he would talk to Lucia,",
   "Marcos's sister.",
   "Daniel knocked on her door at eight.",
   "Lucia opened it with red eyes.",
@@ -106,7 +105,7 @@
    "at": 9,
    "check_at": [
     9,
-    2
+    5
    ],
    "sub_at": 10
   },
@@ -189,7 +188,7 @@
   "q": "WHAT SHOULD DANIEL DO?",
   "vote": "VOTE IN THE COMMENTS!",
   "tom": "YOUR VOTE DECIDES!",
-  "chose": "YOU CHOSE",
+  "chose": "THE LOOP DECIDED",
   "chosen": "a",
   "a1": "LUCIA",
   "a1s": [
