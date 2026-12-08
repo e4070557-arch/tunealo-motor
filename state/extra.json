@@ -1,7 +1,7 @@
 {
  "counters": {
   "race": 2,
-  "multiball": 2,
+  "multiball": 3,
   "queprefieres": 4,
   "verdadmentira": 2
  },
@@ -358,6 +358,73 @@
     "theme": "forest",
     "layout": "split"
    }
+  },
+  {
+   "date": "2026-12-08",
+   "slot": "21:00",
+   "format": "multiball",
+   "folder": "satisfying/s03",
+   "nn": 3,
+   "theme": "neon",
+   "titles": {
+    "es": "Una bola contra dos sierras: cada corte la multiplica ¿llega a 1.500? #satisfying",
+    "en": "One ball vs two saws: every cut multiplies it, can it hit 1,500? #satisfying"
+   },
+   "hooks": {
+    "es": {
+     "title": "UNA BOLA CONTRA DOS SIERRAS",
+     "sub": "SI TOCA UNA SIERRA, SE MULTIPLICA",
+     "end1": "¿LLEGASTE A VER LAS 1.500?"
+    },
+    "en": {
+     "title": "ONE BALL VS TWO SAWS",
+     "sub": "IF A SAW TOUCHES IT, IT MULTIPLIES",
+     "end1": "DID YOU STAY FOR ALL 1,500?"
+    }
+   },
+   "urls": {
+    "es": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/satisfying/MULTIPLICA_03_es.mp4",
+    "en": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/satisfying/MULTIPLY_03_en.mp4"
+   },
+   "buffer_ids": [
+    "6b17c5180d89778d6200c8d0",
+    "6b17c519413a550e6a19d791",
+    "6b17c519413a550e6a19d7e5"
+   ],
+   "details": {
+    "seed": 0,
+    "day_seed": 61211,
+    "params": {
+     "CAP": 1500,
+     "BR": 9.0,
+     "OMEGA": 1.090686148951569,
+     "SPAN": 0.767944870877505,
+     "COOL": 3.7595576141031337,
+     "DEEP": 2.393898677397183,
+     "NCRUSH": 1,
+     "HUE0": 0.46628125981960755,
+     "KICK": 718.6293861086313,
+     "ARENA": "blade",
+     "NSIDES": 6,
+     "SPIKED": 1,
+     "NBLADE": 2,
+     "NPEG": 4,
+     "PRING": 0.55,
+     "PEGR": 28.0,
+     "CPEG": 0,
+     "NPINZ": 1,
+     "PER": 2.0,
+     "AMAX": 1.0471975511965976,
+     "NPIST": 3,
+     "PD": 242.00000000000003,
+     "HR": 62.0,
+     "GH": 1250.0,
+     "SWIRL": 0.32
+    },
+    "t_cap": 55.85,
+    "duration": 64.1
+   },
+   "notes": "TikTok TuDecides (ES) programado en Buffer; TikTok YouDecide (EN) no está en Buffer (límite de 3 canales): no programado"
   }
  ]
 }
