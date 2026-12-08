@@ -1,5 +1,5 @@
 {
- "ep_published": 1,
+ "ep_published": 2,
  "history": [
   {
    "ep": 1,
@@ -18,6 +18,19 @@
     1,
     0
    ]
+  },
+  {
+   "ep": 2,
+   "date": "2026-12-08",
+   "options": [
+    "LLAVE",
+    "DESPIERTO"
+   ],
+   "title": "Reinicio -- CAP 2 -- Un sobre para Daniel",
+   "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-motor/main/reboot/videos/ep02/REINICIO_ep02_es.mp4",
+   "winner_letter": null,
+   "tiktok_id": null,
+   "youtube_id": null
   }
  ]
 }
