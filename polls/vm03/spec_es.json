@@ -1,0 +1,126 @@
+{
+ "mode": "tf",
+ "lang": "es",
+ "voice": "em_santa",
+ "kokoro_lang": "es",
+ "speed": 1.0,
+ "theme": "retro",
+ "output_name": "VERDADOMENTIRA_03_es.mp4",
+ "title": "¿MITO O REALIDAD?",
+ "q_label": "DATO {n}/5",
+ "or": "O",
+ "fake_note": "*porcentajes ficticios",
+ "intro": {
+  "say": "Luces fuera. Cinco afirmaciones: unas son verdad y otras, puro mito. ¿Sabes cuál es cuál?",
+  "cap": "LUCES FUERA. 5 AFIRMACIONES: UNAS SON VERDAD Y OTRAS, PURO MITO. ¿SABES CUÁL ES CUÁL?",
+  "big": "5 TRAMPAS",
+  "small": "¿CUÁNTAS ESQUIVAS?",
+  "emoji": "🔦",
+  "layout": "spotlight"
+ },
+ "questions": [
+  {
+   "q": "Uno. Los tiburones ya existían antes que los árboles. ¿Verdad… o mentira?",
+   "statement": "Los tiburones ya existían antes que los árboles.",
+   "answer": "A",
+   "A": {
+    "emoji": "👍",
+    "label": "VERDAD",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "👎",
+    "label": "MENTIRA",
+    "sub": ""
+   },
+   "pa": 31,
+   "r_say": "¡Verdad! Solo el treinta y uno por ciento acertó: los tiburones llevan más de cuatrocientos millones de años en el mar.",
+   "r_cap": "¡VERDAD! SOLO EL 31% ACERTÓ: LOS TIBURONES LLEVAN MÁS DE 400 MILLONES DE AÑOS EN EL MAR."
+  },
+  {
+   "q": "Dos. Los avestruces esconden la cabeza bajo tierra cuando tienen miedo. ¿Verdad… o mentira?",
+   "statement": "Los avestruces esconden la cabeza bajo tierra cuando tienen miedo.",
+   "answer": "B",
+   "A": {
+    "emoji": "👍",
+    "label": "VERDAD",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "👎",
+    "label": "MENTIRA",
+    "sub": ""
+   },
+   "pa": 62,
+   "r_say": "¡Mentira! El sesenta y dos por ciento cayó: se tumban pegados al suelo para esconderse.",
+   "r_cap": "¡MENTIRA! EL 62% CAYÓ: SE TUMBAN PEGADOS AL SUELO PARA ESCONDERSE."
+  },
+  {
+   "q": "Tres. Los flamencos son rosas por lo que comen. ¿Verdad… o mentira?",
+   "statement": "Los flamencos son rosas por lo que comen.",
+   "answer": "A",
+   "A": {
+    "emoji": "👍",
+    "label": "VERDAD",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "👎",
+    "label": "MENTIRA",
+    "sub": ""
+   },
+   "pa": 44,
+   "r_say": "¡Verdad! Lo que comen tiene pigmentos que les tiñen las plumas.",
+   "r_cap": "¡VERDAD! LO QUE COMEN TIENE PIGMENTOS QUE LES TIÑEN LAS PLUMAS."
+  },
+  {
+   "q": "Cuatro. Los perros solo ven en blanco y negro. ¿Verdad… o mentira?",
+   "statement": "Los perros solo ven en blanco y negro.",
+   "answer": "B",
+   "A": {
+    "emoji": "👍",
+    "label": "VERDAD",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "👎",
+    "label": "MENTIRA",
+    "sub": ""
+   },
+   "pa": 57,
+   "r_say": "¡Mentira! Ven menos colores, pero distinguen azules y amarillos.",
+   "r_cap": "¡MENTIRA! VEN MENOS COLORES, PERO DISTINGUEN AZULES Y AMARILLOS."
+  },
+  {
+   "q": "Y la última. Dentro del cuerpo, la sangre de las venas es azul. ¿Verdad… o mentira?",
+   "statement": "Dentro del cuerpo, la sangre de las venas es azul.",
+   "answer": "B",
+   "A": {
+    "emoji": "👍",
+    "label": "VERDAD",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "👎",
+    "label": "MENTIRA",
+    "sub": ""
+   },
+   "pa": 48,
+   "r_say": "¡Mentira! Siempre es roja: las venas solo parecen azules a través de la piel.",
+   "r_cap": "¡MENTIRA! SIEMPRE ES ROJA: LAS VENAS SOLO PARECEN AZULES A TRAVÉS DE LA PIEL."
+  }
+ ],
+ "outro": [
+  {
+   "say": "Cuenta tus aciertos y déjalos en comentarios. ¿Llegaste a cinco?",
+   "cap": "CUENTA TUS ACIERTOS Y DÉJALOS EN COMENTARIOS. ¿LLEGASTE A 5?"
+  },
+  {
+   "say": "Mañana, más. Síguenos: aquí, tú decides.",
+   "cap": "MAÑANA, MÁS. SÍGUENOS: AQUÍ, TÚ DECIDES."
+  }
+ ],
+ "end_big": "¿CUÁNTAS ESQUIVASTE?",
+ "end_cta": "¡COMENTA TU NOTA!",
+ "end_follow": "SÍGUENOS · TÚ DECIDES"
+}

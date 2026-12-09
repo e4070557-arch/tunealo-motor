@@ -1,0 +1,126 @@
+{
+ "mode": "tf",
+ "lang": "en",
+ "voice": "am_santa",
+ "kokoro_lang": "en-us",
+ "speed": 1.0,
+ "theme": "retro",
+ "output_name": "TRUEORFALSE_03_en.mp4",
+ "title": "MYTH OR REALITY?",
+ "q_label": "CLAIM {n}/5",
+ "or": "OR",
+ "fake_note": "*made-up percentages",
+ "intro": {
+  "say": "Lights down. Five claims: some are true, some are pure myth. Can you tell which is which?",
+  "cap": "LIGHTS DOWN. 5 CLAIMS: SOME ARE TRUE, SOME ARE PURE MYTH. CAN YOU TELL WHICH IS WHICH?",
+  "big": "5 TRAPS",
+  "small": "HOW MANY CAN YOU DODGE?",
+  "emoji": "🔦",
+  "layout": "spotlight"
+ },
+ "questions": [
+  {
+   "q": "One. Sharks were around before trees. True… or false?",
+   "statement": "Sharks were around before trees.",
+   "answer": "A",
+   "A": {
+    "emoji": "👍",
+    "label": "TRUE",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "👎",
+    "label": "FALSE",
+    "sub": ""
+   },
+   "pa": 31,
+   "r_say": "True! Only thirty-one percent knew it: sharks have been in the sea for over four hundred million years.",
+   "r_cap": "TRUE! ONLY 31% KNEW IT: SHARKS HAVE BEEN IN THE SEA FOR OVER 400 MILLION YEARS."
+  },
+  {
+   "q": "Two. Ostriches bury their heads in the sand when they're scared. True… or false?",
+   "statement": "Ostriches bury their heads in the sand when they're scared.",
+   "answer": "B",
+   "A": {
+    "emoji": "👍",
+    "label": "TRUE",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "👎",
+    "label": "FALSE",
+    "sub": ""
+   },
+   "pa": 62,
+   "r_say": "False! Sixty-two percent fell for it: they lie flat against the ground to hide.",
+   "r_cap": "FALSE! 62% FELL FOR IT: THEY LIE FLAT AGAINST THE GROUND TO HIDE."
+  },
+  {
+   "q": "Three. Flamingos are pink because of what they eat. True… or false?",
+   "statement": "Flamingos are pink because of what they eat.",
+   "answer": "A",
+   "A": {
+    "emoji": "👍",
+    "label": "TRUE",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "👎",
+    "label": "FALSE",
+    "sub": ""
+   },
+   "pa": 44,
+   "r_say": "True! Pigments in their food dye their feathers pink.",
+   "r_cap": "TRUE! PIGMENTS IN THEIR FOOD DYE THEIR FEATHERS PINK."
+  },
+  {
+   "q": "Four. Dogs only see in black and white. True… or false?",
+   "statement": "Dogs only see in black and white.",
+   "answer": "B",
+   "A": {
+    "emoji": "👍",
+    "label": "TRUE",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "👎",
+    "label": "FALSE",
+    "sub": ""
+   },
+   "pa": 57,
+   "r_say": "False! They see fewer colors, but they can tell blues and yellows apart.",
+   "r_cap": "FALSE! THEY SEE FEWER COLORS, BUT THEY CAN TELL BLUES AND YELLOWS APART."
+  },
+  {
+   "q": "And the last one. Inside your body, the blood in your veins is blue. True… or false?",
+   "statement": "Inside your body, the blood in your veins is blue.",
+   "answer": "B",
+   "A": {
+    "emoji": "👍",
+    "label": "TRUE",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "👎",
+    "label": "FALSE",
+    "sub": ""
+   },
+   "pa": 48,
+   "r_say": "False! Blood is always red: veins only look blue through your skin.",
+   "r_cap": "FALSE! BLOOD IS ALWAYS RED: VEINS ONLY LOOK BLUE THROUGH YOUR SKIN."
+  }
+ ],
+ "outro": [
+  {
+   "say": "Count your right answers and drop them in the comments. Did you get all five?",
+   "cap": "COUNT YOUR RIGHT ANSWERS AND DROP THEM IN THE COMMENTS. DID YOU GET ALL 5?"
+  },
+  {
+   "say": "More tomorrow. Follow along: here, you decide.",
+   "cap": "MORE TOMORROW. FOLLOW ALONG: HERE, YOU DECIDE."
+  }
+ ],
+ "end_big": "HOW MANY DID YOU DODGE?",
+ "end_cta": "COMMENT YOUR SCORE!",
+ "end_follow": "FOLLOW · YOU DECIDE"
+}

@@ -3,7 +3,7 @@
   "race": 2,
   "multiball": 3,
   "queprefieres": 4,
-  "verdadmentira": 2
+  "verdadmentira": 3
  },
  "history": [
   {
@@ -425,6 +425,59 @@
     "duration": 64.1
    },
    "notes": "TikTok TuDecides (ES) programado en Buffer; TikTok YouDecide (EN) no está en Buffer (límite de 3 canales): no programado"
+  },
+  {
+   "date": "2026-12-09",
+   "slot": "21:00",
+   "format": "verdadmentira",
+   "folder": "polls/vm03",
+   "nn": 3,
+   "theme": "retro",
+   "layout": "spotlight",
+   "titles": {
+    "es": "¿Verdad o mentira? 5 mitos que te van a pillar 🔦 ¿Cuántos aciertas?",
+    "en": "True or False? 5 myths that will catch you out 🔦 How many can you get?"
+   },
+   "hooks": {
+    "es": {
+     "title": "¿MITO O REALIDAD?",
+     "big": "5 TRAMPAS",
+     "small": "¿CUÁNTAS ESQUIVAS?",
+     "emoji": "🔦"
+    },
+    "en": {
+     "title": "MYTH OR REALITY?",
+     "big": "5 TRAPS",
+     "small": "HOW MANY CAN YOU DODGE?",
+     "emoji": "🔦"
+    }
+   },
+   "urls": {
+    "es": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/polls/VERDADOMENTIRA_03_es.mp4",
+    "en": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/polls/TRUEORFALSE_03_en.mp4"
+   },
+   "buffer_ids": [
+    "6b1915b096abc2fa6e819162",
+    "6b1915b896abc2fa6e81951b",
+    "6b1915b8a4122246e0ef4142"
+   ],
+   "details": {
+    "statements": [
+     "Los tiburones ya existían antes que los árboles. (V)",
+     "Los avestruces esconden la cabeza bajo tierra cuando tienen miedo. (M)",
+     "Los flamencos son rosas por lo que comen. (V)",
+     "Los perros solo ven en blanco y negro. (M)",
+     "Dentro del cuerpo, la sangre de las venas es azul. (M)"
+    ],
+    "durations": {
+     "es": 75.78,
+     "en": 79.09
+    },
+    "theme": "retro",
+    "layout": "spotlight",
+    "voice": "em_santa/am_santa"
+   },
+   "notes": "Programado 21:00: YouTube TuDecides, YouTube YouDecide, TikTok TuDecides. TikTok YouDecide (EN) no está en Buffer."
   }
  ]
 }

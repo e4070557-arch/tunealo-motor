@@ -1,0 +1,122 @@
+{
+ "segments": [
+  {
+   "kind": "intro",
+   "say": "Lights down. Five claims: some are true, some are pure myth. Can you tell which is which?",
+   "cap": "LIGHTS DOWN. 5 CLAIMS: SOME ARE TRUE, SOME ARE PURE MYTH. CAN YOU TELL WHICH IS WHICH?",
+   "gap": 0.6,
+   "start": 0.0,
+   "end": 5.508
+  },
+  {
+   "kind": "q",
+   "n": 0,
+   "say": "One. Sharks were around before trees. True… or false?",
+   "cap": "ONE. SHARKS WERE AROUND BEFORE TREES. TRUE… OR FALSE?",
+   "gap": 2.8,
+   "start": 6.108,
+   "end": 9.841
+  },
+  {
+   "kind": "r",
+   "n": 0,
+   "say": "True! Only thirty-one percent knew it: sharks have been in the sea for over four hundred million years.",
+   "cap": "TRUE! ONLY 31% KNEW IT: SHARKS HAVE BEEN IN THE SEA FOR OVER 400 MILLION YEARS.",
+   "gap": 0.75,
+   "start": 12.641,
+   "end": 18.693
+  },
+  {
+   "kind": "q",
+   "n": 1,
+   "say": "Two. Ostriches bury their heads in the sand when they're scared. True… or false?",
+   "cap": "TWO. OSTRICHES BURY THEIR HEADS IN THE SAND WHEN THEY'RE SCARED. TRUE… OR FALSE?",
+   "gap": 2.8,
+   "start": 19.443,
+   "end": 24.744
+  },
+  {
+   "kind": "r",
+   "n": 1,
+   "say": "False! Sixty-two percent fell for it: they lie flat against the ground to hide.",
+   "cap": "FALSE! 62% FELL FOR IT: THEY LIE FLAT AGAINST THE GROUND TO HIDE.",
+   "gap": 0.75,
+   "start": 27.544,
+   "end": 32.538
+  },
+  {
+   "kind": "q",
+   "n": 2,
+   "say": "Three. Flamingos are pink because of what they eat. True… or false?",
+   "cap": "THREE. FLAMINGOS ARE PINK BECAUSE OF WHAT THEY EAT. TRUE… OR FALSE?",
+   "gap": 2.8,
+   "start": 33.288,
+   "end": 37.799
+  },
+  {
+   "kind": "r",
+   "n": 2,
+   "say": "True! Pigments in their food dye their feathers pink.",
+   "cap": "TRUE! PIGMENTS IN THEIR FOOD DYE THEIR FEATHERS PINK.",
+   "gap": 0.75,
+   "start": 40.599,
+   "end": 43.801
+  },
+  {
+   "kind": "q",
+   "n": 3,
+   "say": "Four. Dogs only see in black and white. True… or false?",
+   "cap": "FOUR. DOGS ONLY SEE IN BLACK AND WHITE. TRUE… OR FALSE?",
+   "gap": 2.8,
+   "start": 44.551,
+   "end": 48.609
+  },
+  {
+   "kind": "r",
+   "n": 3,
+   "say": "False! They see fewer colors, but they can tell blues and yellows apart.",
+   "cap": "FALSE! THEY SEE FEWER COLORS, BUT THEY CAN TELL BLUES AND YELLOWS APART.",
+   "gap": 0.75,
+   "start": 51.409,
+   "end": 56.223
+  },
+  {
+   "kind": "q",
+   "n": 4,
+   "say": "And the last one. Inside your body, the blood in your veins is blue. True… or false?",
+   "cap": "AND THE LAST ONE. INSIDE YOUR BODY, THE BLOOD IN YOUR VEINS IS BLUE. TRUE… OR FALSE?",
+   "gap": 2.8,
+   "start": 56.973,
+   "end": 62.402
+  },
+  {
+   "kind": "r",
+   "n": 4,
+   "say": "False! Blood is always red: veins only look blue through your skin.",
+   "cap": "FALSE! BLOOD IS ALWAYS RED: VEINS ONLY LOOK BLUE THROUGH YOUR SKIN.",
+   "gap": 0.75,
+   "start": 65.202,
+   "end": 69.704
+  },
+  {
+   "kind": "outro",
+   "n": 0,
+   "say": "Count your right answers and drop them in the comments. Did you get all five?",
+   "cap": "COUNT YOUR RIGHT ANSWERS AND DROP THEM IN THE COMMENTS. DID YOU GET ALL 5?",
+   "gap": 0.45,
+   "start": 70.454,
+   "end": 75.021
+  },
+  {
+   "kind": "outro",
+   "n": 1,
+   "say": "More tomorrow. Follow along: here, you decide.",
+   "cap": "MORE TOMORROW. FOLLOW ALONG: HERE, YOU DECIDE.",
+   "gap": 0.45,
+   "start": 75.471,
+   "end": 78.495
+  }
+ ],
+ "duration": 79.095,
+ "boundaries_without_pause": []
+}

@@ -1,0 +1,122 @@
+{
+ "segments": [
+  {
+   "kind": "intro",
+   "say": "Luces fuera. Cinco afirmaciones: unas son verdad y otras, puro mito. ¿Sabes cuál es cuál?",
+   "cap": "LUCES FUERA. 5 AFIRMACIONES: UNAS SON VERDAD Y OTRAS, PURO MITO. ¿SABES CUÁL ES CUÁL?",
+   "gap": 0.6,
+   "start": 0.0,
+   "end": 5.409
+  },
+  {
+   "kind": "q",
+   "n": 0,
+   "say": "Uno. Los tiburones ya existían antes que los árboles. ¿Verdad… o mentira?",
+   "cap": "UNO. LOS TIBURONES YA EXISTÍAN ANTES QUE LOS ÁRBOLES. ¿VERDAD… O MENTIRA?",
+   "gap": 2.8,
+   "start": 6.009,
+   "end": 10.35
+  },
+  {
+   "kind": "r",
+   "n": 0,
+   "say": "¡Verdad! Solo el treinta y uno por ciento acertó: los tiburones llevan más de cuatrocientos millones de años en el mar.",
+   "cap": "¡VERDAD! SOLO EL 31% ACERTÓ: LOS TIBURONES LLEVAN MÁS DE 400 MILLONES DE AÑOS EN EL MAR.",
+   "gap": 0.75,
+   "start": 13.15,
+   "end": 19.733
+  },
+  {
+   "kind": "q",
+   "n": 1,
+   "say": "Dos. Los avestruces esconden la cabeza bajo tierra cuando tienen miedo. ¿Verdad… o mentira?",
+   "cap": "DOS. LOS AVESTRUCES ESCONDEN LA CABEZA BAJO TIERRA CUANDO TIENEN MIEDO. ¿VERDAD… O MENTIRA?",
+   "gap": 2.8,
+   "start": 20.483,
+   "end": 25.748
+  },
+  {
+   "kind": "r",
+   "n": 1,
+   "say": "¡Mentira! El sesenta y dos por ciento cayó: se tumban pegados al suelo para esconderse.",
+   "cap": "¡MENTIRA! EL 62% CAYÓ: SE TUMBAN PEGADOS AL SUELO PARA ESCONDERSE.",
+   "gap": 0.75,
+   "start": 28.548,
+   "end": 33.575
+  },
+  {
+   "kind": "q",
+   "n": 2,
+   "say": "Tres. Los flamencos son rosas por lo que comen. ¿Verdad… o mentira?",
+   "cap": "TRES. LOS FLAMENCOS SON ROSAS POR LO QUE COMEN. ¿VERDAD… O MENTIRA?",
+   "gap": 2.8,
+   "start": 34.325,
+   "end": 38.166
+  },
+  {
+   "kind": "r",
+   "n": 2,
+   "say": "¡Verdad! Lo que comen tiene pigmentos que les tiñen las plumas.",
+   "cap": "¡VERDAD! LO QUE COMEN TIENE PIGMENTOS QUE LES TIÑEN LAS PLUMAS.",
+   "gap": 0.75,
+   "start": 40.966,
+   "end": 44.279
+  },
+  {
+   "kind": "q",
+   "n": 3,
+   "say": "Cuatro. Los perros solo ven en blanco y negro. ¿Verdad… o mentira?",
+   "cap": "CUATRO. LOS PERROS SOLO VEN EN BLANCO Y NEGRO. ¿VERDAD… O MENTIRA?",
+   "gap": 2.8,
+   "start": 45.029,
+   "end": 48.697
+  },
+  {
+   "kind": "r",
+   "n": 3,
+   "say": "¡Mentira! Ven menos colores, pero distinguen azules y amarillos.",
+   "cap": "¡MENTIRA! VEN MENOS COLORES, PERO DISTINGUEN AZULES Y AMARILLOS.",
+   "gap": 0.75,
+   "start": 51.497,
+   "end": 55.177
+  },
+  {
+   "kind": "q",
+   "n": 4,
+   "say": "Y la última. Dentro del cuerpo, la sangre de las venas es azul. ¿Verdad… o mentira?",
+   "cap": "Y LA ÚLTIMA. DENTRO DEL CUERPO, LA SANGRE DE LAS VENAS ES AZUL. ¿VERDAD… O MENTIRA?",
+   "gap": 2.8,
+   "start": 55.927,
+   "end": 60.492
+  },
+  {
+   "kind": "r",
+   "n": 4,
+   "say": "¡Mentira! Siempre es roja: las venas solo parecen azules a través de la piel.",
+   "cap": "¡MENTIRA! SIEMPRE ES ROJA: LAS VENAS SOLO PARECEN AZULES A TRAVÉS DE LA PIEL.",
+   "gap": 0.75,
+   "start": 63.292,
+   "end": 67.649
+  },
+  {
+   "kind": "outro",
+   "n": 0,
+   "say": "Cuenta tus aciertos y déjalos en comentarios. ¿Llegaste a cinco?",
+   "cap": "CUENTA TUS ACIERTOS Y DÉJALOS EN COMENTARIOS. ¿LLEGASTE A 5?",
+   "gap": 0.45,
+   "start": 68.399,
+   "end": 72.316
+  },
+  {
+   "kind": "outro",
+   "n": 1,
+   "say": "Mañana, más. Síguenos: aquí, tú decides.",
+   "cap": "MAÑANA, MÁS. SÍGUENOS: AQUÍ, TÚ DECIDES.",
+   "gap": 0.45,
+   "start": 72.766,
+   "end": 75.175
+  }
+ ],
+ "duration": 75.775,
+ "boundaries_without_pause": []
+}
