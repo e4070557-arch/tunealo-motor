@@ -1,0 +1,491 @@
+{
+ "day": 7,
+ "lang": "en",
+ "title": "JUNKER",
+ "sign": "GARAGE",
+ "voice": "am_santa",
+ "kokoro_lang": "en-us",
+ "output_name": "JUNKER_ep07_en.mp4",
+ "hud": "EPISODE 7  ·  DAY 7/30  ·  $16",
+ "badges": {
+  "day": "DAY 7/30",
+  "money": "$16"
+ },
+ "labels": {
+  "day1": "DAY 1",
+  "today": "TODAY",
+  "vote": "VOTE IN THE COMMENTS!"
+ },
+ "car": {
+  "before": {
+   "body": [
+    38,
+    40,
+    46
+   ],
+   "front_door": [
+    38,
+    40,
+    46
+   ],
+   "rear_door": [
+    38,
+    40,
+    46
+   ],
+   "finish": "gloss",
+   "rust": false,
+   "dents": false,
+   "smoke": true,
+   "hubcap_missing": false,
+   "rims": "chrome",
+   "tires": "normal",
+   "stance": "high",
+   "headlight": "led",
+   "glass": "tinted",
+   "bumper": "crooked",
+   "spoiler": "none",
+   "decal": "none",
+   "exhaust": "smoky",
+   "neon": "none",
+   "seats": "none",
+   "scoop": false,
+   "mirrors": "body",
+   "plate": "",
+   "roof": "body",
+   "number": false,
+   "calipers": "none",
+   "fog": "none",
+   "rack": false,
+   "grille": "none",
+   "engine": "none",
+   "emblem": "none",
+   "louvers": false,
+   "skirts": false,
+   "scratch": false
+  },
+  "after": {
+   "body": [
+    38,
+    40,
+    46
+   ],
+   "front_door": [
+    38,
+    40,
+    46
+   ],
+   "rear_door": [
+    38,
+    40,
+    46
+   ],
+   "finish": "gloss",
+   "rust": false,
+   "dents": false,
+   "smoke": true,
+   "hubcap_missing": false,
+   "rims": "chrome",
+   "tires": "normal",
+   "stance": "high",
+   "headlight": "led",
+   "glass": "tinted",
+   "bumper": "sporty",
+   "spoiler": "none",
+   "decal": "none",
+   "exhaust": "smoky",
+   "neon": "none",
+   "seats": "none",
+   "scoop": false,
+   "mirrors": "body",
+   "plate": "",
+   "roof": "body",
+   "number": false,
+   "calipers": "none",
+   "fog": "none",
+   "rack": false,
+   "grille": "none",
+   "engine": "none",
+   "emblem": "none",
+   "louvers": false,
+   "skirts": false,
+   "scratch": false
+  }
+ },
+ "winner": {
+  "word": "SPORTY",
+  "letter": "A",
+  "by": "leo",
+  "votes": {
+   "A": 0,
+   "B": 0
+  },
+  "label": "NO VOTES: LEO PICKS"
+ },
+ "brief": {
+  "days_left": 24,
+  "budget": 16,
+  "money_text": "$16",
+  "twist": "The chassis plate has a strange serial number: P-03.",
+  "chars": [
+   "leo"
+  ],
+  "yesterday_options": [
+   "SPORTY",
+   "CLASSIC"
+  ],
+  "yesterday_part": "bumpers",
+  "winner_word": "SPORTY",
+  "today_part": "spoiler",
+  "today_options": [
+   "BIG",
+   "SMALL"
+  ]
+ },
+ "phrases": [
+  "A flashlight trembles under the car and lands on three characters stamped into the steel: P, zero, three.",
+  "Day seven: twenty-four to go, and sixteen dollars to spend, one for every follower.",
+  "Just landed here? An inherited garage, a grandfather who's gone, and a car nobody wanted.",
+  "The plan: sell it for ten thousand dollars when the month ends… or close for good.",
+  "Yesterday nobody voted… so Leo chose the sporty bumpers himself.",
+  "He bolts them on… and the nose suddenly looks low and hungry.",
+  "But as he slides under the chassis, something catches his eye.",
+  "A small metal plate, hidden under the grease.",
+  "No logo, no license number… just a strange serial number: P, zero, three.",
+  "Leo scrubs it… and there's nothing else written on it.",
+  "If there's a P, zero, three… where are one and two?",
+  "He notes it next to the key with the seven, which still opens nothing.",
+  "Now, the back: the car needs a spoiler.",
+  "Big and loud… so it stands out across the whole auction.",
+  "Or small and subtle… elegant, without stealing the show.",
+  "Big… or small?",
+  "Comment BIG or SMALL below.",
+  "Get in now while there are few votes: your vote could decide the story.",
+  "And tomorrow… Leo types that number into a search bar. The result leaves him frozen."
+ ],
+ "scenes": [
+  {
+   "type": "beat",
+   "at": 0,
+   "bg": "workshop",
+   "cam_from": "wide",
+   "cam": "wheel",
+   "car": "before",
+   "dark": 0.45,
+   "props": [
+    {
+     "type": "flash",
+     "at": 0
+    },
+    {
+     "type": "plate",
+     "at": 0,
+     "word": 6,
+     "text": "P-03",
+     "x": 560,
+     "y": 820
+    }
+   ]
+  },
+  {
+   "type": "intro",
+   "at": 1,
+   "bg": "street",
+   "cam_from": "rear",
+   "cam": "wide",
+   "car": "before",
+   "x": 860,
+   "look": -1,
+   "pose": "point",
+   "expr": "happy",
+   "day_xy": [
+    290,
+    500
+   ],
+   "money_xy": [
+    300,
+    620
+   ],
+   "money_at": 1,
+   "money_word": "sixteen"
+  },
+  {
+   "type": "recap",
+   "at": 2
+  },
+  {
+   "type": "chosen",
+   "at": 4,
+   "cam": "front",
+   "swap_at": 5,
+   "swap_word": "bolts",
+   "swap_delay": 0.2
+  },
+  {
+   "type": "beat",
+   "at": 6,
+   "bg": "workshop",
+   "cam_from": "wide",
+   "cam": "push",
+   "car": "after",
+   "dark": 0.3,
+   "props": [
+    {
+     "type": "question",
+     "at": 6,
+     "word": 8,
+     "x": 840,
+     "y": 520
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 7,
+   "bg": "workshop",
+   "cam": "wheel",
+   "car": "after",
+   "dark": 0.4,
+   "props": [
+    {
+     "type": "plate",
+     "at": 8,
+     "word": "strange",
+     "text": "P-03",
+     "x": 540,
+     "y": 800
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 9,
+   "bg": "workshop",
+   "cam": "wide",
+   "car": "after",
+   "chars": [
+    {
+     "who": "leo",
+     "x": 200,
+     "pose": "hold",
+     "expr": "confused",
+     "look": 1
+    }
+   ],
+   "props": [
+    {
+     "type": "plate",
+     "at": 9,
+     "text": "P-03",
+     "x": 620,
+     "y": 760
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 10,
+   "bg": "night",
+   "cam": "wide",
+   "car": "none",
+   "chars": [
+    {
+     "who": "leo",
+     "x": 540,
+     "pose": "think",
+     "expr": "thinking",
+     "look": 1
+    }
+   ],
+   "props": [
+    {
+     "type": "badge",
+     "at": 10,
+     "word": "one",
+     "text": "P-01 ?",
+     "color": [
+      255,
+      196,
+      60
+     ],
+     "x": 280,
+     "y": 560
+    },
+    {
+     "type": "badge",
+     "at": 10,
+     "word": "two",
+     "text": "P-02 ?",
+     "color": [
+      255,
+      196,
+      60
+     ],
+     "x": 790,
+     "y": 700
+    }
+   ]
+  },
+  {
+   "type": "interior",
+   "at": 11,
+   "open_at": 11,
+   "props": [
+    {
+     "type": "key",
+     "at": 11,
+     "x": 560,
+     "y": 760,
+     "s": 0.9
+    },
+    {
+     "type": "badge",
+     "at": 11,
+     "word": 3,
+     "text": "P-03",
+     "color": [
+      255,
+      196,
+      60
+     ],
+     "x": 620,
+     "y": 560
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 12,
+   "bg": "workshop",
+   "cam_from": "wide",
+   "cam": "rear",
+   "car": "after",
+   "props": [
+    {
+     "type": "question",
+     "at": 12,
+     "word": 7,
+     "x": 840,
+     "y": 540
+    }
+   ]
+  },
+  {
+   "type": "options",
+   "at": 13,
+   "a_at": 13,
+   "a_word": 0,
+   "b_at": 14,
+   "b_word": 1
+  },
+  {
+   "type": "vote",
+   "at": 16
+  },
+  {
+   "type": "end",
+   "at": 18,
+   "bg": "street"
+  }
+ ],
+ "options": {
+  "A": "BIG",
+  "B": "SMALL",
+  "zoom": "rear",
+  "leo": 1,
+  "A_state": {
+   "body": [
+    38,
+    40,
+    46
+   ],
+   "front_door": [
+    38,
+    40,
+    46
+   ],
+   "rear_door": [
+    38,
+    40,
+    46
+   ],
+   "finish": "gloss",
+   "rust": false,
+   "dents": false,
+   "smoke": true,
+   "hubcap_missing": false,
+   "rims": "chrome",
+   "tires": "normal",
+   "stance": "high",
+   "headlight": "led",
+   "glass": "tinted",
+   "bumper": "sporty",
+   "spoiler": "big",
+   "decal": "none",
+   "exhaust": "smoky",
+   "neon": "none",
+   "seats": "none",
+   "scoop": false,
+   "mirrors": "body",
+   "plate": "",
+   "roof": "body",
+   "number": false,
+   "calipers": "none",
+   "fog": "none",
+   "rack": false,
+   "grille": "none",
+   "engine": "none",
+   "emblem": "none",
+   "louvers": false,
+   "skirts": false,
+   "scratch": false
+  },
+  "B_state": {
+   "body": [
+    38,
+    40,
+    46
+   ],
+   "front_door": [
+    38,
+    40,
+    46
+   ],
+   "rear_door": [
+    38,
+    40,
+    46
+   ],
+   "finish": "gloss",
+   "rust": false,
+   "dents": false,
+   "smoke": true,
+   "hubcap_missing": false,
+   "rims": "chrome",
+   "tires": "normal",
+   "stance": "high",
+   "headlight": "led",
+   "glass": "tinted",
+   "bumper": "sporty",
+   "spoiler": "small",
+   "decal": "none",
+   "exhaust": "smoky",
+   "neon": "none",
+   "seats": "none",
+   "scoop": false,
+   "mirrors": "body",
+   "plate": "",
+   "roof": "body",
+   "number": false,
+   "calipers": "none",
+   "fog": "none",
+   "rack": false,
+   "grille": "none",
+   "engine": "none",
+   "emblem": "none",
+   "louvers": false,
+   "skirts": false,
+   "scratch": false
+  }
+ }
+}
