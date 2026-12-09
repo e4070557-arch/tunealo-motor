@@ -12,18 +12,17 @@
   "NOTES",
   "LUCIA"
  ],
- "draft": "BORRADOR escrito para el caso de que gane A (LLAVE/KEY) en el episodio 2. Si ganó B o nadie votó, adáptalo según OPERACION_REBOOT.md. 'memories.count' = seguidores reales de ese idioma.",
  "phrases": [
   "A locked room… and on the wall, hundreds of notes in the same handwriting.",
-  "The alarm again. Tuesday, December first, again.",
+  "Seven fourteen rings out once more beside Daniel's bed: Tuesday, December first, again.",
   "That makes four.",
   "Daniel can't get out of this day.",
   "The moment he falls asleep,",
   "the clock winds back…",
   "and another person stops existing.",
-  "First it was Marcos, his best friend.",
+  "The first to be erased was Marcos, his lifelong friend.",
   "Only his sister Lucia still remembers him.",
-  "You chose the key:",
+  "This time, the loop decided: the key.",
   "Daniel used the key Marcos left behind.",
   "The apartment was empty.",
   "As if no one had ever lived there.",
@@ -36,7 +35,7 @@
   "Marcos had been in the loop far longer than Daniel.",
   "The last note said:",
   "“Every person who remembers me keeps me here a little longer.”",
-  "Every new follower of this channel is someone who remembers Marcos.",
+  "Every follower of this channel is a memory of Marcos, and so far there are four of you.",
   "If we reach one hundred…",
   "he might come back.",
   "Should Daniel read the notes…",
@@ -67,7 +66,8 @@
      "at": 0,
      "n": 60,
      "dur": 2.5,
-     "layer": "back"
+     "layer": "back",
+     "date": "Dec 1"
     }
    ]
   },
@@ -89,7 +89,7 @@
    "at": 7,
    "vanish_at": [
     7,
-    4
+    6
    ],
    "lucia_at": 8
   },
@@ -98,7 +98,7 @@
    "at": 9,
    "check_at": [
     9,
-    2
+    5
    ],
    "sub_at": 10
   },
@@ -127,7 +127,7 @@
   {
    "type": "memories",
    "at": 22,
-   "count": 0,
+   "count": 4,
    "goal": 100,
    "goal_at": 23,
    "rule1": "1 FOLLOWER",
@@ -178,7 +178,7 @@
   "q": "WHAT SHOULD DANIEL DO?",
   "vote": "VOTE IN THE COMMENTS!",
   "tom": "YOUR VOTE DECIDES!",
-  "chose": "YOU CHOSE",
+  "chose": "THE LOOP DECIDED",
   "chosen": "a",
   "a1": "KEY",
   "a1s": [

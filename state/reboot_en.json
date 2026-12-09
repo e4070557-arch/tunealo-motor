@@ -1,5 +1,5 @@
 {
- "ep_published": 2,
+ "ep_published": 3,
  "history": [
   {
    "ep": 1,
@@ -12,7 +12,7 @@
    "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-motor/main/reboot/videos/ep01/REBOOT_ep01_en.mp4",
    "winner_letter": "A",
    "tiktok_id": null,
-   "youtube_id": null,
+   "youtube_id": "DFeo988MfyA",
    "winner_by": "loop",
    "votes": [
     0,
@@ -28,6 +28,24 @@
    ],
    "title": "Reboot -- Episode 2 -- An envelope for Daniel",
    "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-motor/main/reboot/videos/ep02/REBOOT_ep02_en.mp4",
+   "winner_letter": "A",
+   "tiktok_id": null,
+   "youtube_id": "KQVBU6WKdpU",
+   "winner_by": "loop",
+   "votes": [
+    0,
+    0
+   ]
+  },
+  {
+   "ep": 3,
+   "date": "2026-12-09",
+   "options": [
+    "NOTES",
+    "LUCIA"
+   ],
+   "title": "Reboot -- Episode 3 -- The locked room",
+   "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-motor/main/reboot/videos/ep03/REBOOT_ep03_en.mp4",
    "winner_letter": null,
    "tiktok_id": null,
    "youtube_id": null

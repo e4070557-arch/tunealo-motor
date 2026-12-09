@@ -1,5 +1,5 @@
 {
- "ep_published": 2,
+ "ep_published": 3,
  "history": [
   {
    "ep": 1,
@@ -12,7 +12,7 @@
    "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-motor/main/reboot/videos/ep01/REINICIO_ep01_es.mp4",
    "winner_letter": "A",
    "tiktok_id": "7716530788354772263",
-   "youtube_id": null,
+   "youtube_id": "zIPQuOnlaSY",
    "winner_by": "votes",
    "votes": [
     1,
@@ -28,6 +28,24 @@
    ],
    "title": "Reinicio -- CAP 2 -- Un sobre para Daniel",
    "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-motor/main/reboot/videos/ep02/REINICIO_ep02_es.mp4",
+   "winner_letter": "A",
+   "tiktok_id": "7716901896434355495",
+   "youtube_id": "HPi1KAefSas",
+   "winner_by": "loop",
+   "votes": [
+    0,
+    0
+   ]
+  },
+  {
+   "ep": 3,
+   "date": "2026-12-09",
+   "options": [
+    "NOTAS",
+    "LUCÍA"
+   ],
+   "title": "Reinicio -- CAP 3 -- La habitación cerrada",
+   "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-motor/main/reboot/videos/ep03/REINICIO_ep03_es.mp4",
    "winner_letter": null,
    "tiktok_id": null,
    "youtube_id": null
