@@ -18,12 +18,12 @@ SR = 24000
 TOP = 400                          # world y=-400 is image row 0
 
 TXT = {
-    "es": dict(voice="em_santa", kl="es", title="¿QUÉ COLOR GANA?", sub="COMENTA TU COLOR ANTES DE LA SALIDA",
+    "es": dict(voice="em_alex", kl="es", title="¿QUÉ COLOR GANA?", sub="COMENTA TU COLOR ANTES DE LA SALIDA",
                intro="Elige un color… y escríbelo en los comentarios antes de que empiece la carrera.",
                outro="¡Gana el {n}! ¿Acertaste? Comenta si tu color ganó… y síguenos para la próxima carrera.",
                go="¡YA!", win="¡GANA EL {N}!", rank="CLASIFICACIÓN", follow="SÍGUENOS · TÚ DECIDES",
                finish="META", name="CARRERA_COLORES_01_es.mp4"),
-    "en": dict(voice="am_santa", kl="en-us", title="WHICH COLOR WINS?", sub="COMMENT YOUR COLOR BEFORE THE START",
+    "en": dict(voice="am_adam", kl="en-us", title="WHICH COLOR WINS?", sub="COMMENT YOUR COLOR BEFORE THE START",
                intro="Pick a color… and drop it in the comments before the race starts.",
                outro="{N2} wins! Did you call it? Comment if your color won… and follow for the next race.",
                go="GO!", win="{N} WINS!", rank="FINAL RESULTS", follow="FOLLOW · YOU DECIDE",

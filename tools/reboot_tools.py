@@ -14,10 +14,10 @@ import datetime, json, os, re, sys, unicodedata
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BIBLE = json.load(open(os.path.join(ROOT, "reboot", "bible.json"), encoding="utf-8"))
 CFG = {
-    "es": dict(title="REINICIO", hud="EPISODIO {n}  ·  BUCLE {b}", voice="em_santa", kokoro_lang="es",
+    "es": dict(title="REINICIO", hud="EPISODIO {n}  ·  BUCLE {b}", voice="em_alex", kokoro_lang="es",
                out="REINICIO_ep{n:02d}_es.mp4", own=["tudecides01011", "TuDecides"], chose="VOSOTROS ELEGISTEIS",
                loop="DECIDIÓ EL BUCLE", tie="EMPATE: DECIDE EL BUCLE", yt="Reinicio -- CAP {n} -- {hook}"),
-    "en": dict(title="REBOOT", hud="EPISODE {n}  ·  LOOP {b}", voice="am_santa", kokoro_lang="en-us",
+    "en": dict(title="REBOOT", hud="EPISODE {n}  ·  LOOP {b}", voice="am_adam", kokoro_lang="en-us",
                out="REBOOT_ep{n:02d}_en.mp4", own=["plantillasexcel.es", "YouDecide"], chose="YOU CHOSE",
                loop="THE LOOP DECIDED", tie="TIE: THE LOOP DECIDES", yt="Reboot -- Episode {n} -- {hook}"),
 }
