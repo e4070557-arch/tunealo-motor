@@ -1,7 +1,7 @@
 {
  "counters": {
   "race": 2,
-  "multiball": 3,
+  "multiball": 4,
   "queprefieres": 4,
   "verdadmentira": 3
  },
@@ -478,6 +478,73 @@
     "voice": "em_santa/am_santa"
    },
    "notes": "Programado 21:00: YouTube TuDecides, YouTube YouDecide, TikTok TuDecides. TikTok YouDecide (EN) no está en Buffer."
+  },
+  {
+   "date": "2026-12-10",
+   "slot": "21:00",
+   "format": "multiball",
+   "folder": "satisfying/s04",
+   "nn": 4,
+   "theme": "candy",
+   "titles": {
+    "es": "¿Caben 1.500 bolas en un pentágono con pinchos? Cada toque la multiplica #satisfying",
+    "en": "Can 1,500 balls fit in a spiked pentagon? Every hit multiplies it #satisfying"
+   },
+   "hooks": {
+    "es": {
+     "title": "¿CABEN 1.500 BOLAS AQUÍ?",
+     "sub": "SOLO UN LADO PINCHA… Y CADA TOQUE LA MULTIPLICA",
+     "end1": "¿CUPIERON TODAS?"
+    },
+    "en": {
+     "title": "CAN 1,500 BALLS FIT IN HERE?",
+     "sub": "ONLY ONE SIDE HAS SPIKES… AND EVERY HIT MULTIPLIES IT",
+     "end1": "DID THEY ALL FIT?"
+    }
+   },
+   "urls": {
+    "es": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/satisfying/MULTIPLICA_04_es.mp4",
+    "en": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/satisfying/MULTIPLY_04_en.mp4"
+   },
+   "buffer_ids": [
+    "6b1a67c91c984e8abe154c9f",
+    "6b1a67d15249862a549106b9",
+    "6b1a67d25249862a549106c1"
+   ],
+   "details": {
+    "seed": 0,
+    "day_seed": 61214,
+    "params": {
+     "CAP": 1500,
+     "BR": 8.01,
+     "OMEGA": 1.3846236408364705,
+     "SPAN": 0.767944870877505,
+     "COOL": 1.3580260888459323,
+     "DEEP": 6.62726590742326,
+     "NCRUSH": 1,
+     "HUE0": 0.6495605094604484,
+     "KICK": 693.8721657493137,
+     "ARENA": "poly",
+     "NSIDES": 5,
+     "SPIKED": 1,
+     "NBLADE": 1,
+     "NPEG": 4,
+     "PRING": 0.55,
+     "PEGR": 28.0,
+     "CPEG": 0,
+     "NPINZ": 1,
+     "PER": 2.0,
+     "AMAX": 1.0471975511965976,
+     "NPIST": 3,
+     "PD": 242.00000000000003,
+     "HR": 62.0,
+     "GH": 1250.0,
+     "SWIRL": 0.32
+    },
+    "t_cap": 58.6,
+    "duration": 66.87
+   },
+   "notes": "ARENA poly (pentágono, 1 lado con pinchos). TikTok TuDecides (ES) y los dos YouTube programados en Buffer; TikTok YouDecide (EN) no está en Buffer (límite de 3 canales): no programado. ES re-codificado a 5,4 Mbps porque el render salió de 50,0 MB."
   }
  ]
 }
