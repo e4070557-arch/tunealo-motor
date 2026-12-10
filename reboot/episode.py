@@ -358,6 +358,9 @@ class BeatS(Scene):
                 kk = max(0, min(len(ln), shown))
                 red = p.get("red_last") and i == len(p["lines"]) - 1
                 d.text((30, yy), ln[:kk], font=E2.caveat(p.get("size", 62)), fill=(190, 30, 30) if red else E2.INK, anchor="ls")
+                if p.get("strike") and not red and kk == len(ln) and ln:
+                    tw = d.textlength(ln, font=E2.caveat(p.get("size", 62)))
+                    d.line((22, yy - p.get("size", 62) * 0.28, 38 + tw, yy - p.get("size", 62) * 0.22), fill=E2.INK, width=6)
                 shown -= len(ln)
                 yy += 80
             n = n.rotate(p.get("rot", 3), expand=True, resample=Image.BICUBIC)

@@ -52,7 +52,7 @@ palabra (índice desde 0); `[tramo, palabra, segundos]` = con desfase; `"+1.5"` 
 - `props` (`at` = cuándo aparece; `until` = hasta cuándo; `"layer": "back"` = detrás de los personajes):
   `label` (text, color, size: título grande con brillo), `text` (texto pequeño), `pill` (etiqueta de color),
   `big` (text: «× 5», «3:33», golpe de efecto), `question`, `exclaim`, `clock` (text, ring_at), `note` (lines,
-  red_last, size, se escribe sola), `envelope` (name, opened, s), `key`, `stamp` (text), `phone` (title, lines, color),
+  red_last, size, se escribe sola; `strike: true` tacha cada línea menos la roja), `envelope` (name, opened, s), `key`, `stamp` (text), `phone` (title, lines, color),
   `zzz`, `flash`, `loop` (círculo de flechas; color), `notes_wall` (pared de notas; n, date, dur).
   Colores: red, cyan, amber, yellow, white, green, purple, grey.
 

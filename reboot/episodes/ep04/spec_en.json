@@ -1,0 +1,433 @@
+{
+ "phrases": [
+  "A list of names, one under another… every one crossed out in the same ink, except the last.",
+  "A fifth sunrise on Tuesday, December first, for Daniel: the alarm clock reads seven fourteen again.",
+  "Every time he falls asleep, the day starts over…",
+  "and someone is wiped from the world without a trace.",
+  "First it was Marcos, his best friend.",
+  "Only Lucia, his sister, still remembers him.",
+  "This time, the loop decided: the notes.",
+  "But before he could read them, the phone rang.",
+  "It was Lucia, crying.",
+  "Her mother was gone.",
+  "No clothes, no coffee cup, no name on the mailbox.",
+  "The neighbors swore Lucia had always lived alone.",
+  "Daniel went back to the room full of notes.",
+  "He read for hours.",
+  "And among hundreds of scraps, he found a different sheet.",
+  "A list.",
+  "Everyone who had vanished in Marcos's loops.",
+  "Names crossed out, one after another…",
+  "all the way to the bottom.",
+  "The last name wasn't crossed out.",
+  "It said… Daniel.",
+  "You are now four memories of Marcos.",
+  "If we reach one hundred, he might come back.",
+  "Should Daniel BURN the list so his name disappears…",
+  "or KEEP the list and find out what it means?",
+  "Comment BURN or KEEP below.",
+  "Get in now while there are few votes: your vote could decide the story.",
+  "Because tomorrow, the seven fourteen radio…",
+  "will say a word it shouldn't."
+ ],
+ "scenes": [
+  {
+   "type": "beat",
+   "at": 0,
+   "bg": "dark_red",
+   "dim": 0,
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 800,
+     "s": 0.82,
+     "pose": "think",
+     "expr": "worried",
+     "look": -1
+    }
+   ],
+   "props": [
+    {
+     "kind": "note",
+     "x": 390,
+     "y": 800,
+     "at": 0,
+     "write_at": 0.1,
+     "lines": [
+      "Andrew",
+      "Clara",
+      "Thomas",
+      "Ellen",
+      "Daniel"
+     ],
+     "red_last": true,
+     "strike": true,
+     "size": 66,
+     "rot": -4
+    },
+    {
+     "kind": "exclaim",
+     "x": 860,
+     "y": 470,
+     "at": [
+      0,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "type": "wake",
+   "at": 1,
+   "badge": "× 5",
+   "badge_at": [
+    1,
+    6
+   ]
+  },
+  {
+   "type": "loop",
+   "at": 2,
+   "sleep_at": [
+    2,
+    4
+   ],
+   "spin_at": [
+    2,
+    8
+   ],
+   "vanish_at": 3
+  },
+  {
+   "type": "recap",
+   "at": 4,
+   "vanish_at": [
+    4,
+    3
+   ],
+   "lucia_at": 5
+  },
+  {
+   "type": "voted",
+   "at": 6,
+   "check_at": [
+    6,
+    4
+   ],
+   "sub_at": "+1.2"
+  },
+  {
+   "type": "beat",
+   "at": 7,
+   "bg": "bedroom_day",
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 330,
+     "s": 0.82,
+     "pose": "phone",
+     "expr": "worried",
+     "look": 1,
+     "changes": [
+      {
+       "at": 8,
+       "expr": "surprised"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "phone",
+     "x": 760,
+     "y": 780,
+     "at": [
+      7,
+      4
+     ],
+     "title": "Lucia",
+     "lines": [
+      "Calling…"
+     ],
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 9,
+   "bg": "living",
+   "chars": [
+    {
+     "who": "lucia",
+     "x": 330,
+     "s": 0.82,
+     "pose": "head",
+     "expr": "sad",
+     "look": 1
+    },
+    {
+     "who": "madre",
+     "x": 730,
+     "s": 0.82,
+     "pose": "stand",
+     "expr": "sad",
+     "look": -1,
+     "ghost": 0.85,
+     "vanish_at": [
+      10,
+      0
+     ],
+     "label": "HER MOTHER",
+     "label_color": "purple"
+    }
+   ],
+   "props": [
+    {
+     "kind": "question",
+     "x": 760,
+     "y": 520,
+     "at": 10
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 11,
+   "bg": "lobby",
+   "chars": [
+    {
+     "who": "pax1",
+     "x": 210,
+     "s": 0.82,
+     "pose": "shrug",
+     "expr": "confused",
+     "look": 1
+    },
+    {
+     "who": "pax2",
+     "x": 470,
+     "s": 0.82,
+     "pose": "shrug",
+     "expr": "neutral",
+     "look": 1
+    },
+    {
+     "who": "lucia",
+     "x": 830,
+     "s": 0.82,
+     "pose": "head",
+     "expr": "sad",
+     "look": -1
+    }
+   ],
+   "props": [
+    {
+     "kind": "pill",
+     "x": 540,
+     "y": 450,
+     "at": [
+      11,
+      3
+     ],
+     "text": "\"SHE ALWAYS LIVED ALONE\"",
+     "color": "grey"
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 12,
+   "bg": "empty_flat",
+   "bulb": true,
+   "dust": true,
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 540,
+     "s": 0.82,
+     "pose": "think",
+     "expr": "thinking",
+     "look": 0,
+     "changes": [
+      {
+       "at": 14,
+       "expr": "surprised",
+       "pose": "head"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "notes_wall",
+     "at": 12,
+     "n": 70,
+     "dur": 2.0,
+     "layer": "back",
+     "date": "Dec 1"
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 15,
+   "bg": "dark",
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 230,
+     "s": 0.78,
+     "pose": "think",
+     "expr": "worried",
+     "look": 1
+    }
+   ],
+   "props": [
+    {
+     "kind": "label",
+     "x": 640,
+     "y": 450,
+     "at": 15,
+     "text": "THE LIST",
+     "color": "amber",
+     "size": 84
+    },
+    {
+     "kind": "note",
+     "x": 650,
+     "y": 860,
+     "at": 15,
+     "write_at": [
+      16,
+      0
+     ],
+     "lines": [
+      "Andrew",
+      "Clara",
+      "Thomas",
+      "Ellen"
+     ],
+     "strike": true,
+     "size": 66,
+     "rot": 3
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 19,
+   "bg": "dark_red",
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 540,
+     "s": 0.82,
+     "pose": "head",
+     "expr": "surprised",
+     "look": 0,
+     "changes": [
+      {
+       "at": 20,
+       "expr": "worried"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "big",
+     "x": 540,
+     "y": 470,
+     "at": [
+      20,
+      1
+     ],
+     "text": "DANIEL",
+     "color": "red",
+     "size": 150
+    },
+    {
+     "kind": "flash",
+     "at": [
+      20,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "memories",
+   "at": 21,
+   "count": 4,
+   "goal": 100,
+   "goal_at": 22,
+   "rule1": "1 FOLLOWER",
+   "rule2": "= 1 MEMORY",
+   "follow": "+ FOLLOW"
+  },
+  {
+   "type": "choice",
+   "at": 23,
+   "b_at": 24,
+   "vote_at": 25,
+   "tom_at": 26
+  },
+  {
+   "type": "sleep",
+   "at": 27,
+   "sink_at": 27,
+   "next_at": [
+    28,
+    1
+   ]
+  }
+ ],
+ "texts": {
+  "marcos": "MARCOS",
+  "lucia": "LUCIA",
+  "remembers": "REMEMBERS HIM",
+  "date_small": "Dec 1",
+  "date_big": "Tuesday, Dec 1",
+  "q": "WHAT SHOULD DANIEL DO?",
+  "vote": "VOTE IN THE COMMENTS!",
+  "tom": "YOUR VOTE DECIDES!",
+  "chose": "THE LOOP DECIDED",
+  "chosen": "a",
+  "a1": "NOTES",
+  "a1s": [
+   "Read all",
+   "the notes"
+  ],
+  "b1": "LUCIA",
+  "b1s": [
+   "Check she",
+   "still exists"
+  ],
+  "sister": "MARCOS'S NOTES",
+  "ep_next": "EPISODE 5 · TOMORROW",
+  "a_word": "BURN",
+  "a_sub": [
+   "Burn",
+   "the list"
+  ],
+  "b_word": "KEEP",
+  "b_sub": [
+   "Keep",
+   "the list"
+  ]
+ },
+ "lang": "en",
+ "episode": 4,
+ "title": "REBOOT",
+ "hud": "EPISODE 4  ·  LOOP 5",
+ "hud_color": "red",
+ "voice": "am_adam",
+ "kokoro_lang": "en-us",
+ "speed": 1.0,
+ "output_name": "REBOOT_ep04_en.mp4",
+ "options": [
+  "BURN",
+  "KEEP"
+ ]
+}

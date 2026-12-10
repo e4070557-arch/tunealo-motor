@@ -1,0 +1,433 @@
+{
+ "phrases": [
+  "Una lista de nombres, uno debajo de otro… todos tachados con la misma tinta, menos el último.",
+  "Quinto amanecer del martes uno de diciembre para Daniel: el despertador vuelve a marcar las siete y catorce.",
+  "Cada vez que se duerme, el día vuelve a empezar…",
+  "y alguien se borra del mundo sin dejar rastro.",
+  "Primero fue Marcos, su mejor amigo.",
+  "Solo Lucía, su hermana, sigue acordándose de él.",
+  "Esta vez decidió el bucle: las notas.",
+  "Pero antes de poder leerlas, sonó el teléfono.",
+  "Era Lucía, llorando.",
+  "Su madre ya no estaba.",
+  "Ni su ropa, ni su taza, ni su nombre en el buzón.",
+  "Los vecinos juraban que Lucía siempre había vivido sola.",
+  "Daniel volvió a la habitación de las notas.",
+  "Leyó durante horas.",
+  "Y entre cientos de papeles, encontró una hoja distinta.",
+  "Una lista.",
+  "Todas las personas que desaparecieron en los bucles de Marcos.",
+  "Nombres tachados, uno tras otro…",
+  "hasta llegar al final.",
+  "El último nombre no estaba tachado.",
+  "Decía… Daniel.",
+  "Ya sois setenta y nueve recuerdos de Marcos.",
+  "Si llegamos a cien, quizá pueda volver.",
+  "¿Daniel debe QUEMAR la lista para que su nombre desaparezca…",
+  "o GUARDAR la lista y averiguar qué significa?",
+  "Escribe QUEMAR o GUARDAR en los comentarios.",
+  "Aprovecha ahora que hay pocos votos: tu voto puede decidir la historia.",
+  "Porque mañana, la radio de las siete y catorce…",
+  "dirá una palabra que no debería."
+ ],
+ "scenes": [
+  {
+   "type": "beat",
+   "at": 0,
+   "bg": "dark_red",
+   "dim": 0,
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 800,
+     "s": 0.82,
+     "pose": "think",
+     "expr": "worried",
+     "look": -1
+    }
+   ],
+   "props": [
+    {
+     "kind": "note",
+     "x": 390,
+     "y": 800,
+     "at": 0,
+     "write_at": 0.1,
+     "lines": [
+      "Andrés",
+      "Clara",
+      "Tomás",
+      "Elena",
+      "Daniel"
+     ],
+     "red_last": true,
+     "strike": true,
+     "size": 66,
+     "rot": -4
+    },
+    {
+     "kind": "exclaim",
+     "x": 860,
+     "y": 470,
+     "at": [
+      0,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "type": "wake",
+   "at": 1,
+   "badge": "× 5",
+   "badge_at": [
+    1,
+    6
+   ]
+  },
+  {
+   "type": "loop",
+   "at": 2,
+   "sleep_at": [
+    2,
+    4
+   ],
+   "spin_at": [
+    2,
+    8
+   ],
+   "vanish_at": 3
+  },
+  {
+   "type": "recap",
+   "at": 4,
+   "vanish_at": [
+    4,
+    3
+   ],
+   "lucia_at": 5
+  },
+  {
+   "type": "voted",
+   "at": 6,
+   "check_at": [
+    6,
+    4
+   ],
+   "sub_at": "+1.2"
+  },
+  {
+   "type": "beat",
+   "at": 7,
+   "bg": "bedroom_day",
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 330,
+     "s": 0.82,
+     "pose": "phone",
+     "expr": "worried",
+     "look": 1,
+     "changes": [
+      {
+       "at": 8,
+       "expr": "surprised"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "phone",
+     "x": 760,
+     "y": 780,
+     "at": [
+      7,
+      4
+     ],
+     "title": "Lucía",
+     "lines": [
+      "Llamando…"
+     ],
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 9,
+   "bg": "living",
+   "chars": [
+    {
+     "who": "lucia",
+     "x": 330,
+     "s": 0.82,
+     "pose": "head",
+     "expr": "sad",
+     "look": 1
+    },
+    {
+     "who": "madre",
+     "x": 730,
+     "s": 0.82,
+     "pose": "stand",
+     "expr": "sad",
+     "look": -1,
+     "ghost": 0.85,
+     "vanish_at": [
+      10,
+      0
+     ],
+     "label": "SU MADRE",
+     "label_color": "purple"
+    }
+   ],
+   "props": [
+    {
+     "kind": "question",
+     "x": 760,
+     "y": 520,
+     "at": 10
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 11,
+   "bg": "lobby",
+   "chars": [
+    {
+     "who": "pax1",
+     "x": 210,
+     "s": 0.82,
+     "pose": "shrug",
+     "expr": "confused",
+     "look": 1
+    },
+    {
+     "who": "pax2",
+     "x": 470,
+     "s": 0.82,
+     "pose": "shrug",
+     "expr": "neutral",
+     "look": 1
+    },
+    {
+     "who": "lucia",
+     "x": 830,
+     "s": 0.82,
+     "pose": "head",
+     "expr": "sad",
+     "look": -1
+    }
+   ],
+   "props": [
+    {
+     "kind": "pill",
+     "x": 540,
+     "y": 450,
+     "at": [
+      11,
+      3
+     ],
+     "text": "«SIEMPRE VIVIÓ SOLA»",
+     "color": "grey"
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 12,
+   "bg": "empty_flat",
+   "bulb": true,
+   "dust": true,
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 540,
+     "s": 0.82,
+     "pose": "think",
+     "expr": "thinking",
+     "look": 0,
+     "changes": [
+      {
+       "at": 14,
+       "expr": "surprised",
+       "pose": "head"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "notes_wall",
+     "at": 12,
+     "n": 70,
+     "dur": 2.0,
+     "layer": "back",
+     "date": "1 dic."
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 15,
+   "bg": "dark",
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 230,
+     "s": 0.78,
+     "pose": "think",
+     "expr": "worried",
+     "look": 1
+    }
+   ],
+   "props": [
+    {
+     "kind": "label",
+     "x": 640,
+     "y": 450,
+     "at": 15,
+     "text": "LA LISTA",
+     "color": "amber",
+     "size": 84
+    },
+    {
+     "kind": "note",
+     "x": 650,
+     "y": 860,
+     "at": 15,
+     "write_at": [
+      16,
+      0
+     ],
+     "lines": [
+      "Andrés",
+      "Clara",
+      "Tomás",
+      "Elena"
+     ],
+     "strike": true,
+     "size": 66,
+     "rot": 3
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 19,
+   "bg": "dark_red",
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 540,
+     "s": 0.82,
+     "pose": "head",
+     "expr": "surprised",
+     "look": 0,
+     "changes": [
+      {
+       "at": 20,
+       "expr": "worried"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "big",
+     "x": 540,
+     "y": 470,
+     "at": [
+      20,
+      1
+     ],
+     "text": "DANIEL",
+     "color": "red",
+     "size": 150
+    },
+    {
+     "kind": "flash",
+     "at": [
+      20,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "memories",
+   "at": 21,
+   "count": 79,
+   "goal": 100,
+   "goal_at": 22,
+   "rule1": "1 SEGUIDOR",
+   "rule2": "= 1 RECUERDO",
+   "follow": "+ SEGUIR"
+  },
+  {
+   "type": "choice",
+   "at": 23,
+   "b_at": 24,
+   "vote_at": 25,
+   "tom_at": 26
+  },
+  {
+   "type": "sleep",
+   "at": 27,
+   "sink_at": 27,
+   "next_at": [
+    28,
+    1
+   ]
+  }
+ ],
+ "texts": {
+  "marcos": "MARCOS",
+  "lucia": "LUCÍA",
+  "remembers": "LE RECUERDA",
+  "date_small": "1 dic.",
+  "date_big": "Martes, 1 dic.",
+  "q": "¿QUÉ HACE DANIEL?",
+  "vote": "¡VOTA EN COMENTARIOS!",
+  "tom": "¡TU VOTO DECIDE!",
+  "chose": "DECIDIÓ EL BUCLE",
+  "chosen": "a",
+  "a1": "NOTAS",
+  "a1s": [
+   "Leer todas",
+   "las notas"
+  ],
+  "b1": "LUCÍA",
+  "b1s": [
+   "Ver si sigue",
+   "existiendo"
+  ],
+  "sister": "LAS NOTAS DE MARCOS",
+  "ep_next": "EPISODIO 5 · MAÑANA",
+  "a_word": "QUEMAR",
+  "a_sub": [
+   "Quemar",
+   "la lista"
+  ],
+  "b_word": "GUARDAR",
+  "b_sub": [
+   "Guardar",
+   "la lista"
+  ]
+ },
+ "lang": "es",
+ "episode": 4,
+ "title": "REINICIO",
+ "hud": "EPISODIO 4  ·  BUCLE 5",
+ "hud_color": "red",
+ "voice": "em_alex",
+ "kokoro_lang": "es",
+ "speed": 1.0,
+ "output_name": "REINICIO_ep04_es.mp4",
+ "options": [
+  "QUEMAR",
+  "GUARDAR"
+ ]
+}
