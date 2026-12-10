@@ -1,5 +1,5 @@
 {
- "day_published": 7,
+ "day_published": 8,
  "patches": [
   {
    "finish": "primer",
@@ -53,6 +53,9 @@
   },
   {
    "bumper": "classic"
+  },
+  {
+   "spoiler": "big"
   }
  ],
  "history": [
@@ -179,6 +182,25 @@
    ],
    "title": "Tunealo -- CAP 7 -- La placa P-03",
    "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/ep07/CHATARRA_ep07_es.mp4",
+   "winner_letter": "A",
+   "tiktok_id": "7717350398704635169",
+   "youtube_id": "m43i7zfHOLo",
+   "votes": {
+    "A": 8,
+    "B": 2,
+    "letter": "A",
+    "by": "votes"
+   }
+  },
+  {
+   "day": 8,
+   "date": "2026-12-10",
+   "options": [
+    "FRANJAS",
+    "LLAMAS"
+   ],
+   "title": "Tunealo -- CAP 8 -- Cero resultados",
+   "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/ep08/CHATARRA_ep08_es.mp4",
    "winner_letter": null,
    "tiktok_id": null,
    "youtube_id": null

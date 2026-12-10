@@ -1,0 +1,530 @@
+{
+ "day": 8,
+ "lang": "es",
+ "title": "CHATARRA",
+ "sign": "TALLER",
+ "voice": "em_alex",
+ "kokoro_lang": "es",
+ "output_name": "CHATARRA_ep08_es.mp4",
+ "hud": "EPISODIO 8  ·  DÍA 8/30  ·  80 $",
+ "badges": {
+  "day": "DÍA 8/30",
+  "money": "80 $"
+ },
+ "labels": {
+  "day1": "DÍA 1",
+  "today": "HOY",
+  "vote": "¡VOTA EN COMENTARIOS!"
+ },
+ "car": {
+  "before": {
+   "body": [
+    38,
+    40,
+    46
+   ],
+   "front_door": [
+    38,
+    40,
+    46
+   ],
+   "rear_door": [
+    38,
+    40,
+    46
+   ],
+   "finish": "gloss",
+   "rust": false,
+   "dents": false,
+   "smoke": true,
+   "hubcap_missing": false,
+   "rims": "chrome",
+   "tires": "normal",
+   "stance": "high",
+   "headlight": "round",
+   "glass": "tinted",
+   "bumper": "classic",
+   "spoiler": "none",
+   "decal": "none",
+   "exhaust": "smoky",
+   "neon": "none",
+   "seats": "none",
+   "scoop": false,
+   "mirrors": "body",
+   "plate": "",
+   "roof": "body",
+   "number": false,
+   "calipers": "none",
+   "fog": "none",
+   "rack": false,
+   "grille": "none",
+   "engine": "none",
+   "emblem": "none",
+   "louvers": false,
+   "skirts": false,
+   "scratch": false
+  },
+  "after": {
+   "body": [
+    38,
+    40,
+    46
+   ],
+   "front_door": [
+    38,
+    40,
+    46
+   ],
+   "rear_door": [
+    38,
+    40,
+    46
+   ],
+   "finish": "gloss",
+   "rust": false,
+   "dents": false,
+   "smoke": true,
+   "hubcap_missing": false,
+   "rims": "chrome",
+   "tires": "normal",
+   "stance": "high",
+   "headlight": "round",
+   "glass": "tinted",
+   "bumper": "classic",
+   "spoiler": "big",
+   "decal": "none",
+   "exhaust": "smoky",
+   "neon": "none",
+   "seats": "none",
+   "scoop": false,
+   "mirrors": "body",
+   "plate": "",
+   "roof": "body",
+   "number": false,
+   "calipers": "none",
+   "fog": "none",
+   "rack": false,
+   "grille": "none",
+   "engine": "none",
+   "emblem": "none",
+   "louvers": false,
+   "skirts": false,
+   "scratch": false
+  }
+ },
+ "winner": {
+  "word": "GRANDE",
+  "letter": "A",
+  "by": "votes",
+  "votes": {
+   "A": 8,
+   "B": 2
+  },
+  "label": "VOSOTROS ELEGISTEIS"
+ },
+ "brief": {
+  "days_left": 23,
+  "budget": 80,
+  "money_text": "80 $",
+  "twist": "Leo busca «P-03» en internet y no encuentra nada.",
+  "chars": [
+   "leo"
+  ],
+  "yesterday_options": [
+   "GRANDE",
+   "PEQUEÑO"
+  ],
+  "yesterday_part": "alerón",
+  "winner_word": "GRANDE",
+  "today_part": "vinilos",
+  "today_options": [
+   "FRANJAS",
+   "LLAMAS"
+  ]
+ },
+ "phrases": [
+  "Medianoche: un móvil alumbra la cara de Leo… y la pantalla dice cero resultados.",
+  "Octava jornada, con veintitrés días por delante y ochenta dólares en la caja: uno por cada seguidor.",
+  "Si llegas ahora: Leo heredó el taller del abuelo… y un cacharro comido por el óxido.",
+  "Si no lo subasta por diez mil dólares antes de fin de mes, el taller cierra.",
+  "Vosotros elegisteis… el alerón grande. Ocho votos contra dos.",
+  "Leo lo monta atrás… y la chatarra ya parece lista para la pista.",
+  "Pero esta noche no puede pensar en piezas.",
+  "En la cabeza solo tiene la placa del chasis: P, cero, tres.",
+  "La escribe en el buscador. Nada.",
+  "Prueba en foros, en registros de matrículas, hasta en subastas extranjeras.",
+  "Ni una foto. Ni un nombre. Como si ese coche no hubiera existido nunca.",
+  "¿Quién fabrica un coche… y luego lo borra del mapa?",
+  "Leo apaga el móvil. Si nadie sabe qué es, hará que todo el mundo lo mire.",
+  "Toca vestir la carrocería con vinilos.",
+  "Franjas: dos rayas de carreras, limpias y rápidas.",
+  "O llamas: fuego pintado saliendo del morro, puro descaro.",
+  "¿Franjas… o llamas?",
+  "Escribe FRANJAS o LLAMAS en los comentarios.",
+  "Aprovecha ahora que hay pocos votos: tu voto puede decidir la historia.",
+  "Y mañana… Leo gira la llave, y el escape tiene otros planes."
+ ],
+ "scenes": [
+  {
+   "type": "beat",
+   "at": 0,
+   "bg": "night",
+   "cam_from": "wide",
+   "cam": "push",
+   "car": "after",
+   "dark": 0.35,
+   "chars": [
+    {
+     "who": "leo",
+     "x": 260,
+     "s": 0.62,
+     "pose": "phone",
+     "expr": "confused",
+     "look": 1
+    }
+   ],
+   "props": [
+    {
+     "type": "phone",
+     "at": 0,
+     "text": "P-03",
+     "sub": "0 resultados",
+     "x": 740,
+     "y": 760,
+     "s": 0.8
+    }
+   ]
+  },
+  {
+   "type": "intro",
+   "at": 1,
+   "bg": "workshop",
+   "cam_from": "front",
+   "cam": "wide",
+   "car": "after",
+   "x": 880,
+   "look": -1,
+   "pose": "hips",
+   "expr": "tired",
+   "day_xy": [
+    300,
+    520
+   ],
+   "money_xy": [
+    320,
+    640
+   ],
+   "money_at": 1,
+   "money_word": "ochenta"
+  },
+  {
+   "type": "recap",
+   "at": 2
+  },
+  {
+   "type": "chosen",
+   "at": 4,
+   "cam": "rear",
+   "swap_at": 5,
+   "swap_word": "monta",
+   "swap_delay": 0.2
+  },
+  {
+   "type": "beat",
+   "at": 6,
+   "bg": "night",
+   "cam": "wide",
+   "car": "none",
+   "chars": [
+    {
+     "who": "leo",
+     "x": 540,
+     "pose": "think",
+     "expr": "thinking",
+     "look": 1
+    }
+   ],
+   "props": [
+    {
+     "type": "question",
+     "at": 6,
+     "word": 3,
+     "x": 820,
+     "y": 520
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 7,
+   "bg": "workshop",
+   "cam": "wheel",
+   "car": "after",
+   "dark": 0.4,
+   "props": [
+    {
+     "type": "plate",
+     "at": 7,
+     "word": 4,
+     "text": "P-03",
+     "x": 540,
+     "y": 800
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 8,
+   "bg": "workshop",
+   "cam": "wide",
+   "car": "after",
+   "dark": 0.3,
+   "chars": [
+    {
+     "who": "leo",
+     "x": 220,
+     "pose": "phone",
+     "expr": "worried",
+     "look": 1
+    }
+   ],
+   "props": [
+    {
+     "type": "phone",
+     "at": 8,
+     "text": "P-03",
+     "sub": "0 resultados",
+     "x": 720,
+     "y": 780,
+     "s": 0.8
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 9,
+   "bg": "night",
+   "cam": "wide",
+   "car": "none",
+   "chars": [
+    {
+     "who": "leo",
+     "x": 760,
+     "pose": "phone",
+     "expr": "confused",
+     "look": -1
+    }
+   ],
+   "props": [
+    {
+     "type": "badge",
+     "at": 9,
+     "word": "foros",
+     "text": "FOROS: 0",
+     "color": [
+      255,
+      196,
+      60
+     ],
+     "x": 330,
+     "y": 540
+    },
+    {
+     "type": "badge",
+     "at": 9,
+     "word": "registros",
+     "text": "REGISTROS: 0",
+     "color": [
+      255,
+      196,
+      60
+     ],
+     "x": 360,
+     "y": 700
+    },
+    {
+     "type": "badge",
+     "at": 9,
+     "word": "subastas",
+     "text": "SUBASTAS: 0",
+     "color": [
+      255,
+      196,
+      60
+     ],
+     "x": 340,
+     "y": 860
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 10,
+   "bg": "night",
+   "cam": "push",
+   "car": "after",
+   "dark": 0.5,
+   "chars": [
+    {
+     "who": "leo",
+     "x": 290,
+     "pose": "head",
+     "expr": "worried",
+     "look": 1
+    }
+   ],
+   "props": [
+    {
+     "type": "question",
+     "at": 11,
+     "x": 820,
+     "y": 540
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 12,
+   "bg": "street",
+   "cam_from": "push",
+   "cam": "wide",
+   "car": "after",
+   "chars": [
+    {
+     "who": "leo",
+     "x": 240,
+     "pose": "point",
+     "expr": "happy",
+     "look": 1,
+     "pose_at": 12
+    }
+   ],
+   "props": [
+    {
+     "type": "exclaim",
+     "at": 12,
+     "word": "mundo",
+     "x": 850,
+     "y": 540
+    }
+   ]
+  },
+  {
+   "type": "options",
+   "at": 13,
+   "a_at": 14,
+   "a_word": 0,
+   "b_at": 15,
+   "b_word": 1
+  },
+  {
+   "type": "vote",
+   "at": 17
+  },
+  {
+   "type": "end",
+   "at": 19,
+   "bg": "workshop"
+  }
+ ],
+ "options": {
+  "A": "FRANJAS",
+  "B": "LLAMAS",
+  "zoom": "whole",
+  "leo": 0,
+  "A_state": {
+   "body": [
+    38,
+    40,
+    46
+   ],
+   "front_door": [
+    38,
+    40,
+    46
+   ],
+   "rear_door": [
+    38,
+    40,
+    46
+   ],
+   "finish": "gloss",
+   "rust": false,
+   "dents": false,
+   "smoke": true,
+   "hubcap_missing": false,
+   "rims": "chrome",
+   "tires": "normal",
+   "stance": "high",
+   "headlight": "round",
+   "glass": "tinted",
+   "bumper": "classic",
+   "spoiler": "big",
+   "decal": "stripes",
+   "exhaust": "smoky",
+   "neon": "none",
+   "seats": "none",
+   "scoop": false,
+   "mirrors": "body",
+   "plate": "",
+   "roof": "body",
+   "number": false,
+   "calipers": "none",
+   "fog": "none",
+   "rack": false,
+   "grille": "none",
+   "engine": "none",
+   "emblem": "none",
+   "louvers": false,
+   "skirts": false,
+   "scratch": false
+  },
+  "B_state": {
+   "body": [
+    38,
+    40,
+    46
+   ],
+   "front_door": [
+    38,
+    40,
+    46
+   ],
+   "rear_door": [
+    38,
+    40,
+    46
+   ],
+   "finish": "gloss",
+   "rust": false,
+   "dents": false,
+   "smoke": true,
+   "hubcap_missing": false,
+   "rims": "chrome",
+   "tires": "normal",
+   "stance": "high",
+   "headlight": "round",
+   "glass": "tinted",
+   "bumper": "classic",
+   "spoiler": "big",
+   "decal": "flames",
+   "exhaust": "smoky",
+   "neon": "none",
+   "seats": "none",
+   "scoop": false,
+   "mirrors": "body",
+   "plate": "",
+   "roof": "body",
+   "number": false,
+   "calipers": "none",
+   "fog": "none",
+   "rack": false,
+   "grille": "none",
+   "engine": "none",
+   "emblem": "none",
+   "louvers": false,
+   "skirts": false,
+   "scratch": false
+  }
+ }
+}

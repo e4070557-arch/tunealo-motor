@@ -1,5 +1,5 @@
 {
- "day_published": 7,
+ "day_published": 8,
  "patches": [
   {
    "finish": "primer",
@@ -53,6 +53,9 @@
   },
   {
    "bumper": "sporty"
+  },
+  {
+   "spoiler": "small"
   }
  ],
  "history": [
@@ -179,6 +182,25 @@
    ],
    "title": "Junker -- Episode 7 -- The P-03 plate",
    "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/ep07/JUNKER_ep07_en.mp4",
+   "winner_letter": "B",
+   "tiktok_id": null,
+   "youtube_id": "K2XrF9Rxa6U",
+   "votes": {
+    "A": 0,
+    "B": 0,
+    "letter": "B",
+    "by": "leo"
+   }
+  },
+  {
+   "day": 8,
+   "date": "2026-12-10",
+   "options": [
+    "STRIPES",
+    "FLAMES"
+   ],
+   "title": "Junker -- Episode 8 -- Zero results",
+   "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/ep08/JUNKER_ep08_en.mp4",
    "winner_letter": null,
    "tiktok_id": null,
    "youtube_id": null
