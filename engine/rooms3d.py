@@ -337,7 +337,7 @@ BASE_EYE, BASE_TGT, FOV = (1.4, 1.35, 5.8), (-0.2, 0.44, 0.0), 40.0
 _SC = {}
 def scene(name):
     if name not in _SC:
-        _SC[name] = BUILD[name]()
+        _SC[name] = BUILD[name]().merge()
     return _SC[name]
 SIDE = {"dark": 1, "dark_red": -1, "dark_warm": 1, "bedroom_day": -1, "bedroom_night": -1, "bedroom_red": -1, "kitchen": 1, "kitchen_red": 1, "office": 1, "metro": -1,
         "metro_red": -1, "living": 1, "lobby": -1, "empty_flat": 1, "street": 1, "street_day": 1, "station": -1}
@@ -445,9 +445,20 @@ def world_camera(fx, fy, z):
     ey = (FLOOR_W - fy) / PXM
     return Camera((ex, ey, PLANE_Z + d), (ex, ey, PLANE_Z - 1.0), FOV)
 
+_RW = None
+_LAST = {}
 def world(kind, fx, fy, z, sign="TALLER"):
-    r = renderer()
+    """Fondo 3D de Tunealo. Se renderiza al 70 % y se escala (fondo algo suave, como con profundidad de campo) y se
+    reutiliza si la cámara no se ha movido desde el fotograma anterior."""
+    global _RW
+    renderer()
+    if _RW is None or _RW[1] != os.getpid():
+        _RW = (Renderer(int(W * 0.7), int(H * 0.7), samples=4, shadow_res=2048), os.getpid())
     key = kind if kind != "workshop" else ("workshop", sign)
     if key not in _SC:
-        _SC[key] = workshop(sign) if kind == "workshop" else BUILD[{"street": "t_street", "night": "t_night"}.get(kind, kind)]()
-    return Image.fromarray(r.render(_SC[key], world_camera(fx, fy, z)), "RGB").convert("RGBA")
+        _SC[key] = (workshop(sign) if kind == "workshop" else BUILD[{"street": "t_street", "night": "t_night"}.get(kind, kind)]()).merge()
+    ck = (key, round(fx, 1), round(fy, 1), round(z, 4))
+    if _LAST.get("k") != ck:
+        arr = _RW[0].render(_SC[key], world_camera(fx, fy, z))
+        _LAST["k"], _LAST["im"] = ck, Image.fromarray(arr, "RGB").resize((W, H), Image.BILINEAR).convert("RGBA")
+    return _LAST["im"].copy()

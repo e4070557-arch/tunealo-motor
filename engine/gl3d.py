@@ -206,6 +206,16 @@ class Scene:
         o = Obj(mesh, m, **kw); self.objs.append(o); return o
     def light(self, pos, col=(1.0, 0.75, 0.45), power=6.0, radius=6.0):
         self.points.append((pos, col, power, radius))
+    def merge(self):
+        """Funde los objetos estáticos en una malla por tipo (emisivo, alfa, sombra): menos llamadas de dibujo."""
+        groups = {}
+        for o in self.objs:
+            k = (round(float(o.emissive), 3), round(float(o.alpha), 3), o.cast)
+            groups.setdefault(k, []).append(o.mesh.transformed(o.model).data)
+        self.objs = []
+        for (em, al, ca), parts in groups.items():
+            self.objs.append(Obj(Mesh(np.vstack(parts)), emissive=em, cast=ca, alpha=al))
+        return self
     def bill(self, img, pos, height, **kw):
         b = Bill(img, pos, height, **kw); self.bills.append(b); return b
 
