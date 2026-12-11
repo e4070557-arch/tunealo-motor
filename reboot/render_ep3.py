@@ -419,3 +419,11 @@ if __name__ == "__main__":
         with Pool(2) as pool:
             for f in pool.imap_unordered(R.render_scene, idx):
                 print("done", f, flush=True)
+
+
+# ---------------------------------------------------------------- escenarios 3D (desde 12-2026)
+import sys as _sys, os as _os2
+_sys.path.append(_os2.path.join(_os2.path.dirname(_os2.path.abspath(__file__)), "..", "engine"))
+import rooms3d as _RM
+def empty_flat():
+    return _RM.still("empty_flat")

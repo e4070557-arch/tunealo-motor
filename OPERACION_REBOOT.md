@@ -10,7 +10,7 @@ falló y en qué paso.
 ## 0. Entorno
 1. `add_repo` (access `push`) de `e4070557-arch/tunealo-motor` y `e4070557-arch/tunealo-videos`; clónalos en
    `/home/claude/` (`tunealo-videos` con `--depth 1 --filter=blob:none`).
-2. `pip install --break-system-packages -q kokoro-onnx soundfile`
+2. `pip install --break-system-packages -q kokoro-onnx soundfile moderngl` (moderngl: escenarios 3D por OpenGL software, sin GPU)
 3. Modelo de voz en `tunealo-motor/models/` (mismos comandos que `OPERACION_DIARIA.md`, paso 0.3).
 4. `N = state/reboot_es.json.ep_published + 1` (igual en EN). Si `history[-1].date` es hoy en Madrid, ya salió:
    termina con una línea. Si `N > 20` (`season_length`), no generes nada: avisa de que la temporada terminó.

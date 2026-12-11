@@ -11,7 +11,7 @@ Si algo falla y no puedes arreglarlo con seguridad: **no publiques nada**. Avisa
 1. Añade los dos repos con permiso de escritura (`add_repo`, access `push`):
    `e4070557-arch/tunealo-motor` y `e4070557-arch/tunealo-videos`. Clónalos en `/home/claude/`.
    En `tunealo-videos` usa `git clone --depth 1 --filter=blob:none` (guarda vídeos de días anteriores).
-2. `pip install --break-system-packages -q kokoro-onnx soundfile`
+2. `pip install --break-system-packages -q kokoro-onnx soundfile moderngl` (moderngl: escenarios 3D por OpenGL software, sin GPU)
 3. Modelo de voz (no está en el repo):
    ```
    mkdir -p models && cd models

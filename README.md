@@ -24,3 +24,13 @@ Serie de misterio en bucle (Daniel revive el martes 1 de diciembre). Motor propi
 contorno, y `post()` da el acabado de cámara (tilt-shift arriba/abajo, bloom en las luces y gradación de color)
 antes de dibujar HUD y subtítulos en `engine/render.py`, `reboot/render.py` y `engine/multiball.py`.
 No hay que hacer nada en las tareas diarias: se aplica solo.
+
+## Escenarios 3D (desde el 11-12-2026)
+`engine/gl3d.py` (OpenGL por software con EGL/llvmpipe; sin GPU) + `engine/rooms3d.py` (habitaciones low-poly con luz,
+sombras y cámara viva). Reinicio/Reboot: todos los fondos (`bedroom_*`, `kitchen*`, `office`, `metro`, `corridor`,
+`living`, `lobby`, `empty_flat`, `street*`, `station`, `dark*`) son 3D; si la escena no retoca el fondo, la cámara hace un
+travelling suave en cada fotograma (`reboot/render.py::_live_bg`). Tunealo/Junker: `workshop`, `street`, `night` y
+`auction` se renderizan en 3D con una cámara equivalente a la Cam 2D del motor. Personajes, coche, carteles y
+subtítulos siguen siendo 2D encima (como en las animaciones de referencia). Necesita `pip install moderngl`.
+Importante: no abrir OpenGL en el proceso padre antes de repartir el render con multiprocessing (EGL heredado por fork
+se bloquea); por eso la comprobación del arranque se hace en un proceso aparte en `render_all`.

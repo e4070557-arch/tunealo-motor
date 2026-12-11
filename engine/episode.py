@@ -315,10 +315,14 @@ def get_cam(name):
 
 
 def world(cam, t, fi, bg="workshop", car=None, chars=(), extra=None, dark=0.0, flies=False, car_alpha=1.0):
-    src = set_bg(bg, SPEC.get("sign", "TALLER"))
-    x0 = (cam.fx - 540 / cam.z - BGX) * SS
-    y0 = (cam.fy - 960 / cam.z) * SS
-    img = src.resize((W, H), Image.BILINEAR, box=(x0, y0, x0 + W / cam.z * SS, y0 + H / cam.z * SS))
+    if bg in ("workshop", "street", "night", "auction"):
+        import rooms3d as RM        # escenarios 3D con luz real; la Cam 2D se traduce a una cámara 3D equivalente
+        img = RM.world(bg, cam.fx, cam.fy, cam.z, SPEC.get("sign", "TALLER"))
+    else:
+        src = set_bg(bg, SPEC.get("sign", "TALLER"))
+        x0 = (cam.fx - 540 / cam.z - BGX) * SS
+        y0 = (cam.fy - 960 / cam.z) * SS
+        img = src.resize((W, H), Image.BILINEAR, box=(x0, y0, x0 + W / cam.z * SS, y0 + H / cam.z * SS))
     if extra:
         extra(img, cam)
     if car is not None:
@@ -853,9 +857,19 @@ def opening(scenes):
     return CO.run_opening(EP_DIR, LANG, scenes, R.render_frame, DUR, FPS)
 
 
+_SCN = None
+def _opening_child():
+    return bool(opening(_SCN))
+
+
 def render_all(scenes):
     from multiprocessing import Pool
-    if opening(scenes):
+    global _SCN
+    _SCN = scenes
+    # la comprobación del arranque abre OpenGL (escenarios 3D): en un proceso aparte, para no heredar EGL por fork
+    with Pool(1) as p0:
+        bad = p0.apply(_opening_child)
+    if bad:
         print("El arranque (texto o imagen) se parece a uno anterior: cámbialo antes de renderizar.")
         sys.exit(1)
     out = os.environ["AOB_OUT"]

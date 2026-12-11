@@ -890,10 +890,28 @@ def finish(img, t, fi, sc, lt, dur):
         img = Image.blend(img, Image.new("RGBA", (W, H), (0, 0, 0, 255)), a)
     return img.convert("RGB")
 
+def _live_bg(sc, sc_i, lt):
+    """Escenario 3D con cámara viva: si el fondo de la escena es un escenario 3D sin retocar, se re-renderiza en cada
+    fotograma con un travelling suave (lo que dibuja la escena encima no cambia)."""
+    if not hasattr(sc, "_live"):
+        bg = getattr(sc, "bg", None)
+        if bg is None:
+            return
+        sc._live = None
+        name = bg.info.get("room3d") if hasattr(bg, "info") else None
+        if name:
+            import rooms3d as _RM
+            if np.array_equal(np.asarray(bg.convert("RGB")), np.asarray(_RM.still(name).convert("RGB"))):
+                sc._live = _RM.live(name, sc_i)
+    if sc._live is not None:
+        sc.bg = sc._live(lt, sc.end - sc.start)
+
+
 def render_frame(sc_i, fi):
     sc = SCENES[sc_i]
     t = fi / FPS
     lt = max(0.0, t - sc.start)
+    _live_bg(sc, sc_i, lt)
     img = sc.frame(lt, t, fi)
     return finish(img, t, fi, sc, lt, sc.end - sc.start)
 
@@ -932,3 +950,12 @@ if __name__ == "__main__":
         with Pool(2) as pool:
             for f in pool.imap_unordered(render_scene, idx):
                 print("done", f, flush=True)
+
+
+# ---------------------------------------------------------------- plató 3D para las escenas oscuras (desde 12-2026)
+sys.path.append(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "engine"))
+def dark_bg():
+    import rooms3d as _RM
+    im = _RM.still("dark").convert("RGB")
+    im.info["room3d"] = "dark"
+    return im

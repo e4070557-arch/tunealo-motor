@@ -203,6 +203,13 @@ def dark(c):
     return radial(base, (540, 760), 650, c, 0.55)
 
 
+import rooms3d as _RM
+def street(night=True):
+    return _RM.still("street" if night else "street_day")
+def station():
+    return _RM.still("station")
+
+
 def get_bg(name):
     m = {
         "bedroom_day": lambda: R2.bedroom("day"), "bedroom_night": lambda: R2.bedroom("night"),
@@ -210,8 +217,8 @@ def get_bg(name):
         "kitchen_red": lambda: R2.kitchen(True), "office": R2.office, "metro": R2.metro_bg,
         "corridor": E2.corridor, "living": E2.living, "lobby": E2.lobby, "empty_flat": E3.empty_flat,
         "street": lambda: street(True), "street_day": lambda: street(False), "station": station,
-        "dark": lambda: dark((24, 50, 80)), "dark_red": lambda: dark((110, 20, 20)),
-        "dark_warm": lambda: dark((120, 80, 30)),
+        "dark": lambda: _RM.still("dark"), "dark_red": lambda: _RM.still("dark_red"),
+        "dark_warm": lambda: _RM.still("dark_warm"),
     }
     return m[name]().convert("RGBA")
 
@@ -719,9 +726,20 @@ def opening(scenes):
     return CO.run_opening(EP_DIR, LANG, scenes, R.render_frame, DUR, FPS)
 
 
+_SCN = None
+def _opening_child():
+    return bool(opening(_SCN))
+
+
 def render_all(scenes):
     from multiprocessing import Pool
-    if opening(scenes):
+    global _SCN
+    _SCN = scenes
+    # la comprobación del arranque renderiza fotogramas 3D: se hace en un proceso aparte para que este proceso no abra
+    # OpenGL antes de repartir el render (un contexto EGL heredado por fork se bloquea)
+    with Pool(1) as p0:
+        bad = p0.apply(_opening_child)
+    if bad:
         print("El arranque (texto o imagen) se parece a uno anterior: cámbialo antes de renderizar.")
         sys.exit(1)
     for f in os.listdir(OUTD):

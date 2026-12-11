@@ -814,3 +814,17 @@ if __name__ == "__main__":
         with Pool(2) as pool:
             for f in pool.imap_unordered(R.render_scene, idx):
                 print("done", f, flush=True)
+
+
+# ---------------------------------------------------------------- escenarios 3D (desde 12-2026)
+import sys as _sys, os as _os2
+_sys.path.append(_os2.path.join(_os2.path.dirname(_os2.path.abspath(__file__)), "..", "engine"))
+import rooms3d as _RM
+def bedroom(mode="day"):
+    return _RM.still({"day": "bedroom_day", "night": "bedroom_night", "red": "bedroom_red"}[mode])
+def kitchen(tint=False):
+    return _RM.still("kitchen_red" if tint else "kitchen")
+def office():
+    return _RM.still("office")
+def metro_bg():
+    return _RM.still("metro")

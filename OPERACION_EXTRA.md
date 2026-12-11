@@ -24,7 +24,7 @@ Objetivo del canal: crecer en seguidores y visitas. Reglas que no se negocian:
 ## 0. Entorno
 1. `add_repo` (access `push`) de `e4070557-arch/tunealo-motor` y `e4070557-arch/tunealo-videos`; clónalos en
    `/home/claude/` (`tunealo-videos` con `--depth 1 --filter=blob:none`).
-2. `pip install --break-system-packages -q kokoro-onnx soundfile scipy`
+2. `pip install --break-system-packages -q kokoro-onnx soundfile scipy moderngl`
 3. Modelo de voz en `tunealo-motor/models/` (mismos comandos que en `OPERACION_DIARIA.md`, paso 0.3).
 4. Fecha de hoy en Madrid = D. Lee `state/extra.json`. Solo el hueco de las 21:00: si ya hay una entrada
    con `date == D` y ese `slot`, ese hueco ya está hecho: sáltalo.
