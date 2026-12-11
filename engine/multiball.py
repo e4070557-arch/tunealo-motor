@@ -654,17 +654,24 @@ def renderer(out, lang):
     # balls: shaded sprites per hue bucket
     NB = 36
     sprites = []
+    import look3d
     for b in range(NB):
-        S = 4
-        rr = int(BR * S)
-        sp = Image.new("RGBA", (2 * rr + 4, 2 * rr + 4), (0, 0, 0, 0))
-        d = ImageDraw.Draw(sp)
-        c = tuple(int(x * 255) for x in colorsys.hsv_to_rgb(b / NB, 0.72, 1.0))
-        dk = tuple(int(x * 0.55) for x in c)
-        d.ellipse((2, 2, 2 * rr + 2, 2 * rr + 2), fill=dk + (255,))
-        d.ellipse((2 + S, 2, 2 * rr + 2 - S * 2, 2 * rr + 2 - S * 2), fill=c + (255,))
-        d.ellipse((2 + rr * 0.45, 2 + rr * 0.35, 2 + rr * 0.9, 2 + rr * 0.8), fill=(255, 255, 255, 170))
-        sprites.append(sp.resize((sp.width // S, sp.height // S), Image.LANCZOS))
+        c = np.array(colorsys.hsv_to_rgb(b / NB, 0.72, 1.0)) * 255
+        k = 6
+        n = int(2 * BR * k) + 4 * k
+        yy, xx = np.mgrid[0:n, 0:n].astype(np.float32)
+        cx = cy = n / 2
+        rr = BR * k
+        dx, dy = (xx - cx) / rr, (yy - cy) / rr
+        d2 = dx * dx + dy * dy
+        nz = np.sqrt(np.clip(1 - d2, 0, 1))
+        lam = np.clip(-0.5 * dx - 0.6 * dy + 0.62 * nz, 0, 1)            # difusa, luz arriba-izquierda
+        spec = np.clip(-0.38 * dx - 0.46 * dy + 0.80 * nz, 0, 1) ** 28     # brillo especular
+        rim = np.clip(d2 - 0.72, 0, 1) * 1.6 * np.clip(dx + dy, 0, 1)      # luz de contorno abajo-derecha
+        rgb = c[None, None, :] * (0.28 + 0.85 * lam[..., None]) + 255 * (0.85 * spec + 0.35 * rim)[..., None]
+        a = np.clip((1 - np.sqrt(d2)) * rr, 0, 1) * 255
+        sp = Image.fromarray(np.dstack([np.clip(rgb, 0, 255), a]).astype(np.uint8), "RGBA")
+        sprites.append(sp.resize((n // k, n // k), Image.LANCZOS))
     sw, sh = sprites[0].size
     bucket = (hues * NB).astype(int) % NB
 
@@ -899,6 +906,7 @@ def renderer(out, lang):
             fl = clamp(1 - (t - st) / 0.25)
             if fl > 0:
                 img.alpha_composite(Image.new("RGBA", (W, H), (255, 255, 255, int(110 * fl))))
+        img = Image.fromarray(look3d.post(np.asarray(img.convert("RGB")), bloom=0.45, tilt=False)).convert("RGBA")
         # HUD
         paste_center(img, title, W / 2, 255)
         paste_center(img, sub, W / 2, 322)

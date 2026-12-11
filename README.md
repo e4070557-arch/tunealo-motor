@@ -17,3 +17,10 @@ Procedimiento completo de cada día: **[OPERACION_DIARIA.md](OPERACION_DIARIA.md
 
 ## Reinicio / Reboot (13:00)
 Serie de misterio en bucle (Daniel revive el martes 1 de diciembre). Motor propio en `reboot/` (`episode.py`, escenas, personajes, biblia en `reboot/bible.json`, formato en `reboot/SPEC.md`), estado en `state/reboot_LANG.json`, herramientas en `tools/reboot_tools.py`. Procedimiento: **[OPERACION_REBOOT.md](OPERACION_REBOOT.md)**.
+
+## Aspecto 3D (desde el 11-12-2026)
+`engine/look3d.py` da volumen a todos los vídeos nuevos: `shade()` ilumina los sprites de personajes y coches
+(se aplica dentro de `draw_char` y `car._sprite`), las bolas del multiball son esferas con luz difusa, brillo y
+contorno, y `post()` da el acabado de cámara (tilt-shift arriba/abajo, bloom en las luces y gradación de color)
+antes de dibujar HUD y subtítulos en `engine/render.py`, `reboot/render.py` y `engine/multiball.py`.
+No hay que hacer nada en las tareas diarias: se aplica solo.

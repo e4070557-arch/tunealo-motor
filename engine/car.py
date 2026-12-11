@@ -82,7 +82,7 @@ def _font(size):
 
 
 @lru_cache(maxsize=512)
-def _sprite(key, scale=1.0, swing=0):
+def _sprite_flat(key, scale=1.0, swing=0):
     st = dict(key)
     f = scale * SS
     im = Image.new("RGBA", (int(CWU * f), int(CHU * f)), (0, 0, 0, 0))
@@ -387,3 +387,10 @@ def smoke(img, gx, gy, scale, t):
         d.ellipse((x - r, y - r, x + r, y + r), fill=(44, 44, 50, a))
         d.ellipse((x - r * 0.5, y - r * 0.7, x + r * 0.1, y - r * 0.1), fill=(70, 70, 78, a))
     img.alpha_composite(ov)
+
+
+@lru_cache(maxsize=512)
+def _sprite(key, scale=1.0, swing=0):
+    """Coche con volumen (aspecto 3D)."""
+    import look3d
+    return look3d.shade(_sprite_flat(key, scale, swing), strength=0.9)

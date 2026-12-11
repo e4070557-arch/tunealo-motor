@@ -1,6 +1,9 @@
 import math, os, random, subprocess, sys
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
+import importlib.util as _ilu, os as _os
+_sp = _ilu.spec_from_file_location('look3d', _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..', 'engine', 'look3d.py'))
+L3D = _ilu.module_from_spec(_sp); _sp.loader.exec_module(L3D)
 
 W, H, FPS = 1080, 1920, 30
 DUR = 72.594
@@ -875,7 +878,7 @@ def finish(img, t, fi, sc, lt, dur):
         img = img.convert("RGB")
     img = img.convert("RGB") if img.mode != "RGB" else img
     # quick fade in from black at scene start
-    arr = np.asarray(img).astype(np.float32)
+    arr = L3D.post(np.asarray(img)).astype(np.float32)   # aspecto 3D: tilt-shift, bloom y gradación
     fin = clamp(lt / 0.12)
     arr = arr * VIG * (0.35 + 0.65 * fin)
     arr += GRAIN[fi % len(GRAIN)]

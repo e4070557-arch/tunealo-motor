@@ -2,6 +2,9 @@
 import math
 from functools import lru_cache
 from PIL import Image, ImageDraw
+import importlib.util as _ilu, os as _os
+_sp = _ilu.spec_from_file_location('look3d', _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..', 'engine', 'look3d.py'))
+L3D = _ilu.module_from_spec(_sp); _sp.loader.exec_module(L3D)
 
 SS = 2
 CWU, CHU = 760, 1200      # canvas size in character units
@@ -79,7 +82,7 @@ EXPR = {
 
 
 @lru_cache(maxsize=1024)
-def draw_char(style, pose="stand", expr="neutral", scale=1.0, blink=False, look=0, walkq=-1,
+def _draw_char_flat(style, pose="stand", expr="neutral", scale=1.0, blink=False, look=0, walkq=-1,
               shadow=True, prop=None):
     st = STYLES[style]
     f = scale * SS
@@ -343,3 +346,9 @@ def place(img, sprite, x, yfeet, scale, alpha=1.0):
     if cx or cy or rx < s.width or ry < s.height:
         s = s.crop((cx, cy, rx, ry))
     img.alpha_composite(s, (px + cx, py + cy))
+
+
+@lru_cache(maxsize=1024)
+def draw_char(style, pose="stand", expr="neutral", scale=1.0, blink=False, look=0, walkq=-1, shadow=True, prop=None):
+    """Personaje con volumen (aspecto 3D): el dibujo plano + iluminación de look3d.shade."""
+    return L3D.shade(_draw_char_flat(style, pose, expr, scale, blink, look, walkq, shadow, prop))
