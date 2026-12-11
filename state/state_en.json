@@ -1,5 +1,5 @@
 {
- "day_published": 8,
+ "day_published": 9,
  "patches": [
   {
    "finish": "primer",
@@ -56,6 +56,9 @@
   },
   {
    "spoiler": "small"
+  },
+  {
+   "decal": "stripes"
   }
  ],
  "history": [
@@ -201,6 +204,25 @@
    ],
    "title": "Junker -- Episode 8 -- Zero results",
    "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/ep08/JUNKER_ep08_en.mp4",
+   "winner_letter": "A",
+   "tiktok_id": null,
+   "youtube_id": "O3v4n2Nt-04",
+   "votes": {
+    "A": 0,
+    "B": 0,
+    "letter": "A",
+    "by": "leo"
+   }
+  },
+  {
+   "day": 9,
+   "date": "2026-12-11",
+   "options": [
+    "DOUBLE",
+    "SINGLE"
+   ],
+   "title": "Junker -- Episode 9 -- The exhaust blows",
+   "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/ep09/JUNKER_ep09_en.mp4",
    "winner_letter": null,
    "tiktok_id": null,
    "youtube_id": null

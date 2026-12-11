@@ -1,0 +1,475 @@
+{
+ "day": 9,
+ "lang": "en",
+ "title": "JUNKER",
+ "sign": "GARAGE",
+ "voice": "am_adam",
+ "kokoro_lang": "en-us",
+ "output_name": "JUNKER_ep09_en.mp4",
+ "hud": "EPISODE 9  ·  DAY 9/30  ·  $20",
+ "badges": {
+  "day": "DAY 9/30",
+  "money": "$20"
+ },
+ "labels": {
+  "day1": "DAY 1",
+  "today": "TODAY",
+  "vote": "VOTE IN THE COMMENTS!"
+ },
+ "car": {
+  "before": {
+   "body": [
+    38,
+    40,
+    46
+   ],
+   "front_door": [
+    38,
+    40,
+    46
+   ],
+   "rear_door": [
+    38,
+    40,
+    46
+   ],
+   "finish": "gloss",
+   "rust": false,
+   "dents": false,
+   "smoke": true,
+   "hubcap_missing": false,
+   "rims": "chrome",
+   "tires": "normal",
+   "stance": "high",
+   "headlight": "led",
+   "glass": "tinted",
+   "bumper": "sporty",
+   "spoiler": "small",
+   "decal": "none",
+   "exhaust": "smoky",
+   "neon": "none",
+   "seats": "none",
+   "scoop": false,
+   "mirrors": "body",
+   "plate": "",
+   "roof": "body",
+   "number": false,
+   "calipers": "none",
+   "fog": "none",
+   "rack": false,
+   "grille": "none",
+   "engine": "none",
+   "emblem": "none",
+   "louvers": false,
+   "skirts": false,
+   "scratch": false
+  },
+  "after": {
+   "body": [
+    38,
+    40,
+    46
+   ],
+   "front_door": [
+    38,
+    40,
+    46
+   ],
+   "rear_door": [
+    38,
+    40,
+    46
+   ],
+   "finish": "gloss",
+   "rust": false,
+   "dents": false,
+   "smoke": true,
+   "hubcap_missing": false,
+   "rims": "chrome",
+   "tires": "normal",
+   "stance": "high",
+   "headlight": "led",
+   "glass": "tinted",
+   "bumper": "sporty",
+   "spoiler": "small",
+   "decal": "stripes",
+   "exhaust": "smoky",
+   "neon": "none",
+   "seats": "none",
+   "scoop": false,
+   "mirrors": "body",
+   "plate": "",
+   "roof": "body",
+   "number": false,
+   "calipers": "none",
+   "fog": "none",
+   "rack": false,
+   "grille": "none",
+   "engine": "none",
+   "emblem": "none",
+   "louvers": false,
+   "skirts": false,
+   "scratch": false
+  }
+ },
+ "winner": {
+  "word": "STRIPES",
+  "letter": "A",
+  "by": "leo",
+  "votes": {
+   "A": 0,
+   "B": 0
+  },
+  "label": "NO VOTES: LEO PICKS"
+ },
+ "brief": {
+  "days_left": 22,
+  "budget": 20,
+  "money_text": "$20",
+  "twist": "The exhaust explodes in a black cloud: it has to go.",
+  "chars": [
+   "leo"
+  ],
+  "yesterday_options": [
+   "STRIPES",
+   "FLAMES"
+  ],
+  "yesterday_part": "decals",
+  "winner_word": "STRIPES",
+  "today_part": "exhaust",
+  "today_options": [
+   "DOUBLE",
+   "SINGLE"
+  ]
+ },
+ "phrases": [
+  "Boom! A sharp blast shakes the street, and a black cloud swallows the back of the car.",
+  "Nine days in, twenty-two still to go, and Leo has twenty dollars in his pocket: one for every follower.",
+  "New around here? Leo's grandfather left him a garage drowning in debt and a car nobody wanted.",
+  "He has until the end of the month to auction it for ten thousand dollars… or lose the garage.",
+  "Yesterday nobody voted… so Leo picked: stripes.",
+  "Two racing stripes, nose to tail. At last, the junker looks fast.",
+  "To show them off, Leo takes the car out on the street and floors it.",
+  "And then… bang!",
+  "The exhaust bursts and coughs up a black cloud that hides everything.",
+  "Neighbors lean out of their windows. Leo coughs, hands on his head.",
+  "The pipe is split in two. No weld can save it: it has to go.",
+  "With twenty dollars, the scrapyard only has two options.",
+  "Double: two chrome tips, more noise, and a lot more attitude.",
+  "Or single: one quiet tip, cheap and reliable.",
+  "Double… or single?",
+  "Comment DOUBLE or SINGLE below.",
+  "Get in now while there are few votes: your vote could decide the story.",
+  "And tomorrow… someone puts a price on the junker, and that number is going to hurt."
+ ],
+ "scenes": [
+  {
+   "type": "beat",
+   "at": 0,
+   "bg": "street",
+   "cam_from": "rear",
+   "cam": "wide",
+   "car": "after",
+   "dark": 0.15,
+   "chars": [
+    {
+     "who": "leo",
+     "x": 900,
+     "s": 0.6,
+     "pose": "head",
+     "expr": "surprised",
+     "look": -1
+    }
+   ],
+   "props": [
+    {
+     "type": "flash",
+     "at": 0
+    },
+    {
+     "type": "smokecloud",
+     "at": 0,
+     "x": 320,
+     "y": 960
+    }
+   ]
+  },
+  {
+   "type": "intro",
+   "at": 1,
+   "bg": "workshop",
+   "cam_from": "wheel",
+   "cam": "wide",
+   "car": "after",
+   "x": 800,
+   "look": -1,
+   "pose": "shrug",
+   "expr": "grimace",
+   "day_xy": [
+    300,
+    700
+   ],
+   "money_xy": [
+    320,
+    830
+   ],
+   "money_at": 1,
+   "money_word": "twenty"
+  },
+  {
+   "type": "recap",
+   "at": 2
+  },
+  {
+   "type": "chosen",
+   "at": 4,
+   "cam": "door",
+   "swap_at": 5,
+   "swap_word": "stripes,",
+   "swap_delay": 0.2
+  },
+  {
+   "type": "beat",
+   "at": 6,
+   "bg": "street",
+   "cam": "wide",
+   "car": "after",
+   "chars": [
+    {
+     "who": "leo",
+     "x": 210,
+     "pose": "cheer",
+     "expr": "happy",
+     "look": 1
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 7,
+   "bg": "street",
+   "cam": "rear",
+   "car": "after",
+   "props": [
+    {
+     "type": "flash",
+     "at": 7,
+     "word": 2
+    },
+    {
+     "type": "exclaim",
+     "at": 7,
+     "word": 2,
+     "x": 820,
+     "y": 520
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 8,
+   "bg": "street",
+   "cam": "rear",
+   "car": "after",
+   "dark": 0.25,
+   "props": [
+    {
+     "type": "smokecloud",
+     "at": 8,
+     "word": 2,
+     "x": 540,
+     "y": 880
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 9,
+   "bg": "street",
+   "cam": "wide",
+   "car": "after",
+   "chars": [
+    {
+     "who": "leo",
+     "x": 230,
+     "pose": "head",
+     "expr": "grimace",
+     "look": 1
+    }
+   ],
+   "props": [
+    {
+     "type": "smokecloud",
+     "at": 9,
+     "x": 800,
+     "y": 950
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 10,
+   "bg": "workshop",
+   "cam": "rear",
+   "car": "after",
+   "dark": 0.3,
+   "props": [
+    {
+     "type": "stamp",
+     "at": 10,
+     "word": 3,
+     "text": "BROKEN",
+     "color": [
+      226,
+      58,
+      64
+     ],
+     "x": 540,
+     "y": 760
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 11,
+   "bg": "workshop",
+   "cam": "wide",
+   "car": "none",
+   "chars": [
+    {
+     "who": "leo",
+     "x": 780,
+     "pose": "think",
+     "expr": "thinking",
+     "look": -1
+    }
+   ],
+   "props": [
+    {
+     "type": "money",
+     "at": 11,
+     "text": "$20",
+     "x": 330,
+     "y": 820
+    }
+   ]
+  },
+  {
+   "type": "options",
+   "at": 12,
+   "a_at": 12,
+   "a_word": 0,
+   "b_at": 13,
+   "b_word": 1
+  },
+  {
+   "type": "vote",
+   "at": 15
+  },
+  {
+   "type": "end",
+   "at": 17,
+   "bg": "night"
+  }
+ ],
+ "options": {
+  "A": "DOUBLE",
+  "B": "SINGLE",
+  "zoom": "rear",
+  "leo": 0,
+  "A_state": {
+   "body": [
+    38,
+    40,
+    46
+   ],
+   "front_door": [
+    38,
+    40,
+    46
+   ],
+   "rear_door": [
+    38,
+    40,
+    46
+   ],
+   "finish": "gloss",
+   "rust": false,
+   "dents": false,
+   "smoke": false,
+   "hubcap_missing": false,
+   "rims": "chrome",
+   "tires": "normal",
+   "stance": "high",
+   "headlight": "led",
+   "glass": "tinted",
+   "bumper": "sporty",
+   "spoiler": "small",
+   "decal": "stripes",
+   "exhaust": "double",
+   "neon": "none",
+   "seats": "none",
+   "scoop": false,
+   "mirrors": "body",
+   "plate": "",
+   "roof": "body",
+   "number": false,
+   "calipers": "none",
+   "fog": "none",
+   "rack": false,
+   "grille": "none",
+   "engine": "none",
+   "emblem": "none",
+   "louvers": false,
+   "skirts": false,
+   "scratch": false
+  },
+  "B_state": {
+   "body": [
+    38,
+    40,
+    46
+   ],
+   "front_door": [
+    38,
+    40,
+    46
+   ],
+   "rear_door": [
+    38,
+    40,
+    46
+   ],
+   "finish": "gloss",
+   "rust": false,
+   "dents": false,
+   "smoke": false,
+   "hubcap_missing": false,
+   "rims": "chrome",
+   "tires": "normal",
+   "stance": "high",
+   "headlight": "led",
+   "glass": "tinted",
+   "bumper": "sporty",
+   "spoiler": "small",
+   "decal": "stripes",
+   "exhaust": "single",
+   "neon": "none",
+   "seats": "none",
+   "scoop": false,
+   "mirrors": "body",
+   "plate": "",
+   "roof": "body",
+   "number": false,
+   "calipers": "none",
+   "fog": "none",
+   "rack": false,
+   "grille": "none",
+   "engine": "none",
+   "emblem": "none",
+   "louvers": false,
+   "skirts": false,
+   "scratch": false
+  }
+ }
+}
