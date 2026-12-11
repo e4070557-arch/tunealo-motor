@@ -1,0 +1,476 @@
+{
+ "phrases": [
+  "La radio de la cocina repite las noticias de siempre… salvo una palabra nueva.",
+  "Sexta vez que Daniel despierta a las siete y catorce… otra vez martes, uno de diciembre.",
+  "Si llegas ahora: cada vez que Daniel se duerme, el día se reinicia… y alguien se borra.",
+  "Marcos, su mejor amigo, fue el primero.",
+  "Solo Lucía, su hermana, le recuerda. Y el último bucle se llevó a su madre.",
+  "Esta vez decidió el bucle: Daniel guardó la lista.",
+  "Al despertar, seguía en su bolsillo… con su nombre al final, sin tachar.",
+  "Entonces se fijó en la radio.",
+  "Las noticias eran idénticas, palabra por palabra.",
+  "Pero no del todo.",
+  "En cada bucle, una sola palabra había cambiado.",
+  "Daniel las apuntó en orden…",
+  "y leídas seguidas, decían un sitio: estación.",
+  "En el metro, el vagón iba lleno.",
+  "Nadie le miraba.",
+  "Nadie… excepto una mujer con un abrigo rojo.",
+  "Cuando el tren frenó, movió los labios sin voz: siete y catorce.",
+  "Ella también recuerda.",
+  "Ya sois ochenta y cuatro recuerdos de Marcos.",
+  "Con cien, Marcos estará más cerca de volver.",
+  "La mujer bajó en la siguiente parada.",
+  "¿Daniel debe SEGUIRLA entre la gente…",
+  "o ir a la ESTACIÓN que repite la radio?",
+  "Escribe SEGUIRLA o ESTACIÓN en los comentarios.",
+  "Aprovecha ahora que hay pocos votos: tu voto puede decidir la historia.",
+  "Porque esa mujer lleva en el bucle mucho más que Daniel…",
+  "y sabe qué encontró Marcos."
+ ],
+ "scenes": [
+  {
+   "type": "beat",
+   "at": 0,
+   "bg": "kitchen",
+   "chars": [
+    {
+     "s": 0.82,
+     "look": 1,
+     "who": "daniel",
+     "x": 240,
+     "pose": "coffee",
+     "expr": "confused",
+     "changes": [
+      {
+       "at": [
+        0,
+        10
+       ],
+       "expr": "surprised"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "pill",
+     "x": 720,
+     "y": 520,
+     "at": [
+      0,
+      5
+     ],
+     "text": "«…LAS NOTICIAS…»",
+     "color": "grey",
+     "size": 38
+    },
+    {
+     "kind": "label",
+     "x": 730,
+     "y": 935,
+     "at": [
+      0,
+      10
+     ],
+     "text": "¿Y ESA PALABRA?",
+     "color": "amber",
+     "size": 70
+    },
+    {
+     "kind": "question",
+     "x": 880,
+     "y": 1110,
+     "at": [
+      0,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "type": "wake",
+   "at": 1,
+   "badge": "× 6",
+   "badge_at": [
+    1,
+    0
+   ]
+  },
+  {
+   "type": "loop",
+   "at": 2,
+   "sleep_at": [
+    2,
+    8
+   ],
+   "spin_at": [
+    2,
+    12
+   ],
+   "vanish_at": [
+    2,
+    14
+   ]
+  },
+  {
+   "type": "recap",
+   "at": 3,
+   "vanish_at": [
+    3,
+    4
+   ],
+   "lucia_at": 4
+  },
+  {
+   "type": "voted",
+   "at": 5,
+   "check_at": [
+    5,
+    4
+   ],
+   "sub_at": "+1.2"
+  },
+  {
+   "type": "beat",
+   "at": 6,
+   "bg": "bedroom_day",
+   "chars": [
+    {
+     "s": 0.82,
+     "look": 1,
+     "who": "daniel",
+     "x": 290,
+     "pose": "think",
+     "expr": "worried",
+     "changes": [
+      {
+       "at": [
+        6,
+        6
+       ],
+       "expr": "surprised"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "note",
+     "x": 720,
+     "y": 820,
+     "at": 6,
+     "write_at": [
+      6,
+      1
+     ],
+     "lines": [
+      "Andrés",
+      "Clara",
+      "Tomás",
+      "Elena",
+      "Daniel"
+     ],
+     "red_last": true,
+     "strike": true,
+     "size": 56,
+     "rot": 5
+    }
+   ]
+  },
+  {
+   "type": "radio",
+   "at": 7,
+   "badge_at": 9,
+   "text": {
+    "same": "PERO NO DEL TODO"
+   }
+  },
+  {
+   "type": "beat",
+   "at": 10,
+   "bg": "dark",
+   "chars": [
+    {
+     "s": 0.78,
+     "look": 1,
+     "who": "daniel",
+     "x": 230,
+     "pose": "think",
+     "expr": "thinking"
+    }
+   ],
+   "props": [
+    {
+     "kind": "note",
+     "x": 680,
+     "y": 820,
+     "at": 10,
+     "write_at": 11,
+     "lines": [
+      "bucle 2: «es…»",
+      "bucle 4: «…ta…»",
+      "bucle 6: «…ción»"
+     ],
+     "size": 50,
+     "rot": -3
+    },
+    {
+     "kind": "big",
+     "x": 560,
+     "y": 480,
+     "at": [
+      12,
+      6
+     ],
+     "text": "ESTACIÓN",
+     "color": "amber",
+     "size": 130
+    },
+    {
+     "kind": "flash",
+     "at": [
+      12,
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 13,
+   "bg": "metro",
+   "chars": [
+    {
+     "s": 0.82,
+     "look": 1,
+     "who": "daniel",
+     "x": 300,
+     "pose": "strap",
+     "expr": "tired"
+    },
+    {
+     "s": 0.82,
+     "look": -1,
+     "who": "pax1",
+     "x": 590,
+     "pose": "phone",
+     "expr": "neutral"
+    },
+    {
+     "s": 0.82,
+     "look": -1,
+     "who": "pax2",
+     "x": 830,
+     "pose": "phone",
+     "expr": "sleepy"
+    }
+   ],
+   "props": [
+    {
+     "kind": "pill",
+     "x": 560,
+     "y": 460,
+     "at": 14,
+     "text": "NADIE LE MIRA",
+     "color": "grey"
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 15,
+   "bg": "metro",
+   "chars": [
+    {
+     "s": 0.82,
+     "look": 1,
+     "who": "daniel",
+     "x": 280,
+     "pose": "strap",
+     "expr": "neutral",
+     "changes": [
+      {
+       "at": [
+        15,
+        3
+       ],
+       "expr": "worried"
+      }
+     ]
+    },
+    {
+     "s": 0.82,
+     "look": -1,
+     "who": "irene",
+     "x": 720,
+     "pose": "stand",
+     "expr": "neutral",
+     "appear_at": [
+      15,
+      2
+     ],
+     "label": "ABRIGO ROJO",
+     "label_color": "red",
+     "label_at": [
+      15,
+      5
+     ],
+     "label_y": 500
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 16,
+   "bg": "dark_red",
+   "chars": [
+    {
+     "s": 0.74,
+     "look": 0,
+     "who": "irene",
+     "x": 540,
+     "pose": "stand",
+     "expr": "worried"
+    }
+   ],
+   "props": [
+    {
+     "kind": "big",
+     "x": 540,
+     "y": 520,
+     "at": [
+      16,
+      9
+     ],
+     "until": 17,
+     "text": "7:14",
+     "color": "white",
+     "size": 130
+    },
+    {
+     "kind": "label",
+     "x": 540,
+     "y": 500,
+     "at": 17,
+     "text": "TAMBIÉN RECUERDA",
+     "color": "red",
+     "size": 72
+    }
+   ]
+  },
+  {
+   "type": "memories",
+   "at": 18,
+   "count": 84,
+   "goal": 100,
+   "goal_at": 19,
+   "rule1": "1 SEGUIDOR",
+   "rule2": "= 1 RECUERDO",
+   "follow": "+ SEGUIR"
+  },
+  {
+   "type": "beat",
+   "at": 20,
+   "bg": "metro",
+   "chars": [
+    {
+     "s": 0.82,
+     "look": 1,
+     "who": "daniel",
+     "x": 280,
+     "pose": "think",
+     "expr": "worried"
+    },
+    {
+     "s": 0.82,
+     "look": -1,
+     "who": "irene",
+     "x": 700,
+     "pose": "stand",
+     "expr": "neutral",
+     "exit_at": [
+      20,
+      2
+     ],
+     "to": 1250
+    }
+   ],
+   "props": [
+    {
+     "kind": "question",
+     "x": 330,
+     "y": 470,
+     "at": [
+      20,
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "type": "choice",
+   "at": 21,
+   "b_at": 22,
+   "vote_at": 23,
+   "tom_at": 24
+  },
+  {
+   "type": "sleep",
+   "at": 25,
+   "sink_at": 25,
+   "next_at": [
+    26,
+    1
+   ]
+  }
+ ],
+ "texts": {
+  "marcos": "MARCOS",
+  "lucia": "LUCÍA",
+  "remembers": "LE RECUERDA",
+  "date_small": "1 dic.",
+  "date_big": "Martes, 1 dic.",
+  "q": "¿QUÉ HACE DANIEL?",
+  "vote": "¡VOTA EN COMENTARIOS!",
+  "tom": "¡TU VOTO DECIDE!",
+  "chose": "DECIDIÓ EL BUCLE",
+  "chosen": "b",
+  "a1": "QUEMAR",
+  "a1s": [
+   "Quemar",
+   "la lista"
+  ],
+  "b1": "GUARDAR",
+  "b1s": [
+   "Guardar",
+   "la lista"
+  ],
+  "sister": "LA LISTA DE NOMBRES",
+  "ep_next": "EPISODIO 6 · MAÑANA",
+  "a_word": "SEGUIRLA",
+  "a_sub": [
+   "Seguir a la",
+   "mujer de rojo"
+  ],
+  "b_word": "ESTACIÓN",
+  "b_sub": [
+   "Ir a la",
+   "estación"
+  ],
+  "same": "MISMAS NOTICIAS"
+ },
+ "lang": "es",
+ "episode": 5,
+ "title": "REINICIO",
+ "hud": "EPISODIO 5  ·  BUCLE 6",
+ "hud_color": "red",
+ "voice": "em_alex",
+ "kokoro_lang": "es",
+ "speed": 1.0,
+ "output_name": "REINICIO_ep05_es.mp4",
+ "options": [
+  "SEGUIRLA",
+  "ESTACIÓN"
+ ]
+}

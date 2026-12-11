@@ -1,5 +1,5 @@
 {
- "ep_published": 4,
+ "ep_published": 5,
  "history": [
   {
    "ep": 1,
@@ -64,6 +64,24 @@
    ],
    "title": "Reinicio -- CAP 4 -- La lista de nombres",
    "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-motor/main/reboot/videos/ep04/REINICIO_ep04_es.mp4",
+   "winner_letter": "B",
+   "tiktok_id": "7717644138962767137",
+   "youtube_id": null,
+   "winner_by": "loop",
+   "votes": [
+    0,
+    0
+   ]
+  },
+  {
+   "ep": 5,
+   "date": "2026-12-11",
+   "options": [
+    "SEGUIRLA",
+    "ESTACIÓN"
+   ],
+   "title": "Reinicio -- CAP 5 -- La mujer del abrigo rojo",
+   "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-motor/main/reboot/videos/ep05/REINICIO_ep05_es.mp4",
    "winner_letter": null,
    "tiktok_id": null,
    "youtube_id": null
