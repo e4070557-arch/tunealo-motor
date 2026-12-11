@@ -1,0 +1,140 @@
+{
+ "segments": [
+  {
+   "kind": "intro",
+   "say": "Six impossible duels, and you only get to keep one side. Does yours win?",
+   "cap": "SIX IMPOSSIBLE DUELS, AND YOU ONLY GET TO KEEP ONE SIDE. DOES YOURS WIN?",
+   "gap": 0.6,
+   "start": 0.0,
+   "end": 4.355
+  },
+  {
+   "kind": "q",
+   "n": 0,
+   "say": "One. A button that pauses life… or one that fast-forwards it?",
+   "cap": "ONE. A BUTTON THAT PAUSES LIFE… OR ONE THAT FAST-FORWARDS IT?",
+   "gap": 2.8,
+   "start": 4.955,
+   "end": 8.208
+  },
+  {
+   "kind": "r",
+   "n": 0,
+   "say": "Sixty-four percent: pause life, and enjoy it slowly.",
+   "cap": "64%: PAUSE LIFE, AND ENJOY IT SLOWLY.",
+   "gap": 0.75,
+   "start": 11.008,
+   "end": 14.12
+  },
+  {
+   "kind": "q",
+   "n": 1,
+   "say": "Two. Sleep just two hours and wake up brand new… or never stand in a line again?",
+   "cap": "TWO. SLEEP JUST TWO HOURS AND WAKE UP BRAND NEW… OR NEVER STAND IN A LINE AGAIN?",
+   "gap": 2.8,
+   "start": 14.87,
+   "end": 19.305
+  },
+  {
+   "kind": "r",
+   "n": 1,
+   "say": "Fifty-three percent: two hours of sleep and off you go.",
+   "cap": "53%: 2 HOURS OF SLEEP AND OFF YOU GO.",
+   "gap": 0.75,
+   "start": 22.105,
+   "end": 25.107
+  },
+  {
+   "kind": "q",
+   "n": 2,
+   "say": "Three. A dog that can talk… or a cat that cleans your house?",
+   "cap": "THREE. A DOG THAT CAN TALK… OR A CAT THAT CLEANS YOUR HOUSE?",
+   "gap": 2.8,
+   "start": 25.857,
+   "end": 28.899
+  },
+  {
+   "kind": "r",
+   "n": 2,
+   "say": "Fifty-two percent: the cleaning cat wins by a whisker.",
+   "cap": "52%: THE CLEANING CAT WINS BY A WHISKER.",
+   "gap": 0.75,
+   "start": 31.699,
+   "end": 34.683
+  },
+  {
+   "kind": "q",
+   "n": 3,
+   "say": "Four. Always ten minutes late… or always twenty minutes early?",
+   "cap": "FOUR. ALWAYS TEN MINUTES LATE… OR ALWAYS TWENTY MINUTES EARLY?",
+   "gap": 2.8,
+   "start": 35.433,
+   "end": 38.806
+  },
+  {
+   "kind": "r",
+   "n": 3,
+   "say": "Surprise: sixty-six percent would rather wait twenty minutes.",
+   "cap": "SURPRISE: 66% WOULD RATHER WAIT 20 MINUTES.",
+   "gap": 0.75,
+   "start": 41.606,
+   "end": 44.817
+  },
+  {
+   "kind": "q",
+   "n": 4,
+   "say": "Five. Coffee that never gets cold… or ice cream that never melts?",
+   "cap": "FIVE. COFFEE THAT NEVER GETS COLD… OR ICE CREAM THAT NEVER MELTS?",
+   "gap": 2.8,
+   "start": 45.567,
+   "end": 49.353
+  },
+  {
+   "kind": "r",
+   "n": 4,
+   "say": "Basically a tie: fifty-one percent picked the always-hot coffee.",
+   "cap": "BASICALLY A TIE: 51% PICKED THE ALWAYS-HOT COFFEE.",
+   "gap": 0.75,
+   "start": 52.153,
+   "end": 55.835
+  },
+  {
+   "kind": "q",
+   "n": 5,
+   "say": "And the last one. Swim like a dolphin… or run like a cheetah?",
+   "cap": "AND THE LAST ONE. SWIM LIKE A DOLPHIN… OR RUN LIKE A CHEETAH?",
+   "gap": 2.8,
+   "start": 56.585,
+   "end": 59.701
+  },
+  {
+   "kind": "r",
+   "n": 5,
+   "say": "Fifty-five percent: run like a cheetah.",
+   "cap": "55%: RUN LIKE A CHEETAH.",
+   "gap": 0.75,
+   "start": 62.501,
+   "end": 64.811
+  },
+  {
+   "kind": "outro",
+   "n": 0,
+   "say": "How many duels did you land on the winning side? Drop your number in the comments. Six out of six?",
+   "cap": "HOW MANY DUELS DID YOU LAND ON THE WINNING SIDE? DROP YOUR NUMBER IN THE COMMENTS. 6 OUT OF 6?",
+   "gap": 0.45,
+   "start": 65.561,
+   "end": 70.758
+  },
+  {
+   "kind": "outro",
+   "n": 1,
+   "say": "Follow for more tomorrow: here, you decide.",
+   "cap": "FOLLOW FOR MORE TOMORROW: HERE, YOU DECIDE.",
+   "gap": 0.45,
+   "start": 71.208,
+   "end": 73.56
+  }
+ ],
+ "duration": 74.16,
+ "boundaries_without_pause": []
+}

@@ -1,0 +1,140 @@
+{
+ "segments": [
+  {
+   "kind": "intro",
+   "say": "Seis duelos imposibles, y solo puedes quedarte con un lado. ¿Gana el tuyo?",
+   "cap": "SEIS DUELOS IMPOSIBLES, Y SOLO PUEDES QUEDARTE CON UN LADO. ¿GANA EL TUYO?",
+   "gap": 0.6,
+   "start": 0.0,
+   "end": 4.351
+  },
+  {
+   "kind": "q",
+   "n": 0,
+   "say": "Uno. ¿Un botón para pausar la vida… o uno para pasarla en avance rápido?",
+   "cap": "UNO. ¿UN BOTÓN PARA PAUSAR LA VIDA… O UNO PARA PASARLA EN AVANCE RÁPIDO?",
+   "gap": 2.8,
+   "start": 4.951,
+   "end": 9.119
+  },
+  {
+   "kind": "r",
+   "n": 0,
+   "say": "Sesenta y cuatro por ciento: pausar la vida, y disfrutarla sin prisa.",
+   "cap": "64%: PAUSAR LA VIDA, Y DISFRUTARLA SIN PRISA.",
+   "gap": 0.75,
+   "start": 11.919,
+   "end": 15.946
+  },
+  {
+   "kind": "q",
+   "n": 1,
+   "say": "Dos. ¿Dormir solo dos horas y despertar como nuevo… o no volver a hacer cola nunca más?",
+   "cap": "DOS. ¿DORMIR SOLO DOS HORAS Y DESPERTAR COMO NUEVO… O NO VOLVER A HACER COLA NUNCA MÁS?",
+   "gap": 2.8,
+   "start": 16.696,
+   "end": 21.725
+  },
+  {
+   "kind": "r",
+   "n": 1,
+   "say": "Cincuenta y tres por ciento: dormir dos horas y a correr.",
+   "cap": "53%: DORMIR 2 HORAS Y A CORRER.",
+   "gap": 0.75,
+   "start": 24.525,
+   "end": 27.884
+  },
+  {
+   "kind": "q",
+   "n": 2,
+   "say": "Tres. ¿Un perro que habla… o un gato que te limpia la casa?",
+   "cap": "TRES. ¿UN PERRO QUE HABLA… O UN GATO QUE TE LIMPIA LA CASA?",
+   "gap": 2.8,
+   "start": 28.634,
+   "end": 31.812
+  },
+  {
+   "kind": "r",
+   "n": 2,
+   "say": "Cincuenta y dos por ciento: el gato limpiador gana por la mínima.",
+   "cap": "52%: EL GATO LIMPIADOR GANA POR LA MÍNIMA.",
+   "gap": 0.75,
+   "start": 34.612,
+   "end": 38.371
+  },
+  {
+   "kind": "q",
+   "n": 3,
+   "say": "Cuatro. ¿Llegar siempre diez minutos tarde… o siempre veinte minutos antes?",
+   "cap": "CUATRO. ¿LLEGAR SIEMPRE DIEZ MINUTOS TARDE… O SIEMPRE VEINTE MINUTOS ANTES?",
+   "gap": 2.8,
+   "start": 39.121,
+   "end": 43.494
+  },
+  {
+   "kind": "r",
+   "n": 3,
+   "say": "Sorpresa: el sesenta y seis por ciento prefiere esperar veinte minutos.",
+   "cap": "SORPRESA: EL 66% PREFIERE ESPERAR 20 MINUTOS.",
+   "gap": 0.75,
+   "start": 46.294,
+   "end": 50.348
+  },
+  {
+   "kind": "q",
+   "n": 4,
+   "say": "Cinco. ¿Un café que nunca se enfría… o un helado que nunca se derrite?",
+   "cap": "CINCO. ¿UN CAFÉ QUE NUNCA SE ENFRÍA… O UN HELADO QUE NUNCA SE DERRITE?",
+   "gap": 2.8,
+   "start": 51.098,
+   "end": 55.025
+  },
+  {
+   "kind": "r",
+   "n": 4,
+   "say": "Empate técnico: cincuenta y uno por ciento, el café siempre caliente.",
+   "cap": "EMPATE TÉCNICO: 51%, EL CAFÉ SIEMPRE CALIENTE.",
+   "gap": 0.75,
+   "start": 57.825,
+   "end": 61.952
+  },
+  {
+   "kind": "q",
+   "n": 5,
+   "say": "Y el último. ¿Nadar como un delfín… o correr como un guepardo?",
+   "cap": "Y EL ÚLTIMO. ¿NADAR COMO UN DELFÍN… O CORRER COMO UN GUEPARDO?",
+   "gap": 2.8,
+   "start": 62.702,
+   "end": 66.028
+  },
+  {
+   "kind": "r",
+   "n": 5,
+   "say": "Cincuenta y cinco por ciento: correr como un guepardo.",
+   "cap": "55%: CORRER COMO UN GUEPARDO.",
+   "gap": 0.75,
+   "start": 68.828,
+   "end": 71.903
+  },
+  {
+   "kind": "outro",
+   "n": 0,
+   "say": "¿En cuántos duelos estuviste del lado ganador? Escribe tu número en comentarios. ¿Seis de seis?",
+   "cap": "¿EN CUÁNTOS DUELOS ESTUVISTE DEL LADO GANADOR? ESCRIBE TU NÚMERO EN COMENTARIOS. ¿6 DE 6?",
+   "gap": 0.45,
+   "start": 72.653,
+   "end": 77.911
+  },
+  {
+   "kind": "outro",
+   "n": 1,
+   "say": "Síguenos, que mañana hay más: aquí, tú decides.",
+   "cap": "SÍGUENOS, QUE MAÑANA HAY MÁS: AQUÍ, TÚ DECIDES.",
+   "gap": 0.45,
+   "start": 78.361,
+   "end": 80.995
+  }
+ ],
+ "duration": 81.595,
+ "boundaries_without_pause": []
+}

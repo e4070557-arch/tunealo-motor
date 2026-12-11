@@ -2,7 +2,7 @@
  "counters": {
   "race": 2,
   "multiball": 4,
-  "queprefieres": 4,
+  "queprefieres": 5,
   "verdadmentira": 3
  },
  "history": [
@@ -545,6 +545,60 @@
     "duration": 66.87
    },
    "notes": "ARENA poly (pentágono, 1 lado con pinchos). TikTok TuDecides (ES) y los dos YouTube programados en Buffer; TikTok YouDecide (EN) no está en Buffer (límite de 3 canales): no programado. ES re-codificado a 5,4 Mbps porque el render salió de 50,0 MB."
+  },
+  {
+   "date": "2026-12-11",
+   "slot": "21:00",
+   "format": "queprefieres",
+   "folder": "polls/qp05",
+   "nn": 5,
+   "titles": {
+    "es": "¿Qué prefieres? 6 duelos imposibles 🔥 ¿De qué lado estás?",
+    "en": "Would You Rather? 6 impossible duels 🔥 Which side are you on?"
+   },
+   "urls": {
+    "es": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/polls/QUEPREFIERES_05_es.mp4",
+    "en": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/polls/WOULDYOURATHER_05_en.mp4"
+   },
+   "buffer_ids": [
+    "6b1bb8dfc1057e0cdfea5fb1",
+    "6b1bb8e7e7ce130975e486aa",
+    "6b1bb8e860700427ded1316c"
+   ],
+   "theme": "sunset",
+   "layout": "stack",
+   "hooks": {
+    "es": {
+     "title": "¿DE QUÉ LADO ESTÁS?",
+     "big": "6 DUELOS",
+     "small": "¿GANA TU BANDO?",
+     "emoji": "🔥"
+    },
+    "en": {
+     "title": "WHICH SIDE ARE YOU ON?",
+     "big": "6 DUELS",
+     "small": "DOES YOUR SIDE WIN?",
+     "emoji": "🔥"
+    }
+   },
+   "details": {
+    "questions": [
+     "pausar la vida o avance rápido",
+     "dormir 2 horas y como nuevo o no hacer colas nunca más",
+     "perro que habla o gato que limpia la casa",
+     "siempre 10 min tarde o siempre 20 min antes",
+     "café que nunca se enfría o helado que nunca se derrite",
+     "nadar como un delfín o correr como un guepardo"
+    ],
+    "durations": {
+     "es": 81.6,
+     "en": 74.17
+    },
+    "theme": "sunset",
+    "layout": "stack",
+    "voice": "em_alex/am_adam"
+   },
+   "notes": "Programado 21:00: TikTok TuDecides, YouTube TuDecides, YouTube YouDecide. TikTok YouDecide (EN) no está en Buffer (límite de 3 canales). upload_asset de Buffer pide permisos: el vídeo va por URL en assets."
   }
  ]
 }

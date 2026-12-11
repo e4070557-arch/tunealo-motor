@@ -1,0 +1,32 @@
+{
+ "lang": "es", "voice": "em_alex", "kokoro_lang": "es", "speed": 1.0, "theme": "sunset",
+ "output_name": "QUEPREFIERES_05_es.mp4",
+ "title": "¿DE QUÉ LADO ESTÁS?", "q_label": "DUELO {n}/6", "or": "O", "fake_note": "*encuesta ficticia",
+ "intro": {"say": "Seis duelos imposibles, y solo puedes quedarte con un lado. ¿Gana el tuyo?",
+           "cap": "SEIS DUELOS IMPOSIBLES, Y SOLO PUEDES QUEDARTE CON UN LADO. ¿GANA EL TUYO?",
+           "big": "6 DUELOS", "small": "¿GANA TU BANDO?", "emoji": "🔥", "layout": "stack"},
+ "questions": [
+  {"q": "Uno. ¿Un botón para pausar la vida… o uno para pasarla en avance rápido?",
+   "A": {"emoji": "⏸", "label": "PAUSAR LA VIDA", "sub": ""}, "B": {"emoji": "⏩", "label": "AVANCE RÁPIDO", "sub": ""},
+   "pa": 64, "r_say": "Sesenta y cuatro por ciento: pausar la vida, y disfrutarla sin prisa.", "r_cap": "64%: PAUSAR LA VIDA, Y DISFRUTARLA SIN PRISA."},
+  {"q": "Dos. ¿Dormir solo dos horas y despertar como nuevo… o no volver a hacer cola nunca más?",
+   "A": {"emoji": "😴", "label": "2 HORAS DE SUEÑO", "sub": "Y COMO NUEVO"}, "B": {"emoji": "🚶", "label": "CERO COLAS", "sub": "PARA SIEMPRE"},
+   "pa": 53, "r_say": "Cincuenta y tres por ciento: dormir dos horas y a correr.", "r_cap": "53%: DORMIR 2 HORAS Y A CORRER."},
+  {"q": "Tres. ¿Un perro que habla… o un gato que te limpia la casa?",
+   "A": {"emoji": "🐶", "label": "PERRO QUE HABLA", "sub": ""}, "B": {"emoji": "🐱", "label": "GATO QUE LIMPIA", "sub": ""},
+   "pa": 48, "r_say": "Cincuenta y dos por ciento: el gato limpiador gana por la mínima.", "r_cap": "52%: EL GATO LIMPIADOR GANA POR LA MÍNIMA."},
+  {"q": "Cuatro. ¿Llegar siempre diez minutos tarde… o siempre veinte minutos antes?",
+   "A": {"emoji": "🐢", "label": "10 MIN TARDE", "sub": "SIEMPRE"}, "B": {"emoji": "⏰", "label": "20 MIN ANTES", "sub": "SIEMPRE"},
+   "pa": 34, "r_say": "Sorpresa: el sesenta y seis por ciento prefiere esperar veinte minutos.", "r_cap": "SORPRESA: EL 66% PREFIERE ESPERAR 20 MINUTOS."},
+  {"q": "Cinco. ¿Un café que nunca se enfría… o un helado que nunca se derrite?",
+   "A": {"emoji": "☕", "label": "CAFÉ SIN ENFRIAR", "sub": ""}, "B": {"emoji": "🍦", "label": "HELADO ETERNO", "sub": ""},
+   "pa": 51, "r_say": "Empate técnico: cincuenta y uno por ciento, el café siempre caliente.", "r_cap": "EMPATE TÉCNICO: 51%, EL CAFÉ SIEMPRE CALIENTE."},
+  {"q": "Y el último. ¿Nadar como un delfín… o correr como un guepardo?",
+   "A": {"emoji": "🐬", "label": "NADAR DE DELFÍN", "sub": ""}, "B": {"emoji": "🐆", "label": "CORRER DE GUEPARDO", "sub": ""},
+   "pa": 45, "r_say": "Cincuenta y cinco por ciento: correr como un guepardo.", "r_cap": "55%: CORRER COMO UN GUEPARDO."}
+ ],
+ "outro": [{"say": "¿En cuántos duelos estuviste del lado ganador? Escribe tu número en comentarios. ¿Seis de seis?",
+            "cap": "¿EN CUÁNTOS DUELOS ESTUVISTE DEL LADO GANADOR? ESCRIBE TU NÚMERO EN COMENTARIOS. ¿6 DE 6?"},
+           {"say": "Síguenos, que mañana hay más: aquí, tú decides.", "cap": "SÍGUENOS, QUE MAÑANA HAY MÁS: AQUÍ, TÚ DECIDES."}],
+ "end_big": "¿CUÁNTOS DE 6?", "end_cta": "¡DÍNOSLO ABAJO!", "end_follow": "SÍGUENOS · TÚ DECIDES"
+}

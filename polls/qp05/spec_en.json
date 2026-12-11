@@ -1,0 +1,32 @@
+{
+ "lang": "en", "voice": "am_adam", "kokoro_lang": "en-us", "speed": 1.0, "theme": "sunset",
+ "output_name": "WOULDYOURATHER_05_en.mp4",
+ "title": "WHICH SIDE ARE YOU ON?", "q_label": "DUEL {n}/6", "or": "OR", "fake_note": "*made-up poll",
+ "intro": {"say": "Six impossible duels, and you only get to keep one side. Does yours win?",
+           "cap": "SIX IMPOSSIBLE DUELS, AND YOU ONLY GET TO KEEP ONE SIDE. DOES YOURS WIN?",
+           "big": "6 DUELS", "small": "DOES YOUR SIDE WIN?", "emoji": "🔥", "layout": "stack"},
+ "questions": [
+  {"q": "One. A button that pauses life… or one that fast-forwards it?",
+   "A": {"emoji": "⏸", "label": "PAUSE LIFE", "sub": ""}, "B": {"emoji": "⏩", "label": "FAST-FORWARD", "sub": ""},
+   "pa": 64, "r_say": "Sixty-four percent: pause life, and enjoy it slowly.", "r_cap": "64%: PAUSE LIFE, AND ENJOY IT SLOWLY."},
+  {"q": "Two. Sleep just two hours and wake up brand new… or never stand in a line again?",
+   "A": {"emoji": "😴", "label": "2 HOURS OF SLEEP", "sub": "AND FULLY RESTED"}, "B": {"emoji": "🚶", "label": "ZERO LINES", "sub": "FOREVER"},
+   "pa": 53, "r_say": "Fifty-three percent: two hours of sleep and off you go.", "r_cap": "53%: 2 HOURS OF SLEEP AND OFF YOU GO."},
+  {"q": "Three. A dog that can talk… or a cat that cleans your house?",
+   "A": {"emoji": "🐶", "label": "TALKING DOG", "sub": ""}, "B": {"emoji": "🐱", "label": "CLEANING CAT", "sub": ""},
+   "pa": 48, "r_say": "Fifty-two percent: the cleaning cat wins by a whisker.", "r_cap": "52%: THE CLEANING CAT WINS BY A WHISKER."},
+  {"q": "Four. Always ten minutes late… or always twenty minutes early?",
+   "A": {"emoji": "🐢", "label": "10 MIN LATE", "sub": "ALWAYS"}, "B": {"emoji": "⏰", "label": "20 MIN EARLY", "sub": "ALWAYS"},
+   "pa": 34, "r_say": "Surprise: sixty-six percent would rather wait twenty minutes.", "r_cap": "SURPRISE: 66% WOULD RATHER WAIT 20 MINUTES."},
+  {"q": "Five. Coffee that never gets cold… or ice cream that never melts?",
+   "A": {"emoji": "☕", "label": "ALWAYS-HOT COFFEE", "sub": ""}, "B": {"emoji": "🍦", "label": "NO-MELT ICE CREAM", "sub": ""},
+   "pa": 51, "r_say": "Basically a tie: fifty-one percent picked the always-hot coffee.", "r_cap": "BASICALLY A TIE: 51% PICKED THE ALWAYS-HOT COFFEE."},
+  {"q": "And the last one. Swim like a dolphin… or run like a cheetah?",
+   "A": {"emoji": "🐬", "label": "DOLPHIN SWIMMER", "sub": ""}, "B": {"emoji": "🐆", "label": "CHEETAH SPEED", "sub": ""},
+   "pa": 45, "r_say": "Fifty-five percent: run like a cheetah.", "r_cap": "55%: RUN LIKE A CHEETAH."}
+ ],
+ "outro": [{"say": "How many duels did you land on the winning side? Drop your number in the comments. Six out of six?",
+            "cap": "HOW MANY DUELS DID YOU LAND ON THE WINNING SIDE? DROP YOUR NUMBER IN THE COMMENTS. 6 OUT OF 6?"},
+           {"say": "Follow for more tomorrow: here, you decide.", "cap": "FOLLOW FOR MORE TOMORROW: HERE, YOU DECIDE."}],
+ "end_big": "HOW MANY OF 6?", "end_cta": "TELL US BELOW!", "end_follow": "FOLLOW · YOU DECIDE"
+}
