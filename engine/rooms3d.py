@@ -305,8 +305,8 @@ def station():
         sc.add(cylinder(0.14, 3.6, c255(64, 64, 72), 10), at=(x, 0, 0.8))
         sc.add(box((0.7, 0.15, 0.4), c255(64, 64, 72), (x, 3.55, 0.8)))
     clock = text_img("3:33", 150, (255, 60, 40), (20, 14, 14, 255))
-    sc.bill(clock, (0.0, 1.75, 0.05), 0.5, face_camera=False, light=0.0)
-    sc.light((0, 2.6, 0.6), (1.0, 0.25, 0.15), 1.6, 1.8)
+    sc.bill(clock, (0.0, 1.28, 0.05), 0.4, face_camera=False, light=0.0)  # bajo la cabecera (y>400 px)
+    sc.light((0, 2.2, 0.6), (1.0, 0.25, 0.15), 1.6, 1.8)
     sc.light((2.5, 3.0, 1.5), (0.5, 0.55, 0.7), 1.2, 2.5)
     return sc
 

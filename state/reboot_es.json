@@ -1,5 +1,5 @@
 {
- "ep_published": 5,
+ "ep_published": 6,
  "history": [
   {
    "ep": 1,
@@ -82,6 +82,24 @@
    ],
    "title": "Reinicio -- CAP 5 -- La mujer del abrigo rojo",
    "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-motor/main/reboot/videos/ep05/REINICIO_ep05_es.mp4",
+   "winner_letter": "A",
+   "tiktok_id": "7718015088157789479",
+   "youtube_id": null,
+   "winner_by": "loop",
+   "votes": [
+    0,
+    0
+   ]
+  },
+  {
+   "ep": 6,
+   "date": "2026-12-12",
+   "options": [
+    "CONFIAR",
+    "DUDAR"
+   ],
+   "title": "Reinicio -- CAP 6 -- El reloj de bolsillo",
+   "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-motor/main/reboot/videos/ep06/REINICIO_ep06_es.mp4",
    "winner_letter": null,
    "tiktok_id": null,
    "youtube_id": null

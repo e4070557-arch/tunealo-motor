@@ -1,0 +1,570 @@
+{
+ "phrases": [
+  "Una mujer de rojo se gira en mitad de la acera… y llama a Daniel por su nombre.",
+  "Ella también despierta a las siete y catorce… en este séptimo martes, uno de diciembre.",
+  "Para quien llega: cada vez que Daniel duerme, el martes empieza de nuevo… y alguien deja de existir.",
+  "Primero se borró Marcos, su mejor amigo. Luego, la madre de Lucía.",
+  "Y solo Lucía, su hermana, le recuerda.",
+  "Esta vez decidió el bucle: Daniel la siguió.",
+  "Tres calles, hasta la entrada tapiada de una estación de metro.",
+  "Allí, sin mirarle, dijo: me llamo Irene.",
+  "Llevo cuarenta bucles.",
+  "En el primero perdí a mi hermano. Nadie le recuerda.",
+  "Igual que con Marcos, pensó Daniel.",
+  "Entonces ella pronunció ese nombre.",
+  "Conocí a Marcos. Él también recordaba.",
+  "Antes de borrarse, bajó a esta estación…",
+  "donde el reloj del andén marca las tres y treinta y tres.",
+  "Y allí encontró algo.",
+  "Un reloj de bolsillo… parado a las siete y catorce.",
+  "Daniel preguntó dónde estaba ese reloj.",
+  "Irene tardó demasiado en contestar.",
+  "Ya sois ochenta y seis recuerdos de Marcos.",
+  "Con cien, Marcos estará más cerca de volver.",
+  "Irene le tendió la mano: juntos lo encontraremos.",
+  "¿Daniel debe CONFIAR en Irene…",
+  "o DUDAR y seguir solo?",
+  "Escribe CONFIAR o DUDAR en los comentarios.",
+  "Aprovecha ahora que hay pocos votos: tu voto puede decidir la historia.",
+  "Mañana, algo empezará a faltar en casa de Lucía…",
+  "aunque ella aún no lo vea."
+ ],
+ "scenes": [
+  {
+   "type": "beat",
+   "at": 0,
+   "bg": "street_day",
+   "chars": [
+    {
+     "who": "irene",
+     "x": 740,
+     "s": 0.84,
+     "pose": "stand",
+     "expr": "neutral",
+     "look": 1,
+     "changes": [
+      {
+       "at": [
+        0,
+        5
+       ],
+       "look": -1
+      },
+      {
+       "at": [
+        0,
+        12
+       ],
+       "expr": "worried"
+      }
+     ]
+    },
+    {
+     "who": "daniel",
+     "x": 300,
+     "s": 0.8,
+     "pose": "stand",
+     "expr": "tired",
+     "look": 1,
+     "enter_at": 0,
+     "from": -160,
+     "changes": [
+      {
+       "at": [
+        0,
+        14
+       ],
+       "expr": "surprised",
+       "pose": "head"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "label",
+     "x": 700,
+     "y": 420,
+     "at": [
+      0,
+      12
+     ],
+     "text": "¿DANIEL?",
+     "color": "red",
+     "size": 68
+    },
+    {
+     "kind": "exclaim",
+     "x": 300,
+     "y": 520,
+     "at": [
+      0,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "type": "wake",
+   "at": 1,
+   "badge": "× 7",
+   "badge_at": [
+    1,
+    10
+   ]
+  },
+  {
+   "type": "loop",
+   "at": 2,
+   "sleep_at": [
+    2,
+    7
+   ],
+   "spin_at": [
+    2,
+    9
+   ],
+   "vanish_at": [
+    2,
+    14
+   ]
+  },
+  {
+   "type": "recap",
+   "at": 3,
+   "vanish_at": [
+    3,
+    6
+   ],
+   "lucia_at": 4
+  },
+  {
+   "type": "voted",
+   "at": 5,
+   "check_at": [
+    5,
+    5
+   ],
+   "sub_at": "+1.2"
+  },
+  {
+   "type": "beat",
+   "at": 6,
+   "bg": "street_day",
+   "chars": [
+    {
+     "who": "irene",
+     "x": 640,
+     "s": 0.8,
+     "pose": "stand",
+     "expr": "neutral",
+     "look": 1,
+     "exit_at": "+1.0",
+     "to": 1300
+    },
+    {
+     "who": "daniel",
+     "x": 420,
+     "s": 0.8,
+     "pose": "stand",
+     "expr": "worried",
+     "look": 1,
+     "enter_at": 6,
+     "from": -200,
+     "exit_at": "+2.6",
+     "to": 1300
+    },
+    {
+     "who": "pax1",
+     "x": 860,
+     "s": 0.76,
+     "pose": "phone",
+     "expr": "neutral",
+     "look": -1
+    },
+    {
+     "who": "pax2",
+     "x": 180,
+     "s": 0.76,
+     "pose": "phone",
+     "expr": "sleepy",
+     "look": 1
+    }
+   ],
+   "props": []
+  },
+  {
+   "type": "beat",
+   "at": 7,
+   "bg": "station",
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 230,
+     "s": 0.8,
+     "pose": "stand",
+     "expr": "worried",
+     "look": 1,
+     "enter_at": 7,
+     "from": -160
+    },
+    {
+     "who": "irene",
+     "x": 820,
+     "s": 0.82,
+     "pose": "stand",
+     "expr": "neutral",
+     "look": 1,
+     "changes": [
+      {
+       "at": [
+        7,
+        3
+       ],
+       "look": -1
+      }
+     ],
+     "label": "IRENE",
+     "label_color": "red",
+     "label_at": [
+      7,
+      5
+     ],
+     "label_y": 480
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 8,
+   "bg": "dark_red",
+   "chars": [
+    {
+     "who": "irene",
+     "x": 540,
+     "s": 0.8,
+     "pose": "stand",
+     "expr": "sad",
+     "look": 0
+    }
+   ],
+   "props": [
+    {
+     "kind": "big",
+     "x": 540,
+     "y": 500,
+     "at": 8,
+     "until": 9,
+     "text": "40 BUCLES",
+     "color": "white",
+     "size": 120
+    },
+    {
+     "kind": "pill",
+     "x": 540,
+     "y": 470,
+     "at": 9,
+     "text": "SU HERMANO",
+     "color": "red"
+    },
+    {
+     "kind": "question",
+     "x": 800,
+     "y": 640,
+     "at": [
+      9,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 10,
+   "bg": "dark",
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 330,
+     "s": 0.8,
+     "pose": "head",
+     "expr": "worried",
+     "look": 1
+    },
+    {
+     "who": "marcos",
+     "x": 740,
+     "s": 0.8,
+     "pose": "stand",
+     "expr": "sad",
+     "look": -1,
+     "ghost": 0.4,
+     "label": "MARCOS",
+     "label_color": "amber",
+     "label_y": 480,
+     "vanish_at": 11
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 12,
+   "bg": "station",
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 230,
+     "s": 0.8,
+     "pose": "think",
+     "expr": "surprised",
+     "look": 1
+    },
+    {
+     "who": "irene",
+     "x": 820,
+     "s": 0.82,
+     "pose": "stand",
+     "expr": "neutral",
+     "look": -1
+    }
+   ],
+   "props": [
+    {
+     "kind": "pill",
+     "x": 525,
+     "y": 720,
+     "at": 12,
+     "text": "CONOCIÓ A MARCOS",
+     "color": "amber",
+     "size": 34
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 13,
+   "bg": "station",
+   "dust": true,
+   "dim": 0.25,
+   "chars": [
+    {
+     "who": "marcos",
+     "x": 790,
+     "s": 0.78,
+     "pose": "phone",
+     "expr": "thinking",
+     "look": -1,
+     "ghost": 0.65,
+     "enter_at": 13,
+     "from": -160
+    }
+   ],
+   "props": [
+    {
+     "kind": "exclaim",
+     "x": 880,
+     "y": 470,
+     "at": 15
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 16,
+   "bg": "dark_warm",
+   "props": [
+    {
+     "kind": "clock",
+     "x": 540,
+     "y": 820,
+     "at": 16,
+     "text": "7:14",
+     "color": "amber"
+    },
+    {
+     "kind": "label",
+     "x": 540,
+     "y": 520,
+     "at": [
+      16,
+      4
+     ],
+     "text": "RELOJ DE BOLSILLO",
+     "color": "amber",
+     "size": 70
+    },
+    {
+     "kind": "flash",
+     "at": [
+      16,
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 17,
+   "bg": "station",
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 230,
+     "s": 0.8,
+     "pose": "shrug",
+     "expr": "confused",
+     "look": 1
+    },
+    {
+     "who": "irene",
+     "x": 820,
+     "s": 0.82,
+     "pose": "stand",
+     "expr": "neutral",
+     "look": -1,
+     "changes": [
+      {
+       "at": 18,
+       "look": 0,
+       "expr": "worried"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "pill",
+     "x": 525,
+     "y": 720,
+     "at": [
+      17,
+      5
+     ],
+     "text": "¿DÓNDE ESTÁ?",
+     "color": "cyan",
+     "size": 36
+    },
+    {
+     "kind": "question",
+     "x": 880,
+     "y": 450,
+     "at": [
+      18,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "memories",
+   "at": 19,
+   "count": 86,
+   "goal": 100,
+   "goal_at": 20,
+   "rule1": "1 SEGUIDOR",
+   "rule2": "= 1 RECUERDO",
+   "follow": "+ SEGUIR"
+  },
+  {
+   "type": "beat",
+   "at": 21,
+   "bg": "station",
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 230,
+     "s": 0.8,
+     "pose": "think",
+     "expr": "thinking",
+     "look": 1
+    },
+    {
+     "who": "irene",
+     "x": 810,
+     "s": 0.82,
+     "pose": "wave",
+     "expr": "happy",
+     "look": -1
+    }
+   ],
+   "props": [
+    {
+     "kind": "pill",
+     "x": 520,
+     "y": 660,
+     "at": [
+      21,
+      5
+     ],
+     "text": "JUNTOS",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "type": "choice",
+   "at": 22,
+   "b_at": 23,
+   "vote_at": 24,
+   "tom_at": 25
+  },
+  {
+   "type": "threat",
+   "at": 26,
+   "glitch_at": 27,
+   "next_at": [
+    27,
+    2
+   ]
+  }
+ ],
+ "texts": {
+  "marcos": "MARCOS",
+  "lucia": "LUCÍA",
+  "remembers": "LE RECUERDA",
+  "date_small": "1 dic.",
+  "date_big": "Martes, 1 dic.",
+  "q": "¿QUÉ HACE DANIEL?",
+  "vote": "¡VOTA EN COMENTARIOS!",
+  "tom": "¡TU VOTO DECIDE!",
+  "chose": "DECIDIÓ EL BUCLE",
+  "chosen": "a",
+  "a1": "SEGUIRLA",
+  "a1s": [
+   "Seguir a la",
+   "mujer de rojo"
+  ],
+  "b1": "ESTACIÓN",
+  "b1s": [
+   "Ir a la",
+   "estación"
+  ],
+  "sister": "LA MUJER DE ROJO",
+  "ep_next": "EPISODIO 7 · MAÑANA",
+  "a_word": "CONFIAR",
+  "a_sub": [
+   "Confiar",
+   "en Irene"
+  ],
+  "b_word": "DUDAR",
+  "b_sub": [
+   "Dudar y",
+   "seguir solo"
+  ],
+  "luq": "¿LUCÍA?",
+  "ep3": "EPISODIO 7 · MAÑANA"
+ },
+ "lang": "es",
+ "episode": 6,
+ "title": "REINICIO",
+ "hud": "EPISODIO 6  ·  BUCLE 7",
+ "hud_color": "red",
+ "voice": "em_alex",
+ "kokoro_lang": "es",
+ "speed": 1.0,
+ "output_name": "REINICIO_ep06_es.mp4",
+ "options": [
+  "CONFIAR",
+  "DUDAR"
+ ]
+}
