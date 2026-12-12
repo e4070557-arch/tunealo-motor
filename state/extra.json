@@ -1,7 +1,7 @@
 {
  "counters": {
   "race": 2,
-  "multiball": 4,
+  "multiball": 5,
   "queprefieres": 5,
   "verdadmentira": 3
  },
@@ -599,6 +599,73 @@
     "voice": "em_alex/am_adam"
    },
    "notes": "Programado 21:00: TikTok TuDecides, YouTube TuDecides, YouTube YouDecide. TikTok YouDecide (EN) no está en Buffer (límite de 3 canales). upload_asset de Buffer pide permisos: el vídeo va por URL en assets."
+  },
+  {
+   "date": "2026-12-12",
+   "slot": "21:00",
+   "format": "multiball",
+   "folder": "satisfying/s05",
+   "nn": 5,
+   "theme": "ocean",
+   "titles": {
+    "es": "6 pivotes y una sola bola: ¿llega a 1.000 antes del minuto? #satisfying",
+    "en": "6 pegs and a single ball: does it hit 1,000 before the minute? #satisfying"
+   },
+   "hooks": {
+    "es": {
+     "title": "UNA BOLA, SEIS PIVOTES",
+     "sub": "CADA PIVOTE QUE TOCA LA MULTIPLICA… ¿HASTA 1.000?",
+     "end1": "¿TE HA HIPNOTIZADO?"
+    },
+    "en": {
+     "title": "ONE BALL, SIX PEGS",
+     "sub": "EVERY PEG IT HITS MULTIPLIES IT… UP TO 1,000?",
+     "end1": "DID IT HYPNOTIZE YOU?"
+    }
+   },
+   "urls": {
+    "es": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/satisfying/MULTIPLICA_05_es.mp4",
+    "en": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/satisfying/MULTIPLY_05_en.mp4"
+   },
+   "buffer_ids": [
+    "6b1d0b32669944ad5fc27e94",
+    "6b1d0b39e4127730e14ea8a5",
+    "6b1d0b3aeb81417f37fb1afd"
+   ],
+   "details": {
+    "seed": 1,
+    "day_seed": 61217,
+    "params": {
+     "CAP": 1000,
+     "BR": 11.0,
+     "OMEGA": 1.3126918088917237,
+     "SPAN": 0.767944870877505,
+     "COOL": 2.6529989988316065,
+     "DEEP": 3.3923872583305323,
+     "NCRUSH": 1,
+     "HUE0": 0.501902138007802,
+     "KICK": 815.0448852103946,
+     "ARENA": "pegs",
+     "NSIDES": 6,
+     "SPIKED": 1,
+     "NBLADE": 1,
+     "NPEG": 5,
+     "PRING": 0.6460188904552752,
+     "PEGR": 32.71823189956462,
+     "CPEG": 1,
+     "NPINZ": 1,
+     "PER": 2.0,
+     "AMAX": 1.0471975511965976,
+     "NPIST": 3,
+     "PD": 242.00000000000003,
+     "HR": 62.0,
+     "GH": 1250.0,
+     "SWIRL": 0.32
+    },
+    "t_cap": 62.85,
+    "duration": 70.0
+   },
+   "notes": "ARENA pegs (5 pivotes orbitando + 1 fijo en el centro), CAP 1000. Programado 21:00: TikTok TuDecides, YouTube TuDecides, YouTube YouDecide. TikTok YouDecide (EN) no está en Buffer (límite de 3 canales)."
   }
  ]
 }
