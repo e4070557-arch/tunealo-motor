@@ -31,9 +31,11 @@ VMAX = 1500.0                 # seconds after the ring breaks
 
 TEXT = {
     "es": dict(title="¿HASTA CUÁNTAS LLEGARÁ?", sub="CADA VEZ QUE LA APLASTA, SE MULTIPLICA", unit="BOLAS",
-               end1="¿LO VES OTRA VEZ?", end2="SÍGUENOS · TÚ DECIDES", name="MULTIPLICA_01_es.mp4"),
+               end1="¿LO VES OTRA VEZ?", end2="SÍGUENOS · TÚ DECIDES", name="MULTIPLICA_01_es.mp4",
+               leg1="SE DUPLICA AL TOCAR", leg2="RECARGANDO"),
     "en": dict(title="HOW MANY WILL IT REACH?", sub="EVERY TIME IT GETS CRUSHED, IT MULTIPLIES", unit="BALLS",
-               end1="WATCH IT AGAIN?", end2="FOLLOW · YOU DECIDE", name="MULTIPLY_01_en.mp4"),
+               end1="WATCH IT AGAIN?", end2="FOLLOW · YOU DECIDE", name="MULTIPLY_01_en.mp4",
+               leg1="SPLITS ON TOUCH", leg2="RECHARGING"),
 }
 
 
@@ -357,7 +359,7 @@ def simulate(seed, tmax=70.0, record=True):
         x0 = math.copysign(90 + abs(x0), x0 if x0 else 1.0)
     pos = np.array([[CX + x0, CY - 120]])
     vel = np.array([[520 * math.sin(ang), -380 * math.cos(ang)]])
-    cool = np.array([0.0 if ARENA == "ring" else 2.2])   # interior obstacles: no split in the first 2 s
+    cool = np.array([0.0 if ARENA == "ring" else 2.2])   # interior obstacles: the first ball starts recharging (grey) for 2 s
     hue = np.array([0.0])
     events, bounces, frames, counts = [], [], [], []
     t_cap, broken = None, False
@@ -438,7 +440,9 @@ def simulate(seed, tmax=70.0, record=True):
                         t_cap = ts
         # balls that left the screen after the break
         if record:
-            frames.append(np.clip(np.round(pos), -2000, 9000).astype(np.int16))
+            # x, y y si la bola está cargada (se duplica al tocar) o recargando (se dibuja gris): así lo que se ve
+            # coincide siempre con la regla
+            frames.append(np.c_[np.clip(np.round(pos), -2000, 9000), (cool <= 0) | broken].astype(np.int16))
             counts.append(len(hue))
         if not record and fi % 30 == 0 and t > 66 and t_cap is None:
             break
@@ -672,7 +676,19 @@ def renderer(out, lang):
         a = np.clip((1 - np.sqrt(d2)) * rr, 0, 1) * 255
         sp = Image.fromarray(np.dstack([np.clip(rgb, 0, 255), a]).astype(np.uint8), "RGBA")
         sprites.append(sp.resize((n // k, n // k), Image.LANCZOS))
+    # bola recargando: gris mate, sin brillo de color (no se duplica hasta volver a encenderse)
+    c = np.array((118, 122, 134), np.float32)
+    rgb = c[None, None, :] * (0.30 + 0.70 * lam[..., None]) + 255 * (0.35 * spec)[..., None]
+    grey = Image.fromarray(np.dstack([np.clip(rgb, 0, 255), a]).astype(np.uint8), "RGBA").resize((n // k, n // k), Image.LANCZOS)
     sw, sh = sprites[0].size
+    dot_c = sprites[int(HUE0 * NB) % NB].resize((34, 34), Image.LANCZOS); dot_g = grey.resize((34, 34), Image.LANCZOS)
+    legend = Image.new("RGBA", (1060, 50), (0, 0, 0, 0))
+    lg1 = text_layer(L.get("leg1", "SE DUPLICA"), mont(26, 800), WHITE, stroke=3)
+    lg2 = text_layer(L.get("leg2", "RECARGANDO"), mont(26, 800), (175, 178, 190), stroke=3)
+    xx0 = 0
+    for dot, lg in ((dot_c, lg1), (dot_g, lg2)):
+        legend.alpha_composite(dot, (xx0, 8)); legend.alpha_composite(lg, (xx0 + 44, 25 - lg.height // 2)); xx0 += 44 + lg.width + 50
+    legend = legend.crop((0, 0, max(1, xx0 - 50), 50))
     bucket = (hues * NB).astype(int) % NB
 
     def crusher(t):
@@ -898,8 +914,10 @@ def renderer(out, lang):
         alive = len(pos)
         # after the break the arrays are filtered, so hues no longer line up; keep colours stable by index
         bk = bucket[:alive]
-        for (x, y), b in zip(pos, bk):
-            img.alpha_composite(sprites[b], (int(x - sw / 2), int(y - sh / 2))) if -sw < x < W and -sh < y < H else None
+        chg = pos[:, 2] if pos.shape[1] > 2 else np.ones(alive, np.int16)
+        for (x, y), b, cg in zip(pos[:, :2], bk, chg):
+            if -sw < x < W and -sh < y < H:
+                img.alpha_composite(sprites[b] if cg else grey, (int(x - sw / 2), int(y - sh / 2)))
         if broken:
             col = tuple(int(c * 255) for c in colorsys.hsv_to_rgb((HUE0 + 0.9) % 1.0, 0.55, 1.0))
             shards(img, t, col)
@@ -910,6 +928,8 @@ def renderer(out, lang):
         # HUD
         paste_center(img, title, W / 2, 255)
         paste_center(img, sub, W / 2, 322)
+        if not broken:
+            paste_center(img, legend, W / 2, 372)
         # counter
         pop = clamp(1 - (t - last_event(t)) / 0.18)
         big = broken and t > st + 0.6
