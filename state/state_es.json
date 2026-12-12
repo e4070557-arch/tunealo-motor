@@ -1,5 +1,5 @@
 {
- "day_published": 9,
+ "day_published": 10,
  "patches": [
   {
    "finish": "primer",
@@ -59,6 +59,10 @@
   },
   {
    "decal": "stripes"
+  },
+  {
+   "exhaust": "double",
+   "smoke": false
   }
  ],
  "history": [
@@ -223,6 +227,25 @@
    ],
    "title": "Tunealo -- CAP 9 -- El escape revienta",
    "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/ep09/CHATARRA_ep09_es.mp4",
+   "winner_letter": "A",
+   "tiktok_id": "7718092519145229601",
+   "youtube_id": null,
+   "votes": {
+    "A": 2,
+    "B": 0,
+    "letter": "A",
+    "by": "votes"
+   }
+  },
+  {
+   "day": 10,
+   "date": "2026-12-12",
+   "options": [
+    "BAJO",
+    "ALTO"
+   ],
+   "title": "Tunealo -- CAP 10 -- La tasación",
+   "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/ep10/CHATARRA_ep10_es.mp4",
    "winner_letter": null,
    "tiktok_id": null,
    "youtube_id": null

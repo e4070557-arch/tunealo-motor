@@ -1,0 +1,498 @@
+{
+ "day": 10,
+ "lang": "es",
+ "title": "CHATARRA",
+ "sign": "TALLER",
+ "voice": "em_alex",
+ "kokoro_lang": "es",
+ "output_name": "CHATARRA_ep10_es.mp4",
+ "hud": "EPISODIO 10  ·  DÍA 10/30  ·  86 $",
+ "badges": {
+  "day": "DÍA 10/30",
+  "money": "86 $"
+ },
+ "labels": {
+  "day1": "DÍA 1",
+  "today": "HOY",
+  "vote": "¡VOTA EN COMENTARIOS!"
+ },
+ "car": {
+  "before": {
+   "body": [
+    38,
+    40,
+    46
+   ],
+   "front_door": [
+    38,
+    40,
+    46
+   ],
+   "rear_door": [
+    38,
+    40,
+    46
+   ],
+   "finish": "gloss",
+   "rust": false,
+   "dents": false,
+   "smoke": true,
+   "hubcap_missing": false,
+   "rims": "chrome",
+   "tires": "normal",
+   "stance": "high",
+   "headlight": "round",
+   "glass": "tinted",
+   "bumper": "classic",
+   "spoiler": "big",
+   "decal": "stripes",
+   "exhaust": "smoky",
+   "neon": "none",
+   "seats": "none",
+   "scoop": false,
+   "mirrors": "body",
+   "plate": "",
+   "roof": "body",
+   "number": false,
+   "calipers": "none",
+   "fog": "none",
+   "rack": false,
+   "grille": "none",
+   "engine": "none",
+   "emblem": "none",
+   "louvers": false,
+   "skirts": false,
+   "scratch": false
+  },
+  "after": {
+   "body": [
+    38,
+    40,
+    46
+   ],
+   "front_door": [
+    38,
+    40,
+    46
+   ],
+   "rear_door": [
+    38,
+    40,
+    46
+   ],
+   "finish": "gloss",
+   "rust": false,
+   "dents": false,
+   "smoke": false,
+   "hubcap_missing": false,
+   "rims": "chrome",
+   "tires": "normal",
+   "stance": "high",
+   "headlight": "round",
+   "glass": "tinted",
+   "bumper": "classic",
+   "spoiler": "big",
+   "decal": "stripes",
+   "exhaust": "double",
+   "neon": "none",
+   "seats": "none",
+   "scoop": false,
+   "mirrors": "body",
+   "plate": "",
+   "roof": "body",
+   "number": false,
+   "calipers": "none",
+   "fog": "none",
+   "rack": false,
+   "grille": "none",
+   "engine": "none",
+   "emblem": "none",
+   "louvers": false,
+   "skirts": false,
+   "scratch": false
+  }
+ },
+ "winner": {
+  "word": "DOBLE",
+  "letter": "A",
+  "by": "votes",
+  "votes": {
+   "A": 2,
+   "B": 0
+  },
+  "label": "VOSOTROS ELEGISTEIS"
+ },
+ "brief": {
+  "days_left": 21,
+  "budget": 86,
+  "money_text": "86 $",
+  "twist": "A mitad de camino, un tasador dice que el coche vale 2.000 $.",
+  "chars": [
+   "leo"
+  ],
+  "yesterday_options": [
+   "DOBLE",
+   "SIMPLE"
+  ],
+  "yesterday_part": "escape",
+  "winner_word": "DOBLE",
+  "today_part": "suspensión",
+  "today_options": [
+   "BAJO",
+   "ALTO"
+  ]
+ },
+ "phrases": [
+  "Dos mil dólares: eso escribe un tasador en su carpeta tras dar tres vueltas al coche.",
+  "Es el décimo día, quedan veintiuno, y la caja de Leo guarda ochenta y seis dólares: uno por cada seguidor.",
+  "Para quien llega ahora: Leo heredó de su abuelo un taller lleno de deudas y una chatarra que nadie quería.",
+  "Necesita venderla por diez mil dólares en la subasta de fin de mes.",
+  "Vosotros elegisteis el escape doble, dos votos contra ninguno.",
+  "Dos salidas cromadas que rugen con fuerza; el humo negro es historia.",
+  "Esta mañana aparece un tasador con una carpeta bajo el brazo.",
+  "Mira las llantas, abre las puertas, golpea el capó… y suelta su veredicto.",
+  "Dos mil dólares. Ni uno más.",
+  "Leo se queda helado. Está a mitad de camino… y le faltan ocho mil.",
+  "Antes de irse, señala las ruedas: el coche se ve demasiado alto y anticuado.",
+  "Así que Leo decide tocar la suspensión.",
+  "Bajo: el coche pegado al asfalto, agresivo, con pinta de carreras.",
+  "O alto: la altura original, cómoda y fiel al coche del abuelo.",
+  "¿Bajo… o alto?",
+  "Escribe BAJO o ALTO en los comentarios.",
+  "Aprovecha ahora que hay pocos votos: tu voto puede decidir la historia.",
+  "Y mañana… una foto vieja sale de un cajón, con alguien que Leo conoce muy bien."
+ ],
+ "scenes": [
+  {
+   "type": "beat",
+   "at": 0,
+   "bg": "workshop",
+   "cam_from": "roof",
+   "cam": "side",
+   "car": "after",
+   "dark": 0.1,
+   "chars": [
+    {
+     "who": "leo",
+     "x": 760,
+     "s": 0.62,
+     "pose": "think",
+     "expr": "surprised",
+     "look": -1
+    }
+   ],
+   "props": [
+    {
+     "type": "stamp",
+     "at": 0,
+     "text": "2.000 $",
+     "small": "TASACIÓN",
+     "color": [
+      226,
+      58,
+      64
+     ],
+     "x": 330,
+     "y": 700
+    }
+   ]
+  },
+  {
+   "type": "intro",
+   "at": 1,
+   "bg": "street",
+   "cam_from": "front",
+   "cam": "wide",
+   "car": "after",
+   "x": 360,
+   "look": 1,
+   "pose": "hips",
+   "expr": "neutral",
+   "day_xy": [
+    720,
+    690
+   ],
+   "money_xy": [
+    740,
+    820
+   ],
+   "money_at": 1,
+   "money_word": "ochenta"
+  },
+  {
+   "type": "recap",
+   "at": 2
+  },
+  {
+   "type": "chosen",
+   "at": 4,
+   "cam": "rear",
+   "swap_at": 5,
+   "swap_word": "salidas",
+   "swap_delay": 0.2
+  },
+  {
+   "type": "beat",
+   "at": 6,
+   "bg": "workshop",
+   "cam": "wide",
+   "car": "after",
+   "chars": [
+    {
+     "who": "leo",
+     "x": 820,
+     "pose": "wave",
+     "expr": "neutral",
+     "look": -1
+    }
+   ],
+   "props": [
+    {
+     "type": "badge",
+     "at": 6,
+     "text": "TASADOR",
+     "x": 330,
+     "y": 700
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 7,
+   "bg": "workshop",
+   "cam": "wheel",
+   "car": "after",
+   "props": [
+    {
+     "type": "question",
+     "at": 7,
+     "word": 4,
+     "x": 800,
+     "y": 560
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 8,
+   "bg": "workshop",
+   "cam": "push",
+   "car": "after",
+   "dark": 0.2,
+   "props": [
+    {
+     "type": "flash",
+     "at": 8
+    },
+    {
+     "type": "stamp",
+     "at": 8,
+     "text": "2.000 $",
+     "small": "VALOR",
+     "color": [
+      226,
+      58,
+      64
+     ],
+     "x": 540,
+     "y": 760
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 9,
+   "bg": "workshop",
+   "cam": "wide",
+   "car": "none",
+   "chars": [
+    {
+     "who": "leo",
+     "x": 540,
+     "pose": "head",
+     "expr": "worried",
+     "look": 0
+    }
+   ],
+   "props": [
+    {
+     "type": "badge",
+     "at": 9,
+     "word": 5,
+     "text": "FALTAN 8.000 $",
+     "color": [
+      226,
+      58,
+      64
+     ],
+     "x": 540,
+     "y": 520
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 10,
+   "bg": "workshop",
+   "cam": "side",
+   "car": "after",
+   "props": [
+    {
+     "type": "badge",
+     "at": 10,
+     "word": 6,
+     "text": "ALTO",
+     "color": [
+      226,
+      58,
+      64
+     ],
+     "x": 540,
+     "y": 560
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 11,
+   "bg": "workshop",
+   "cam": "wide",
+   "car": "none",
+   "chars": [
+    {
+     "who": "leo",
+     "x": 780,
+     "pose": "think",
+     "expr": "thinking",
+     "look": -1
+    }
+   ],
+   "props": [
+    {
+     "type": "money",
+     "at": 11,
+     "text": "86 $",
+     "x": 330,
+     "y": 820
+    }
+   ]
+  },
+  {
+   "type": "options",
+   "at": 12,
+   "a_at": 12,
+   "a_word": 0,
+   "b_at": 13,
+   "b_word": 1
+  },
+  {
+   "type": "vote",
+   "at": 15
+  },
+  {
+   "type": "end",
+   "at": 17,
+   "bg": "night"
+  }
+ ],
+ "options": {
+  "A": "BAJO",
+  "B": "ALTO",
+  "zoom": "whole",
+  "leo": 0,
+  "A_state": {
+   "body": [
+    38,
+    40,
+    46
+   ],
+   "front_door": [
+    38,
+    40,
+    46
+   ],
+   "rear_door": [
+    38,
+    40,
+    46
+   ],
+   "finish": "gloss",
+   "rust": false,
+   "dents": false,
+   "smoke": false,
+   "hubcap_missing": false,
+   "rims": "chrome",
+   "tires": "normal",
+   "stance": "low",
+   "headlight": "round",
+   "glass": "tinted",
+   "bumper": "classic",
+   "spoiler": "big",
+   "decal": "stripes",
+   "exhaust": "double",
+   "neon": "none",
+   "seats": "none",
+   "scoop": false,
+   "mirrors": "body",
+   "plate": "",
+   "roof": "body",
+   "number": false,
+   "calipers": "none",
+   "fog": "none",
+   "rack": false,
+   "grille": "none",
+   "engine": "none",
+   "emblem": "none",
+   "louvers": false,
+   "skirts": false,
+   "scratch": false
+  },
+  "B_state": {
+   "body": [
+    38,
+    40,
+    46
+   ],
+   "front_door": [
+    38,
+    40,
+    46
+   ],
+   "rear_door": [
+    38,
+    40,
+    46
+   ],
+   "finish": "gloss",
+   "rust": false,
+   "dents": false,
+   "smoke": false,
+   "hubcap_missing": false,
+   "rims": "chrome",
+   "tires": "normal",
+   "stance": "high",
+   "headlight": "round",
+   "glass": "tinted",
+   "bumper": "classic",
+   "spoiler": "big",
+   "decal": "stripes",
+   "exhaust": "double",
+   "neon": "none",
+   "seats": "none",
+   "scoop": false,
+   "mirrors": "body",
+   "plate": "",
+   "roof": "body",
+   "number": false,
+   "calipers": "none",
+   "fog": "none",
+   "rack": false,
+   "grille": "none",
+   "engine": "none",
+   "emblem": "none",
+   "louvers": false,
+   "skirts": false,
+   "scratch": false
+  }
+ }
+}
