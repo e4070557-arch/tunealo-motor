@@ -1,0 +1,122 @@
+{
+ "segments": [
+  {
+   "kind": "intro",
+   "say": "Rápido: tienes tres segundos por frase. Cinco datos, unos ciertos y otros falsos. ¿Sacas un cinco de cinco?",
+   "cap": "RÁPIDO: TIENES 3 SEGUNDOS POR FRASE. 5 DATOS, UNOS CIERTOS Y OTROS FALSOS. ¿SACAS UN 5 DE 5?",
+   "gap": 0.6,
+   "start": 0.0,
+   "end": 6.55
+  },
+  {
+   "kind": "q",
+   "n": 0,
+   "say": "Uno. El Everest es la montaña más alta del sistema solar. ¿Verdad… o mentira?",
+   "cap": "UNO. EL EVEREST ES LA MONTAÑA MÁS ALTA DEL SISTEMA SOLAR. ¿VERDAD… O MENTIRA?",
+   "gap": 2.8,
+   "start": 7.15,
+   "end": 11.751
+  },
+  {
+   "kind": "r",
+   "n": 0,
+   "say": "¡Mentira! El sesenta y seis por ciento cayó: en Marte, el monte Olimpo es más del doble de alto.",
+   "cap": "¡MENTIRA! EL 66% CAYÓ: EN MARTE, EL MONTE OLIMPO ES MÁS DEL DOBLE DE ALTO.",
+   "gap": 0.75,
+   "start": 14.551,
+   "end": 19.951
+  },
+  {
+   "kind": "q",
+   "n": 1,
+   "say": "Dos. Las abejas ven colores que nosotros no podemos ver. ¿Verdad… o mentira?",
+   "cap": "DOS. LAS ABEJAS VEN COLORES QUE NOSOTROS NO PODEMOS VER. ¿VERDAD… O MENTIRA?",
+   "gap": 2.8,
+   "start": 20.701,
+   "end": 25.111
+  },
+  {
+   "kind": "r",
+   "n": 1,
+   "say": "¡Verdad! Las abejas ven la luz ultravioleta, que para nosotros es invisible.",
+   "cap": "¡VERDAD! LAS ABEJAS VEN LA LUZ ULTRAVIOLETA, QUE PARA NOSOTROS ES INVISIBLE.",
+   "gap": 0.75,
+   "start": 27.911,
+   "end": 32.337
+  },
+  {
+   "kind": "q",
+   "n": 2,
+   "say": "Tres. Las arañas son insectos. ¿Verdad… o mentira?",
+   "cap": "TRES. LAS ARAÑAS SON INSECTOS. ¿VERDAD… O MENTIRA?",
+   "gap": 2.8,
+   "start": 33.087,
+   "end": 35.963
+  },
+  {
+   "kind": "r",
+   "n": 2,
+   "say": "¡Mentira! Son arácnidos: tienen ocho patas, y los insectos, seis.",
+   "cap": "¡MENTIRA! SON ARÁCNIDOS: TIENEN 8 PATAS, Y LOS INSECTOS, 6.",
+   "gap": 0.75,
+   "start": 38.763,
+   "end": 42.446
+  },
+  {
+   "kind": "q",
+   "n": 3,
+   "say": "Cuatro. El sonido viaja más rápido en el agua que en el aire. ¿Verdad… o mentira?",
+   "cap": "CUATRO. EL SONIDO VIAJA MÁS RÁPIDO EN EL AGUA QUE EN EL AIRE. ¿VERDAD… O MENTIRA?",
+   "gap": 2.8,
+   "start": 43.196,
+   "end": 47.664
+  },
+  {
+   "kind": "r",
+   "n": 3,
+   "say": "¡Verdad! Solo el treinta y siete por ciento acertó: en el agua va unas cuatro veces más rápido.",
+   "cap": "¡VERDAD! SOLO EL 37% ACERTÓ: EN EL AGUA VA UNAS 4 VECES MÁS RÁPIDO.",
+   "gap": 0.75,
+   "start": 50.464,
+   "end": 55.914
+  },
+  {
+   "kind": "q",
+   "n": 4,
+   "say": "Y la última. En lo alto de una montaña, el agua hierve a menos de cien grados. ¿Verdad… o mentira?",
+   "cap": "Y LA ÚLTIMA. EN LO ALTO DE UNA MONTAÑA, EL AGUA HIERVE A MENOS DE CIEN GRADOS. ¿VERDAD… O MENTIRA?",
+   "gap": 2.8,
+   "start": 56.664,
+   "end": 62.241
+  },
+  {
+   "kind": "r",
+   "n": 4,
+   "say": "¡Verdad! Con menos presión hierve antes, y por eso allí arriba la pasta tarda más en cocerse.",
+   "cap": "¡VERDAD! CON MENOS PRESIÓN HIERVE ANTES, Y POR ESO ALLÍ ARRIBA LA PASTA TARDA MÁS EN COCERSE.",
+   "gap": 0.75,
+   "start": 65.041,
+   "end": 70.342
+  },
+  {
+   "kind": "outro",
+   "n": 0,
+   "say": "Di en comentarios cuántas acertaste. ¿Sacaste un cinco de cinco?",
+   "cap": "DI EN COMENTARIOS CUÁNTAS ACERTASTE. ¿SACASTE UN 5 DE 5?",
+   "gap": 0.45,
+   "start": 71.092,
+   "end": 74.921
+  },
+  {
+   "kind": "outro",
+   "n": 1,
+   "say": "Mañana, otro reto. Síguenos: aquí, tú decides.",
+   "cap": "MAÑANA, OTRO RETO. SÍGUENOS: AQUÍ, TÚ DECIDES.",
+   "gap": 0.45,
+   "start": 75.371,
+   "end": 78.176
+  }
+ ],
+ "duration": 78.776,
+ "boundaries_without_pause": []
+}

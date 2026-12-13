@@ -3,7 +3,7 @@
   "race": 2,
   "multiball": 5,
   "queprefieres": 5,
-  "verdadmentira": 3
+  "verdadmentira": 4
  },
  "history": [
   {
@@ -666,6 +666,59 @@
     "duration": 70.0
    },
    "notes": "ARENA pegs (5 pivotes orbitando + 1 fijo en el centro), CAP 1000. Programado 21:00: TikTok TuDecides, YouTube TuDecides, YouTube YouDecide. TikTok YouDecide (EN) no está en Buffer (límite de 3 canales)."
+  },
+  {
+   "date": "2026-12-13",
+   "slot": "21:00",
+   "format": "verdadmentira",
+   "folder": "polls/vm04",
+   "nn": 4,
+   "theme": "space",
+   "layout": "stack",
+   "titles": {
+    "es": "¿Cierto o falso? 5 datos en 3 segundos 🧠 ¿Sacas un 5 de 5?",
+    "en": "Fact or Fib? 5 facts, 3 seconds each 🧠 Can you score 5/5?"
+   },
+   "hooks": {
+    "es": {
+     "title": "¿CIERTO O FALSO?",
+     "big": "3 SEGUNDOS",
+     "small": "POR CADA FRASE",
+     "emoji": "🧠"
+    },
+    "en": {
+     "title": "FACT OR FIB?",
+     "big": "3 SECONDS",
+     "small": "FOR EACH CLAIM",
+     "emoji": "🧠"
+    }
+   },
+   "urls": {
+    "es": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/polls/VERDADOMENTIRA_04_es.mp4",
+    "en": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/polls/TRUEORFALSE_04_en.mp4"
+   },
+   "buffer_ids": [
+    "6b1e5c72cc218f1d9793f0e2",
+    "6b1e5c7a2efac0defc06e7bc",
+    "6b1e5c7b2efac0defc06e7c4"
+   ],
+   "details": {
+    "statements": [
+     "El Everest es la montaña más alta del sistema solar. (M)",
+     "Las abejas ven colores que nosotros no podemos ver. (V)",
+     "Las arañas son insectos. (M)",
+     "El sonido viaja más rápido en el agua que en el aire. (V)",
+     "En lo alto de una montaña, el agua hierve a menos de 100 grados. (V)"
+    ],
+    "durations": {
+     "es": 78.78,
+     "en": 71.67
+    },
+    "theme": "space",
+    "layout": "stack",
+    "voice": "em_alex/am_adam"
+   },
+   "notes": "YouTube ES/EN + TikTok TuDecides programados 21:00 en Buffer; TikTok YouDecide (EN) no está en Buffer. Probado cards+space/forest, split+space/neon y spotlight+space: opening_ok false; stack+space ok."
   }
  ]
 }

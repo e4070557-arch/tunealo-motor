@@ -1,0 +1,122 @@
+{
+ "segments": [
+  {
+   "kind": "intro",
+   "say": "Quick: you get three seconds per claim. Five facts, some real, some fake. Can you score five out of five?",
+   "cap": "QUICK: YOU GET 3 SECONDS PER CLAIM. 5 FACTS, SOME REAL, SOME FAKE. CAN YOU SCORE 5 OUT OF 5?",
+   "gap": 0.6,
+   "start": 0.0,
+   "end": 5.717
+  },
+  {
+   "kind": "q",
+   "n": 0,
+   "say": "One. Mount Everest is the tallest mountain in the solar system. True… or false?",
+   "cap": "ONE. MOUNT EVEREST IS THE TALLEST MOUNTAIN IN THE SOLAR SYSTEM. TRUE… OR FALSE?",
+   "gap": 2.8,
+   "start": 6.317,
+   "end": 10.791
+  },
+  {
+   "kind": "r",
+   "n": 0,
+   "say": "False! Sixty-six percent fell for it: Olympus Mons, on Mars, is more than twice as tall.",
+   "cap": "FALSE! 66% FELL FOR IT: OLYMPUS MONS, ON MARS, IS MORE THAN TWICE AS TALL.",
+   "gap": 0.75,
+   "start": 13.591,
+   "end": 18.797
+  },
+  {
+   "kind": "q",
+   "n": 1,
+   "say": "Two. Bees can see colors that we can't. True… or false?",
+   "cap": "TWO. BEES CAN SEE COLORS THAT WE CAN'T. TRUE… OR FALSE?",
+   "gap": 2.8,
+   "start": 19.547,
+   "end": 22.556
+  },
+  {
+   "kind": "r",
+   "n": 1,
+   "say": "True! Bees see ultraviolet light, which is invisible to us.",
+   "cap": "TRUE! BEES SEE ULTRAVIOLET LIGHT, WHICH IS INVISIBLE TO US.",
+   "gap": 0.75,
+   "start": 25.356,
+   "end": 28.745
+  },
+  {
+   "kind": "q",
+   "n": 2,
+   "say": "Three. Spiders are insects. True… or false?",
+   "cap": "THREE. SPIDERS ARE INSECTS. TRUE… OR FALSE?",
+   "gap": 2.8,
+   "start": 29.495,
+   "end": 31.812
+  },
+  {
+   "kind": "r",
+   "n": 2,
+   "say": "False! They're arachnids: they have eight legs, and insects have six.",
+   "cap": "FALSE! THEY'RE ARACHNIDS: THEY HAVE 8 LEGS, AND INSECTS HAVE 6.",
+   "gap": 0.75,
+   "start": 34.612,
+   "end": 38.151
+  },
+  {
+   "kind": "q",
+   "n": 3,
+   "say": "Four. Sound travels faster in water than in air. True… or false?",
+   "cap": "FOUR. SOUND TRAVELS FASTER IN WATER THAN IN AIR. TRUE… OR FALSE?",
+   "gap": 2.8,
+   "start": 38.901,
+   "end": 42.641
+  },
+  {
+   "kind": "r",
+   "n": 3,
+   "say": "True! Only thirty-seven percent got it: in water it's about four times faster.",
+   "cap": "TRUE! ONLY 37% GOT IT: IN WATER IT'S ABOUT 4 TIMES FASTER.",
+   "gap": 0.75,
+   "start": 45.441,
+   "end": 49.797
+  },
+  {
+   "kind": "q",
+   "n": 4,
+   "say": "Last one. On top of a high mountain, water boils below one hundred degrees Celsius. True… or false?",
+   "cap": "LAST ONE. ON TOP OF A HIGH MOUNTAIN, WATER BOILS BELOW ONE HUNDRED DEGREES CELSIUS. TRUE… OR FALSE?",
+   "gap": 2.8,
+   "start": 50.547,
+   "end": 56.232
+  },
+  {
+   "kind": "r",
+   "n": 4,
+   "say": "True! Lower pressure makes it boil sooner, so pasta takes longer to cook up there.",
+   "cap": "TRUE! LOWER PRESSURE MAKES IT BOIL SOONER, SO PASTA TAKES LONGER TO COOK UP THERE.",
+   "gap": 0.75,
+   "start": 59.032,
+   "end": 63.447
+  },
+  {
+   "kind": "outro",
+   "n": 0,
+   "say": "Drop your score in the comments. Did you get five out of five?",
+   "cap": "DROP YOUR SCORE IN THE COMMENTS. DID YOU GET 5 OUT OF 5?",
+   "gap": 0.45,
+   "start": 64.197,
+   "end": 67.274
+  },
+  {
+   "kind": "outro",
+   "n": 1,
+   "say": "Another challenge tomorrow. Follow along: here, you decide.",
+   "cap": "ANOTHER CHALLENGE TOMORROW. FOLLOW ALONG: HERE, YOU DECIDE.",
+   "gap": 0.45,
+   "start": 67.724,
+   "end": 71.055
+  }
+ ],
+ "duration": 71.655,
+ "boundaries_without_pause": []
+}

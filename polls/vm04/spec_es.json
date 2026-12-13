@@ -1,0 +1,126 @@
+{
+ "mode": "tf",
+ "lang": "es",
+ "voice": "em_alex",
+ "kokoro_lang": "es",
+ "speed": 1.0,
+ "theme": "space",
+ "output_name": "VERDADOMENTIRA_04_es.mp4",
+ "title": "¿CIERTO O FALSO?",
+ "q_label": "FRASE {n}/5",
+ "or": "O",
+ "fake_note": "*porcentajes ficticios",
+ "intro": {
+  "say": "Rápido: tienes tres segundos por frase. Cinco datos, unos ciertos y otros falsos. ¿Sacas un cinco de cinco?",
+  "cap": "RÁPIDO: TIENES 3 SEGUNDOS POR FRASE. 5 DATOS, UNOS CIERTOS Y OTROS FALSOS. ¿SACAS UN 5 DE 5?",
+  "big": "3 SEGUNDOS",
+  "small": "POR CADA FRASE",
+  "emoji": "🧠",
+  "layout": "stack"
+ },
+ "questions": [
+  {
+   "q": "Uno. El Everest es la montaña más alta del sistema solar. ¿Verdad… o mentira?",
+   "statement": "El Everest es la montaña más alta del sistema solar.",
+   "answer": "B",
+   "A": {
+    "emoji": "👍",
+    "label": "VERDAD",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "👎",
+    "label": "MENTIRA",
+    "sub": ""
+   },
+   "pa": 66,
+   "r_say": "¡Mentira! El sesenta y seis por ciento cayó: en Marte, el monte Olimpo es más del doble de alto.",
+   "r_cap": "¡MENTIRA! EL 66% CAYÓ: EN MARTE, EL MONTE OLIMPO ES MÁS DEL DOBLE DE ALTO."
+  },
+  {
+   "q": "Dos. Las abejas ven colores que nosotros no podemos ver. ¿Verdad… o mentira?",
+   "statement": "Las abejas ven colores que nosotros no podemos ver.",
+   "answer": "A",
+   "A": {
+    "emoji": "👍",
+    "label": "VERDAD",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "👎",
+    "label": "MENTIRA",
+    "sub": ""
+   },
+   "pa": 45,
+   "r_say": "¡Verdad! Las abejas ven la luz ultravioleta, que para nosotros es invisible.",
+   "r_cap": "¡VERDAD! LAS ABEJAS VEN LA LUZ ULTRAVIOLETA, QUE PARA NOSOTROS ES INVISIBLE."
+  },
+  {
+   "q": "Tres. Las arañas son insectos. ¿Verdad… o mentira?",
+   "statement": "Las arañas son insectos.",
+   "answer": "B",
+   "A": {
+    "emoji": "👍",
+    "label": "VERDAD",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "👎",
+    "label": "MENTIRA",
+    "sub": ""
+   },
+   "pa": 29,
+   "r_say": "¡Mentira! Son arácnidos: tienen ocho patas, y los insectos, seis.",
+   "r_cap": "¡MENTIRA! SON ARÁCNIDOS: TIENEN 8 PATAS, Y LOS INSECTOS, 6."
+  },
+  {
+   "q": "Cuatro. El sonido viaja más rápido en el agua que en el aire. ¿Verdad… o mentira?",
+   "statement": "El sonido viaja más rápido en el agua que en el aire.",
+   "answer": "A",
+   "A": {
+    "emoji": "👍",
+    "label": "VERDAD",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "👎",
+    "label": "MENTIRA",
+    "sub": ""
+   },
+   "pa": 37,
+   "r_say": "¡Verdad! Solo el treinta y siete por ciento acertó: en el agua va unas cuatro veces más rápido.",
+   "r_cap": "¡VERDAD! SOLO EL 37% ACERTÓ: EN EL AGUA VA UNAS 4 VECES MÁS RÁPIDO."
+  },
+  {
+   "q": "Y la última. En lo alto de una montaña, el agua hierve a menos de cien grados. ¿Verdad… o mentira?",
+   "statement": "En lo alto de una montaña, el agua hierve a menos de 100 grados.",
+   "answer": "A",
+   "A": {
+    "emoji": "👍",
+    "label": "VERDAD",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "👎",
+    "label": "MENTIRA",
+    "sub": ""
+   },
+   "pa": 41,
+   "r_say": "¡Verdad! Con menos presión hierve antes, y por eso allí arriba la pasta tarda más en cocerse.",
+   "r_cap": "¡VERDAD! CON MENOS PRESIÓN HIERVE ANTES, Y POR ESO ALLÍ ARRIBA LA PASTA TARDA MÁS EN COCERSE."
+  }
+ ],
+ "outro": [
+  {
+   "say": "Di en comentarios cuántas acertaste. ¿Sacaste un cinco de cinco?",
+   "cap": "DI EN COMENTARIOS CUÁNTAS ACERTASTE. ¿SACASTE UN 5 DE 5?"
+  },
+  {
+   "say": "Mañana, otro reto. Síguenos: aquí, tú decides.",
+   "cap": "MAÑANA, OTRO RETO. SÍGUENOS: AQUÍ, TÚ DECIDES."
+  }
+ ],
+ "end_big": "¿CUÁNTAS ACERTASTE?",
+ "end_cta": "¡DEJA TU NOTA ABAJO!",
+ "end_follow": "SÍGUENOS · TÚ DECIDES"
+}

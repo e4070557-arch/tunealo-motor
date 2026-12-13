@@ -1,0 +1,126 @@
+{
+ "mode": "tf",
+ "lang": "en",
+ "voice": "am_adam",
+ "kokoro_lang": "en-us",
+ "speed": 1.0,
+ "theme": "space",
+ "output_name": "TRUEORFALSE_04_en.mp4",
+ "title": "FACT OR FIB?",
+ "q_label": "CLAIM {n}/5",
+ "or": "OR",
+ "fake_note": "*made-up percentages",
+ "intro": {
+  "say": "Quick: you get three seconds per claim. Five facts, some real, some fake. Can you score five out of five?",
+  "cap": "QUICK: YOU GET 3 SECONDS PER CLAIM. 5 FACTS, SOME REAL, SOME FAKE. CAN YOU SCORE 5 OUT OF 5?",
+  "big": "3 SECONDS",
+  "small": "FOR EACH CLAIM",
+  "emoji": "🧠",
+  "layout": "stack"
+ },
+ "questions": [
+  {
+   "q": "One. Mount Everest is the tallest mountain in the solar system. True… or false?",
+   "statement": "Mount Everest is the tallest mountain in the solar system.",
+   "answer": "B",
+   "A": {
+    "emoji": "👍",
+    "label": "TRUE",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "👎",
+    "label": "FALSE",
+    "sub": ""
+   },
+   "pa": 66,
+   "r_say": "False! Sixty-six percent fell for it: Olympus Mons, on Mars, is more than twice as tall.",
+   "r_cap": "FALSE! 66% FELL FOR IT: OLYMPUS MONS, ON MARS, IS MORE THAN TWICE AS TALL."
+  },
+  {
+   "q": "Two. Bees can see colors that we can't. True… or false?",
+   "statement": "Bees can see colors that we can't.",
+   "answer": "A",
+   "A": {
+    "emoji": "👍",
+    "label": "TRUE",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "👎",
+    "label": "FALSE",
+    "sub": ""
+   },
+   "pa": 45,
+   "r_say": "True! Bees see ultraviolet light, which is invisible to us.",
+   "r_cap": "TRUE! BEES SEE ULTRAVIOLET LIGHT, WHICH IS INVISIBLE TO US."
+  },
+  {
+   "q": "Three. Spiders are insects. True… or false?",
+   "statement": "Spiders are insects.",
+   "answer": "B",
+   "A": {
+    "emoji": "👍",
+    "label": "TRUE",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "👎",
+    "label": "FALSE",
+    "sub": ""
+   },
+   "pa": 29,
+   "r_say": "False! They're arachnids: they have eight legs, and insects have six.",
+   "r_cap": "FALSE! THEY'RE ARACHNIDS: THEY HAVE 8 LEGS, AND INSECTS HAVE 6."
+  },
+  {
+   "q": "Four. Sound travels faster in water than in air. True… or false?",
+   "statement": "Sound travels faster in water than in air.",
+   "answer": "A",
+   "A": {
+    "emoji": "👍",
+    "label": "TRUE",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "👎",
+    "label": "FALSE",
+    "sub": ""
+   },
+   "pa": 37,
+   "r_say": "True! Only thirty-seven percent got it: in water it's about four times faster.",
+   "r_cap": "TRUE! ONLY 37% GOT IT: IN WATER IT'S ABOUT 4 TIMES FASTER."
+  },
+  {
+   "q": "Last one. On top of a high mountain, water boils below one hundred degrees Celsius. True… or false?",
+   "statement": "Water boils below 100°C on high mountains.",
+   "answer": "A",
+   "A": {
+    "emoji": "👍",
+    "label": "TRUE",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "👎",
+    "label": "FALSE",
+    "sub": ""
+   },
+   "pa": 41,
+   "r_say": "True! Lower pressure makes it boil sooner, so pasta takes longer to cook up there.",
+   "r_cap": "TRUE! LOWER PRESSURE MAKES IT BOIL SOONER, SO PASTA TAKES LONGER TO COOK UP THERE."
+  }
+ ],
+ "outro": [
+  {
+   "say": "Drop your score in the comments. Did you get five out of five?",
+   "cap": "DROP YOUR SCORE IN THE COMMENTS. DID YOU GET 5 OUT OF 5?"
+  },
+  {
+   "say": "Another challenge tomorrow. Follow along: here, you decide.",
+   "cap": "ANOTHER CHALLENGE TOMORROW. FOLLOW ALONG: HERE, YOU DECIDE."
+  }
+ ],
+ "end_big": "HOW MANY DID YOU GET?",
+ "end_cta": "DROP YOUR SCORE BELOW!",
+ "end_follow": "FOLLOW · YOU DECIDE"
+}
