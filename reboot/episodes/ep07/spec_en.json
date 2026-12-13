@@ -1,0 +1,483 @@
+{
+ "phrases": [
+  "In the hallway mirror, only Daniel shows up… even though Lucia is standing right beside him.",
+  "The eighth alarm at seven fourteen rings out, on yet another Tuesday, December first.",
+  "In case you're new: Daniel relives the same day, and every night the loop takes someone.",
+  "Marcos was the first. Then, his mother.",
+  "Only Lucia and Daniel remember him.",
+  "You chose: Daniel trusted Irene.",
+  "Before they parted, she warned him.",
+  "When the loop picks someone… it takes their reflection first.",
+  "That morning, Daniel went up to Lucia's apartment.",
+  "She was fixing her green coat in front of the mirror…",
+  "and the glass showed only an empty coat rack.",
+  "Lucia noticed nothing.",
+  "All day, Daniel looked for her in shop windows and subway windows.",
+  "Her reflection was never there.",
+  "That night, he started writing:",
+  "Lucia. Green coat. Copper hair. Marcos's sister.",
+  "Just like Marcos did, before he was erased.",
+  "If Daniel forgets her, no one else will remember her.",
+  "You are now ten memories of Marcos.",
+  "If you reach a hundred, Marcos gets closer to coming back.",
+  "Should Daniel TELL Lucia…",
+  "or HIDE it so she won't be scared?",
+  "Comment TELL or HIDE below.",
+  "Get in now while there are few votes: your vote could decide the story.",
+  "Tomorrow, a voice no one expected will be heard again…",
+  "from a phone that's been switched off for a long time."
+ ],
+ "scenes": [
+  {
+   "type": "beat",
+   "at": 0,
+   "bg": "living",
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 215,
+     "s": 0.8,
+     "pose": "stand",
+     "expr": "worried",
+     "look": 1,
+     "changes": [
+      {
+       "at": [
+        0,
+        8
+       ],
+       "expr": "surprised",
+       "pose": "head"
+      }
+     ]
+    },
+    {
+     "who": "lucia",
+     "x": 870,
+     "s": 0.8,
+     "pose": "stand",
+     "expr": "neutral",
+     "look": -1
+    }
+   ],
+   "props": [
+    {
+     "kind": "mirror",
+     "layer": "back",
+     "x": 545,
+     "y": 830,
+     "w": 300,
+     "h": 660,
+     "at": 0,
+     "reflect": [
+      {
+       "who": "daniel",
+       "dx": -62,
+       "s": 0.5,
+       "expr": "worried",
+       "look": 1
+      },
+      {
+       "who": "lucia",
+       "dx": 66,
+       "s": 0.5,
+       "expr": "neutral",
+       "look": -1,
+       "vanish_at": [
+        0,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "question",
+     "x": 870,
+     "y": 450,
+     "at": [
+      0,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "type": "wake",
+   "at": 1,
+   "badge": "× 8",
+   "badge_at": [
+    1,
+    1
+   ]
+  },
+  {
+   "type": "loop",
+   "at": 2,
+   "sleep_at": [
+    2,
+    10
+   ],
+   "spin_at": [
+    2,
+    12
+   ],
+   "vanish_at": [
+    2,
+    15
+   ]
+  },
+  {
+   "type": "recap",
+   "at": 3,
+   "vanish_at": [
+    3,
+    3
+   ],
+   "lucia_at": 4
+  },
+  {
+   "type": "voted",
+   "at": 5,
+   "check_at": [
+    5,
+    2
+   ],
+   "sub_at": "+1.2"
+  },
+  {
+   "type": "beat",
+   "at": 6,
+   "bg": "street",
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 290,
+     "s": 0.8,
+     "pose": "stand",
+     "expr": "worried",
+     "look": 1,
+     "changes": [
+      {
+       "at": [
+        7,
+        5
+       ],
+       "expr": "surprised"
+      }
+     ]
+    },
+    {
+     "who": "irene",
+     "x": 780,
+     "s": 0.82,
+     "pose": "stand",
+     "expr": "worried",
+     "look": -1,
+     "label": "IRENE",
+     "label_color": "red",
+     "label_y": 470
+    }
+   ],
+   "props": [
+    {
+     "kind": "pill",
+     "x": 535,
+     "y": 1130,
+     "at": [
+      7,
+      5
+     ],
+     "text": "REFLECTION FIRST",
+     "color": "cyan",
+     "size": 34
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 8,
+   "bg": "lobby",
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 520,
+     "s": 0.8,
+     "pose": "stand",
+     "expr": "worried",
+     "look": 1,
+     "enter_at": 8,
+     "from": -160
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 9,
+   "bg": "living",
+   "chars": [
+    {
+     "who": "lucia",
+     "x": 820,
+     "s": 0.82,
+     "pose": "stand",
+     "expr": "neutral",
+     "look": -1,
+     "exit_at": 11,
+     "to": 1300
+    },
+    {
+     "who": "daniel",
+     "x": 190,
+     "s": 0.78,
+     "pose": "stand",
+     "expr": "worried",
+     "look": 1,
+     "changes": [
+      {
+       "at": [
+        10,
+        2
+       ],
+       "pose": "head",
+       "expr": "surprised"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "mirror",
+     "layer": "back",
+     "x": 510,
+     "y": 860,
+     "w": 280,
+     "h": 600,
+     "at": 9,
+     "reflect": []
+    },
+    {
+     "kind": "pill",
+     "x": 510,
+     "y": 860,
+     "at": [
+      10,
+      2
+     ],
+     "text": "NO REFLECTION",
+     "color": "red",
+     "size": 36
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 12,
+   "bg": "metro",
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 300,
+     "s": 0.8,
+     "pose": "strap",
+     "expr": "worried",
+     "look": 1
+    },
+    {
+     "who": "lucia",
+     "x": 720,
+     "s": 0.8,
+     "pose": "phone",
+     "expr": "neutral",
+     "look": -1
+    },
+    {
+     "who": "pax1",
+     "x": 900,
+     "s": 0.74,
+     "pose": "phone",
+     "expr": "sleepy",
+     "look": -1
+    }
+   ],
+   "props": [
+    {
+     "kind": "pill",
+     "x": 520,
+     "y": 1130,
+     "at": [
+      13,
+      1
+     ],
+     "text": "NOT THERE",
+     "color": "red",
+     "size": 40
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 14,
+   "bg": "bedroom_night",
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 230,
+     "s": 0.78,
+     "pose": "think",
+     "expr": "thinking",
+     "look": 1
+    }
+   ],
+   "props": [
+    {
+     "kind": "note",
+     "x": 690,
+     "y": 790,
+     "at": 14,
+     "write_at": "+0.3",
+     "lines": [
+      "Lucia.",
+      "Green coat.",
+      "Copper hair.",
+      "Marcos's sister"
+     ],
+     "red_last": true,
+     "size": 50,
+     "w": 540,
+     "rot": 3
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 16,
+   "bg": "empty_flat",
+   "bulb": true,
+   "chars": [
+    {
+     "who": "marcos",
+     "x": 540,
+     "s": 0.8,
+     "pose": "stand",
+     "expr": "sad",
+     "look": 0,
+     "ghost": 0.85,
+     "label": "MARCOS",
+     "label_color": "amber",
+     "label_y": 470,
+     "vanish_at": [
+      16,
+      4
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "notes_wall",
+     "layer": "back",
+     "at": 16,
+     "n": 110,
+     "dur": 1.2,
+     "date": "Dec 1"
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 17,
+   "bg": "dark",
+   "chars": [
+    {
+     "who": "lucia",
+     "x": 540,
+     "s": 0.82,
+     "pose": "stand",
+     "expr": "sad",
+     "look": 0,
+     "glitch_at": [
+      17,
+      4
+     ],
+     "label": "LUCIA",
+     "label_color": "green",
+     "label_y": 470
+    }
+   ]
+  },
+  {
+   "type": "memories",
+   "at": 18,
+   "count": 10,
+   "goal": 100,
+   "goal_at": 19,
+   "rule1": "1 FOLLOWER",
+   "rule2": "= 1 MEMORY",
+   "follow": "+ FOLLOW"
+  },
+  {
+   "type": "choice",
+   "at": 20,
+   "b_at": 21,
+   "vote_at": 22,
+   "tom_at": 23
+  },
+  {
+   "type": "sleep",
+   "at": 24,
+   "sink_at": "+0.5",
+   "next_at": [
+    25,
+    2
+   ]
+  }
+ ],
+ "texts": {
+  "marcos": "MARCOS",
+  "lucia": "LUCIA",
+  "remembers": "REMEMBERS HIM",
+  "date_small": "Dec 1",
+  "date_big": "Tuesday, Dec 1",
+  "q": "WHAT SHOULD DANIEL DO?",
+  "vote": "VOTE IN THE COMMENTS!",
+  "tom": "YOUR VOTE DECIDES!",
+  "chose": "YOU CHOSE",
+  "chosen": "a",
+  "a1": "TRUST",
+  "a1s": [
+   "Trust",
+   "Irene"
+  ],
+  "b1": "DOUBT",
+  "b1s": [
+   "Doubt her,",
+   "go alone"
+  ],
+  "sister": "IRENE",
+  "ep_next": "EPISODE 8 · TOMORROW",
+  "a_word": "TELL",
+  "a_sub": [
+   "Tell",
+   "Lucia"
+  ],
+  "b_word": "HIDE",
+  "b_sub": [
+   "Hide it so she",
+   "won't be scared"
+  ],
+  "luq": "LUCIA?",
+  "ep3": "EPISODE 8 · TOMORROW"
+ },
+ "lang": "en",
+ "episode": 7,
+ "title": "REBOOT",
+ "hud": "EPISODE 7  ·  LOOP 8",
+ "hud_color": "red",
+ "voice": "am_adam",
+ "kokoro_lang": "en-us",
+ "speed": 1.0,
+ "output_name": "REBOOT_ep07_en.mp4",
+ "options": [
+  "TELL",
+  "HIDE"
+ ]
+}

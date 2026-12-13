@@ -54,6 +54,8 @@ palabra (índice desde 0); `[tramo, palabra, segundos]` = con desfase; `"+1.5"` 
   `big` (text: «× 5», «3:33», golpe de efecto), `question`, `exclaim`, `clock` (text, ring_at), `note` (lines,
   red_last, size, se escribe sola; `strike: true` tacha cada línea menos la roja), `envelope` (name, opened, s), `key`, `stamp` (text), `phone` (title, lines, color),
   `zzz`, `flash`, `loop` (círculo de flechas; color), `notes_wall` (pared de notas; n, date, dur).
+  `mirror` (espejo de pie; w, h, `"layer": "back"`; `reflect`: lista de reflejos `{who, dx, s, pose, expr, look, ghost,
+  vanish_at, glitch_at}` dentro del cristal; `reflect: []` = espejo vacío). Ver `ep07`.
   Colores: red, cyan, amber, yellow, white, green, purple, grey.
 
 ### Zonas seguras

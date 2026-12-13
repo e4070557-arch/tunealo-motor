@@ -1,0 +1,483 @@
+{
+ "phrases": [
+  "En el espejo del recibidor solo se ve a Daniel… aunque Lucía está justo a su lado.",
+  "Suena la octava alarma de las siete y catorce, otra vez martes uno de diciembre.",
+  "Por si llegas ahora: Daniel revive el mismo día, y cada noche el bucle se lleva a alguien.",
+  "Marcos fue el primero. Después, su madre.",
+  "Solo Lucía y Daniel le recuerdan.",
+  "Esta vez decidió el bucle: Daniel confió en Irene.",
+  "Antes de separarse, ella le advirtió algo.",
+  "Cuando el bucle elige a alguien… primero le quita el reflejo.",
+  "Esa mañana, Daniel subió a casa de Lucía.",
+  "Ella se ajustaba el abrigo verde frente al espejo…",
+  "y el cristal solo devolvía el perchero vacío.",
+  "Lucía no notó nada.",
+  "Todo el día, Daniel la buscó en escaparates y ventanillas.",
+  "Su reflejo nunca estaba.",
+  "Esa noche, empezó a escribir:",
+  "Lucía. Abrigo verde. Pelo cobrizo. Hermana de Marcos.",
+  "Como hizo Marcos, antes de borrarse.",
+  "Si Daniel la olvida, nadie más la recordará.",
+  "Ya sois ochenta y siete recuerdos de Marcos.",
+  "Si llegáis a cien, Marcos estará más cerca de volver.",
+  "¿Debe Daniel CONTÁRSELO a Lucía…",
+  "o OCULTARLO para no asustarla?",
+  "Escribe CONTÁRSELO o OCULTARLO en los comentarios.",
+  "Aprovecha ahora que hay pocos votos: tu voto puede decidir la historia.",
+  "Mañana, una voz que nadie esperaba volverá a sonar…",
+  "desde un móvil que lleva mucho tiempo apagado."
+ ],
+ "scenes": [
+  {
+   "type": "beat",
+   "at": 0,
+   "bg": "living",
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 215,
+     "s": 0.8,
+     "pose": "stand",
+     "expr": "worried",
+     "look": 1,
+     "changes": [
+      {
+       "at": [
+        0,
+        10
+       ],
+       "expr": "surprised",
+       "pose": "head"
+      }
+     ]
+    },
+    {
+     "who": "lucia",
+     "x": 870,
+     "s": 0.8,
+     "pose": "stand",
+     "expr": "neutral",
+     "look": -1
+    }
+   ],
+   "props": [
+    {
+     "kind": "mirror",
+     "layer": "back",
+     "x": 545,
+     "y": 830,
+     "w": 300,
+     "h": 660,
+     "at": 0,
+     "reflect": [
+      {
+       "who": "daniel",
+       "dx": -62,
+       "s": 0.5,
+       "expr": "worried",
+       "look": 1
+      },
+      {
+       "who": "lucia",
+       "dx": 66,
+       "s": 0.5,
+       "expr": "neutral",
+       "look": -1,
+       "vanish_at": [
+        0,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "question",
+     "x": 870,
+     "y": 450,
+     "at": [
+      0,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "type": "wake",
+   "at": 1,
+   "badge": "× 8",
+   "badge_at": [
+    1,
+    2
+   ]
+  },
+  {
+   "type": "loop",
+   "at": 2,
+   "sleep_at": [
+    2,
+    10
+   ],
+   "spin_at": [
+    2,
+    12
+   ],
+   "vanish_at": [
+    2,
+    15
+   ]
+  },
+  {
+   "type": "recap",
+   "at": 3,
+   "vanish_at": [
+    3,
+    3
+   ],
+   "lucia_at": 4
+  },
+  {
+   "type": "voted",
+   "at": 5,
+   "check_at": [
+    5,
+    5
+   ],
+   "sub_at": "+1.2"
+  },
+  {
+   "type": "beat",
+   "at": 6,
+   "bg": "street",
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 290,
+     "s": 0.8,
+     "pose": "stand",
+     "expr": "worried",
+     "look": 1,
+     "changes": [
+      {
+       "at": [
+        7,
+        6
+       ],
+       "expr": "surprised"
+      }
+     ]
+    },
+    {
+     "who": "irene",
+     "x": 780,
+     "s": 0.82,
+     "pose": "stand",
+     "expr": "worried",
+     "look": -1,
+     "label": "IRENE",
+     "label_color": "red",
+     "label_y": 470
+    }
+   ],
+   "props": [
+    {
+     "kind": "pill",
+     "x": 535,
+     "y": 1130,
+     "at": [
+      7,
+      6
+     ],
+     "text": "PRIMERO, EL REFLEJO",
+     "color": "cyan",
+     "size": 34
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 8,
+   "bg": "lobby",
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 520,
+     "s": 0.8,
+     "pose": "stand",
+     "expr": "worried",
+     "look": 1,
+     "enter_at": 8,
+     "from": -160
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 9,
+   "bg": "living",
+   "chars": [
+    {
+     "who": "lucia",
+     "x": 820,
+     "s": 0.82,
+     "pose": "stand",
+     "expr": "neutral",
+     "look": -1,
+     "exit_at": 11,
+     "to": 1300
+    },
+    {
+     "who": "daniel",
+     "x": 190,
+     "s": 0.78,
+     "pose": "stand",
+     "expr": "worried",
+     "look": 1,
+     "changes": [
+      {
+       "at": [
+        10,
+        2
+       ],
+       "pose": "head",
+       "expr": "surprised"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "mirror",
+     "layer": "back",
+     "x": 510,
+     "y": 860,
+     "w": 280,
+     "h": 600,
+     "at": 9,
+     "reflect": []
+    },
+    {
+     "kind": "pill",
+     "x": 510,
+     "y": 860,
+     "at": [
+      10,
+      2
+     ],
+     "text": "SIN REFLEJO",
+     "color": "red",
+     "size": 36
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 12,
+   "bg": "metro",
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 300,
+     "s": 0.8,
+     "pose": "strap",
+     "expr": "worried",
+     "look": 1
+    },
+    {
+     "who": "lucia",
+     "x": 720,
+     "s": 0.8,
+     "pose": "phone",
+     "expr": "neutral",
+     "look": -1
+    },
+    {
+     "who": "pax1",
+     "x": 900,
+     "s": 0.74,
+     "pose": "phone",
+     "expr": "sleepy",
+     "look": -1
+    }
+   ],
+   "props": [
+    {
+     "kind": "pill",
+     "x": 520,
+     "y": 1130,
+     "at": [
+      13,
+      1
+     ],
+     "text": "NO ESTÁ",
+     "color": "red",
+     "size": 40
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 14,
+   "bg": "bedroom_night",
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 230,
+     "s": 0.78,
+     "pose": "think",
+     "expr": "thinking",
+     "look": 1
+    }
+   ],
+   "props": [
+    {
+     "kind": "note",
+     "x": 690,
+     "y": 790,
+     "at": 14,
+     "write_at": "+0.3",
+     "lines": [
+      "Lucía.",
+      "Abrigo verde.",
+      "Pelo cobrizo.",
+      "Hermana de Marcos"
+     ],
+     "red_last": true,
+     "size": 50,
+     "w": 540,
+     "rot": 3
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 16,
+   "bg": "empty_flat",
+   "bulb": true,
+   "chars": [
+    {
+     "who": "marcos",
+     "x": 540,
+     "s": 0.8,
+     "pose": "stand",
+     "expr": "sad",
+     "look": 0,
+     "ghost": 0.85,
+     "label": "MARCOS",
+     "label_color": "amber",
+     "label_y": 470,
+     "vanish_at": [
+      16,
+      3
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "notes_wall",
+     "layer": "back",
+     "at": 16,
+     "n": 110,
+     "dur": 1.2,
+     "date": "1 dic."
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 17,
+   "bg": "dark",
+   "chars": [
+    {
+     "who": "lucia",
+     "x": 540,
+     "s": 0.82,
+     "pose": "stand",
+     "expr": "sad",
+     "look": 0,
+     "glitch_at": [
+      17,
+      4
+     ],
+     "label": "LUCÍA",
+     "label_color": "green",
+     "label_y": 470
+    }
+   ]
+  },
+  {
+   "type": "memories",
+   "at": 18,
+   "count": 87,
+   "goal": 100,
+   "goal_at": 19,
+   "rule1": "1 SEGUIDOR",
+   "rule2": "= 1 RECUERDO",
+   "follow": "+ SEGUIR"
+  },
+  {
+   "type": "choice",
+   "at": 20,
+   "b_at": 21,
+   "vote_at": 22,
+   "tom_at": 23
+  },
+  {
+   "type": "sleep",
+   "at": 24,
+   "sink_at": "+0.5",
+   "next_at": [
+    25,
+    2
+   ]
+  }
+ ],
+ "texts": {
+  "marcos": "MARCOS",
+  "lucia": "LUCÍA",
+  "remembers": "LE RECUERDA",
+  "date_small": "1 dic.",
+  "date_big": "Martes, 1 dic.",
+  "q": "¿QUÉ HACE DANIEL?",
+  "vote": "¡VOTA EN COMENTARIOS!",
+  "tom": "¡TU VOTO DECIDE!",
+  "chose": "DECIDIÓ EL BUCLE",
+  "chosen": "a",
+  "a1": "CONFIAR",
+  "a1s": [
+   "Confiar",
+   "en Irene"
+  ],
+  "b1": "DUDAR",
+  "b1s": [
+   "Dudar y",
+   "seguir solo"
+  ],
+  "sister": "IRENE",
+  "ep_next": "EPISODIO 8 · MAÑANA",
+  "a_word": "CONTÁRSELO",
+  "a_sub": [
+   "Contárselo",
+   "a Lucía"
+  ],
+  "b_word": "OCULTARLO",
+  "b_sub": [
+   "Ocultarlo para",
+   "no asustarla"
+  ],
+  "luq": "¿LUCÍA?",
+  "ep3": "EPISODIO 8 · MAÑANA"
+ },
+ "lang": "es",
+ "episode": 7,
+ "title": "REINICIO",
+ "hud": "EPISODIO 7  ·  BUCLE 8",
+ "hud_color": "red",
+ "voice": "em_alex",
+ "kokoro_lang": "es",
+ "speed": 1.0,
+ "output_name": "REINICIO_ep07_es.mp4",
+ "options": [
+  "CONTÁRSELO",
+  "OCULTARLO"
+ ]
+}

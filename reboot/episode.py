@@ -419,6 +419,58 @@ class BeatS(Scene):
                 img.alpha_composite(Image.new("RGBA", (W, H), (255, 255, 255, int(200 * a))))
         elif kind == "loop":
             E2.loop_ring(img, x, y, p.get("r", 360), (lt * p.get("speed", 40)) % 360, col(p.get("color", "cyan")), 18, u)
+        elif kind == "mirror":
+            # standing mirror; "reflect": [{who, dx, s, pose, expr, look, ghost, vanish_at, glitch_at}]
+            mw, mh = int(p.get("w", 340)), int(p.get("h", 760))
+
+            def mk_glass():
+                g = Image.new("RGBA", (mw, mh), (0, 0, 0, 255))
+                gd = ImageDraw.Draw(g)
+                for yy in range(mh):
+                    v = yy / max(1, mh - 1)
+                    gd.line((0, yy, mw, yy), fill=(int(176 - 50 * v), int(194 - 52 * v), int(208 - 48 * v), 255))
+                return g
+
+            def mk_frame():
+                fr = Image.new("RGBA", (mw + 48, mh + 48), (0, 0, 0, 0))
+                fd = ImageDraw.Draw(fr)
+                fd.rounded_rectangle((0, 0, mw + 47, mh + 47), 30, fill=(122, 92, 60, 255), outline=(40, 28, 18, 255), width=6)
+                fd.rounded_rectangle((14, 14, mw + 33, mh + 33), 20, fill=(70, 50, 32, 255))
+                m = Image.new("L", (mw, mh), 0)
+                ImageDraw.Draw(m).rounded_rectangle((0, 0, mw - 1, mh - 1), 16, fill=255)
+                shine = Image.new("RGBA", (mw, mh), (0, 0, 0, 0))
+                sd = ImageDraw.Draw(shine)
+                sd.polygon([(int(mw * 0.12), 0), (int(mw * 0.32), 0), (int(mw * -0.1), int(mh * 0.45)), (int(mw * -0.3), int(mh * 0.45))],
+                           fill=(255, 255, 255, 46))
+                sd.polygon([(int(mw * 0.95), int(mh * 0.5)), (int(mw * 1.05), int(mh * 0.5)), (int(mw * 0.6), mh), (int(mw * 0.5), mh)],
+                           fill=(255, 255, 255, 30))
+                return fr, m, shine
+
+            glass0 = self.layer(("mg", k), mk_glass)
+            fr, mask, shine = self.layer(("mf", k), mk_frame)
+            glass = glass0.copy()
+            for j, r in enumerate(p.get("reflect", [])):
+                rs = r.get("s", 0.55)
+                sp = draw_char(r["who"], r.get("pose", "stand"), r.get("expr", "neutral"), rs,
+                               blink(fi, k + j), r.get("look", 0), -1, False)
+                ra = r.get("ghost", 0.85)
+                va = when(r.get("vanish_at"), self.start)
+                if va is not None and t > va:
+                    sp = dissolve(sp, clamp((t - va) / 1.2), fi + k + j, strip=10)
+                    if sp is None:
+                        continue
+                ga = when(r.get("glitch_at"), self.start)
+                if ga is not None and t > ga:
+                    amt = 0.2 + 0.4 * abs(math.sin((t - ga) * 6))
+                    sp = dissolve(sp, amt, fi + k + j, strip=10)
+                    if sp is None:
+                        continue
+                place(glass, sp, mw / 2 + r.get("dx", 0), mh - r.get("foot", 26), rs, ra)
+            glass.alpha_composite(Image.new("RGBA", (mw, mh), (190, 215, 235, 38)))
+            glass.alpha_composite(shine)
+            out = fr.copy()
+            out.paste(glass, (24, 24), mask)
+            paste_center(img, out, x, y, u)
         elif kind == "notes_wall":
             notes = self.layer(("nw",), lambda: [(E3.note_sprite(random.Random(i * 7 + 3), p.get("date", "1 dic.")),
                                                   random.Random(i).uniform(40, 1040), random.Random(i + 99).uniform(420, 1140))
