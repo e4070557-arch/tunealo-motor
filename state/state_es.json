@@ -1,5 +1,5 @@
 {
- "day_published": 10,
+ "day_published": 11,
  "patches": [
   {
    "finish": "primer",
@@ -63,6 +63,9 @@
   {
    "exhaust": "double",
    "smoke": false
+  },
+  {
+   "stance": "low"
   }
  ],
  "history": [
@@ -246,6 +249,25 @@
    ],
    "title": "Tunealo -- CAP 10 -- La tasación",
    "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/ep10/CHATARRA_ep10_es.mp4",
+   "winner_letter": "A",
+   "tiktok_id": "7718463580177222945",
+   "youtube_id": null,
+   "votes": {
+    "A": 3,
+    "B": 0,
+    "letter": "A",
+    "by": "votes"
+   }
+  },
+  {
+   "day": 11,
+   "date": "2026-12-13",
+   "options": [
+    "AZUL",
+    "ROSA"
+   ],
+   "title": "Tunealo -- CAP 11 -- La foto de 1979",
+   "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/ep11/CHATARRA_ep11_es.mp4",
    "winner_letter": null,
    "tiktok_id": null,
    "youtube_id": null
