@@ -1,5 +1,5 @@
 {
- "ep_published": 6,
+ "ep_published": 7,
  "history": [
   {
    "ep": 1,
@@ -108,6 +108,19 @@
     1,
     0
    ]
+  },
+  {
+   "ep": 7,
+   "date": "2026-12-13",
+   "options": [
+    "TELL",
+    "HIDE"
+   ],
+   "title": "Reboot -- Episode 7 -- No reflection",
+   "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-motor/main/reboot/videos/ep07/REBOOT_ep07_en.mp4",
+   "winner_letter": null,
+   "tiktok_id": null,
+   "youtube_id": null
   }
  ]
 }
