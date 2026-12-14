@@ -1,5 +1,5 @@
 {
- "day_published": 11,
+ "day_published": 12,
  "patches": [
   {
    "finish": "primer",
@@ -66,6 +66,9 @@
   },
   {
    "stance": "low"
+  },
+  {
+   "neon": "blue"
   }
  ],
  "history": [
@@ -268,6 +271,25 @@
    ],
    "title": "Tunealo -- CAP 11 -- La foto de 1979",
    "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/ep11/CHATARRA_ep11_es.mp4",
+   "winner_letter": "A",
+   "tiktok_id": "7718834694661410081",
+   "youtube_id": null,
+   "votes": {
+    "A": 1,
+    "B": 1,
+    "letter": "A",
+    "by": "tie"
+   }
+  },
+  {
+   "day": 12,
+   "date": "2026-12-14",
+   "options": [
+    "CUERO",
+    "TELA"
+   ],
+   "title": "Tunealo -- CAP 12 -- La inspección",
+   "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/ep12/CHATARRA_ep12_es.mp4",
    "winner_letter": null,
    "tiktok_id": null,
    "youtube_id": null

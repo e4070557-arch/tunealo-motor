@@ -1,5 +1,5 @@
 {
- "day_published": 11,
+ "day_published": 12,
  "patches": [
   {
    "finish": "primer",
@@ -66,6 +66,9 @@
   },
   {
    "stance": "low"
+  },
+  {
+   "neon": "blue"
   }
  ],
  "history": [
@@ -268,6 +271,25 @@
    ],
    "title": "Junker -- Episode 11 -- The 1979 photo",
    "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/ep11/JUNKER_ep11_en.mp4",
+   "winner_letter": "A",
+   "tiktok_id": null,
+   "youtube_id": null,
+   "votes": {
+    "A": 0,
+    "B": 0,
+    "letter": "A",
+    "by": "leo"
+   }
+  },
+  {
+   "day": 12,
+   "date": "2026-12-14",
+   "options": [
+    "LEATHER",
+    "FABRIC"
+   ],
+   "title": "Junker -- Episode 12 -- The inspection",
+   "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/ep12/JUNKER_ep12_en.mp4",
    "winner_letter": null,
    "tiktok_id": null,
    "youtube_id": null
