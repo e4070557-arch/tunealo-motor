@@ -1,7 +1,7 @@
 {
  "counters": {
   "race": 2,
-  "multiball": 5,
+  "multiball": 6,
   "queprefieres": 5,
   "verdadmentira": 4
  },
@@ -719,6 +719,73 @@
     "voice": "em_alex/am_adam"
    },
    "notes": "YouTube ES/EN + TikTok TuDecides programados 21:00 en Buffer; TikTok YouDecide (EN) no está en Buffer. Probado cards+space/forest, split+space/neon y spotlight+space: opening_ok false; stack+space ok."
+  },
+  {
+   "date": "2026-12-14",
+   "slot": "21:00",
+   "format": "multiball",
+   "folder": "satisfying/s06",
+   "nn": 6,
+   "theme": "forest",
+   "titles": {
+    "es": "¿Escapa de las pinzas? Cada mordisco la multiplica… ¿llega a 2.000? #satisfying",
+    "en": "Can it escape the pincers? Every bite multiplies it… will it hit 2,000? #satisfying"
+   },
+   "hooks": {
+    "es": {
+     "title": "¿ESCAPA DE LAS PINZAS?",
+     "sub": "CADA VEZ QUE LA MUERDEN, SE MULTIPLICA… ¿HASTA 2.000?",
+     "end1": "¿CUÁNTAS HAS CONTADO?"
+    },
+    "en": {
+     "title": "CAN IT ESCAPE THE PINCERS?",
+     "sub": "EVERY BITE MULTIPLIES IT… UP TO 2,000?",
+     "end1": "HOW MANY DID YOU COUNT?"
+    }
+   },
+   "urls": {
+    "es": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/satisfying/MULTIPLICA_06_es.mp4",
+    "en": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/satisfying/MULTIPLY_06_en.mp4"
+   },
+   "buffer_ids": [
+    "6b1fae0cbee0e9daae32ad15",
+    "6b1fae144e5641fbcc15a57a",
+    "6b1fae14409ff95798c166c9"
+   ],
+   "details": {
+    "seed": 1,
+    "day_seed": 61220,
+    "params": {
+     "CAP": 2000,
+     "BR": 8.0,
+     "OMEGA": 0.9111176088354936,
+     "SPAN": 0.767944870877505,
+     "COOL": 3.455212800211042,
+     "DEEP": 2.6047599729458883,
+     "NCRUSH": 1,
+     "HUE0": 0.8165978298576246,
+     "KICK": 662.9563125585514,
+     "ARENA": "pincers",
+     "NSIDES": 6,
+     "SPIKED": 1,
+     "NBLADE": 1,
+     "NPEG": 4,
+     "PRING": 0.55,
+     "PEGR": 28.0,
+     "CPEG": 0,
+     "NPINZ": 2,
+     "PER": 2.247343304056578,
+     "AMAX": 1.2238533831730356,
+     "NPIST": 3,
+     "PD": 242.00000000000003,
+     "HR": 62.0,
+     "GH": 1250.0,
+     "SWIRL": 0.32
+    },
+    "t_cap": 61.65,
+    "duration": 69.9
+   },
+   "notes": "ARENA pincers (2 pinzas dentadas), CAP 2000, THEME forest. Programado 21:00: YouTube TuDecides, YouTube YouDecide, TikTok TuDecides. TikTok YouDecide (EN) no está en Buffer (límite de 3 canales). Arreglado «1 BOLAS» → «1 BOLA» en el contador. Ojo: Buffer da 'daily posting limit' en YouTube con 2-3 posts/día (errores 8, 10, 11 y 12-dic)."
   }
  ]
 }

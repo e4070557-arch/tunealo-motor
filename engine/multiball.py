@@ -946,7 +946,8 @@ def renderer(out, lang):
         else:
             num = text_layer(f"{n}", anton(int(106 * (1 + 0.15 * pop))), YEL if pop > 0 else WHITE, stroke=6)
             paste_center(img, num, W / 2, 1422)
-            unit = text_layer(L["unit"], mont(30, 800), (200, 200, 220), stroke=3)
+            unit_txt = L["unit"] if n != 1 else L["unit"][:-1]   # "1 BOLA" / "1 BALL"
+            unit = text_layer(unit_txt, mont(30, 800), (200, 200, 220), stroke=3)
             paste_center(img, unit, W / 2, 1495)
         arr = np.asarray(img.convert("RGB")).astype(np.float32)
         arr = arr * R.VIG + R.GRAIN[0] * 0.6
