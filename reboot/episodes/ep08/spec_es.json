@@ -1,0 +1,542 @@
+{
+ "phrases": [
+  "Un móvil sin batería vibra en un cajón… y en la pantalla aparece un nombre: Marcos.",
+  "Novena alarma de las siete y catorce, y el calendario sigue clavado en el martes uno de diciembre.",
+  "Para los nuevos: cada vez que Daniel se duerme, el día vuelve atrás… y alguien se borra.",
+  "Se llevó a Marcos, su mejor amigo, y a la madre de Lucía.",
+  "Lucía, su hermana, le recuerda… pero su reflejo se está borrando.",
+  "Esta vez decidió el bucle: Daniel lo ocultó.",
+  "No le habló del espejo.",
+  "Le sirvió un café, sonrió como si nada… y se fue solo a casa de Marcos.",
+  "En la habitación de las notas, algo zumbaba en el escritorio.",
+  "Era el móvil viejo de Marcos.",
+  "Llevaba meses sin batería… pero la pantalla estaba encendida.",
+  "Dentro, una sola grabación del martes uno de diciembre.",
+  "Daniel pulsó reproducir.",
+  "Y entre el ruido, la voz de su mejor amigo:",
+  "Si me oyes, no estás solo.",
+  "No dejes que el reloj llegue a las tres y treinta y tres.",
+  "Luego, silencio… y una respiración.",
+  "Y aún quedaban cuarenta minutos de grabación.",
+  "Ya sois noventa y dos recuerdos de Marcos.",
+  "Faltan ocho para cien… y Marcos estará más cerca de volver.",
+  "¿Debe Daniel ESCUCHAR la grabación entera…",
+  "o correr a la ESTACIÓN antes de las tres y treinta y tres?",
+  "Escribe ESCUCHAR o ESTACIÓN en los comentarios.",
+  "Aprovecha ahora que hay pocos votos: tu voto puede decidir la historia.",
+  "El reloj del que habla Marcos sigue en algún lugar…",
+  "y esta noche, alguien lo tendrá en la mano."
+ ],
+ "scenes": [
+  {
+   "type": "beat",
+   "at": 0,
+   "bg": "dark",
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 235,
+     "s": 0.8,
+     "pose": "stand",
+     "expr": "sleepy",
+     "look": 1,
+     "changes": [
+      {
+       "at": [
+        0,
+        15
+       ],
+       "pose": "head",
+       "expr": "surprised"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "phone",
+     "x": 735,
+     "y": 800,
+     "at": 0,
+     "until": [
+      0,
+      11
+     ],
+     "title": "",
+     "lines": [],
+     "color": "white"
+    },
+    {
+     "kind": "pill",
+     "x": 735,
+     "y": 430,
+     "at": 0,
+     "until": [
+      0,
+      11
+     ],
+     "text": "BZZZ… BZZZ…",
+     "color": "grey",
+     "size": 34
+    },
+    {
+     "kind": "phone",
+     "x": 735,
+     "y": 800,
+     "at": [
+      0,
+      11
+     ],
+     "title": "MARCOS",
+     "lines": [
+      "",
+      "",
+      "1 GRABACIÓN"
+     ],
+     "color": "amber"
+    },
+    {
+     "kind": "exclaim",
+     "x": 735,
+     "y": 420,
+     "at": [
+      0,
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "type": "wake",
+   "at": 1,
+   "badge": "× 9",
+   "badge_at": [
+    1,
+    0
+   ]
+  },
+  {
+   "type": "loop",
+   "at": 2,
+   "sleep_at": [
+    2,
+    8
+   ],
+   "spin_at": [
+    2,
+    12
+   ],
+   "vanish_at": [
+    2,
+    16
+   ]
+  },
+  {
+   "type": "recap",
+   "at": 3,
+   "vanish_at": [
+    3,
+    3
+   ],
+   "lucia_at": 4
+  },
+  {
+   "type": "voted",
+   "at": 5,
+   "check_at": [
+    5,
+    7
+   ],
+   "sub_at": "+1.2"
+  },
+  {
+   "type": "beat",
+   "at": 6,
+   "bg": "living",
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 220,
+     "s": 0.8,
+     "pose": "coffee",
+     "expr": "worried",
+     "look": 1,
+     "changes": [
+      {
+       "at": [
+        7,
+        4
+       ],
+       "expr": "happy"
+      }
+     ],
+     "exit_at": [
+      7,
+      10
+     ],
+     "to": -300
+    },
+    {
+     "who": "lucia",
+     "x": 860,
+     "s": 0.8,
+     "pose": "stand",
+     "expr": "happy",
+     "look": -1
+    }
+   ],
+   "props": [
+    {
+     "kind": "mirror",
+     "layer": "back",
+     "x": 545,
+     "y": 840,
+     "w": 280,
+     "h": 600,
+     "at": 6,
+     "reflect": [
+      {
+       "who": "daniel",
+       "dx": -50,
+       "s": 0.48,
+       "expr": "worried",
+       "look": 1
+      }
+     ]
+    },
+    {
+     "kind": "pill",
+     "x": 545,
+     "y": 470,
+     "at": 6,
+     "text": "SECRETO",
+     "color": "amber",
+     "size": 38
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 8,
+   "bg": "empty_flat",
+   "bulb": true,
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 300,
+     "s": 0.8,
+     "pose": "stand",
+     "expr": "worried",
+     "look": 1,
+     "enter_at": 8,
+     "from": -160,
+     "changes": [
+      {
+       "at": [
+        9,
+        2
+       ],
+       "expr": "surprised"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "notes_wall",
+     "layer": "back",
+     "at": 8,
+     "n": 90,
+     "dur": 1.0,
+     "date": "1 dic."
+    },
+    {
+     "kind": "phone",
+     "x": 770,
+     "y": 860,
+     "at": [
+      9,
+      2
+     ],
+     "title": "MARCOS",
+     "lines": [],
+     "color": "white"
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 10,
+   "bg": "dark_warm",
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 260,
+     "s": 0.8,
+     "pose": "phone",
+     "expr": "confused",
+     "look": 1
+    }
+   ],
+   "props": [
+    {
+     "kind": "phone",
+     "x": 760,
+     "y": 800,
+     "at": 10,
+     "title": "GRABACIONES",
+     "lines": [
+      "",
+      "Martes 1 dic."
+     ],
+     "color": "amber"
+    },
+    {
+     "kind": "pill",
+     "x": 760,
+     "y": 440,
+     "at": [
+      10,
+      8
+     ],
+     "text": "0 % BATERÍA",
+     "color": "red",
+     "size": 34
+    },
+    {
+     "kind": "pill",
+     "x": 540,
+     "y": 1180,
+     "at": [
+      11,
+      3
+     ],
+     "text": "1 GRABACIÓN",
+     "color": "amber",
+     "size": 38
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 12,
+   "bg": "dark",
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 220,
+     "s": 0.78,
+     "pose": "phone",
+     "expr": "worried",
+     "look": 1,
+     "changes": [
+      {
+       "at": [
+        13,
+        5
+       ],
+       "expr": "surprised"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "phone",
+     "x": 720,
+     "y": 800,
+     "at": [
+      12,
+      2
+     ],
+     "title": "MARCOS",
+     "lines": [
+      "",
+      "REPRODUCIENDO"
+     ],
+     "color": "green"
+    },
+    {
+     "kind": "question",
+     "x": 720,
+     "y": 420,
+     "at": [
+      13,
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 14,
+   "bg": "station",
+   "chars": [
+    {
+     "who": "marcos",
+     "x": 300,
+     "s": 0.78,
+     "pose": "stand",
+     "expr": "worried",
+     "look": 1,
+     "ghost": 0.75,
+     "appear_at": 14
+    }
+   ],
+   "props": [
+    {
+     "kind": "pill",
+     "x": 540,
+     "y": 1180,
+     "at": [
+      14,
+      5
+     ],
+     "until": 15,
+     "text": "MARCOS: «NO ESTÁS SOLO»",
+     "color": "cyan",
+     "size": 38
+    },
+    {
+     "kind": "big",
+     "x": 760,
+     "y": 860,
+     "at": [
+      15,
+      8
+     ],
+     "text": "3:33",
+     "color": "red",
+     "size": 150
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 16,
+   "bg": "empty_flat",
+   "bulb": true,
+   "dim": 0.3,
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 280,
+     "s": 0.8,
+     "pose": "phone",
+     "expr": "thinking",
+     "look": 1,
+     "changes": [
+      {
+       "at": [
+        17,
+        3
+       ],
+       "expr": "surprised"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "phone",
+     "x": 760,
+     "y": 800,
+     "at": 16,
+     "title": "MARCOS",
+     "lines": [
+      "",
+      "0:47 / 41:12"
+     ],
+     "color": "white"
+    },
+    {
+     "kind": "pill",
+     "x": 760,
+     "y": 440,
+     "at": [
+      17,
+      3
+     ],
+     "text": "+40 MINUTOS",
+     "color": "amber",
+     "size": 36
+    }
+   ]
+  },
+  {
+   "type": "memories",
+   "at": 18,
+   "count": 92,
+   "goal": 100,
+   "goal_at": 19,
+   "rule1": "1 SEGUIDOR",
+   "rule2": "= 1 RECUERDO",
+   "follow": "+ SEGUIR"
+  },
+  {
+   "type": "choice",
+   "at": 20,
+   "b_at": 21,
+   "vote_at": 22,
+   "tom_at": 23
+  },
+  {
+   "type": "sleep",
+   "at": 24,
+   "sink_at": "+0.5",
+   "next_at": [
+    25,
+    2
+   ]
+  }
+ ],
+ "texts": {
+  "marcos": "MARCOS",
+  "lucia": "LUCÍA",
+  "remembers": "LE RECUERDA",
+  "date_small": "1 dic.",
+  "date_big": "Martes, 1 dic.",
+  "q": "¿QUÉ HACE DANIEL?",
+  "vote": "¡VOTA EN COMENTARIOS!",
+  "tom": "¡TU VOTO DECIDE!",
+  "chose": "DECIDIÓ EL BUCLE",
+  "chosen": "b",
+  "a1": "CONTÁRSELO",
+  "a1s": [
+   "Contárselo",
+   "a Lucía"
+  ],
+  "b1": "OCULTARLO",
+  "b1s": [
+   "Ocultarlo para",
+   "no asustarla"
+  ],
+  "sister": "LUCÍA",
+  "ep_next": "EPISODIO 9 · MAÑANA",
+  "a_word": "ESCUCHAR",
+  "a_sub": [
+   "Escuchar toda",
+   "la grabación"
+  ],
+  "b_word": "ESTACIÓN",
+  "b_sub": [
+   "Ir a la estación",
+   "antes de las 3:33"
+  ],
+  "luq": "¿LUCÍA?",
+  "ep3": "EPISODIO 9 · MAÑANA"
+ },
+ "lang": "es",
+ "episode": 8,
+ "title": "REINICIO",
+ "hud": "EPISODIO 8  ·  BUCLE 9",
+ "hud_color": "red",
+ "voice": "em_alex",
+ "kokoro_lang": "es",
+ "speed": 1.0,
+ "output_name": "REINICIO_ep08_es.mp4",
+ "options": [
+  "ESCUCHAR",
+  "ESTACIÓN"
+ ]
+}

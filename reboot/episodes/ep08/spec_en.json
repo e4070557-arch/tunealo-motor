@@ -1,0 +1,542 @@
+{
+ "phrases": [
+  "A dead phone buzzes in a drawer… and a name lights up the screen: Marcos.",
+  "The ninth alarm at seven fourteen, and the calendar is still stuck on Tuesday, December first.",
+  "If you're just joining: every time Daniel falls asleep, the day rewinds… and someone gets erased.",
+  "It took Marcos, his best friend, and then Lucia's mother.",
+  "Lucia, his sister, still remembers him… but her reflection is fading.",
+  "This time, the loop decided: Daniel kept it hidden.",
+  "He said nothing about the mirror.",
+  "He made her coffee, smiled like nothing was wrong… and went to Marcos's place alone.",
+  "In the room full of notes, something hummed in the desk.",
+  "It was Marcos's old phone.",
+  "The battery had been dead for months… yet the screen was on.",
+  "Inside, just one recording, from Tuesday, December first.",
+  "Daniel pressed play.",
+  "And through the static, his best friend's voice:",
+  "If you can hear me, you're not alone.",
+  "Don't let the clock reach three thirty-three.",
+  "Then silence… and a breath.",
+  "And there were still forty minutes left.",
+  "There are ten memories of Marcos now, and each one is you.",
+  "Reach a hundred, and Marcos gets closer to coming back.",
+  "Should Daniel LISTEN to the whole recording…",
+  "or rush to the STATION before three thirty-three?",
+  "Comment LISTEN or STATION below.",
+  "Get in now while there are few votes: your vote could decide the story.",
+  "The clock Marcos warned about is still out there…",
+  "and tonight, someone will be holding it."
+ ],
+ "scenes": [
+  {
+   "type": "beat",
+   "at": 0,
+   "bg": "dark",
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 235,
+     "s": 0.8,
+     "pose": "stand",
+     "expr": "sleepy",
+     "look": 1,
+     "changes": [
+      {
+       "at": [
+        0,
+        14
+       ],
+       "pose": "head",
+       "expr": "surprised"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "phone",
+     "x": 735,
+     "y": 800,
+     "at": 0,
+     "until": [
+      0,
+      10
+     ],
+     "title": "",
+     "lines": [],
+     "color": "white"
+    },
+    {
+     "kind": "pill",
+     "x": 735,
+     "y": 430,
+     "at": 0,
+     "until": [
+      0,
+      10
+     ],
+     "text": "BZZZ… BZZZ…",
+     "color": "grey",
+     "size": 34
+    },
+    {
+     "kind": "phone",
+     "x": 735,
+     "y": 800,
+     "at": [
+      0,
+      10
+     ],
+     "title": "MARCOS",
+     "lines": [
+      "",
+      "",
+      "1 RECORDING"
+     ],
+     "color": "amber"
+    },
+    {
+     "kind": "exclaim",
+     "x": 735,
+     "y": 420,
+     "at": [
+      0,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "type": "wake",
+   "at": 1,
+   "badge": "× 9",
+   "badge_at": [
+    1,
+    1
+   ]
+  },
+  {
+   "type": "loop",
+   "at": 2,
+   "sleep_at": [
+    2,
+    8
+   ],
+   "spin_at": [
+    2,
+    11
+   ],
+   "vanish_at": [
+    2,
+    15
+   ]
+  },
+  {
+   "type": "recap",
+   "at": 3,
+   "vanish_at": [
+    3,
+    2
+   ],
+   "lucia_at": 4
+  },
+  {
+   "type": "voted",
+   "at": 5,
+   "check_at": [
+    5,
+    8
+   ],
+   "sub_at": "+1.2"
+  },
+  {
+   "type": "beat",
+   "at": 6,
+   "bg": "living",
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 220,
+     "s": 0.8,
+     "pose": "coffee",
+     "expr": "worried",
+     "look": 1,
+     "changes": [
+      {
+       "at": [
+        7,
+        4
+       ],
+       "expr": "happy"
+      }
+     ],
+     "exit_at": [
+      7,
+      10
+     ],
+     "to": -300
+    },
+    {
+     "who": "lucia",
+     "x": 860,
+     "s": 0.8,
+     "pose": "stand",
+     "expr": "happy",
+     "look": -1
+    }
+   ],
+   "props": [
+    {
+     "kind": "mirror",
+     "layer": "back",
+     "x": 545,
+     "y": 840,
+     "w": 280,
+     "h": 600,
+     "at": 6,
+     "reflect": [
+      {
+       "who": "daniel",
+       "dx": -50,
+       "s": 0.48,
+       "expr": "worried",
+       "look": 1
+      }
+     ]
+    },
+    {
+     "kind": "pill",
+     "x": 545,
+     "y": 470,
+     "at": 6,
+     "text": "SECRET",
+     "color": "amber",
+     "size": 38
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 8,
+   "bg": "empty_flat",
+   "bulb": true,
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 300,
+     "s": 0.8,
+     "pose": "stand",
+     "expr": "worried",
+     "look": 1,
+     "enter_at": 8,
+     "from": -160,
+     "changes": [
+      {
+       "at": [
+        9,
+        4
+       ],
+       "expr": "surprised"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "notes_wall",
+     "layer": "back",
+     "at": 8,
+     "n": 90,
+     "dur": 1.0,
+     "date": "Dec 1"
+    },
+    {
+     "kind": "phone",
+     "x": 770,
+     "y": 860,
+     "at": [
+      9,
+      4
+     ],
+     "title": "MARCOS",
+     "lines": [],
+     "color": "white"
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 10,
+   "bg": "dark_warm",
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 260,
+     "s": 0.8,
+     "pose": "phone",
+     "expr": "confused",
+     "look": 1
+    }
+   ],
+   "props": [
+    {
+     "kind": "phone",
+     "x": 760,
+     "y": 800,
+     "at": 10,
+     "title": "RECORDINGS",
+     "lines": [
+      "",
+      "Tuesday, Dec 1"
+     ],
+     "color": "amber"
+    },
+    {
+     "kind": "pill",
+     "x": 760,
+     "y": 440,
+     "at": [
+      10,
+      9
+     ],
+     "text": "0% BATTERY",
+     "color": "red",
+     "size": 34
+    },
+    {
+     "kind": "pill",
+     "x": 540,
+     "y": 1180,
+     "at": [
+      11,
+      3
+     ],
+     "text": "1 RECORDING",
+     "color": "amber",
+     "size": 38
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 12,
+   "bg": "dark",
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 220,
+     "s": 0.78,
+     "pose": "phone",
+     "expr": "worried",
+     "look": 1,
+     "changes": [
+      {
+       "at": [
+        13,
+        7
+       ],
+       "expr": "surprised"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "phone",
+     "x": 720,
+     "y": 800,
+     "at": [
+      12,
+      2
+     ],
+     "title": "MARCOS",
+     "lines": [
+      "",
+      "PLAYING"
+     ],
+     "color": "green"
+    },
+    {
+     "kind": "question",
+     "x": 720,
+     "y": 420,
+     "at": [
+      13,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 14,
+   "bg": "station",
+   "chars": [
+    {
+     "who": "marcos",
+     "x": 300,
+     "s": 0.78,
+     "pose": "stand",
+     "expr": "worried",
+     "look": 1,
+     "ghost": 0.75,
+     "appear_at": 14
+    }
+   ],
+   "props": [
+    {
+     "kind": "pill",
+     "x": 540,
+     "y": 1180,
+     "at": [
+      14,
+      7
+     ],
+     "until": 15,
+     "text": "MARCOS: “YOU'RE NOT ALONE”",
+     "color": "cyan",
+     "size": 38
+    },
+    {
+     "kind": "big",
+     "x": 760,
+     "y": 860,
+     "at": [
+      15,
+      5
+     ],
+     "text": "3:33",
+     "color": "red",
+     "size": 150
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 16,
+   "bg": "empty_flat",
+   "bulb": true,
+   "dim": 0.3,
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 280,
+     "s": 0.8,
+     "pose": "phone",
+     "expr": "thinking",
+     "look": 1,
+     "changes": [
+      {
+       "at": [
+        17,
+        4
+       ],
+       "expr": "surprised"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "phone",
+     "x": 760,
+     "y": 800,
+     "at": 16,
+     "title": "MARCOS",
+     "lines": [
+      "",
+      "0:47 / 41:12"
+     ],
+     "color": "white"
+    },
+    {
+     "kind": "pill",
+     "x": 760,
+     "y": 440,
+     "at": [
+      17,
+      4
+     ],
+     "text": "+40 MINUTES",
+     "color": "amber",
+     "size": 36
+    }
+   ]
+  },
+  {
+   "type": "memories",
+   "at": 18,
+   "count": 10,
+   "goal": 100,
+   "goal_at": 19,
+   "rule1": "1 FOLLOWER",
+   "rule2": "= 1 MEMORY",
+   "follow": "+ FOLLOW"
+  },
+  {
+   "type": "choice",
+   "at": 20,
+   "b_at": 21,
+   "vote_at": 22,
+   "tom_at": 23
+  },
+  {
+   "type": "sleep",
+   "at": 24,
+   "sink_at": "+0.5",
+   "next_at": [
+    25,
+    1
+   ]
+  }
+ ],
+ "texts": {
+  "marcos": "MARCOS",
+  "lucia": "LUCIA",
+  "remembers": "REMEMBERS HIM",
+  "date_small": "Dec 1",
+  "date_big": "Tuesday, Dec 1",
+  "q": "WHAT SHOULD DANIEL DO?",
+  "vote": "VOTE IN THE COMMENTS!",
+  "tom": "YOUR VOTE DECIDES!",
+  "chose": "THE LOOP DECIDED",
+  "chosen": "b",
+  "a1": "TELL",
+  "a1s": [
+   "Tell",
+   "Lucia"
+  ],
+  "b1": "HIDE",
+  "b1s": [
+   "Hide it so she",
+   "won't be scared"
+  ],
+  "sister": "LUCIA",
+  "ep_next": "EPISODE 9 · TOMORROW",
+  "a_word": "LISTEN",
+  "a_sub": [
+   "Listen to the",
+   "whole recording"
+  ],
+  "b_word": "STATION",
+  "b_sub": [
+   "Go to the station",
+   "before 3:33"
+  ],
+  "luq": "LUCIA?",
+  "ep3": "EPISODE 9 · TOMORROW"
+ },
+ "lang": "en",
+ "episode": 8,
+ "title": "REBOOT",
+ "hud": "EPISODE 8  ·  LOOP 9",
+ "hud_color": "red",
+ "voice": "am_adam",
+ "kokoro_lang": "en-us",
+ "speed": 1.0,
+ "output_name": "REBOOT_ep08_en.mp4",
+ "options": [
+  "LISTEN",
+  "STATION"
+ ]
+}
