@@ -22,6 +22,7 @@ SPAN = math.radians(44)      # crusher arc width
 SPIKE = 40.0                 # crusher depth into the ring
 CAP = 1000
 COOL = 0.4
+TOUCH = 1.5   # px de margen para contar un toque con el obstáculo
 KICK = 760.0
 FINALE = 7.0
 NCRUSH = 1
@@ -195,7 +196,7 @@ def step_ring(pos, vel, ts, cool, bounces):
         for k in idx[out & ~in_arc[idx]]:
             bounces.append((ts, float(abs(vn[np.where(idx == k)[0][0]]))))
     # crush -> split (the crush zone gets deeper as the pile grows, so the end accelerates)
-    reach = BR * (0.5 + DEEP * math.log2(max(1, len(pos))) / math.log2(CAP))
+    reach = TOUCH   # solo las bolas que tocan los pinchos
     zone = np.where(in_arc & (dist > lim - reach) & (cool <= 0))[0]
     sp = np.union1d(idx[in_arc[idx] & (cool[idx] <= 0)], zone)
     return sp, -nrm[sp]
@@ -223,7 +224,7 @@ def step_poly(pos, vel, ts, cool, bounces):
         if len(pos) <= 6:
             for v in vn[out & ~spk[k[idx]]]:
                 bounces.append((ts, float(abs(v))))
-    reach = BR * (0.5 + DEEP * math.log2(max(1, len(pos))) / math.log2(CAP))
+    reach = TOUCH   # solo se duplica la bola que toca de verdad el obstáculo (nada de duplicarse a distancia)
     sides = np.where(spk)[0]
     cand = (pen[:, sides] > -reach) & (cool <= 0)[:, None]
     rows, cols = np.where(cand)
@@ -249,7 +250,7 @@ def _round_obstacle(pos, vel, cool, qx, qy, wx, wy, lim, reach, fallback):
 
 def step_blade(pos, vel, ts, cool, bounces):
     wall_circle(pos, vel, ts, bounces)
-    reach = BR * (0.5 + DEEP * math.log2(max(1, len(pos))) / math.log2(CAP))
+    reach = TOUCH   # solo se duplica la bola que toca de verdad el obstáculo (nada de duplicarse a distancia)
     sps, inws = [], []
     for phi in blade_angles(ts):
         u = np.array([math.cos(phi), math.sin(phi)])
@@ -266,7 +267,7 @@ def step_blade(pos, vel, ts, cool, bounces):
 
 def step_pegs(pos, vel, ts, cool, bounces):
     wall_circle(pos, vel, ts, bounces)
-    reach = BR * (0.5 + DEEP * math.log2(max(1, len(pos))) / math.log2(CAP))
+    reach = TOUCH   # solo se duplica la bola que toca de verdad el obstáculo (nada de duplicarse a distancia)
     sps, inws = [], []
     for px, py, pr, pa in peg_centres(ts):
         wx, wy = -OMEGA * pr * math.sin(pa), OMEGA * pr * math.cos(pa)
@@ -315,7 +316,7 @@ def _segment(pos, vel, cool, ax, ay, bx, by, wvel, lim, reach, fallback):
 
 def step_pincers(pos, vel, ts, cool, bounces):
     wall_circle(pos, vel, ts, bounces)
-    reach = BR * (0.5 + DEEP * math.log2(max(1, len(pos))) / math.log2(CAP))
+    reach = TOUCH   # solo se duplica la bola que toca de verdad el obstáculo (nada de duplicarse a distancia)
     sps, inws = [], []
     for ang, w, sd in pincer_arms(ts):
         u = (math.cos(ang), math.sin(ang))
@@ -329,7 +330,7 @@ def step_pincers(pos, vel, ts, cool, bounces):
 
 def step_pistons(pos, vel, ts, cool, bounces):
     wall_circle(pos, vel, ts, bounces)
-    reach = BR * (0.5 + DEEP * math.log2(max(1, len(pos))) / math.log2(CAP))
+    reach = TOUCH   # solo se duplica la bola que toca de verdad el obstáculo (nada de duplicarse a distancia)
     sps, inws = [], []
     for ang, rt, vr in piston_state(ts):
         u = (math.cos(ang), math.sin(ang))
@@ -343,7 +344,7 @@ def step_pistons(pos, vel, ts, cool, bounces):
 
 def step_hole(pos, vel, ts, cool, bounces):
     wall_circle(pos, vel, ts, bounces)
-    reach = BR * (0.5 + DEEP * math.log2(max(1, len(pos))) / math.log2(CAP))
+    reach = TOUCH   # solo se duplica la bola que toca de verdad el obstáculo (nada de duplicarse a distancia)
     return _round_obstacle(pos, vel, cool, CX, CY, 0.0, 0.0, HR + BR, reach, np.array([0.0, -1.0]))
 
 
@@ -569,10 +570,10 @@ def auto(out, day_seed):
     """Pick a variant from the day seed (arena from ARENA env, else random), then find a seed whose count reaches CAP
     at 53-62 s (video > 61 s)."""
     rng = np.random.default_rng(day_seed)
-    cap = int(rng.choice([1000, 1500, 2000]))
-    arena = os.environ.get("ARENA") or str(rng.choice([a for a in ARENAS[1:] if a != "hole"]))   # hole: only on request
+    cap = int(rng.choice([500, 800, 1000]))   # metas más bajas con bolas más grandes: se ve bien quién toca y se duplica
+    arena = os.environ.get("ARENA") or str(rng.choice([a for a in ARENAS[1:] if a not in ("hole", "pistons")]))   # hole: only on request; pistons: retirado (con la regla de tocar de verdad no llega a la meta)
     assert arena in ARENAS, arena
-    pp = dict(CAP=cap, BR={1000: 11.0, 1500: 9.0, 2000: 8.0}[cap], NCRUSH=1,
+    pp = dict(CAP=cap, BR={500: 16.0, 800: 13.0, 1000: 11.5}[cap], NCRUSH=1,
               HUE0=float(rng.uniform(0, 1)), KICK=float(rng.uniform(650, 820)), **PACE[arena])
     pp.update(arena_params(rng, arena))
     if arena == "ring" and pp["NCRUSH"] == 2:
@@ -996,7 +997,7 @@ def _render_chunk(args):
     o = os.path.join(out, f"out_{lang}")
     tmp, fin = os.path.join(o, f"scene_{ci:02d}.tmp.mp4"), os.path.join(o, f"scene_{ci:02d}.mp4")
     p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
-                          "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-crf", "21", "-preset", "veryfast",
+                          "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-crf", "21", "-maxrate", "5M", "-bufsize", "10M", "-preset", "veryfast",
                           "-pix_fmt", "yuv420p", "-r", str(FPS), tmp], stdin=subprocess.PIPE)
     for fi in range(f0, f1):
         p.stdin.write(_FR(fi).tobytes())

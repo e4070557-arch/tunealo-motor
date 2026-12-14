@@ -53,11 +53,12 @@ siempre «si la bola toca el obstáculo, se multiplica», pero el escenario rota
 - `blade`: círculo con 1 o 2 sierras girando por el centro.
 - `pegs`: círculo con 3-6 pivotes redondos orbitando dentro (a veces uno fijo en el centro).
 - `pincers`: 1 o 2 pinzas dentadas con bisagra en el centro que se abren y cierran mientras giran.
-- `pistons`: 2-4 pistones que salen de golpe de la pared hacia dentro y vuelven a meterse.
 - `ring`: el original (círculo + pinchos que giran por la pared; s01-s02).
+Solo se duplica la bola que toca de verdad el obstáculo y está en color; las grises están recargando (desde el 14-12;
+antes se duplicaban también bolas cercanas sin tocarlo). `pistons` está retirado: con esa regla no llega a la meta.
 Elige el `ARENA` que más tiempo lleve sin usarse (mira `details.params.ARENA` de los últimos `multiball` de `history`;
 los que no tienen `ARENA` son `ring`). No repitas nunca el mismo escenario dos veces seguidas. La semilla del día
-cambia además lados, sierras, pivotes, velocidad, número final (1000/1500/2000) y colores.
+cambia además lados, sierras, pivotes, velocidad, número final (500/800/1000, con bolas más grandes) y colores.
 El subtítulo por defecto ya explica el escenario («SI TOCA LA SIERRA, SE MULTIPLICA»…); el título/gancho lo pones tú.
 ```
 ARENA=<escenario> THEME=<tema> python3 engine/multiball.py satisfying/sNN auto DS
@@ -66,7 +67,7 @@ MB_NAME_ES=MULTIPLICA_NN_es.mp4 python3 engine/multiball.py satisfying/sNN rende
 MB_NAME_EN=MULTIPLY_NN_en.mp4   python3 engine/multiball.py satisfying/sNN render en
 ```
 Títulos opcionales por variante (variables `MB_TITLE_ES`, `MB_SUB_ES`, `MB_END1_ES`, y `_EN`), p. ej. con el
-número final: «¿LLEGARÁ A 2000?». El número final está en `sim.json` → `params.CAP`.
+número final: «¿LLEGARÁ A 1000?». El número final está en `sim.json` → `params.CAP`.
 
 ### queprefieres → carpeta `polls/qpNN`  |  verdadmentira → carpeta `polls/vmNN`
 Escribe tú `spec_es.json` y `spec_en.json` copiando la estructura de `polls/qp02/` (queprefieres) o de
