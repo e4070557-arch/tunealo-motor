@@ -1,0 +1,32 @@
+{
+ "lang": "en", "voice": "am_adam", "kokoro_lang": "en-us", "speed": 1.0, "theme": "candy",
+ "output_name": "WOULDYOURATHER_06_en.mp4",
+ "title": "YOU ONLY GET ONE", "q_label": "PERK {n}/6", "or": "OR", "fake_note": "*made-up poll",
+ "intro": {"say": "I'm handing you six perks… but from each pair, you only get to keep one. Which do you take?",
+           "cap": "I'M HANDING YOU SIX PERKS… BUT FROM EACH PAIR, YOU ONLY GET TO KEEP ONE. WHICH DO YOU TAKE?",
+           "big": "6 WILD PERKS", "small": "WHICH DO YOU TAKE?", "emoji": "🎁", "layout": "stack"},
+ "questions": [
+  {"q": "One. Thirty-hour days… or four-day weekends?",
+   "A": {"emoji": "🕰", "label": "30-HOUR DAYS", "sub": ""}, "B": {"emoji": "🛋", "label": "4-DAY WEEKENDS", "sub": ""},
+   "pa": 41, "r_say": "Fifty-nine percent: four-day weekends, no contest.", "r_cap": "59%: 4-DAY WEEKENDS, NO CONTEST."},
+  {"q": "Two. A dragon the size of a cat… or a cat the size of a horse?",
+   "A": {"emoji": "🐉", "label": "MINI DRAGON", "sub": "CAT-SIZED"}, "B": {"emoji": "🐈", "label": "GIANT CAT", "sub": "HORSE-SIZED"},
+   "pa": 54, "r_say": "Fifty-four percent: the mini dragon.", "r_cap": "54%: THE MINI DRAGON."},
+  {"q": "Three. Never lose your keys again… or your favorite song plays right when you need it?",
+   "A": {"emoji": "🔑", "label": "KEYS ALWAYS", "sub": "AT HAND"}, "B": {"emoji": "🎵", "label": "LIFE SOUNDTRACK", "sub": "PERFECT TIMING"},
+   "pa": 49, "r_say": "Fifty-one percent: the soundtrack wins by a hair.", "r_cap": "51%: THE SOUNDTRACK WINS BY A HAIR."},
+  {"q": "Four. A pillow that's always cool… or socks that never vanish in the wash?",
+   "A": {"emoji": "🛏", "label": "COOL PILLOW", "sub": ""}, "B": {"emoji": "🧦", "label": "LOYAL SOCKS", "sub": ""},
+   "pa": 72, "r_say": "Surprise: the cool pillow crushes it with seventy-two percent.", "r_cap": "SURPRISE: THE COOL PILLOW CRUSHES IT WITH 72%."},
+  {"q": "Five. Sneeze confetti… or laugh like a duck?",
+   "A": {"emoji": "🎉", "label": "CONFETTI SNEEZE", "sub": ""}, "B": {"emoji": "🦆", "label": "DUCK LAUGH", "sub": ""},
+   "pa": 52, "r_say": "Fifty-two percent: confetti with every sneeze.", "r_cap": "52%: CONFETTI WITH EVERY SNEEZE."},
+  {"q": "And the last one. A robot that does all your chores… or a fridge that refills itself?",
+   "A": {"emoji": "🤖", "label": "CHORE ROBOT", "sub": ""}, "B": {"emoji": "🧊", "label": "MAGIC FRIDGE", "sub": "REFILLS ITSELF"},
+   "pa": 47, "r_say": "Fifty-three percent: the fridge that refills itself.", "r_cap": "53%: THE FRIDGE THAT REFILLS ITSELF."}
+ ],
+ "outro": [{"say": "How many times did you side with the majority? Drop your number in the comments, zero to six.",
+            "cap": "HOW MANY TIMES DID YOU SIDE WITH THE MAJORITY? DROP YOUR NUMBER IN THE COMMENTS, 0 TO 6."},
+           {"say": "Follow for more tomorrow: here, you decide.", "cap": "FOLLOW FOR MORE TOMORROW: HERE, YOU DECIDE."}],
+ "end_big": "HOW MANY MATCHED?", "end_cta": "TELL US BELOW!", "end_follow": "FOLLOW · YOU DECIDE"
+}

@@ -2,7 +2,7 @@
  "counters": {
   "race": 2,
   "multiball": 6,
-  "queprefieres": 5,
+  "queprefieres": 6,
   "verdadmentira": 4
  },
  "history": [
@@ -786,6 +786,58 @@
     "duration": 69.9
    },
    "notes": "ARENA pincers (2 pinzas dentadas), CAP 2000, THEME forest. Programado 21:00: YouTube TuDecides, YouTube YouDecide, TikTok TuDecides. TikTok YouDecide (EN) no está en Buffer (límite de 3 canales). Arreglado «1 BOLAS» → «1 BOLA» en el contador. Ojo: Buffer da 'daily posting limit' en YouTube con 2-3 posts/día (errores 8, 10, 11 y 12-dic)."
+  },
+  {
+   "date": "2026-12-15",
+   "slot": "21:00",
+   "format": "queprefieres",
+   "folder": "polls/qp06",
+   "nn": 6,
+   "theme": "candy",
+   "layout": "stack",
+   "titles": {
+    "es": "¿Qué prefieres? 6 caprichos y solo puedes uno 🎁 ¿Cuáles eliges?",
+    "en": "Would You Rather? 6 wild perks, you only get one 🎁 Which do you take?"
+   },
+   "hooks": {
+    "es": {
+     "title": "SOLO PUEDES UNO",
+     "big": "6 CAPRICHOS",
+     "small": "¿CUÁL TE LLEVAS?",
+     "emoji": "🎁"
+    },
+    "en": {
+     "title": "YOU ONLY GET ONE",
+     "big": "6 WILD PERKS",
+     "small": "WHICH DO YOU TAKE?",
+     "emoji": "🎁"
+    }
+   },
+   "urls": {
+    "es": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/polls/QUEPREFIERES_06_es.mp4",
+    "en": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/polls/WOULDYOURATHER_06_en.mp4"
+   },
+   "buffer_ids": [
+    "6b210065f522ee6c21c58ed8",
+    "6b21006586ed1d82475778ba",
+    "6b210066e8a49a7f8b8491ac"
+   ],
+   "details": {
+    "questions": [
+     "días de 30 horas o findes de 4 días",
+     "dragón del tamaño de un gato o gato del tamaño de un caballo",
+     "no perder nunca las llaves o tu canción favorita en el momento justo",
+     "almohada siempre fresquita o calcetines que nunca se pierden en la lavadora",
+     "estornudar confeti o reírte con voz de pato",
+     "robot que hace todas tus tareas o nevera que se llena sola"
+    ],
+    "duration": {
+     "es": 78.67,
+     "en": 73.3
+    },
+    "speed_es": 1.07
+   },
+   "notes": "Programado 21:00: TikTok TuDecides, YouTube TuDecides, YouTube YouDecide (programados a las 9:55, antes que Reboot 13:00 y Tunealo 18:00). TikTok YouDecide (EN) no está en Buffer. Probado cards+neon/retro/sunset, split+neon, spotlight+neon y stack+neon: opening_ok false; stack+candy ok (mín. 0,106 vs qp03)."
   }
  ]
 }

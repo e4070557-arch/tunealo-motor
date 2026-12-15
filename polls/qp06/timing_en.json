@@ -1,0 +1,140 @@
+{
+ "segments": [
+  {
+   "kind": "intro",
+   "say": "I'm handing you six perks… but from each pair, you only get to keep one. Which do you take?",
+   "cap": "I'M HANDING YOU SIX PERKS… BUT FROM EACH PAIR, YOU ONLY GET TO KEEP ONE. WHICH DO YOU TAKE?",
+   "gap": 0.6,
+   "start": 0.0,
+   "end": 4.553
+  },
+  {
+   "kind": "q",
+   "n": 0,
+   "say": "One. Thirty-hour days… or four-day weekends?",
+   "cap": "ONE. THIRTY-HOUR DAYS… OR FOUR-DAY WEEKENDS?",
+   "gap": 2.8,
+   "start": 5.153,
+   "end": 7.594
+  },
+  {
+   "kind": "r",
+   "n": 0,
+   "say": "Fifty-nine percent: four-day weekends, no contest.",
+   "cap": "59%: 4-DAY WEEKENDS, NO CONTEST.",
+   "gap": 0.75,
+   "start": 10.394,
+   "end": 13.484
+  },
+  {
+   "kind": "q",
+   "n": 1,
+   "say": "Two. A dragon the size of a cat… or a cat the size of a horse?",
+   "cap": "TWO. A DRAGON THE SIZE OF A CAT… OR A CAT THE SIZE OF A HORSE?",
+   "gap": 2.8,
+   "start": 14.234,
+   "end": 17.779
+  },
+  {
+   "kind": "r",
+   "n": 1,
+   "say": "Fifty-four percent: the mini dragon.",
+   "cap": "54%: THE MINI DRAGON.",
+   "gap": 0.75,
+   "start": 20.579,
+   "end": 22.651
+  },
+  {
+   "kind": "q",
+   "n": 2,
+   "say": "Three. Never lose your keys again… or your favorite song plays right when you need it?",
+   "cap": "THREE. NEVER LOSE YOUR KEYS AGAIN… OR YOUR FAVORITE SONG PLAYS RIGHT WHEN YOU NEED IT?",
+   "gap": 2.8,
+   "start": 23.401,
+   "end": 27.633
+  },
+  {
+   "kind": "r",
+   "n": 2,
+   "say": "Fifty-one percent: the soundtrack wins by a hair.",
+   "cap": "51%: THE SOUNDTRACK WINS BY A HAIR.",
+   "gap": 0.75,
+   "start": 30.433,
+   "end": 33.266
+  },
+  {
+   "kind": "q",
+   "n": 3,
+   "say": "Four. A pillow that's always cool… or socks that never vanish in the wash?",
+   "cap": "FOUR. A PILLOW THAT'S ALWAYS COOL… OR SOCKS THAT NEVER VANISH IN THE WASH?",
+   "gap": 2.8,
+   "start": 34.016,
+   "end": 37.998
+  },
+  {
+   "kind": "r",
+   "n": 3,
+   "say": "Surprise: the cool pillow crushes it with seventy-two percent.",
+   "cap": "SURPRISE: THE COOL PILLOW CRUSHES IT WITH 72%.",
+   "gap": 0.75,
+   "start": 40.798,
+   "end": 44.075
+  },
+  {
+   "kind": "q",
+   "n": 4,
+   "say": "Five. Sneeze confetti… or laugh like a duck?",
+   "cap": "FIVE. SNEEZE CONFETTI… OR LAUGH LIKE A DUCK?",
+   "gap": 2.8,
+   "start": 44.825,
+   "end": 47.356
+  },
+  {
+   "kind": "r",
+   "n": 4,
+   "say": "Fifty-two percent: confetti with every sneeze.",
+   "cap": "52%: CONFETTI WITH EVERY SNEEZE.",
+   "gap": 0.75,
+   "start": 50.156,
+   "end": 52.8
+  },
+  {
+   "kind": "q",
+   "n": 5,
+   "say": "And the last one. A robot that does all your chores… or a fridge that refills itself?",
+   "cap": "AND THE LAST ONE. A ROBOT THAT DOES ALL YOUR CHORES… OR A FRIDGE THAT REFILLS ITSELF?",
+   "gap": 2.8,
+   "start": 53.55,
+   "end": 58.265
+  },
+  {
+   "kind": "r",
+   "n": 5,
+   "say": "Fifty-three percent: the fridge that refills itself.",
+   "cap": "53%: THE FRIDGE THAT REFILLS ITSELF.",
+   "gap": 0.75,
+   "start": 61.065,
+   "end": 63.976
+  },
+  {
+   "kind": "outro",
+   "n": 0,
+   "say": "How many times did you side with the majority? Drop your number in the comments, zero to six.",
+   "cap": "HOW MANY TIMES DID YOU SIDE WITH THE MAJORITY? DROP YOUR NUMBER IN THE COMMENTS, 0 TO 6.",
+   "gap": 0.45,
+   "start": 64.726,
+   "end": 69.884
+  },
+  {
+   "kind": "outro",
+   "n": 1,
+   "say": "Follow for more tomorrow: here, you decide.",
+   "cap": "FOLLOW FOR MORE TOMORROW: HERE, YOU DECIDE.",
+   "gap": 0.45,
+   "start": 70.334,
+   "end": 72.685
+  }
+ ],
+ "duration": 73.285,
+ "boundaries_without_pause": []
+}

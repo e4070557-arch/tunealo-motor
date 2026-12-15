@@ -1,0 +1,140 @@
+{
+ "segments": [
+  {
+   "kind": "intro",
+   "say": "Te regalo seis caprichos… pero de cada pareja solo te puedes llevar uno. ¿Cuáles eliges?",
+   "cap": "TE REGALO SEIS CAPRICHOS… PERO DE CADA PAREJA SOLO TE PUEDES LLEVAR UNO. ¿CUÁLES ELIGES?",
+   "gap": 0.6,
+   "start": 0.0,
+   "end": 4.755
+  },
+  {
+   "kind": "q",
+   "n": 0,
+   "say": "Uno. ¿Días de treinta horas… o fines de semana de cuatro días?",
+   "cap": "UNO. ¿DÍAS DE TREINTA HORAS… O FINES DE SEMANA DE CUATRO DÍAS?",
+   "gap": 2.8,
+   "start": 5.355,
+   "end": 8.614
+  },
+  {
+   "kind": "r",
+   "n": 0,
+   "say": "Cincuenta y nueve por ciento: findes de cuatro días, sin dudarlo.",
+   "cap": "59%: FINDES DE 4 DÍAS, SIN DUDARLO.",
+   "gap": 0.75,
+   "start": 11.414,
+   "end": 14.952
+  },
+  {
+   "kind": "q",
+   "n": 1,
+   "say": "Dos. ¿Un dragón del tamaño de un gato… o un gato del tamaño de un caballo?",
+   "cap": "DOS. ¿UN DRAGÓN DEL TAMAÑO DE UN GATO… O UN GATO DEL TAMAÑO DE UN CABALLO?",
+   "gap": 2.8,
+   "start": 15.702,
+   "end": 19.381
+  },
+  {
+   "kind": "r",
+   "n": 1,
+   "say": "Cincuenta y cuatro por ciento: el mini dragón.",
+   "cap": "54%: EL MINI DRAGÓN.",
+   "gap": 0.75,
+   "start": 22.181,
+   "end": 24.79
+  },
+  {
+   "kind": "q",
+   "n": 2,
+   "say": "Tres. ¿No perder nunca las llaves… o que suene tu canción favorita justo cuando la necesitas?",
+   "cap": "TRES. ¿NO PERDER NUNCA LAS LLAVES… O QUE SUENE TU CANCIÓN FAVORITA JUSTO CUANDO LA NECESITAS?",
+   "gap": 2.8,
+   "start": 25.54,
+   "end": 30.494
+  },
+  {
+   "kind": "r",
+   "n": 2,
+   "say": "Cincuenta y uno por ciento: la banda sonora gana por un pelo.",
+   "cap": "51%: LA BANDA SONORA GANA POR UN PELO.",
+   "gap": 0.75,
+   "start": 33.294,
+   "end": 36.808
+  },
+  {
+   "kind": "q",
+   "n": 3,
+   "say": "Cuatro. ¿Una almohada siempre fresquita… o calcetines que nunca se pierden en la lavadora?",
+   "cap": "CUATRO. ¿UNA ALMOHADA SIEMPRE FRESQUITA… O CALCETINES QUE NUNCA SE PIERDEN EN LA LAVADORA?",
+   "gap": 2.8,
+   "start": 37.558,
+   "end": 42.396
+  },
+  {
+   "kind": "r",
+   "n": 3,
+   "say": "Sorpresa: la almohada fresca arrasa con un setenta y dos por ciento.",
+   "cap": "SORPRESA: LA ALMOHADA FRESCA ARRASA CON UN 72%.",
+   "gap": 0.75,
+   "start": 45.196,
+   "end": 48.906
+  },
+  {
+   "kind": "q",
+   "n": 4,
+   "say": "Cinco. ¿Estornudar confeti… o reírte con voz de pato?",
+   "cap": "CINCO. ¿ESTORNUDAR CONFETI… O REÍRTE CON VOZ DE PATO?",
+   "gap": 2.8,
+   "start": 49.656,
+   "end": 52.762
+  },
+  {
+   "kind": "r",
+   "n": 4,
+   "say": "Cincuenta y dos por ciento: confeti en cada estornudo.",
+   "cap": "52%: CONFETI EN CADA ESTORNUDO.",
+   "gap": 0.75,
+   "start": 55.562,
+   "end": 58.651
+  },
+  {
+   "kind": "q",
+   "n": 5,
+   "say": "Y el último. ¿Un robot que hace todas tus tareas… o una nevera que se llena sola?",
+   "cap": "Y EL ÚLTIMO. ¿UN ROBOT QUE HACE TODAS TUS TAREAS… O UNA NEVERA QUE SE LLENA SOLA?",
+   "gap": 2.8,
+   "start": 59.401,
+   "end": 63.659
+  },
+  {
+   "kind": "r",
+   "n": 5,
+   "say": "Cincuenta y tres por ciento: la nevera que se llena sola.",
+   "cap": "53%: LA NEVERA QUE SE LLENA SOLA.",
+   "gap": 0.75,
+   "start": 66.459,
+   "end": 69.675
+  },
+  {
+   "kind": "outro",
+   "n": 0,
+   "say": "¿En cuántos coincidiste con la mayoría? Pon tu número en comentarios, del cero al seis.",
+   "cap": "¿EN CUÁNTOS COINCIDISTE CON LA MAYORÍA? PON TU NÚMERO EN COMENTARIOS, DEL 0 AL 6.",
+   "gap": 0.45,
+   "start": 70.425,
+   "end": 75.113
+  },
+  {
+   "kind": "outro",
+   "n": 1,
+   "say": "Síguenos, que mañana hay más: aquí, tú decides.",
+   "cap": "SÍGUENOS, QUE MAÑANA HAY MÁS: AQUÍ, TÚ DECIDES.",
+   "gap": 0.45,
+   "start": 75.563,
+   "end": 78.065
+  }
+ ],
+ "duration": 78.665,
+ "boundaries_without_pause": []
+}

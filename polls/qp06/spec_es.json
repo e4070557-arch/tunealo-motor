@@ -1,0 +1,32 @@
+{
+ "lang": "es", "voice": "em_alex", "kokoro_lang": "es", "speed": 1.07, "theme": "candy",
+ "output_name": "QUEPREFIERES_06_es.mp4",
+ "title": "SOLO PUEDES UNO", "q_label": "CAPRICHO {n}/6", "or": "O", "fake_note": "*encuesta ficticia",
+ "intro": {"say": "Te regalo seis caprichos… pero de cada pareja solo te puedes llevar uno. ¿Cuáles eliges?",
+           "cap": "TE REGALO SEIS CAPRICHOS… PERO DE CADA PAREJA SOLO TE PUEDES LLEVAR UNO. ¿CUÁLES ELIGES?",
+           "big": "6 CAPRICHOS", "small": "¿CUÁL TE LLEVAS?", "emoji": "🎁", "layout": "stack"},
+ "questions": [
+  {"q": "Uno. ¿Días de treinta horas… o fines de semana de cuatro días?",
+   "A": {"emoji": "🕰", "label": "DÍAS DE 30 HORAS", "sub": ""}, "B": {"emoji": "🛋", "label": "FINDES DE 4 DÍAS", "sub": ""},
+   "pa": 41, "r_say": "Cincuenta y nueve por ciento: findes de cuatro días, sin dudarlo.", "r_cap": "59%: FINDES DE 4 DÍAS, SIN DUDARLO."},
+  {"q": "Dos. ¿Un dragón del tamaño de un gato… o un gato del tamaño de un caballo?",
+   "A": {"emoji": "🐉", "label": "MINI DRAGÓN", "sub": "COMO UN GATO"}, "B": {"emoji": "🐈", "label": "GATO GIGANTE", "sub": "COMO UN CABALLO"},
+   "pa": 54, "r_say": "Cincuenta y cuatro por ciento: el mini dragón.", "r_cap": "54%: EL MINI DRAGÓN."},
+  {"q": "Tres. ¿No perder nunca las llaves… o que suene tu canción favorita justo cuando la necesitas?",
+   "A": {"emoji": "🔑", "label": "LLAVES SIEMPRE", "sub": "A MANO"}, "B": {"emoji": "🎵", "label": "BANDA SONORA", "sub": "EN EL MOMENTO JUSTO"},
+   "pa": 49, "r_say": "Cincuenta y uno por ciento: la banda sonora gana por un pelo.", "r_cap": "51%: LA BANDA SONORA GANA POR UN PELO."},
+  {"q": "Cuatro. ¿Una almohada siempre fresquita… o calcetines que nunca se pierden en la lavadora?",
+   "A": {"emoji": "🛏", "label": "ALMOHADA FRESCA", "sub": ""}, "B": {"emoji": "🧦", "label": "CALCETINES FIELES", "sub": ""},
+   "pa": 72, "r_say": "Sorpresa: la almohada fresca arrasa con un setenta y dos por ciento.", "r_cap": "SORPRESA: LA ALMOHADA FRESCA ARRASA CON UN 72%."},
+  {"q": "Cinco. ¿Estornudar confeti… o reírte con voz de pato?",
+   "A": {"emoji": "🎉", "label": "ESTORNUDAR CONFETI", "sub": ""}, "B": {"emoji": "🦆", "label": "RISA DE PATO", "sub": ""},
+   "pa": 52, "r_say": "Cincuenta y dos por ciento: confeti en cada estornudo.", "r_cap": "52%: CONFETI EN CADA ESTORNUDO."},
+  {"q": "Y el último. ¿Un robot que hace todas tus tareas… o una nevera que se llena sola?",
+   "A": {"emoji": "🤖", "label": "ROBOT DE TAREAS", "sub": ""}, "B": {"emoji": "🧊", "label": "NEVERA LLENA", "sub": "SIEMPRE"},
+   "pa": 47, "r_say": "Cincuenta y tres por ciento: la nevera que se llena sola.", "r_cap": "53%: LA NEVERA QUE SE LLENA SOLA."}
+ ],
+ "outro": [{"say": "¿En cuántos coincidiste con la mayoría? Pon tu número en comentarios, del cero al seis.",
+            "cap": "¿EN CUÁNTOS COINCIDISTE CON LA MAYORÍA? PON TU NÚMERO EN COMENTARIOS, DEL 0 AL 6."},
+           {"say": "Síguenos, que mañana hay más: aquí, tú decides.", "cap": "SÍGUENOS, QUE MAÑANA HAY MÁS: AQUÍ, TÚ DECIDES."}],
+ "end_big": "¿CUÁNTOS COINCIDEN?", "end_cta": "¡COMÉNTALO ABAJO!", "end_follow": "SÍGUENOS · TÚ DECIDES"
+}
