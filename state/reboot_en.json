@@ -1,5 +1,5 @@
 {
- "ep_published": 8,
+ "ep_published": 9,
  "history": [
   {
    "ep": 1,
@@ -136,6 +136,24 @@
    ],
    "title": "Reboot -- Episode 8 -- Marcos's recording",
    "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-motor/main/reboot/videos/ep08/REBOOT_ep08_en.mp4",
+   "winner_letter": "A",
+   "tiktok_id": null,
+   "youtube_id": "bnwIsyeIKRY",
+   "winner_by": "loop",
+   "votes": [
+    0,
+    0
+   ]
+  },
+  {
+   "ep": 9,
+   "date": "2026-12-15",
+   "options": [
+    "IRENE",
+    "LUCIA"
+   ],
+   "title": "Reboot -- Episode 9 -- Someone else has the clock",
+   "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-motor/main/reboot/videos/ep09/REBOOT_ep09_en.mp4",
    "winner_letter": null,
    "tiktok_id": null,
    "youtube_id": null
