@@ -1,0 +1,548 @@
+{
+ "phrases": [
+  "Bajo una reja tapiada, alguien ha dejado huellas frescas en el polvo… y no son de Daniel.",
+  "Diez despertares a las siete y catorce, y el martes uno de diciembre no termina.",
+  "Si acabas de llegar: cada noche que Daniel se duerme, el día se repite… y alguien desaparece.",
+  "Ya se ha llevado a Marcos y a la madre de Lucía.",
+  "Lucía aún los recuerda… aunque los espejos casi no la ven.",
+  "Vosotros elegisteis la estación.",
+  "Daniel no esperó a la noche: salió con la grabación de Marcos sonando en el bolsillo.",
+  "En el andén, el reloj de la pared seguía en las tres y treinta y tres.",
+  "Pero en el banco había un hueco sin polvo, con forma de reloj de bolsillo.",
+  "Alguien se lo había llevado hacía poco.",
+  "Entonces, la voz de Marcos volvió a hablar.",
+  "El reloj reinicia el día para quien lo tiene en la mano a las tres y treinta y tres.",
+  "No para quien lo encuentra… para quien lo sostiene.",
+  "Daniel nunca lo había visto.",
+  "Así que alguien más tenía el reloj.",
+  "Y en la reja, junto a las huellas, temblaba un hilo rojo.",
+  "Ya sois noventa y tres recuerdos de Marcos.",
+  "Faltan siete para cien… y Marcos estará más cerca de volver.",
+  "¿A quién debe contárselo Daniel: a IRENE, que conoce la estación…",
+  "o a LUCÍA, que aún recuerda a su hermano?",
+  "Escribe IRENE o LUCÍA en los comentarios.",
+  "Aprovecha ahora que hay pocos votos: tu voto puede decidir la historia.",
+  "Mañana, alguien llegará tarde a su cita con Daniel…",
+  "con las manos heladas, como si viniera de muy abajo."
+ ],
+ "scenes": [
+  {
+   "type": "beat",
+   "at": 0,
+   "bg": "station",
+   "dust": true,
+   "dim": 0.2,
+   "chars": [
+    {
+     "who": "daniel",
+     "s": 0.8,
+     "look": 1,
+     "x": 240,
+     "pose": "phone",
+     "expr": "worried",
+     "enter_at": 0,
+     "from": -170,
+     "changes": [
+      {
+       "at": [
+        0,
+        7
+       ],
+       "pose": "head",
+       "expr": "surprised"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "pill",
+     "x": 700,
+     "y": 1150,
+     "at": [
+      0,
+      7
+     ],
+     "text": "HUELLAS FRESCAS",
+     "color": "amber",
+     "size": 38
+    },
+    {
+     "kind": "question",
+     "x": 760,
+     "y": 930,
+     "at": [
+      0,
+      13
+     ]
+    },
+    {
+     "kind": "label",
+     "x": 730,
+     "y": 720,
+     "at": [
+      0,
+      13
+     ],
+     "text": "¿QUIÉN?",
+     "color": "red",
+     "size": 80
+    }
+   ]
+  },
+  {
+   "type": "wake",
+   "at": 1,
+   "badge": "× 10",
+   "badge_at": [
+    1,
+    0
+   ]
+  },
+  {
+   "type": "loop",
+   "at": 2,
+   "sleep_at": [
+    2,
+    8
+   ],
+   "spin_at": [
+    2,
+    13
+   ],
+   "vanish_at": [
+    2,
+    15
+   ]
+  },
+  {
+   "type": "recap",
+   "at": 3,
+   "vanish_at": [
+    3,
+    5
+   ],
+   "lucia_at": 4
+  },
+  {
+   "type": "voted",
+   "at": 5,
+   "check_at": [
+    5,
+    3
+   ],
+   "sub_at": "+1.2"
+  },
+  {
+   "type": "beat",
+   "at": 6,
+   "bg": "street_day",
+   "chars": [
+    {
+     "who": "daniel",
+     "s": 0.8,
+     "look": 1,
+     "x": 330,
+     "pose": "phone",
+     "expr": "worried",
+     "enter_at": 6,
+     "from": -170,
+     "exit_at": "+3.6",
+     "to": 1300
+    },
+    {
+     "who": "pax1",
+     "x": 860,
+     "s": 0.74,
+     "pose": "phone",
+     "expr": "sleepy",
+     "look": -1
+    }
+   ],
+   "props": [
+    {
+     "kind": "phone",
+     "x": 760,
+     "y": 780,
+     "at": [
+      6,
+      7
+     ],
+     "until": "+3.6",
+     "title": "MARCOS",
+     "lines": [
+      "",
+      "REPRODUCIENDO",
+      "12:40 / 41:12"
+     ],
+     "color": "green"
+    },
+    {
+     "kind": "pill",
+     "x": 540,
+     "y": 1150,
+     "at": [
+      6,
+      9
+     ],
+     "text": "LA GRABACIÓN SIGUE",
+     "color": "cyan",
+     "size": 36
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 7,
+   "bg": "station",
+   "chars": [
+    {
+     "who": "daniel",
+     "s": 0.8,
+     "look": 1,
+     "x": 260,
+     "pose": "stand",
+     "expr": "worried",
+     "enter_at": 7,
+     "from": -170,
+     "changes": [
+      {
+       "at": [
+        8,
+        1
+       ],
+       "pose": "think",
+       "expr": "surprised"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "pill",
+     "x": 730,
+     "y": 680,
+     "at": [
+      7,
+      10
+     ],
+     "until": 8,
+     "text": "SIEMPRE 3:33",
+     "color": "red",
+     "size": 38
+    },
+    {
+     "kind": "pill",
+     "x": 700,
+     "y": 1080,
+     "at": [
+      8,
+      6
+     ],
+     "text": "HUECO SIN POLVO",
+     "color": "grey",
+     "size": 36
+    },
+    {
+     "kind": "question",
+     "x": 720,
+     "y": 880,
+     "at": [
+      8,
+      6
+     ]
+    },
+    {
+     "kind": "exclaim",
+     "x": 300,
+     "y": 470,
+     "at": 9
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 10,
+   "bg": "dark",
+   "chars": [
+    {
+     "who": "daniel",
+     "s": 0.8,
+     "look": 1,
+     "x": 240,
+     "pose": "phone",
+     "expr": "worried",
+     "changes": [
+      {
+       "at": [
+        11,
+        4
+       ],
+       "expr": "surprised"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "phone",
+     "x": 740,
+     "y": 800,
+     "at": 10,
+     "title": "MARCOS",
+     "lines": [
+      "",
+      "REPRODUCIENDO",
+      "39:02 / 41:12"
+     ],
+     "color": "green"
+    },
+    {
+     "kind": "pill",
+     "x": 540,
+     "y": 1160,
+     "at": [
+      11,
+      8
+     ],
+     "text": "EN LA MANO A LAS 3:33",
+     "color": "amber",
+     "size": 36
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 12,
+   "bg": "station",
+   "dim": 0.3,
+   "chars": [
+    {
+     "who": "marcos",
+     "x": 300,
+     "s": 0.78,
+     "pose": "think",
+     "expr": "worried",
+     "look": 1,
+     "ghost": 0.7,
+     "appear_at": 12
+    }
+   ],
+   "props": [
+    {
+     "kind": "clock",
+     "x": 740,
+     "y": 800,
+     "at": 12,
+     "text": "3:33",
+     "color": "amber"
+    },
+    {
+     "kind": "label",
+     "x": 560,
+     "y": 1130,
+     "at": [
+      12,
+      5
+     ],
+     "text": "QUIEN LO SOSTIENE",
+     "color": "amber",
+     "size": 64
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 13,
+   "bg": "dark_red",
+   "chars": [
+    {
+     "who": "daniel",
+     "s": 0.8,
+     "look": 1,
+     "x": 330,
+     "pose": "head",
+     "expr": "confused",
+     "changes": [
+      {
+       "at": 14,
+       "pose": "think",
+       "expr": "surprised"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "big",
+     "x": 740,
+     "y": 620,
+     "at": [
+      13,
+      1
+     ],
+     "until": 14,
+     "text": "NUNCA",
+     "color": "white",
+     "size": 120
+    },
+    {
+     "kind": "label",
+     "x": 700,
+     "y": 560,
+     "at": [
+      14,
+      2
+     ],
+     "text": "ALGUIEN MÁS",
+     "color": "red",
+     "size": 84
+    },
+    {
+     "kind": "question",
+     "x": 760,
+     "y": 820,
+     "at": [
+      14,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 15,
+   "bg": "station",
+   "dust": true,
+   "chars": [
+    {
+     "who": "daniel",
+     "s": 0.8,
+     "look": 1,
+     "x": 250,
+     "pose": "stand",
+     "expr": "worried",
+     "changes": [
+      {
+       "at": [
+        15,
+        8
+       ],
+       "expr": "surprised"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "pill",
+     "x": 720,
+     "y": 1120,
+     "at": [
+      15,
+      6
+     ],
+     "text": "HUELLAS",
+     "color": "amber",
+     "size": 36
+    },
+    {
+     "kind": "label",
+     "x": 720,
+     "y": 720,
+     "at": [
+      15,
+      9
+     ],
+     "text": "HILO ROJO",
+     "color": "red",
+     "size": 80
+    },
+    {
+     "kind": "exclaim",
+     "x": 270,
+     "y": 470,
+     "at": [
+      15,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "type": "memories",
+   "at": 16,
+   "count": 93,
+   "goal": 100,
+   "goal_at": 17,
+   "rule1": "1 SEGUIDOR",
+   "rule2": "= 1 RECUERDO",
+   "follow": "+ SEGUIR"
+  },
+  {
+   "type": "choice",
+   "at": 18,
+   "b_at": 19,
+   "vote_at": 20,
+   "tom_at": 21
+  },
+  {
+   "type": "sleep",
+   "at": 22,
+   "sink_at": "+0.5",
+   "next_at": [
+    23,
+    2
+   ]
+  }
+ ],
+ "texts": {
+  "marcos": "MARCOS",
+  "lucia": "LUCÍA",
+  "remembers": "LE RECUERDA",
+  "date_small": "1 dic.",
+  "date_big": "Martes, 1 dic.",
+  "q": "¿A QUIÉN SE LO CUENTA?",
+  "vote": "¡VOTA EN COMENTARIOS!",
+  "tom": "¡TU VOTO DECIDE!",
+  "chose": "VOSOTROS ELEGISTEIS",
+  "chosen": "b",
+  "a1": "ESCUCHAR",
+  "a1s": [
+   "Escuchar toda",
+   "la grabación"
+  ],
+  "b1": "ESTACIÓN",
+  "b1s": [
+   "Ir a la estación",
+   "antes de las 3:33"
+  ],
+  "sister": "LUCÍA",
+  "ep_next": "EPISODIO 10 · MAÑANA",
+  "a_word": "IRENE",
+  "a_sub": [
+   "Irene conoce",
+   "la estación"
+  ],
+  "b_word": "LUCÍA",
+  "b_sub": [
+   "Lucía recuerda",
+   "a su hermano"
+  ],
+  "luq": "¿LUCÍA?",
+  "ep3": "EPISODIO 10 · MAÑANA"
+ },
+ "lang": "es",
+ "episode": 9,
+ "title": "REINICIO",
+ "hud": "EPISODIO 9  ·  BUCLE 10",
+ "hud_color": "red",
+ "voice": "em_alex",
+ "kokoro_lang": "es",
+ "speed": 1.0,
+ "output_name": "REINICIO_ep09_es.mp4",
+ "options": [
+  "IRENE",
+  "LUCÍA"
+ ]
+}
