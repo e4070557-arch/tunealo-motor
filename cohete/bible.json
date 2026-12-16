@@ -1,0 +1,819 @@
+{
+ "season": 1,
+ "series": {
+  "es": "Despega"
+ },
+ "title": {
+  "es": "DESPEGA"
+ },
+ "premise_es": "Nico (19 años) le promete a su abuela Carmen, que de joven trabajó en una estación de antenas que seguía satélites y siempre soñó con el espacio, llevar su foto al espacio —100 km de altura— en 30 capítulos, con un cohete que empieza siendo una botella de manualidades. Cada capítulo la gente vota la siguiente pieza; de vez en cuando hay lanzamiento de prueba y se ve cuántos metros sube.",
+ "goal_m": 100000,
+ "season_length": 30,
+ "publish_time": "13:00",
+ "timezone": "Europe/Madrid",
+ "no_votes_rule": "nico",
+ "final_min_m": 100600,
+ "characters": {
+  "nico": "Nico, 19 años, inventor manitas, optimista, con gafas protectoras en la frente. Narrador en tercera persona: nunca habla a cámara.",
+  "carmen": "La abuela Carmen, 74 años, pelo blanco, gafas; trabajó en una estación de antenas que seguía satélites. Sabe de cohetes y tiene una libreta llena de apuntes. Sueña con ver la Tierra desde arriba.",
+  "paco": "Paco, el vecino gruñón de bigote y gorra; carpintero jubilado. Se queja de todo pero acaba siendo el mayor fan.",
+  "lola": "Lola, del club de cohetería (desde el cap. 10); casco y chaleco. Los motores grandes solo se lanzan en el campo del club, con permiso y medidas de seguridad."
+ },
+ "safety_es": "Nunca se explica cómo fabricar motores, combustible ni explosivos: los motores se compran o los presta el club, y desde el motor de modelismo grande se lanza solo en el campo del club. No hay heridos, fuego descontrolado ni nada que imitar en casa.",
+ "days": [
+  {
+   "ep": 1,
+   "twist_es": "Nico encuentra en el desván un dibujo que hizo la abuela Carmen de niña: un cohete con su cara. Le promete llevar su foto al espacio en 30 capítulos. Monta el primer cohete con una botella, cartón y cartulina. Primera prueba: cae en el huerto de Paco.",
+   "chars": [
+    "nico",
+    "carmen",
+    "paco"
+   ],
+   "test": true,
+   "vote": {
+    "part_es": "aletas",
+    "es": [
+     "MADERA",
+     "PLÁSTICO"
+    ],
+    "patches": [
+     {
+      "fins": "madera"
+     },
+     {
+      "fins": "plastico"
+     }
+    ],
+    "leo": 0
+   }
+  },
+  {
+   "ep": 2,
+   "twist_es": "Paco aparece con el huerto encharcado y el cohete en la mano. La abuela se ríe; Nico promete lanzar lejos del huerto.",
+   "chars": [
+    "nico",
+    "paco"
+   ],
+   "test": false,
+   "vote": {
+    "part_es": "punta",
+    "es": [
+     "PELOTA",
+     "CONO"
+    ],
+    "patches": [
+     {
+      "nose": "pelota"
+     },
+     {
+      "nose": "plastico"
+     }
+    ],
+    "leo": 1
+   }
+  },
+  {
+   "ep": 3,
+   "twist_es": "La abuela saca su vieja libreta de cuando trabajaba en una estación de antenas que seguía satélites: «la punta y las aletas lo son todo».",
+   "chars": [
+    "nico",
+    "carmen"
+   ],
+   "test": true,
+   "vote": {
+    "part_es": "color",
+    "es": [
+     "ROJO",
+     "BLANCO"
+    ],
+    "patches": [
+     {
+      "color": [
+       0.86,
+       0.18,
+       0.18
+      ]
+     },
+     {
+      "color": [
+       0.95,
+       0.95,
+       0.95
+      ]
+     }
+    ],
+    "leo": 0
+   }
+  },
+  {
+   "ep": 4,
+   "twist_es": "Nico mira el récord y hace cuentas: con agua y aire no llegará nunca al espacio. Hace falta otro motor.",
+   "chars": [
+    "nico",
+    "carmen"
+   ],
+   "test": false,
+   "vote": {
+    "part_es": "motor",
+    "es": [
+     "DOBLE",
+     "MODELISMO"
+    ],
+    "patches": [
+     {
+      "engine": "agua2"
+     },
+     {
+      "engine": "modelismo_s"
+     }
+    ],
+    "leo": 1
+   }
+  },
+  {
+   "ep": 5,
+   "twist_es": "El nuevo motor empuja tanto que la botella se arruga. Hace falta un tubo de verdad.",
+   "chars": [
+    "nico"
+   ],
+   "test": false,
+   "vote": {
+    "part_es": "tubo",
+    "es": [
+     "PVC",
+     "CARTÓN"
+    ],
+    "patches": [
+     {
+      "body": "pvc"
+     },
+     {
+      "body": "carton"
+     }
+    ],
+    "leo": 0
+   }
+  },
+  {
+   "ep": 6,
+   "twist_es": "La abuela cose una bolsita con una tela vieja «por si acaso». Nico prepara la segunda prueba seria.",
+   "chars": [
+    "nico",
+    "carmen"
+   ],
+   "test": true,
+   "vote": {
+    "part_es": "extra",
+    "es": [
+     "PARACAÍDAS",
+     "CÁMARA"
+    ],
+    "patches": [
+     {
+      "chute": true
+     },
+     {
+      "camera": true
+     }
+    ],
+    "leo": 0
+   }
+  },
+  {
+   "ep": 7,
+   "twist_es": "Sorpresa: Paco, el vecino gruñón, era carpintero y se ofrece a ayudar… a su manera.",
+   "chars": [
+    "nico",
+    "paco"
+   ],
+   "test": false,
+   "vote": {
+    "part_es": "rampa",
+    "es": [
+     "MADERA",
+     "METAL"
+    ],
+    "patches": [
+     {
+      "pad": "madera"
+     },
+     {
+      "pad": "metal"
+     }
+    ],
+    "leo": 0
+   }
+  },
+  {
+   "ep": 8,
+   "twist_es": "Un vídeo del último lanzamiento se hace viral en el barrio: los niños de la calle ya saben quién es Nico.",
+   "chars": [
+    "nico",
+    "carmen"
+   ],
+   "test": false,
+   "vote": {
+    "part_es": "dibujo",
+    "es": [
+     "RAYAS",
+     "CUADROS"
+    ],
+    "patches": [
+     {
+      "pattern": "rayas"
+     },
+     {
+      "pattern": "cuadros"
+     }
+    ],
+    "leo": 0
+   }
+  },
+  {
+   "ep": 9,
+   "twist_es": "Prueba con mucho viento: el cohete sale torcido y no bate el récord. Nico se queda serio.",
+   "chars": [
+    "nico",
+    "carmen",
+    "paco"
+   ],
+   "test": true,
+   "vote": {
+    "part_es": "aletas",
+    "es": [
+     "TRES",
+     "CUATRO"
+    ],
+    "patches": [
+     {
+      "fin_count": 3
+     },
+     {
+      "fin_count": 4
+     }
+    ],
+    "leo": 1
+   },
+   "mishap": "tumble"
+  },
+  {
+   "ep": 10,
+   "twist_es": "Aparece Lola, del club de cohetería: los motores grandes solo se pueden lanzar en el campo del club, con permiso y medidas de seguridad. Les invita.",
+   "chars": [
+    "nico",
+    "lola"
+   ],
+   "test": false,
+   "vote": {
+    "part_es": "motor",
+    "es": [
+     "GRANDE",
+     "DOBLE"
+    ],
+    "patches": [
+     {
+      "engine": "modelismo_g"
+     },
+     {
+      "engine": "doble_g"
+     }
+    ],
+    "leo": 0
+   }
+  },
+  {
+   "ep": 11,
+   "twist_es": "Los vecinos piden que el cohete tenga nombre. Paco propone uno; la abuela otro.",
+   "chars": [
+    "nico",
+    "carmen",
+    "paco"
+   ],
+   "test": false,
+   "vote": {
+    "part_es": "nombre",
+    "es": [
+     "CARMEN",
+     "LUNA"
+    ],
+    "patches": [
+     {
+      "name": "CARMEN"
+     },
+     {
+      "name": "LUNA"
+     }
+    ],
+    "leo": 0
+   }
+  },
+  {
+   "ep": 12,
+   "twist_es": "Primer lanzamiento en el campo del club, con cuenta atrás de verdad y gente mirando.",
+   "chars": [
+    "nico",
+    "lola",
+    "carmen"
+   ],
+   "test": true,
+   "vote": {
+    "part_es": "mascota",
+    "es": [
+     "ASTRONAUTA",
+     "GATO"
+    ],
+    "patches": [
+     {
+      "mascot": "astronauta"
+     },
+     {
+      "mascot": "gato"
+     }
+    ],
+    "leo": 0
+   }
+  },
+  {
+   "ep": 13,
+   "twist_es": "El tubo ha salido chamuscado del último vuelo: para lo que viene hace falta metal o fibra.",
+   "chars": [
+    "nico",
+    "lola"
+   ],
+   "test": false,
+   "vote": {
+    "part_es": "cuerpo",
+    "es": [
+     "ALUMINIO",
+     "CARBONO"
+    ],
+    "patches": [
+     {
+      "body": "aluminio",
+      "nose": "aluminio"
+     },
+     {
+      "body": "carbono",
+      "nose": "aluminio"
+     }
+    ],
+    "leo": 0
+   }
+  },
+  {
+   "ep": 14,
+   "twist_es": "Lola propone un lanzamiento de noche: con luces se puede seguir el cohete en el cielo.",
+   "chars": [
+    "nico",
+    "lola"
+   ],
+   "test": false,
+   "vote": {
+    "part_es": "luces",
+    "es": [
+     "VERDES",
+     "AZULES"
+    ],
+    "patches": [
+     {
+      "lights": [
+       0.3,
+       1.0,
+       0.45
+      ]
+     },
+     {
+      "lights": [
+       0.3,
+       0.6,
+       1.0
+      ]
+     }
+    ],
+    "leo": 0
+   }
+  },
+  {
+   "ep": 15,
+   "twist_es": "Lanzamiento nocturno: medio barrio sube al campo con mantas y termos.",
+   "chars": [
+    "nico",
+    "carmen",
+    "paco",
+    "lola"
+   ],
+   "test": true,
+   "vote": {
+    "part_es": "punta",
+    "es": [
+     "AFILADA",
+     "REDONDA"
+    ],
+    "patches": [
+     {
+      "nose_shape": "afilada"
+     },
+     {
+      "nose_shape": "redonda"
+     }
+    ],
+    "leo": 0
+   }
+  },
+  {
+   "ep": 16,
+   "twist_es": "Lola dibuja en la tierra: para pasar de kilómetros hacen falta etapas… o varios motores a la vez.",
+   "chars": [
+    "nico",
+    "lola"
+   ],
+   "test": false,
+   "vote": {
+    "part_es": "potencia",
+    "es": [
+     "ETAPAS",
+     "RACIMO"
+    ],
+    "patches": [
+     {
+      "stages": 2
+     },
+     {
+      "engine": "racimo"
+     }
+    ],
+    "leo": 0
+   }
+  },
+  {
+   "ep": 17,
+   "twist_es": "Ya sube tan alto que lo pierden de vista: hace falta saber dónde cae.",
+   "chars": [
+    "nico",
+    "lola"
+   ],
+   "test": false,
+   "vote": {
+    "part_es": "antena",
+    "es": [
+     "LARGA",
+     "PLATO"
+    ],
+    "patches": [
+     {
+      "antenna": "larga"
+     },
+     {
+      "antenna": "plato"
+     }
+    ],
+    "leo": 0
+   }
+  },
+  {
+   "ep": 18,
+   "twist_es": "Prueba accidentada: el cohete empieza a girar como una peonza y se queda lejos del récord.",
+   "chars": [
+    "nico",
+    "lola",
+    "paco"
+   ],
+   "test": true,
+   "vote": {
+    "part_es": "aletas",
+    "es": [
+     "FLECHA",
+     "RECTAS"
+    ],
+    "patches": [
+     {
+      "fin_shape": "flecha",
+      "fins": "aluminio"
+     },
+     {
+      "fin_shape": "recta",
+      "fins": "aluminio"
+     }
+    ],
+    "leo": 0
+   },
+   "mishap": "spin"
+  },
+  {
+   "ep": 19,
+   "twist_es": "La abuela confiesa que nunca ha visto el cielo desde arriba. Nico decide que el cohete tiene que brillar.",
+   "chars": [
+    "nico",
+    "carmen"
+   ],
+   "test": false,
+   "vote": {
+    "part_es": "color",
+    "es": [
+     "ORO",
+     "PLATA"
+    ],
+    "patches": [
+     {
+      "color": [
+       0.86,
+       0.68,
+       0.26
+      ],
+      "pattern": "liso"
+     },
+     {
+      "color": [
+       0.8,
+       0.82,
+       0.86
+      ],
+      "pattern": "liso"
+     }
+    ],
+    "leo": 0
+   }
+  },
+  {
+   "ep": 20,
+   "twist_es": "Lola consigue, a través del club, un motor de competición de los que solo se usan con permisos especiales.",
+   "chars": [
+    "nico",
+    "lola"
+   ],
+   "test": false,
+   "vote": {
+    "part_es": "motor",
+    "es": [
+     "HÍBRIDO",
+     "SÓLIDO"
+    ],
+    "patches": [
+     {
+      "engine": "hibrido"
+     },
+     {
+      "engine": "solido"
+     }
+    ],
+    "leo": 0
+   }
+  },
+  {
+   "ep": 21,
+   "twist_es": "Arriba el aire roza tanto que calienta la punta: lo notan en el último vuelo.",
+   "chars": [
+    "nico",
+    "lola",
+    "carmen"
+   ],
+   "test": true,
+   "vote": {
+    "part_es": "escudo",
+    "es": [
+     "CORCHO",
+     "CERÁMICA"
+    ],
+    "patches": [
+     {
+      "shield": "corcho"
+     },
+     {
+      "shield": "ceramica"
+     }
+    ],
+    "leo": 1
+   }
+  },
+  {
+   "ep": 22,
+   "twist_es": "Paco construye en el campo del club una torre de lanzamiento enorme, «como las de verdad».",
+   "chars": [
+    "nico",
+    "paco"
+   ],
+   "test": false,
+   "vote": {
+    "part_es": "torre",
+    "es": [
+     "ROJA",
+     "BLANCA"
+    ],
+    "patches": [
+     {
+      "pad": "torre_roja"
+     },
+     {
+      "pad": "torre_blanca"
+     }
+    ],
+    "leo": 0
+   }
+  },
+  {
+   "ep": 23,
+   "twist_es": "Con tanta altura, un poco de viento lo desvía kilómetros. Necesita corregir el rumbo solo.",
+   "chars": [
+    "nico",
+    "lola"
+   ],
+   "test": false,
+   "vote": {
+    "part_es": "guía",
+    "es": [
+     "MÓVILES",
+     "GIROSCOPIO"
+    ],
+    "patches": [
+     {
+      "guide": "canards"
+     },
+     {
+      "guide": "giroscopio"
+     }
+    ],
+    "leo": 0
+   }
+  },
+  {
+   "ep": 24,
+   "twist_es": "Prueba enorme: el cohete se pierde entre las nubes y la antena lo sigue hasta muy arriba.",
+   "chars": [
+    "nico",
+    "lola",
+    "carmen",
+    "paco"
+   ],
+   "test": true,
+   "vote": {
+    "part_es": "salto",
+    "es": [
+     "ETAPA",
+     "MOTOR"
+    ],
+    "patches": [
+     {
+      "stages": 3
+     },
+     {
+      "engine": "hibrido_plus"
+     }
+    ],
+    "leo": 0
+   }
+  },
+  {
+   "ep": 25,
+   "twist_es": "La abuela busca en una caja de zapatos la foto que viajará al espacio.",
+   "chars": [
+    "nico",
+    "carmen"
+   ],
+   "test": false,
+   "vote": {
+    "part_es": "foto",
+    "es": [
+     "COLOR",
+     "CLÁSICA"
+    ],
+    "patches": [
+     {
+      "photo": "color"
+     },
+     {
+      "photo": "clasica"
+     }
+    ],
+    "leo": 0
+   }
+  },
+  {
+   "ep": 26,
+   "twist_es": "Para recuperar la foto, el paracaídas tiene que verse desde muy lejos.",
+   "chars": [
+    "nico",
+    "carmen"
+   ],
+   "test": false,
+   "vote": {
+    "part_es": "paracaídas",
+    "es": [
+     "NARANJA",
+     "RAYAS"
+    ],
+    "patches": [
+     {
+      "chute": true,
+      "chute_col": [
+       1.0,
+       0.5,
+       0.1
+      ]
+     },
+     {
+      "chute": true,
+      "chute_col": [
+       0.95,
+       0.95,
+       0.95
+      ]
+     }
+    ],
+    "leo": 0
+   }
+  },
+  {
+   "ep": 27,
+   "twist_es": "Último ensayo antes del gran día. Paco se emociona y no lo quiere reconocer.",
+   "chars": [
+    "nico",
+    "carmen",
+    "paco",
+    "lola"
+   ],
+   "test": true,
+   "vote": {
+    "part_es": "botón",
+    "es": [
+     "ABUELA",
+     "PACO"
+    ],
+    "patches": [
+     {
+      "button": "carmen"
+     },
+     {
+      "button": "paco"
+     }
+    ],
+    "leo": 0
+   }
+  },
+  {
+   "ep": 28,
+   "twist_es": "El club ofrece el motor más potente que ha tenido nunca, pero solo puede elegir uno.",
+   "chars": [
+    "nico",
+    "lola"
+   ],
+   "test": false,
+   "vote": {
+    "part_es": "motor final",
+    "es": [
+     "LÍQUIDO",
+     "HÍBRIDO"
+    ],
+    "patches": [
+     {
+      "engine": "liquido"
+     },
+     {
+      "engine": "hibrido_plus"
+     }
+    ],
+    "leo": 0
+   }
+  },
+  {
+   "ep": 29,
+   "twist_es": "Lo tienen todo. Lola consigue la última etapa que faltaba. Solo queda elegir cuándo despegar.",
+   "chars": [
+    "nico",
+    "carmen",
+    "paco",
+    "lola"
+   ],
+   "test": false,
+   "vote": {
+    "part_es": "hora",
+    "es": [
+     "AMANECER",
+     "NOCHE"
+    ],
+    "patches": [
+     {
+      "launch_time": "amanecer"
+     },
+     {
+      "launch_time": "noche"
+     }
+    ],
+    "leo": 0
+   },
+   "twist_patch": {
+    "stages": 3
+   }
+  },
+  {
+   "ep": 30,
+   "twist_es": "El gran lanzamiento: cuenta atrás, todo el barrio mirando y la foto de la abuela rumbo a los 100 km.",
+   "chars": [
+    "nico",
+    "carmen",
+    "paco",
+    "lola"
+   ],
+   "test": true
+  }
+ ]
+}

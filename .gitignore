@@ -27,3 +27,8 @@ divul/*/out_*/
 divul/*/*.mp4
 divul/*/*.mp3
 divul/*/*.wav
+cohete/episodes/*/out_*/
+cohete/episodes/*/*.mp4
+cohete/episodes/*/*.mp3
+cohete/episodes/*/*.wav
+cohete/__pycache__/

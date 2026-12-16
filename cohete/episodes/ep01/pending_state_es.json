@@ -1,0 +1,25 @@
+{
+ "after_patches": [],
+ "winner_letter": null,
+ "votes": null,
+ "options": [
+  "MADERA",
+  "PLÁSTICO"
+ ],
+ "test": {
+  "alt": 3.8,
+  "alt_text": "4 m",
+  "mishap": null,
+  "record": true,
+  "record_after": 3.8,
+  "chart": [
+   {
+    "ep": 1,
+    "alt": 3.8
+   }
+  ],
+  "world": "patio",
+  "final": false,
+  "launch_time": null
+ }
+}

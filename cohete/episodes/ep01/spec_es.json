@@ -1,0 +1,180 @@
+{
+ "format": "cohete",
+ "ep": 1,
+ "day": 1,
+ "lang": "es",
+ "voice": "em_alex",
+ "kokoro_lang": "es",
+ "output_name": "DESPEGA_ep01_es.mp4",
+ "series": "Despega",
+ "rocket": {
+  "before": [],
+  "after": []
+ },
+ "winner": null,
+ "record_before": 0,
+ "accent": "azul",
+ "options": {
+  "part": "aletas",
+  "A": "MADERA",
+  "B": "PLÁSTICO",
+  "leo": 0,
+  "A_patch": {
+   "fins": "madera"
+  },
+  "B_patch": {
+   "fins": "plastico"
+  },
+  "groups": [
+   "fins"
+  ]
+ },
+ "test": {
+  "alt": 3.8,
+  "alt_text": "4 m",
+  "mishap": null,
+  "record": true,
+  "record_after": 3.8,
+  "chart": [
+   {
+    "ep": 1,
+    "alt": 3.8
+   }
+  ],
+  "world": "patio",
+  "final": false,
+  "launch_time": null
+ },
+ "brief": {
+  "premise": "Nico (19 años) le promete a su abuela Carmen, que de joven trabajó en una estación de antenas que seguía satélites y siempre soñó con el espacio, llevar su foto al espacio —100 km de altura— en 30 capítulos, con un cohete que empieza siendo una botella de manualidades. Cada capítulo la gente vota la siguiente pieza; de vez en cuando hay lanzamiento de prueba y se ve cuántos metros sube.",
+  "twist": "Nico encuentra en el desván un dibujo que hizo la abuela Carmen de niña: un cohete con su cara. Le promete llevar su foto al espacio en 30 capítulos. Monta el primer cohete con una botella, cartón y cartulina. Primera prueba: cae en el huerto de Paco.",
+  "chars": [
+   "nico",
+   "carmen",
+   "paco"
+  ],
+  "eps_left": 29,
+  "record_text": "ninguno todavía",
+  "goal": "100 km",
+  "safety": "Nunca se explica cómo fabricar motores, combustible ni explosivos: los motores se compran o los presta el club, y desde el motor de modelismo grande se lanza solo en el campo del club. No hay heridos, fuego descontrolado ni nada que imitar en casa.",
+  "name": null,
+  "winner_word": null,
+  "options": [
+   "MADERA",
+   "PLÁSTICO"
+  ],
+  "test": "4 m NUEVO RÉCORD"
+ },
+ "scenes": [
+  {
+   "kind": "beat",
+   "world": "garaje",
+   "cam": "close",
+   "fx": "flash",
+   "big": "¿ESTA BOTELLA…\n*AL ESPACIO?*",
+   "say": "Esta botella quiere llegar al espacio. Y no es una broma."
+  },
+  {
+   "kind": "context",
+   "world": "patio",
+   "chars": [
+    {
+     "who": "nico",
+     "pose": "point",
+     "expr": "happy"
+    },
+    {
+     "who": "carmen",
+     "pose": "stand",
+     "expr": "happy"
+    }
+   ],
+   "say": "Nico tiene diecinueve años y una promesa: llevar la foto de su abuela Carmen a cien kilómetros de altura, donde empieza el espacio. Tiene treinta capítulos, y vosotros elegís cada pieza del cohete."
+  },
+  {
+   "kind": "beat",
+   "world": "garaje",
+   "cam": "push",
+   "rocket": "none",
+   "icon": "star",
+   "label": "El dibujo de Carmen",
+   "chars": [
+    {
+     "who": "carmen",
+     "pose": "hold",
+     "expr": "sad"
+    },
+    {
+     "who": "nico",
+     "pose": "stand",
+     "expr": "surprised"
+    }
+   ],
+   "say": "Todo empezó en el desván, con un dibujo que Carmen hizo de niña: un cohete con su cara en la ventanilla."
+  },
+  {
+   "kind": "beat",
+   "world": "garaje",
+   "cam": "orbit",
+   "fx": "sparks",
+   "label": "Botella + cartón + cartulina",
+   "chars": [
+    {
+     "who": "nico",
+     "pose": "hold",
+     "expr": "thinking"
+    }
+   ],
+   "say": "Nico no tiene presupuesto, así que tira de manualidades: una botella de agua, aletas de cartón y una punta de cartulina roja."
+  },
+  {
+   "kind": "beat",
+   "world": "patio",
+   "cam": "low",
+   "chars": [
+    {
+     "who": "paco",
+     "pose": "hips",
+     "expr": "grimace"
+    }
+   ],
+   "icon": "warn",
+   "say": "Desde la tapia, el vecino Paco refunfuña: eso no sube ni al tejado."
+  },
+  {
+   "kind": "beat",
+   "world": "patio",
+   "cam": "close",
+   "label": "Las aletas se doblan",
+   "chars": [
+    {
+     "who": "nico",
+     "pose": "shrug",
+     "expr": "worried"
+    }
+   ],
+   "say": "La abuela le pasa la bomba de la bici. Pero Nico ya ve el primer problema: las aletas de cartón se doblan solo con mirarlas."
+  },
+  {
+   "kind": "options",
+   "world": "garaje",
+   "say": "¿Aletas de madera o de plástico? Escribe MADERA o PLÁSTICO en los comentarios. Aprovecha ahora que hay pocos votos: tu voto puede decidir la historia."
+  },
+  {
+   "kind": "launch",
+   "chars": [
+    {
+     "who": "nico",
+     "pose": "cheer",
+     "expr": "happy"
+    },
+    {
+     "who": "carmen",
+     "pose": "cheer",
+     "expr": "surprised"
+    }
+   ],
+   "say": "Antes, primera prueba con lo que hay. Tres, dos, uno… ¡despega! Cuatro metros… y aterriza en el huerto de Paco. Mañana, Paco viene a por explicaciones."
+  }
+ ]
+}

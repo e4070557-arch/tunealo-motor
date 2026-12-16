@@ -57,7 +57,7 @@ def number(spec):
 
 
 def is_divul(spec):
-    return spec.get("format") == "divulgacion"
+    return spec.get("format") in ("divulgacion", "cohete")
 
 
 def lines(spec):
@@ -88,6 +88,8 @@ def first_key(spec):
     if is_poll(spec):
         return ("poll", spec.get("intro", {}).get("layout", "cards"), spec.get("theme"))
     sc = (spec.get("scenes") or [{}])[0]
+    if spec.get("format") == "cohete":
+        return ("cohete", sc.get("world", "garaje"), sc.get("cam"), sc.get("rocket", "after"))
     if is_divul(spec):
         return ("divul", sc.get("world"), sc.get("obj"))
     return (sc.get("type"), sc.get("bg", "workshop"), sc.get("cam", "wide"))

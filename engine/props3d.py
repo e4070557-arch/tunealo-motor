@@ -1075,3 +1075,85 @@ def world(name):
         parts, env, info = WORLDS[name]()
         _WC[name] = ([(p, kw) for p, kw in parts if p is not None], env, info)
     return _WC[name]
+
+
+def w_garaje():
+    """Garaje-taller de Nico: suelo de cemento, banco de trabajo, panel de herramientas y la puerta abierta al patio."""
+    rs = random.Random(21)
+    parts = [(box((40, 0.2, 40), (0.40, 0.40, 0.40), (0, -0.1, 0)), {}),
+             (box((14, 6, 0.3), (0.46, 0.40, 0.33), (0, 3, -4.5)), {}),
+             (box((0.3, 6, 12), (0.42, 0.37, 0.31), (-6, 3, 1.5)), {})]
+    m = box((3.6, 0.12, 1.0), (0.55, 0.38, 0.22), (-2.6, 1.0, -3.7))
+    for x in (-4.2, -1.0):
+        m += box((0.1, 1.0, 0.9), (0.40, 0.28, 0.18), (x, 0.5, -3.7))
+    m += box((3.4, 2.0, 0.06), (0.72, 0.60, 0.42), (-2.6, 2.4, -4.3))
+    for k in range(14):
+        x = -4.0 + (k % 7) * 0.45; y = 1.8 + (k // 7) * 0.8
+        col = rs.choice([(0.8, 0.2, 0.2), (0.2, 0.3, 0.7), (0.3, 0.3, 0.32), (0.9, 0.7, 0.2)])
+        m += box((0.08, rs.uniform(0.35, 0.6), 0.05), col, (x, y, -4.25))
+    for k in range(3):
+        m += box((2.6, 0.06, 0.5), (0.60, 0.46, 0.30), (2.6, 1.4 + k * 0.9, -4.2))
+        for j in range(4):
+            m += box((0.4, 0.35, 0.35), rs.choice([(0.7, 0.55, 0.35), (0.85, 0.85, 0.82), (0.3, 0.45, 0.6)]), (1.6 + j * 0.65, 1.62 + k * 0.9, -4.15))
+    m += M(cylinder(0.35, 0.9, (0.25, 0.45, 0.65), 14), T(4.2, 0, -3.2))
+    m += M(cylinder(0.25, 0.6, (0.75, 0.2, 0.15), 12), T(3.4, 0, -3.6))
+    parts.append((m, {}))
+    door = box((0.1, 4.2, 4.6), (1.0, 0.97, 0.9), (6.2, 2.1, 0.5))
+    lamp = box((1.4, 0.08, 0.3), (1.0, 0.95, 0.85), (0, 5.6, -1))
+    parts.append((door + lamp, dict(emissive=1.0, cast=False)))
+    def env(sc):
+        _sky(sc, (0.16, 0.16, 0.19), (0.26, 0.24, 0.22), (-0.7, -0.6, -0.2), (0.75, 0.68, 0.58),
+             (0.30, 0.30, 0.34), (0.18, 0.16, 0.14), (0.20, 0.19, 0.18), 0.02)
+        sc.points = [((0, 4.5, 1.0), (1.0, 0.9, 0.75), 5, 7.0), ((5.5, 2.0, 0.5), (1.0, 0.95, 0.85), 3, 6.0)]
+    return parts, env, dict(dark=False)
+
+
+def w_patio():
+    """Patio trasero: césped, tapia de ladrillo, la casa y el huerto de Paco."""
+    rs = random.Random(22)
+    parts = [(box((60, 0.2, 60), (0.40, 0.58, 0.30), (0, -0.1, 0)), {})]
+    m = box((30, 2.2, 0.4), (0.70, 0.36, 0.26), (0, 1.1, -7))
+    m += box((0.4, 2.2, 20), (0.70, 0.36, 0.26), (-9, 1.1, 2))
+    m += box((14, 7, 0.4), (0.92, 0.88, 0.78), (2, 3.5, -9)) + wedge(15, 2.5, 6, (0.72, 0.28, 0.2)).transformed(chain(T(2, 7, -10)))
+    for x in (-1, 3, 6):
+        m += box((1.4, 1.4, 0.1), (0.35, 0.55, 0.75), (x, 4.0, -8.75))
+    m += box((1.2, 2.3, 0.1), (0.45, 0.30, 0.2), (-3.5, 1.15, -8.75))
+    for k in range(5):
+        m += box((5.0, 0.25, 0.6), (0.42, 0.30, 0.20), (-5.2, 0.12, -1.0 - k * 1.1))
+        for j in range(7):
+            m += M(sphere(0.22, (0.30, 0.62, 0.26), 6, 4), T(-7.4 + j * 0.72, 0.38, -1.0 - k * 1.1), S(1, 0.8, 1))
+    tr = M(model("tree")[0][0][0], T(7, 0, -5), S(5.5)) + M(model("tree")[0][0][0], T(-12, 0, -12), S(6))
+    parts += [(m, {}), (tr, {})]
+    env = lambda sc: _sky(sc, (0.36, 0.58, 0.88), (0.98, 0.88, 0.74), (-0.5, -0.9, -0.45), (1.15, 1.02, 0.85),
+                          (0.50, 0.60, 0.78), (0.40, 0.33, 0.24), (0.80, 0.84, 0.90), 0.006)
+    return parts, env, dict(dark=False)
+
+
+def w_club():
+    """Campo del club de cohetería: llanura, casetas, valla de seguridad, banderines y conos."""
+    rs = random.Random(23)
+    parts = [(hills(17, 220, 44, (0.55, 0.62, 0.34), 30), {})]
+    m = None
+    for x, z, c in ((-12, -10, (0.9, 0.9, 0.88)), (-7, -13, (0.85, 0.35, 0.25)), (10, -12, (0.3, 0.45, 0.7))):
+        q = box((4, 2.6, 3), c, (x, 1.3, z)) + wedge(4.6, 1.0, 3.4, (0.4, 0.4, 0.42)).transformed(chain(T(x, 2.6, z)))
+        m = q if m is None else m + q
+    for k in range(-14, 15, 2):
+        m += M(cylinder(0.05, 1.1, (0.8, 0.8, 0.82), 6), T(k, 0, 7)) + box((2.0, 0.06, 0.04), (0.95, 0.5, 0.1), (k + 1, 0.9, 7))
+    for k in range(10):
+        a = k * 0.63
+        m += M(cylinder(0.18, 0.45, (1.0, 0.45, 0.1), 10, r2=0.02), T(5 * math.cos(a), 0, 5 * math.sin(a) - 1))
+    flags = None
+    for k in range(16):
+        x = -14 + k * 1.8
+        q = poly_flat([(x, 4.2, -9), (x + 0.8, 4.2, -9), (x + 0.4, 3.5, -9)], [(0.9, 0.2, 0.2), (0.95, 0.8, 0.2), (0.2, 0.5, 0.9)][k % 3])
+        flags = q if flags is None else flags + q
+    m += box((30, 0.03, 0.03), (0.3, 0.3, 0.3), (0, 4.2, -9))
+    for x in (-14, 15):
+        m += M(cylinder(0.08, 4.3, (0.6, 0.6, 0.62), 6), T(x, 0, -9))
+    parts += [(m, {}), (flags, dict(cast=False))]
+    env = lambda sc: _sky(sc, (0.30, 0.55, 0.90), (0.95, 0.90, 0.80), (-0.4, -0.85, -0.5), (1.15, 1.05, 0.9),
+                          (0.52, 0.62, 0.80), (0.42, 0.36, 0.26), (0.82, 0.86, 0.92), 0.004)
+    return parts, env, dict(dark=False)
+
+
+WORLDS.update(garaje=w_garaje, patio=w_patio, club=w_club)
