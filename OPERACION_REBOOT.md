@@ -1,5 +1,12 @@
 # Operación diaria: Reinicio (ES) / Reboot (EN)
 
+> **Desde el 16-12-2026 (petición del usuario, según las estadísticas): solo ESPAÑOL.** Reboot (EN) queda en pausa:
+> no cuentes votos en inglés, no generes `spec_en`, no renderices ni publiques nada en YouDecide. Ese hueco de
+> YouTube YouDecide lo usa ahora `OPERACION_EN.md`. Donde este documento diga «cada idioma» o «ES y EN», haz solo ES.
+> **Episodios más cortos:** 165-185 palabras, voz de 61,5-66 s (antes 190-220 palabras y 75-90 s: la gente se iba a los
+> 5-7 s). **Gancho en el primer segundo:** la primera frase (≤ 8 palabras) es lo más sorprendente o raro del episodio,
+> nunca contexto («Daniel despierta…», el resumen); en pantalla, la primera escena ya enseña esa acción.
+
 Instrucciones para Claude en la tarea programada de cada día (11:47, hora de Madrid). El episodio se publica a las
 **13:00 (Europe/Madrid)** en los dos idiomas. Sustituye al hueco de física de las 13:00 (carrera / bola).
 Historia y reglas: `reboot/bible.json`. Formato del spec y escenas: `reboot/SPEC.md`. Motor: `reboot/episode.py`.
@@ -50,7 +57,7 @@ Solo si `N > 1`. Para cada idioma, el episodio que cierra la votación es `histo
      puede decidir la historia.» / EN «Comment X or Y below.» + «Get in now while there are few votes: your vote could
      decide the story.»
   8. Gancho para mañana (inspirado en `twist_tomorrow`, sin destriparlo).
-  190-230 palabras. **Más de 61,5 s de voz**: si `voice` avisa de que es más corto, añade una o dos frases al desarrollo.
+  165-185 palabras (desde el 16-12). **Más de 61,5 s de voz y menos de 67 s**: si `voice` avisa de que es más corto, añade una o dos frases al desarrollo.
 - Escenas: **la primera es una escena de la acción de hoy** (`beat` u otra del giro), con una combinación (tipo, `bg`)
   que no repita la primera escena de ninguno de los 7 episodios anteriores; después `wake` (`badge` «× N+1»), `loop`
   o `recap`, `voted`, luego 4-6 `beat` con los escenarios y

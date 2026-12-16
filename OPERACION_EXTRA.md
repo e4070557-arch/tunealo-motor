@@ -12,10 +12,22 @@ No generes `race`** (la carrera retenía poco en TikTok; su sección se queda so
 | hora | hueco | formatos (se alternan) |
 |---|---|---|
 | ~~13:00~~ | ~~física~~ | ~~`race` ↔ `multiball`~~ (sustituido por Reinicio/Reboot) |
+| 15:30 | solo TikTok TuDecides | «¿Qué prefieres?» corto, 1 pregunta (desde el 16-12) |
 | 21:00 | física + participación | `multiball` ↔ poll; los polls alternan `verdadmentira` (¿Verdad o mentira?) ↔ `queprefieres` (¿Qué prefieres? con % inventados) |
 
+
+**Desde el 16-12-2026 (estadísticas: los polls y la bola son lo que más rinde en YouTube; Junker/Reboot EN no arrancan):**
+- La bola de las 21:00 se simula **dos veces, una por idioma** (semilla y tema distintos). Subir el mismo vídeo a los dos
+  canales de YouTube hacía que el de TuDecides se quedara en 3-12 visitas (YouTube lo trata como contenido repetido).
+- Nuevo hueco **15:30 solo TikTok TuDecides**: un «¿Qué prefieres?» corto de UNA pregunta (≈15-20 s). El del 3-dic de
+  13 s fue el vídeo con más comentarios del canal. Ver «TikTok corto» más abajo. Este documento lo hace en la misma
+  tarea que el de las 21:00.
+- Los huecos EN de las 13:00 y 18:00 de YouTube YouDecide (antes Reboot y Junker) los hace otra tarea con
+  `OPERACION_EN.md` (poll y bola solo en inglés), con `slot` `"13:00-en"` y `"18:00-en"` en `history`. Para la rotación
+  de las 21:00 cuenta **solo** las entradas con `slot` `"21:00"` (o sin `slot`).
+
 Objetivo del canal: crecer en seguidores y visitas. Reglas que no se negocian:
-- **Todo vídeo dura más de 61 s** (para que cuente en TikTok Creator Rewards cuando se desbloquee).
+- **Todo vídeo dura más de 61 s** (para que cuente en TikTok Creator Rewards cuando se desbloquee), salvo el TikTok corto de las 15:30.
 - **Cada vídeo es distinto de verdad** (política de YouTube contra contenido repetitivo): circuito nuevo,
   variante nueva, preguntas nuevas. Nunca repitas una pregunta, afirmación o semilla de `state/extra.json`.
 - Nada se publica sin pasar la comprobación (`"ok": true`) y sin haber mirado tú el `review.jpg`.
@@ -61,11 +73,16 @@ los que no tienen `ARENA` son `ring`). No repitas nunca el mismo escenario dos v
 cambia además lados, sierras, pivotes, velocidad, número final (500/800/1000, con bolas más grandes) y colores.
 El subtítulo por defecto ya explica el escenario («SI TOCA LA SIERRA, SE MULTIPLICA»…); el título/gancho lo pones tú.
 ```
-ARENA=<escenario> THEME=<tema> python3 engine/multiball.py satisfying/sNN auto DS
-python3 engine/multiball.py satisfying/sNN stills es
-MB_NAME_ES=MULTIPLICA_NN_es.mp4 python3 engine/multiball.py satisfying/sNN render es
-MB_NAME_EN=MULTIPLY_NN_en.mp4   python3 engine/multiball.py satisfying/sNN render en
+ARENA=<escenario> THEME=<tema>    python3 engine/multiball.py satisfying/sNN    auto DS
+ARENA=<escenario> THEME=<otro tema> python3 engine/multiball.py satisfying/sNN/en auto $((DS+7919))
+python3 engine/multiball.py satisfying/sNN    stills es
+python3 engine/multiball.py satisfying/sNN/en stills en
+MB_NAME_ES=MULTIPLICA_NN_es.mp4 python3 engine/multiball.py satisfying/sNN    render es
+MB_NAME_EN=MULTIPLY_NN_en.mp4   python3 engine/multiball.py satisfying/sNN/en render en
 ```
+**Una simulación por idioma** (desde el 16-12): el inglés va en `satisfying/sNN/en`, con otra semilla y otro `THEME`
+(que tampoco esté entre los 3 últimos), para que los dos canales de YouTube no reciban el mismo vídeo. Mismo `ARENA`.
+Guarda en `history` los `params` de los dos (`params` y `params_en`).
 Títulos opcionales por variante (variables `MB_TITLE_ES`, `MB_SUB_ES`, `MB_END1_ES`, y `_EN`), p. ej. con el
 número final: «¿LLEGARÁ A 1000?». El número final está en `sim.json` → `params.CAP`.
 
@@ -95,6 +112,23 @@ python3 engine/wyr.py polls/XXNN en stills  # idem en inglés
 python3 engine/wyr.py polls/XXNN es render
 python3 engine/wyr.py polls/XXNN en render
 ```
+
+### TikTok corto (15:30, solo TikTok TuDecides) → carpeta `polls/qcNN`
+Un «¿Qué prefieres?» de **una sola pregunta**, solo en español, para TikTok TuDecides (no va a YouTube: no gasta los
+3 huecos diarios). Copia la estructura de un `queprefieres` (`spec_es.json`) con:
+- `output_name` `QPCORTO_NN_es.mp4`, `theme` y `intro.layout` según las reglas de variedad de abajo.
+- `intro.say` de 4-8 palabras que ya sea el reto («Solo uno. Elige rápido.»), `questions` con **una** pregunta muy
+  polarizante y universal (nada que esté en el historial de `queprefieres` ni de `qc`), `pa` ajustado 45-55,
+  `outro` corto que pida comentar la letra («Escribe A o B 👇»). Sin `end_follow` largo.
+- Duración 13-22 s (ignora el aviso de «under 61 s» de `voice`; solo en este formato).
+```
+python3 engine/wyr.py polls/qcNN es voice
+python3 engine/wyr.py polls/qcNN es stills   # opening_ok tiene que ser true
+python3 engine/wyr.py polls/qcNN es render
+```
+Sube el mp4 a `tunealo-videos/polls/` y prográmalo en Buffer solo en TikTok TuDecides a las **15:30** de hoy, con
+pie corto y pregunta («¿A o B? Solo puedes elegir uno 👇 #queprefieres #dilemas #encuesta»). Si TikTok TuDecides no
+está conectado en Buffer, dáselo al usuario (enlace + texto). Entrada en `history`: `format` `"qc"`, `slot` `"15:30"`.
 
 ### Revisión (todos los formatos)
 Mira `review.jpg` antes de renderizar: textos cortados, solapes, nada importante por debajo de y=1500 ni pegado

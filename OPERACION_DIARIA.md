@@ -1,5 +1,12 @@
 # Operación diaria: Tunealo (ES) / Junker (EN)
 
+> **Desde el 16-12-2026 (petición del usuario, según las estadísticas): solo ESPAÑOL.** Junker (EN) queda en pausa:
+> no cuentes votos en inglés, no generes `spec_en`, no renderices ni publiques nada en YouDecide. Ese hueco de
+> YouTube YouDecide lo usa ahora `OPERACION_EN.md`. Donde este documento diga «cada idioma» o «ES y EN», haz solo ES.
+> **Episodios más cortos:** 165-185 palabras, voz de 61,5-66 s (antes 190-220 palabras y 75-90 s: la gente se iba a los
+> 5-7 s). **Gancho en el primer segundo:** la primera frase (≤ 8 palabras) es lo más sorprendente o raro del episodio,
+> nunca contexto («Día…», «Leo…»); en pantalla, la primera escena ya enseña esa acción.
+
 Instrucciones para Claude en la tarea programada de cada día (17:03, hora de Madrid).
 Los episodios se publican a las **18:00 (Europe/Madrid)**. La historia está en `bible.json`
 (generado por `tools/make_bible.py`) y en el documento «Tunealo / Junker — Biblia de la temporada 1».
@@ -43,7 +50,7 @@ Para cada idioma (`es`, `en`), el episodio que cierra la votación es la última
 Formato obligatorio (el mismo en los dos idiomas; el inglés es una adaptación natural, no literal):
 - Narrador único en tercera persona, sin diálogos. Frases cortas; cada elemento de `phrases` es un tramo
   de voz (se genera por separado y entre tramos hay pausa). Usa «…» para suspense.
-- 190-220 palabras (62-75 s). **El vídeo tiene que pasar de 61 s** (TikTok Creator Rewards no paga vídeos de menos de
+- 165-185 palabras (61,5-66 s; desde el 16-12). **El vídeo tiene que pasar de 61 s** (TikTok Creator Rewards no paga vídeos de menos de
   1 minuto): tras generar la voz mira `duration` en `timing_LANG.json`; si es menor de 61,5 s, alarga el desarrollo con
   una o dos frases y vuelve a generarla. Números escritos con letras («dieciséis dólares», «sixteen dollars»).
 - **El arranque no se repite nunca, ni en texto ni en imagen** (para que TikTok y YouTube no lo traten como el mismo
