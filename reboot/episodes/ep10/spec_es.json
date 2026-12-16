@@ -1,0 +1,654 @@
+{
+ "phrases": [
+  "Algo hace tictac dentro del abrigo rojo de Irene… y ella jura que no lleva reloj.",
+  "Once amaneceres ya, todos martes uno de diciembre, todos a las siete y catorce.",
+  "Si te unes ahora: cada vez que Daniel cierra los ojos, el día vuelve atrás… y el bucle borra a alguien.",
+  "Primero se llevó a Marcos, su mejor amigo. Después, a la madre de Lucía.",
+  "Y Lucía, la hermana de Marcos, ya casi no sale en los espejos.",
+  "Esta vez decidió el bucle: Daniel se lo contó a Irene.",
+  "Irene llegó tarde a la cita, con las manos heladas y polvo gris en los zapatos.",
+  "Daniel le habló del banco vacío… y del hilo rojo en la reja.",
+  "Ella miró su abrigo. Al bolsillo le faltaba un trozo.",
+  "Entonces sacó un reloj de bolsillo, parado a las siete y catorce.",
+  "Lo tengo yo, dijo.",
+  "Cada mañana vuelve al banco de la estación… y cada noche bajo a buscarlo.",
+  "A las tres y treinta y tres lo aprieto… y pido que vuelva mi hermano.",
+  "El día se reinicia… pero en lugar de mi hermano, el reloj se lleva a otro.",
+  "Daniel pensó en el espejo vacío de Lucía… y supo quién sería la siguiente.",
+  "Seguís siendo noventa y tres recuerdos de Marcos.",
+  "Siete más, y Marcos estará más cerca de volver.",
+  "No sé parar, susurró Irene, con el reloj contra el pecho.",
+  "¿Debe Daniel QUITÁRSELO esta misma noche…",
+  "o AYUDARLA a recuperar a su hermano?",
+  "Escribe QUITÁRSELO o AYUDARLA en los comentarios.",
+  "Aprovecha ahora que hay pocos votos: tu voto puede decidir la historia.",
+  "Mañana, el reloj mostrará otra regla…",
+  "y alguien tendrá que pasar la noche entera sin cerrar los ojos."
+ ],
+ "scenes": [
+  {
+   "type": "beat",
+   "at": 0,
+   "bg": "street",
+   "dim": 0.1,
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 250,
+     "s": 0.8,
+     "pose": "phone",
+     "expr": "tired",
+     "look": 1,
+     "changes": [
+      {
+       "at": [
+        0,
+        3
+       ],
+       "pose": "stand",
+       "expr": "confused"
+      },
+      {
+       "at": [
+        0,
+        10
+       ],
+       "expr": "surprised"
+      }
+     ]
+    },
+    {
+     "who": "irene",
+     "x": 800,
+     "s": 0.82,
+     "pose": "stand",
+     "expr": "worried",
+     "look": -1,
+     "enter_at": 0,
+     "from": 1300
+    }
+   ],
+   "props": [
+    {
+     "kind": "pill",
+     "x": 560,
+     "y": 600,
+     "at": [
+      0,
+      2
+     ],
+     "text": "TIC… TAC…",
+     "color": "amber",
+     "size": 40
+    },
+    {
+     "kind": "question",
+     "x": 260,
+     "y": 470,
+     "at": [
+      0,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "type": "wake",
+   "at": 1,
+   "badge": "× 11",
+   "badge_at": [
+    1,
+    0
+   ]
+  },
+  {
+   "type": "loop",
+   "at": 2,
+   "sleep_at": [
+    2,
+    8
+   ],
+   "spin_at": [
+    2,
+    13
+   ],
+   "vanish_at": [
+    2,
+    18
+   ]
+  },
+  {
+   "type": "recap",
+   "at": 3,
+   "vanish_at": [
+    3,
+    4
+   ],
+   "lucia_at": 4
+  },
+  {
+   "type": "voted",
+   "at": 5,
+   "check_at": [
+    5,
+    10
+   ],
+   "sub_at": "+1.2"
+  },
+  {
+   "type": "beat",
+   "at": 6,
+   "bg": "street",
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 260,
+     "s": 0.8,
+     "pose": "phone",
+     "expr": "worried",
+     "look": 1,
+     "changes": [
+      {
+       "at": [
+        6,
+        2
+       ],
+       "pose": "stand",
+       "expr": "surprised"
+      }
+     ]
+    },
+    {
+     "who": "irene",
+     "x": 790,
+     "s": 0.82,
+     "pose": "stand",
+     "expr": "tired",
+     "look": -1,
+     "enter_at": 6,
+     "from": 1300
+    }
+   ],
+   "props": [
+    {
+     "kind": "pill",
+     "x": 510,
+     "y": 560,
+     "at": [
+      6,
+      2
+     ],
+     "text": "LLEGA TARDE",
+     "color": "red",
+     "size": 38
+    },
+    {
+     "kind": "pill",
+     "x": 790,
+     "y": 1130,
+     "at": [
+      6,
+      6
+     ],
+     "text": "MANOS HELADAS",
+     "color": "cyan",
+     "size": 34
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 7,
+   "bg": "station",
+   "dust": true,
+   "dim": 0.2,
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 250,
+     "s": 0.8,
+     "pose": "think",
+     "expr": "worried",
+     "look": 1
+    }
+   ],
+   "props": [
+    {
+     "kind": "pill",
+     "x": 700,
+     "y": 1080,
+     "at": [
+      7,
+      4
+     ],
+     "text": "BANCO VACÍO",
+     "color": "grey",
+     "size": 34
+    },
+    {
+     "kind": "label",
+     "x": 700,
+     "y": 700,
+     "at": [
+      7,
+      8
+     ],
+     "text": "HILO ROJO",
+     "color": "red",
+     "size": 80
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 8,
+   "bg": "dark_red",
+   "chars": [
+    {
+     "who": "irene",
+     "x": 540,
+     "s": 0.82,
+     "pose": "stand",
+     "expr": "sad",
+     "look": 0,
+     "changes": [
+      {
+       "at": [
+        8,
+        4
+       ],
+       "expr": "worried"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "pill",
+     "x": 540,
+     "y": 440,
+     "at": [
+      8,
+      4
+     ],
+     "text": "LE FALTA UN TROZO",
+     "color": "red",
+     "size": 38
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 9,
+   "bg": "dark_warm",
+   "chars": [
+    {
+     "who": "irene",
+     "x": 250,
+     "s": 0.8,
+     "pose": "stand",
+     "expr": "sad",
+     "look": 1
+    }
+   ],
+   "props": [
+    {
+     "kind": "clock",
+     "x": 720,
+     "y": 820,
+     "at": [
+      9,
+      3
+     ],
+     "text": "7:14",
+     "color": "amber"
+    },
+    {
+     "kind": "label",
+     "x": 720,
+     "y": 560,
+     "at": [
+      9,
+      5
+     ],
+     "text": "EL RELOJ",
+     "color": "amber",
+     "size": 76
+    },
+    {
+     "kind": "flash",
+     "at": [
+      9,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 10,
+   "bg": "dark",
+   "chars": [
+    {
+     "who": "irene",
+     "x": 290,
+     "s": 0.82,
+     "pose": "stand",
+     "expr": "sad",
+     "look": 1
+    }
+   ],
+   "props": [
+    {
+     "kind": "big",
+     "x": 730,
+     "y": 700,
+     "at": 10,
+     "text": "LO TENGO YO",
+     "color": "white",
+     "size": 92
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 11,
+   "bg": "station",
+   "dust": true,
+   "dim": 0.3,
+   "chars": [
+    {
+     "who": "irene",
+     "x": 780,
+     "s": 0.8,
+     "pose": "stand",
+     "expr": "neutral",
+     "look": -1,
+     "enter_at": [
+      11,
+      8
+     ],
+     "from": 1300
+    }
+   ],
+   "props": [
+    {
+     "kind": "pill",
+     "x": 470,
+     "y": 780,
+     "at": [
+      11,
+      9
+     ],
+     "text": "CADA NOCHE",
+     "color": "amber",
+     "size": 38
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 12,
+   "bg": "dark_red",
+   "chars": [
+    {
+     "who": "irene",
+     "x": 280,
+     "s": 0.8,
+     "pose": "think",
+     "expr": "sad",
+     "look": 1
+    }
+   ],
+   "props": [
+    {
+     "kind": "clock",
+     "x": 740,
+     "y": 820,
+     "at": 12,
+     "text": "3:33",
+     "color": "red"
+    },
+    {
+     "kind": "label",
+     "x": 720,
+     "y": 560,
+     "at": [
+      12,
+      13
+     ],
+     "text": "MI HERMANO",
+     "color": "amber",
+     "size": 72
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 13,
+   "bg": "dark",
+   "chars": [
+    {
+     "who": "marcos",
+     "x": 540,
+     "s": 0.74,
+     "pose": "stand",
+     "expr": "sad",
+     "look": 0,
+     "ghost": 0.6,
+     "appear_at": [
+      13,
+      10
+     ],
+     "vanish_at": [
+      13,
+      13
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "loop",
+     "x": 540,
+     "y": 820,
+     "at": 13,
+     "r": 330,
+     "color": "red",
+     "speed": 90,
+     "layer": "back"
+    },
+    {
+     "kind": "pill",
+     "x": 540,
+     "y": 440,
+     "at": [
+      13,
+      1
+     ],
+     "text": "SE REINICIA",
+     "color": "red",
+     "size": 38,
+     "until": [
+      13,
+      13
+     ]
+    },
+    {
+     "kind": "label",
+     "x": 540,
+     "y": 440,
+     "at": [
+      13,
+      13
+     ],
+     "text": "SE LLEVA A OTRO",
+     "color": "red",
+     "size": 64
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 14,
+   "bg": "living",
+   "chars": [
+    {
+     "who": "lucia",
+     "x": 830,
+     "s": 0.8,
+     "pose": "stand",
+     "expr": "neutral",
+     "look": -1,
+     "glitch_at": [
+      14,
+      9
+     ]
+    },
+    {
+     "who": "daniel",
+     "x": 200,
+     "s": 0.78,
+     "pose": "head",
+     "expr": "worried",
+     "look": 1
+    }
+   ],
+   "props": [
+    {
+     "kind": "mirror",
+     "layer": "back",
+     "x": 520,
+     "y": 860,
+     "w": 280,
+     "h": 600,
+     "at": 14,
+     "reflect": []
+    },
+    {
+     "kind": "pill",
+     "x": 520,
+     "y": 860,
+     "at": [
+      14,
+      4
+     ],
+     "text": "SIN REFLEJO",
+     "color": "red",
+     "size": 34
+    }
+   ]
+  },
+  {
+   "type": "memories",
+   "at": 15,
+   "count": 93,
+   "goal": 100,
+   "goal_at": 16,
+   "rule1": "1 SEGUIDOR",
+   "rule2": "= 1 RECUERDO",
+   "follow": "+ SEGUIR"
+  },
+  {
+   "type": "beat",
+   "at": 17,
+   "bg": "street",
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 260,
+     "s": 0.8,
+     "pose": "stand",
+     "expr": "worried",
+     "look": 1
+    },
+    {
+     "who": "irene",
+     "x": 800,
+     "s": 0.82,
+     "pose": "think",
+     "expr": "sad",
+     "look": -1
+    }
+   ],
+   "props": [
+    {
+     "kind": "pill",
+     "x": 540,
+     "y": 560,
+     "at": [
+      17,
+      0
+     ],
+     "text": "NO SÉ PARAR",
+     "color": "red",
+     "size": 38
+    }
+   ]
+  },
+  {
+   "type": "choice",
+   "at": 18,
+   "b_at": 19,
+   "vote_at": 20,
+   "tom_at": 21
+  },
+  {
+   "type": "threat",
+   "at": 22,
+   "glitch_at": 23,
+   "next_at": [
+    23,
+    2
+   ]
+  }
+ ],
+ "texts": {
+  "marcos": "MARCOS",
+  "lucia": "LUCÍA",
+  "remembers": "LE RECUERDA",
+  "date_small": "1 dic.",
+  "date_big": "Martes, 1 dic.",
+  "q": "¿QUÉ HACE DANIEL?",
+  "vote": "¡VOTA EN COMENTARIOS!",
+  "tom": "¡TU VOTO DECIDE!",
+  "chose": "DECIDIÓ EL BUCLE",
+  "chosen": "a",
+  "a1": "IRENE",
+  "a1s": [
+   "Irene conoce",
+   "la estación"
+  ],
+  "b1": "LUCÍA",
+  "b1s": [
+   "Lucía recuerda",
+   "a su hermano"
+  ],
+  "sister": "IRENE",
+  "ep_next": "EPISODIO 11 · MAÑANA",
+  "a_word": "QUITÁRSELO",
+  "a_sub": [
+   "Quitarle el reloj",
+   "esta noche"
+  ],
+  "b_word": "AYUDARLA",
+  "b_sub": [
+   "Ayudarla a buscar",
+   "a su hermano"
+  ],
+  "luq": "¿LUCÍA?",
+  "ep3": "EPISODIO 11 · MAÑANA"
+ },
+ "lang": "es",
+ "episode": 10,
+ "title": "REINICIO",
+ "hud": "EPISODIO 10  ·  BUCLE 11",
+ "hud_color": "red",
+ "voice": "em_alex",
+ "kokoro_lang": "es",
+ "speed": 1.0,
+ "output_name": "REINICIO_ep10_es.mp4",
+ "options": [
+  "QUITÁRSELO",
+  "AYUDARLA"
+ ]
+}

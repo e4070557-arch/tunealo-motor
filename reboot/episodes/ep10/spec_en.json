@@ -1,0 +1,656 @@
+{
+ "phrases": [
+  "Something is ticking inside Irene's red coat… and she swears she isn't carrying a watch.",
+  "Eleven sunrises now, every one of them Tuesday, December first, every one at seven fourteen.",
+  "If you're just joining: every time Daniel closes his eyes, the day rewinds… and the loop erases someone.",
+  "First it took Marcos, his best friend. Then Lucia's mother.",
+  "And Lucia, Marcos's sister, barely shows up in mirrors anymore.",
+  "This time, the loop decided: Daniel told Irene.",
+  "Irene was late to meet him, her hands frozen, gray dust on her shoes.",
+  "Daniel told her about the recording… and the breath in its very last second.",
+  "Irene went pale. That breath was mine, she said. I was there with Marcos.",
+  "Then she pulled out a pocket watch, stopped at seven fourteen.",
+  "I have it, she said.",
+  "Every morning it returns to a bench in the old station… and every night, I go down for it.",
+  "At three thirty-three I hold it tight… and wish my brother back.",
+  "The day resets… but instead of my brother, the watch takes someone else.",
+  "Daniel thought of Lucia's empty mirror… and knew who would be next.",
+  "So far, ten of you remember Marcos.",
+  "At a hundred, he'll be one step closer to coming home.",
+  "I don't know how to stop, Irene whispered, the watch pressed to her chest.",
+  "Should Daniel TAKE the watch from her tonight…",
+  "or HELP her bring her brother back?",
+  "Comment TAKE or HELP below.",
+  "Get in now while there are few votes: your vote could decide the story.",
+  "Tomorrow, the watch will reveal another rule…",
+  "and someone will have to get through the whole night without closing their eyes."
+ ],
+ "scenes": [
+  {
+   "type": "beat",
+   "at": 0,
+   "bg": "street",
+   "dim": 0.1,
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 250,
+     "s": 0.8,
+     "pose": "phone",
+     "expr": "tired",
+     "look": 1,
+     "changes": [
+      {
+       "at": [
+        0,
+        3
+       ],
+       "pose": "stand",
+       "expr": "confused"
+      },
+      {
+       "at": [
+        0,
+        8
+       ],
+       "expr": "surprised"
+      }
+     ]
+    },
+    {
+     "who": "irene",
+     "x": 800,
+     "s": 0.82,
+     "pose": "stand",
+     "expr": "worried",
+     "look": -1,
+     "enter_at": 0,
+     "from": 1300
+    }
+   ],
+   "props": [
+    {
+     "kind": "pill",
+     "x": 560,
+     "y": 600,
+     "at": [
+      0,
+      2
+     ],
+     "text": "TICK… TOCK…",
+     "color": "amber",
+     "size": 40
+    },
+    {
+     "kind": "question",
+     "x": 260,
+     "y": 470,
+     "at": [
+      0,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "type": "wake",
+   "at": 1,
+   "badge": "× 11",
+   "badge_at": [
+    1,
+    0
+   ]
+  },
+  {
+   "type": "loop",
+   "at": 2,
+   "sleep_at": [
+    2,
+    7
+   ],
+   "spin_at": [
+    2,
+    12
+   ],
+   "vanish_at": [
+    2,
+    16
+   ]
+  },
+  {
+   "type": "recap",
+   "at": 3,
+   "vanish_at": [
+    3,
+    3
+   ],
+   "lucia_at": 4
+  },
+  {
+   "type": "voted",
+   "at": 5,
+   "check_at": [
+    5,
+    7
+   ],
+   "sub_at": "+1.2"
+  },
+  {
+   "type": "beat",
+   "at": 6,
+   "bg": "street",
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 260,
+     "s": 0.8,
+     "pose": "phone",
+     "expr": "worried",
+     "look": 1,
+     "changes": [
+      {
+       "at": [
+        6,
+        2
+       ],
+       "pose": "stand",
+       "expr": "surprised"
+      }
+     ]
+    },
+    {
+     "who": "irene",
+     "x": 790,
+     "s": 0.82,
+     "pose": "stand",
+     "expr": "tired",
+     "look": -1,
+     "enter_at": 6,
+     "from": 1300
+    }
+   ],
+   "props": [
+    {
+     "kind": "pill",
+     "x": 510,
+     "y": 560,
+     "at": [
+      6,
+      2
+     ],
+     "text": "LATE",
+     "color": "red",
+     "size": 38
+    },
+    {
+     "kind": "pill",
+     "x": 790,
+     "y": 1130,
+     "at": [
+      6,
+      7
+     ],
+     "text": "FROZEN HANDS",
+     "color": "cyan",
+     "size": 34
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 7,
+   "bg": "dark",
+   "dim": 0.1,
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 250,
+     "s": 0.8,
+     "pose": "phone",
+     "expr": "worried",
+     "look": 1
+    }
+   ],
+   "props": [
+    {
+     "kind": "phone",
+     "x": 730,
+     "y": 800,
+     "at": [
+      7,
+      5
+     ],
+     "title": "MARCOS",
+     "lines": [
+      "",
+      "41:11 / 41:12"
+     ],
+     "color": "green"
+    },
+    {
+     "kind": "pill",
+     "x": 600,
+     "y": 1170,
+     "at": [
+      7,
+      8
+     ],
+     "text": "LAST BREATH",
+     "color": "red",
+     "size": 36
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 8,
+   "bg": "dark_red",
+   "chars": [
+    {
+     "who": "irene",
+     "x": 540,
+     "s": 0.82,
+     "pose": "stand",
+     "expr": "sad",
+     "look": 0,
+     "changes": [
+      {
+       "at": [
+        8,
+        3
+       ],
+       "expr": "worried"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "pill",
+     "x": 540,
+     "y": 440,
+     "at": [
+      8,
+      3
+     ],
+     "text": "IT WAS HER",
+     "color": "red",
+     "size": 38
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 9,
+   "bg": "dark_warm",
+   "chars": [
+    {
+     "who": "irene",
+     "x": 250,
+     "s": 0.8,
+     "pose": "stand",
+     "expr": "sad",
+     "look": 1
+    }
+   ],
+   "props": [
+    {
+     "kind": "clock",
+     "x": 720,
+     "y": 820,
+     "at": [
+      9,
+      5
+     ],
+     "text": "7:14",
+     "color": "amber"
+    },
+    {
+     "kind": "label",
+     "x": 720,
+     "y": 560,
+     "at": [
+      9,
+      6
+     ],
+     "text": "THE WATCH",
+     "color": "amber",
+     "size": 76
+    },
+    {
+     "kind": "flash",
+     "at": [
+      9,
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 10,
+   "bg": "dark",
+   "chars": [
+    {
+     "who": "irene",
+     "x": 290,
+     "s": 0.82,
+     "pose": "stand",
+     "expr": "sad",
+     "look": 1
+    }
+   ],
+   "props": [
+    {
+     "kind": "big",
+     "x": 730,
+     "y": 700,
+     "at": 10,
+     "text": "I HAVE IT",
+     "color": "white",
+     "size": 92
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 11,
+   "bg": "station",
+   "dust": true,
+   "dim": 0.3,
+   "chars": [
+    {
+     "who": "irene",
+     "x": 780,
+     "s": 0.8,
+     "pose": "stand",
+     "expr": "neutral",
+     "look": -1,
+     "enter_at": [
+      11,
+      11
+     ],
+     "from": 1300
+    }
+   ],
+   "props": [
+    {
+     "kind": "pill",
+     "x": 470,
+     "y": 780,
+     "at": [
+      11,
+      12
+     ],
+     "text": "EVERY NIGHT",
+     "color": "amber",
+     "size": 38
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 12,
+   "bg": "dark_red",
+   "chars": [
+    {
+     "who": "irene",
+     "x": 280,
+     "s": 0.8,
+     "pose": "think",
+     "expr": "sad",
+     "look": 1
+    }
+   ],
+   "props": [
+    {
+     "kind": "clock",
+     "x": 740,
+     "y": 820,
+     "at": 12,
+     "text": "3:33",
+     "color": "red"
+    },
+    {
+     "kind": "label",
+     "x": 720,
+     "y": 560,
+     "at": [
+      12,
+      9
+     ],
+     "text": "MY BROTHER",
+     "color": "amber",
+     "size": 72
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 13,
+   "bg": "dark",
+   "chars": [
+    {
+     "who": "marcos",
+     "x": 540,
+     "s": 0.74,
+     "pose": "stand",
+     "expr": "sad",
+     "look": 0,
+     "ghost": 0.6,
+     "appear_at": [
+      13,
+      8
+     ],
+     "vanish_at": [
+      13,
+      10
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "loop",
+     "x": 540,
+     "y": 820,
+     "at": 13,
+     "r": 330,
+     "color": "red",
+     "speed": 90,
+     "layer": "back"
+    },
+    {
+     "kind": "pill",
+     "x": 540,
+     "y": 440,
+     "at": [
+      13,
+      1
+     ],
+     "text": "RESET",
+     "color": "red",
+     "size": 38,
+     "until": [
+      13,
+      10
+     ]
+    },
+    {
+     "kind": "label",
+     "x": 540,
+     "y": 440,
+     "at": [
+      13,
+      10
+     ],
+     "text": "SOMEONE ELSE",
+     "color": "red",
+     "size": 64
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 14,
+   "bg": "living",
+   "chars": [
+    {
+     "who": "lucia",
+     "x": 830,
+     "s": 0.8,
+     "pose": "stand",
+     "expr": "neutral",
+     "look": -1,
+     "glitch_at": [
+      14,
+      7
+     ]
+    },
+    {
+     "who": "daniel",
+     "x": 200,
+     "s": 0.78,
+     "pose": "head",
+     "expr": "worried",
+     "look": 1
+    }
+   ],
+   "props": [
+    {
+     "kind": "mirror",
+     "layer": "back",
+     "x": 520,
+     "y": 860,
+     "w": 280,
+     "h": 600,
+     "at": 14,
+     "reflect": []
+    },
+    {
+     "kind": "pill",
+     "x": 520,
+     "y": 860,
+     "at": [
+      14,
+      4
+     ],
+     "text": "NO REFLECTION",
+     "color": "red",
+     "size": 34
+    }
+   ]
+  },
+  {
+   "type": "memories",
+   "at": 15,
+   "count": 10,
+   "goal": 100,
+   "goal_at": 16,
+   "rule1": "1 FOLLOWER",
+   "rule2": "= 1 MEMORY",
+   "follow": "+ FOLLOW"
+  },
+  {
+   "type": "beat",
+   "at": 17,
+   "bg": "street",
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 260,
+     "s": 0.8,
+     "pose": "stand",
+     "expr": "worried",
+     "look": 1
+    },
+    {
+     "who": "irene",
+     "x": 800,
+     "s": 0.82,
+     "pose": "think",
+     "expr": "sad",
+     "look": -1
+    }
+   ],
+   "props": [
+    {
+     "kind": "pill",
+     "x": 540,
+     "y": 560,
+     "at": [
+      17,
+      0
+     ],
+     "text": "I CAN'T STOP",
+     "color": "red",
+     "size": 38
+    }
+   ]
+  },
+  {
+   "type": "choice",
+   "at": 18,
+   "b_at": 19,
+   "vote_at": 20,
+   "tom_at": 21
+  },
+  {
+   "type": "threat",
+   "at": 22,
+   "glitch_at": 23,
+   "next_at": [
+    23,
+    2
+   ]
+  }
+ ],
+ "texts": {
+  "marcos": "MARCOS",
+  "lucia": "LUCIA",
+  "remembers": "REMEMBERS HIM",
+  "date_small": "Dec 1",
+  "date_big": "Tuesday, Dec 1",
+  "q": "WHAT SHOULD DANIEL DO?",
+  "vote": "VOTE IN THE COMMENTS!",
+  "tom": "YOUR VOTE DECIDES!",
+  "chose": "THE LOOP DECIDED",
+  "chosen": "a",
+  "a1": "IRENE",
+  "a1s": [
+   "Irene knows",
+   "the station"
+  ],
+  "b1": "LUCIA",
+  "b1s": [
+   "Lucia remembers",
+   "her brother"
+  ],
+  "sister": "IRENE",
+  "ep_next": "EPISODE 11 · TOMORROW",
+  "a_word": "TAKE",
+  "a_sub": [
+   "Take the watch",
+   "from her tonight"
+  ],
+  "b_word": "HELP",
+  "b_sub": [
+   "Help her find",
+   "her brother"
+  ],
+  "luq": "LUCIA?",
+  "ep3": "EPISODE 11 · TOMORROW"
+ },
+ "lang": "en",
+ "episode": 10,
+ "title": "REBOOT",
+ "hud": "EPISODE 10  ·  LOOP 11",
+ "hud_color": "red",
+ "voice": "am_adam",
+ "kokoro_lang": "en-us",
+ "speed": 1.0,
+ "output_name": "REBOOT_ep10_en.mp4",
+ "options": [
+  "TAKE",
+  "HELP"
+ ]
+}
