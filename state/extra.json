@@ -1,7 +1,7 @@
 {
  "counters": {
   "race": 2,
-  "multiball": 6,
+  "multiball": 7,
   "queprefieres": 6,
   "verdadmentira": 4
  },
@@ -838,6 +838,73 @@
     "speed_es": 1.07
    },
    "notes": "Programado 21:00: TikTok TuDecides, YouTube TuDecides, YouTube YouDecide (programados a las 9:55, antes que Reboot 13:00 y Tunealo 18:00). TikTok YouDecide (EN) no está en Buffer. Probado cards+neon/retro/sunset, split+neon, spotlight+neon y stack+neon: opening_ok false; stack+candy ok (mín. 0,106 vs qp03)."
+  },
+  {
+   "date": "2026-12-16",
+   "slot": "21:00",
+   "format": "multiball",
+   "folder": "satisfying/s07",
+   "nn": 7,
+   "theme": "retro",
+   "titles": {
+    "es": "De 1 a 1.000 bolas: cada pincho la multiplica ¿cuánto tarda? #satisfying",
+    "en": "From 1 to 1,000 balls: every spike multiplies it, how long will it take? #satisfying"
+   },
+   "hooks": {
+    "es": {
+     "title": "DE 1 A 1.000 BOLAS",
+     "sub": "LOS PINCHOS LA PARTEN… ¿CUÁNTO TARDARÁ?",
+     "end1": "¿LO ADIVINASTE?"
+    },
+    "en": {
+     "title": "FROM 1 TO 1,000 BALLS",
+     "sub": "THE SPIKES SPLIT IT… HOW LONG WILL IT TAKE?",
+     "end1": "DID YOU GUESS IT?"
+    }
+   },
+   "urls": {
+    "es": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/satisfying/MULTIPLICA_07_es.mp4",
+    "en": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/satisfying/MULTIPLY_07_en.mp4"
+   },
+   "buffer_ids": [
+    "6b22519c7d5b780da2827fe7",
+    "6b22519c9e4990109025432a",
+    "6b22519d434bb1a600169a7a"
+   ],
+   "details": {
+    "seed": 0,
+    "day_seed": 61223,
+    "params": {
+     "CAP": 1000,
+     "BR": 11.5,
+     "OMEGA": 1.1748516521876706,
+     "SPAN": 0.7093469864048026,
+     "COOL": 0.4,
+     "DEEP": 10.0,
+     "NCRUSH": 1,
+     "HUE0": 0.605660471773333,
+     "KICK": 654.2420660390654,
+     "ARENA": "ring",
+     "NSIDES": 6,
+     "SPIKED": 1,
+     "NBLADE": 1,
+     "NPEG": 4,
+     "PRING": 0.55,
+     "PEGR": 28.0,
+     "CPEG": 0,
+     "NPINZ": 1,
+     "PER": 2.0,
+     "AMAX": 1.0471975511965976,
+     "NPIST": 3,
+     "PD": 242.00000000000003,
+     "HR": 62.0,
+     "GH": 1250.0,
+     "SWIRL": 0.32
+    },
+    "t_cap": 60.9375,
+    "duration": 69.17
+   },
+   "notes": "ARENA ring (arco de pinchos girando en la pared; el que más tiempo llevaba sin usarse, s02), CAP 1000, THEME retro. Programado 21:00 a las 9:53: TikTok TuDecides, YouTube TuDecides, YouTube YouDecide. TikTok YouDecide (EN) no está en Buffer (límite de 3 canales)."
   }
  ]
 }
