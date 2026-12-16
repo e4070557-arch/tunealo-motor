@@ -1,0 +1,502 @@
+{
+ "day": 14,
+ "lang": "es",
+ "title": "CHATARRA",
+ "sign": "TALLER",
+ "voice": "em_alex",
+ "kokoro_lang": "es",
+ "output_name": "CHATARRA_ep14_es.mp4",
+ "hud": "EPISODIO 14  ·  DÍA 14/30  ·  93 $",
+ "badges": {
+  "day": "DÍA 14/30",
+  "money": "93 $"
+ },
+ "labels": {
+  "day1": "DÍA 1",
+  "today": "HOY",
+  "vote": "¡VOTA EN COMENTARIOS!"
+ },
+ "car": {
+  "before": {
+   "body": [
+    38,
+    40,
+    46
+   ],
+   "front_door": [
+    38,
+    40,
+    46
+   ],
+   "rear_door": [
+    38,
+    40,
+    46
+   ],
+   "finish": "gloss",
+   "rust": false,
+   "dents": false,
+   "smoke": false,
+   "hubcap_missing": false,
+   "rims": "chrome",
+   "tires": "normal",
+   "stance": "low",
+   "headlight": "round",
+   "glass": "tinted",
+   "bumper": "classic",
+   "spoiler": "big",
+   "decal": "stripes",
+   "exhaust": "double",
+   "neon": "blue",
+   "seats": "leather",
+   "scoop": false,
+   "mirrors": "body",
+   "plate": "",
+   "roof": "body",
+   "number": false,
+   "calipers": "none",
+   "fog": "none",
+   "rack": false,
+   "grille": "none",
+   "engine": "none",
+   "emblem": "none",
+   "louvers": false,
+   "skirts": false,
+   "scratch": false
+  },
+  "after": {
+   "body": [
+    38,
+    40,
+    46
+   ],
+   "front_door": [
+    38,
+    40,
+    46
+   ],
+   "rear_door": [
+    38,
+    40,
+    46
+   ],
+   "finish": "gloss",
+   "rust": false,
+   "dents": false,
+   "smoke": false,
+   "hubcap_missing": false,
+   "rims": "chrome",
+   "tires": "normal",
+   "stance": "low",
+   "headlight": "round",
+   "glass": "tinted",
+   "bumper": "classic",
+   "spoiler": "big",
+   "decal": "stripes",
+   "exhaust": "double",
+   "neon": "blue",
+   "seats": "leather",
+   "scoop": true,
+   "mirrors": "body",
+   "plate": "",
+   "roof": "body",
+   "number": false,
+   "calipers": "none",
+   "fog": "none",
+   "rack": false,
+   "grille": "none",
+   "engine": "none",
+   "emblem": "none",
+   "louvers": false,
+   "skirts": false,
+   "scratch": false
+  }
+ },
+ "winner": {
+  "word": "TOMA",
+  "letter": "A",
+  "by": "tie",
+  "votes": {
+   "A": 1,
+   "B": 1
+  },
+  "label": "EMPATE: LEO ELIGE"
+ },
+ "brief": {
+  "days_left": 17,
+  "budget": 93,
+  "money_text": "93 $",
+  "twist": "Goteras en el taller, justo encima del coche.",
+  "chars": [
+   "leo"
+  ],
+  "yesterday_options": [
+   "TOMA",
+   "LISO"
+  ],
+  "yesterday_part": "capó",
+  "winner_word": "TOMA",
+  "today_part": "retrovisores",
+  "today_options": [
+   "CROMO",
+   "NEGROS"
+  ]
+ },
+ "phrases": [
+  "Plic… plic… el techo llueve sobre el coche.",
+  "Van catorce días, faltan diecisiete, y Leo tiene noventa y tres dólares: uno por cada seguidor.",
+  "En corto: Leo heredó del abuelo una chatarra y necesita diez mil dólares en la subasta.",
+  "Hubo empate entre toma y liso… así que decidió Leo: toma.",
+  "El capó ya luce una toma de aire que se ve desde lejos.",
+  "Anoche llovió, y el tejado tiene una grieta justo encima del coche.",
+  "Leo corre con un cubo… luego con todas las ollas.",
+  "El agua amenaza la toma nueva y la pintura brillante.",
+  "Arreglar el tejado costaría casi todo su dinero.",
+  "Así que Leo lo tapa con una lona y cinta americana, y cruza los dedos.",
+  "Hoy toca elegir los retrovisores.",
+  "Cromo: brillantes y clásicos, como en los ochenta.",
+  "O negros: discretos, modernos, a juego con el capó.",
+  "¿Cromo… o negros?",
+  "Escribe CROMO o NEGROS en los comentarios.",
+  "Aprovecha ahora que hay pocos votos: tu voto puede decidir la historia.",
+  "Y mañana… alguien llama a la puerta con una carpeta y mucha prisa."
+ ],
+ "scenes": [
+  {
+   "type": "beat",
+   "at": 0,
+   "bg": "workshop",
+   "cam": "roof",
+   "car": "after",
+   "dark": 0.4,
+   "props": [
+    {
+     "type": "rain",
+     "at": 0
+    },
+    {
+     "type": "exclaim",
+     "at": 0,
+     "x": 540,
+     "y": 560
+    },
+    {
+     "type": "badge",
+     "at": 0,
+     "word": 3,
+     "text": "¡GOTERA!",
+     "x": 540,
+     "y": 1120,
+     "color": [
+      120,
+      180,
+      240
+     ]
+    }
+   ]
+  },
+  {
+   "type": "intro",
+   "at": 1,
+   "bg": "night",
+   "cam_from": "side",
+   "cam": "wide",
+   "car": "after",
+   "x": 780,
+   "look": -1,
+   "pose": "hips",
+   "expr": "tired",
+   "day_xy": [
+    320,
+    660
+   ],
+   "money_xy": [
+    320,
+    800
+   ],
+   "money_at": 1,
+   "money_word": "noventa"
+  },
+  {
+   "type": "recap",
+   "at": 2
+  },
+  {
+   "type": "chosen",
+   "at": 3,
+   "cam": "front",
+   "swap_at": 4,
+   "swap_word": "toma",
+   "swap_delay": 0.2
+  },
+  {
+   "type": "beat",
+   "at": 5,
+   "bg": "workshop",
+   "cam": "roof",
+   "car": "after",
+   "dark": 0.4,
+   "props": [
+    {
+     "type": "rain",
+     "at": 5
+    },
+    {
+     "type": "badge",
+     "at": 5,
+     "word": 7,
+     "text": "GRIETA",
+     "x": 540,
+     "y": 560
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 6,
+   "bg": "workshop",
+   "cam": "wide",
+   "car": "after",
+   "dark": 0.25,
+   "chars": [
+    {
+     "who": "leo",
+     "x": 820,
+     "s": 0.6,
+     "pose": "hold",
+     "expr": "worried",
+     "look": -1
+    }
+   ],
+   "props": [
+    {
+     "type": "rain",
+     "at": 6
+    },
+    {
+     "type": "exclaim",
+     "at": 6,
+     "word": 6,
+     "x": 320,
+     "y": 640
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 7,
+   "bg": "workshop",
+   "cam": "front",
+   "car": "after",
+   "dark": 0.2,
+   "props": [
+    {
+     "type": "rain",
+     "at": 7
+    },
+    {
+     "type": "badge",
+     "at": 7,
+     "word": 1,
+     "text": "¡AGUA!",
+     "x": 540,
+     "y": 560,
+     "color": [
+      120,
+      180,
+      240
+     ]
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 8,
+   "bg": "workshop",
+   "cam": "side",
+   "car": "after",
+   "dark": 0.15,
+   "props": [
+    {
+     "type": "money",
+     "at": 8,
+     "word": 3,
+     "text": "TEJADO ≈ 90 $",
+     "x": 540,
+     "y": 640
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 9,
+   "bg": "workshop",
+   "cam": "rear",
+   "car": "after",
+   "dark": 0.1,
+   "chars": [
+    {
+     "who": "leo",
+     "x": 820,
+     "s": 0.6,
+     "pose": "cheer",
+     "expr": "happy",
+     "look": -1
+    }
+   ],
+   "props": [
+    {
+     "type": "stamp",
+     "at": 9,
+     "word": 6,
+     "text": "APAÑO",
+     "small": "LONA + CINTA",
+     "x": 330,
+     "y": 660
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 10,
+   "bg": "workshop",
+   "cam": "door",
+   "car": "after",
+   "props": [
+    {
+     "type": "badge",
+     "at": 10,
+     "word": 4,
+     "text": "RETROVISORES",
+     "x": 540,
+     "y": 560
+    },
+    {
+     "type": "question",
+     "at": 10,
+     "word": 4,
+     "x": 540,
+     "y": 840
+    }
+   ]
+  },
+  {
+   "type": "options",
+   "at": 11,
+   "a_at": 11,
+   "a_word": 0,
+   "b_at": 12,
+   "b_word": 1
+  },
+  {
+   "type": "vote",
+   "at": 14
+  },
+  {
+   "type": "end",
+   "at": 16,
+   "bg": "workshop",
+   "dark": 0.35
+  }
+ ],
+ "options": {
+  "A": "CROMO",
+  "B": "NEGROS",
+  "zoom": "door",
+  "leo": 1,
+  "A_state": {
+   "body": [
+    38,
+    40,
+    46
+   ],
+   "front_door": [
+    38,
+    40,
+    46
+   ],
+   "rear_door": [
+    38,
+    40,
+    46
+   ],
+   "finish": "gloss",
+   "rust": false,
+   "dents": false,
+   "smoke": false,
+   "hubcap_missing": false,
+   "rims": "chrome",
+   "tires": "normal",
+   "stance": "low",
+   "headlight": "round",
+   "glass": "tinted",
+   "bumper": "classic",
+   "spoiler": "big",
+   "decal": "stripes",
+   "exhaust": "double",
+   "neon": "blue",
+   "seats": "leather",
+   "scoop": true,
+   "mirrors": "chrome",
+   "plate": "",
+   "roof": "body",
+   "number": false,
+   "calipers": "none",
+   "fog": "none",
+   "rack": false,
+   "grille": "none",
+   "engine": "none",
+   "emblem": "none",
+   "louvers": false,
+   "skirts": false,
+   "scratch": false
+  },
+  "B_state": {
+   "body": [
+    38,
+    40,
+    46
+   ],
+   "front_door": [
+    38,
+    40,
+    46
+   ],
+   "rear_door": [
+    38,
+    40,
+    46
+   ],
+   "finish": "gloss",
+   "rust": false,
+   "dents": false,
+   "smoke": false,
+   "hubcap_missing": false,
+   "rims": "chrome",
+   "tires": "normal",
+   "stance": "low",
+   "headlight": "round",
+   "glass": "tinted",
+   "bumper": "classic",
+   "spoiler": "big",
+   "decal": "stripes",
+   "exhaust": "double",
+   "neon": "blue",
+   "seats": "leather",
+   "scoop": true,
+   "mirrors": "black",
+   "plate": "",
+   "roof": "body",
+   "number": false,
+   "calipers": "none",
+   "fog": "none",
+   "rack": false,
+   "grille": "none",
+   "engine": "none",
+   "emblem": "none",
+   "louvers": false,
+   "skirts": false,
+   "scratch": false
+  }
+ }
+}

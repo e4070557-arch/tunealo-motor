@@ -1,5 +1,5 @@
 {
- "day_published": 13,
+ "day_published": 14,
  "patches": [
   {
    "finish": "primer",
@@ -72,6 +72,9 @@
   },
   {
    "seats": "leather"
+  },
+  {
+   "scoop": true
   }
  ],
  "history": [
@@ -312,6 +315,25 @@
    ],
    "title": "Tunealo -- CAP 13 -- Todos lo graban",
    "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/ep13/CHATARRA_ep13_es.mp4",
+   "winner_letter": "A",
+   "tiktok_id": "7719576696118086951",
+   "youtube_id": null,
+   "votes": {
+    "A": 1,
+    "B": 1,
+    "letter": "A",
+    "by": "tie"
+   }
+  },
+  {
+   "day": 14,
+   "date": "2026-12-16",
+   "options": [
+    "CROMO",
+    "NEGROS"
+   ],
+   "title": "Tunealo -- CAP 14 -- Goteras",
+   "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/ep14/CHATARRA_ep14_es.mp4",
    "winner_letter": null,
    "tiktok_id": null,
    "youtube_id": null
