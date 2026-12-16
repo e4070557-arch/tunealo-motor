@@ -1,5 +1,5 @@
 {
- "ep_published": 9,
+ "ep_published": 10,
  "history": [
   {
    "ep": 1,
@@ -162,6 +162,19 @@
     0,
     0
    ]
+  },
+  {
+   "ep": 10,
+   "date": "2026-12-16",
+   "options": [
+    "QUITÁRSELO",
+    "AYUDARLA"
+   ],
+   "title": "Reinicio -- CAP 10 -- Irene tiene el reloj",
+   "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-motor/main/reboot/videos/ep10/REINICIO_ep10_es.mp4",
+   "winner_letter": null,
+   "tiktok_id": null,
+   "youtube_id": null
   }
  ]
 }
