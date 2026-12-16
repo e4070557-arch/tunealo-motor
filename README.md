@@ -34,3 +34,7 @@ travelling suave en cada fotograma (`reboot/render.py::_live_bg`). Tunealo/Junke
 subtítulos siguen siendo 2D encima (como en las animaciones de referencia). Necesita `pip install moderngl`.
 Importante: no abrir OpenGL en el proceso padre antes de repartir el render con multiprocessing (EGL heredado por fork
 se bloquea); por eso la comprobación del arranque se hace en un proceso aparte en `render_all`.
+
+
+## Divulgación (desde el 17-12-2026)
+`engine/divul.py` + `engine/props3d.py` (biblioteca de objetos y mundos 3D) + `engine/lv.py` (utilidades 2D): noticia científica real contada en ~65 s con escenas 3D. Procedimiento: `DIVULGACION.md`. Prueba en el hueco de las 21:00 en lugar de ¿Verdad o mentira? hasta el 30-12.

@@ -1,6 +1,7 @@
 """The opening of a video is never a repeat of an earlier one: not in the text, not in the picture.
-Used by every format: Tunealo/Junker (engine/episode.py), Reinicio/Reboot (reboot/episode.py) and the
-21:00 polls ¿Qué prefieres? / ¿Verdad o mentira? (engine/wyr.py).
+Used by every format: Tunealo/Junker (engine/episode.py), Reinicio/Reboot (reboot/episode.py), the
+21:00 polls ¿Qué prefieres? / ¿Verdad o mentira? (engine/wyr.py) and the divulgación videos (engine/divul.py,
+key of the first scene = (world, obj)).
 
 usage: python3 tools/check_opening.py <video dir> LANG          # text + structure rules only
 The engines run it themselves: `voice` stops before generating the voice if the text/structure rules fail;
@@ -55,9 +56,18 @@ def number(spec):
     return n if isinstance(n, int) else None
 
 
+def is_divul(spec):
+    return spec.get("format") == "divulgacion"
+
+
 def lines(spec):
     if is_poll(spec):
         return [spec.get("intro", {}).get("say", "")] + [q["q"] for q in spec.get("questions", [])[:1]]
+    if is_divul(spec):
+        out = []
+        for sc in spec.get("scenes", []):
+            out += [p for p in re.split(r"(?<=[.!?…])\s+", sc.get("say", "").strip()) if p]
+        return out
     return list(spec.get("phrases", []))
 
 
@@ -78,11 +88,13 @@ def first_key(spec):
     if is_poll(spec):
         return ("poll", spec.get("intro", {}).get("layout", "cards"), spec.get("theme"))
     sc = (spec.get("scenes") or [{}])[0]
+    if is_divul(spec):
+        return ("divul", sc.get("world"), sc.get("obj"))
     return (sc.get("type"), sc.get("bg", "workshop"), sc.get("cam", "wide"))
 
 
 def banned_first(spec, d):
-    if is_poll(spec) or "reboot" in os.path.abspath(d).split(os.sep):
+    if is_poll(spec) or is_divul(spec) or "reboot" in os.path.abspath(d).split(os.sep):
         return set()
     return {"intro"}
 

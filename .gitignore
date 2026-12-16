@@ -23,3 +23,7 @@ reboot/episodes/*/out_*/
 reboot/episodes/*/*.mp4
 reboot/episodes/*/*.wav
 reboot/__pycache__/
+divul/*/out_*/
+divul/*/*.mp4
+divul/*/*.mp3
+divul/*/*.wav

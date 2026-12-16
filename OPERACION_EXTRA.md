@@ -8,12 +8,15 @@ Instrucciones para Claude en la tarea programada de cada mañana. Además del ep
 **Desde el 8 de diciembre (petición del usuario) el hueco de las 21:00 alterna `multiball` (la bola que se
 multiplica) con un poll, y los polls alternan entre sí: bola → ¿Verdad o mentira? → bola → ¿Qué prefieres? → …
 No generes `race`** (la carrera retenía poco en TikTok; su sección se queda solo como referencia).
+**Del 17-12 al 30-12-2026 (prueba pedida por el usuario) `divulgacion` sustituye a `verdadmentira`** en el hueco de
+las 21:00: bola → divulgación → bola → ¿Qué prefieres? → … Cómo se hace: `DIVULGACION.md`. Desde el 31-12, si el
+usuario no ha dicho otra cosa, vuelve la rotación antigua y en el resumen del lunes compara divulgación con los polls.
 
 | hora | hueco | formatos (se alternan) |
 |---|---|---|
 | ~~13:00~~ | ~~física~~ | ~~`race` ↔ `multiball`~~ (sustituido por Reinicio/Reboot) |
 | 15:30 | solo TikTok TuDecides | «¿Qué prefieres?» corto, 1 pregunta (desde el 16-12) |
-| 21:00 | física + participación | `multiball` ↔ poll; los polls alternan `verdadmentira` (¿Verdad o mentira?) ↔ `queprefieres` (¿Qué prefieres? con % inventados) |
+| 21:00 | física + participación | `multiball` ↔ poll; los polls alternan `divulgacion` (noticia científica 3D, en lugar de `verdadmentira` del 17 al 30-12) ↔ `queprefieres` (¿Qué prefieres? con % inventados) |
 
 
 **Desde el 16-12-2026 (estadísticas: los polls y la bola son lo que más rinde en YouTube; Junker/Reboot EN no arrancan):**
@@ -44,6 +47,9 @@ Objetivo del canal: crecer en seguidores y visitas. Reglas que no se negocian:
    - si la última fue un poll (`queprefieres` o `verdadmentira`), hoy toca `multiball`;
    - si la última fue `multiball`, hoy toca un poll: el contrario del último poll de ese hueco
      (tras `queprefieres` toca `verdadmentira`, y tras `verdadmentira` toca `queprefieres`).
+   - **Del 17 al 30-12-2026**: donde tocaría `verdadmentira` toca `divulgacion` (y tras `divulgacion` toca
+     `queprefieres`). `divulgacion` cuenta como poll para esta rotación. Sigue `DIVULGACION.md` (carpeta `divul/dNN`,
+     `NN` = `counters.divulgacion` + 1). Si no hay una noticia que cumpla sus reglas, haz `verdadmentira`.
 6. Número del vídeo `NN` = siguiente número libre de ese formato (`counters` en `state/extra.json`), dos cifras.
    Semilla del día `DS` = int(D sin guiones) % 100000 (+ NN, para no repetir si se rehace).
 
@@ -85,6 +91,10 @@ MB_NAME_EN=MULTIPLY_NN_en.mp4   python3 engine/multiball.py satisfying/sNN/en re
 Guarda en `history` los `params` de los dos (`params` y `params_en`).
 Títulos opcionales por variante (variables `MB_TITLE_ES`, `MB_SUB_ES`, `MB_END1_ES`, y `_EN`), p. ej. con el
 número final: «¿LLEGARÁ A 1000?». El número final está en `sim.json` → `params.CAP`.
+
+### divulgacion → carpeta `divul/dNN`
+Todo el procedimiento (elegir y verificar la noticia, guion, escenas 3D, comandos, publicación e historial) está en
+`DIVULGACION.md`. Duración 62-68 s; ES en YouTube TuDecides + TikTok TuDecides, EN en YouTube YouDecide.
 
 ### queprefieres → carpeta `polls/qpNN`  |  verdadmentira → carpeta `polls/vmNN`
 Escribe tú `spec_es.json` y `spec_en.json` copiando la estructura de `polls/qp02/` (queprefieres) o de
