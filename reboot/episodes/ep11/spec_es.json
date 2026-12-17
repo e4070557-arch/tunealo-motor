@@ -1,0 +1,498 @@
+{
+ "phrases": [
+  "La tapa del reloj esconde una orden.",
+  "Duodécima alarma de las siete y catorce: otra vez martes, uno de diciembre.",
+  "Si eres nuevo: cada reinicio del día borra a una persona.",
+  "Ya faltan Marcos y la madre de Lucía.",
+  "Esta vez decidió el bucle: Daniel ayudó a Irene.",
+  "Anoche, en la estación, Irene apretó el reloj a las tres y treinta y tres.",
+  "Pero se durmió un minuto después.",
+  "Su hermano no volvió. El bucle se llevó a otro:",
+  "hoy sobra una silla en la oficina… y nadie sabe de quién.",
+  "Irene abrió la tapa. Había una frase grabada.",
+  "Quien vele con el reloj en la mano pasadas las tres y treinta y tres… detendrá el bucle.",
+  "Irene nunca ha aguantado despierta.",
+  "Ya sois noventa y seis recuerdos de Marcos.",
+  "Cuatro más, y Marcos estará más cerca de volver.",
+  "¿Quién vela esta noche con el reloj: DANIEL…",
+  "o IRENE?",
+  "Escribe DANIEL o IRENE en los comentarios.",
+  "Aprovecha ahora que hay pocos votos: tu voto puede decidir la historia.",
+  "Mañana, en unas vías muertas, sonará un silbato imposible."
+ ],
+ "scenes": [
+  {
+   "type": "beat",
+   "at": 0,
+   "bg": "dark_warm",
+   "dim": 0,
+   "chars": [
+    {
+     "who": "irene",
+     "x": 250,
+     "s": 0.8,
+     "pose": "stand",
+     "expr": "surprised",
+     "look": 1
+    }
+   ],
+   "props": [
+    {
+     "kind": "clock",
+     "x": 720,
+     "y": 830,
+     "at": 0,
+     "text": "7:14",
+     "color": "amber"
+    },
+    {
+     "kind": "flash",
+     "at": 0
+    },
+    {
+     "kind": "label",
+     "x": 720,
+     "y": 520,
+     "at": [
+      0,
+      3
+     ],
+     "text": "¿UNA ORDEN?",
+     "color": "amber",
+     "size": 72
+    }
+   ]
+  },
+  {
+   "type": "wake",
+   "at": 1,
+   "badge": "× 12",
+   "badge_at": [
+    1,
+    0
+   ]
+  },
+  {
+   "type": "loop",
+   "at": 2,
+   "sleep_at": [
+    2,
+    0
+   ],
+   "spin_at": [
+    2,
+    4
+   ],
+   "vanish_at": [
+    2,
+    7
+   ]
+  },
+  {
+   "type": "recap",
+   "at": 3,
+   "vanish_at": [
+    3,
+    2
+   ],
+   "lucia_at": [
+    3,
+    7
+   ]
+  },
+  {
+   "type": "voted",
+   "at": 4,
+   "check_at": [
+    4,
+    6
+   ],
+   "sub_at": "+1.2"
+  },
+  {
+   "type": "beat",
+   "at": 5,
+   "bg": "station",
+   "dust": true,
+   "dim": 0.25,
+   "chars": [
+    {
+     "who": "irene",
+     "x": 760,
+     "s": 0.8,
+     "pose": "think",
+     "expr": "worried",
+     "look": -1
+    },
+    {
+     "who": "daniel",
+     "x": 250,
+     "s": 0.74,
+     "pose": "stand",
+     "expr": "worried",
+     "look": 1
+    }
+   ],
+   "props": [
+    {
+     "kind": "pill",
+     "x": 540,
+     "y": 1130,
+     "at": [
+      5,
+      4
+     ],
+     "text": "APRIETA EL RELOJ",
+     "color": "red",
+     "size": 36
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 6,
+   "bg": "dark",
+   "dim": 0,
+   "chars": [
+    {
+     "who": "irene",
+     "x": 330,
+     "s": 0.8,
+     "pose": "stand",
+     "expr": "sleepy",
+     "look": 1,
+     "changes": [
+      {
+       "at": [
+        6,
+        3
+       ],
+       "expr": "sleep"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "clock",
+     "x": 760,
+     "y": 830,
+     "at": 6,
+     "text": "3:34",
+     "color": "amber"
+    },
+    {
+     "kind": "zzz",
+     "x": 420,
+     "y": 480,
+     "at": [
+      6,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 7,
+   "bg": "dark_red",
+   "dim": 0,
+   "chars": [
+    {
+     "who": "irene",
+     "x": 540,
+     "s": 0.82,
+     "pose": "stand",
+     "expr": "sad",
+     "look": 0
+    }
+   ],
+   "props": [
+    {
+     "kind": "pill",
+     "x": 540,
+     "y": 440,
+     "at": 7,
+     "text": "NO VOLVIÓ",
+     "color": "grey",
+     "size": 38,
+     "until": [
+      7,
+      5
+     ]
+    },
+    {
+     "kind": "label",
+     "x": 540,
+     "y": 450,
+     "at": [
+      7,
+      5
+     ],
+     "text": "SE LLEVÓ A OTRO",
+     "color": "red",
+     "size": 64
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 8,
+   "bg": "office",
+   "dim": 0,
+   "chars": [
+    {
+     "who": "cw1",
+     "x": 200,
+     "s": 0.76,
+     "pose": "stand",
+     "expr": "neutral",
+     "look": 1
+    },
+    {
+     "who": "cw3",
+     "x": 540,
+     "s": 0.76,
+     "pose": "stand",
+     "expr": "neutral",
+     "look": 0,
+     "glitch_at": [
+      8,
+      1
+     ],
+     "vanish_at": [
+      8,
+      3
+     ]
+    },
+    {
+     "who": "cw2",
+     "x": 860,
+     "s": 0.76,
+     "pose": "think",
+     "expr": "confused",
+     "look": -1
+    }
+   ],
+   "props": [
+    {
+     "kind": "pill",
+     "x": 540,
+     "y": 1120,
+     "at": [
+      8,
+      2
+     ],
+     "text": "UNA SILLA DE MÁS",
+     "color": "amber",
+     "size": 36
+    },
+    {
+     "kind": "question",
+     "x": 540,
+     "y": 520,
+     "at": [
+      8,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 9,
+   "bg": "lobby",
+   "dim": 0.1,
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 200,
+     "s": 0.78,
+     "pose": "stand",
+     "expr": "surprised",
+     "look": 1
+    },
+    {
+     "who": "irene",
+     "x": 860,
+     "s": 0.8,
+     "pose": "think",
+     "expr": "thinking",
+     "look": -1
+    }
+   ],
+   "props": [
+    {
+     "kind": "clock",
+     "x": 530,
+     "y": 800,
+     "at": 9,
+     "text": "7:14",
+     "color": "amber"
+    },
+    {
+     "kind": "pill",
+     "x": 530,
+     "y": 520,
+     "at": [
+      9,
+      6
+     ],
+     "text": "FRASE GRABADA",
+     "color": "cyan",
+     "size": 36
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 10,
+   "bg": "dark",
+   "dim": 0,
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 180,
+     "s": 0.76,
+     "pose": "think",
+     "expr": "surprised",
+     "look": 1
+    }
+   ],
+   "props": [
+    {
+     "kind": "note",
+     "x": 640,
+     "y": 820,
+     "at": 10,
+     "write_at": [
+      10,
+      0
+     ],
+     "lines": [
+      "Quien vele",
+      "con el reloj",
+      "pasadas las 3:33,",
+      "detendrá el bucle"
+     ],
+     "red_last": true,
+     "size": 56,
+     "rot": -3
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 11,
+   "bg": "street",
+   "dim": 0.1,
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 260,
+     "s": 0.8,
+     "pose": "stand",
+     "expr": "worried",
+     "look": 1
+    },
+    {
+     "who": "irene",
+     "x": 800,
+     "s": 0.82,
+     "pose": "stand",
+     "expr": "sad",
+     "look": -1
+    }
+   ],
+   "props": [
+    {
+     "kind": "pill",
+     "x": 540,
+     "y": 1130,
+     "at": [
+      11,
+      1
+     ],
+     "text": "NUNCA HA AGUANTADO",
+     "color": "red",
+     "size": 36
+    }
+   ]
+  },
+  {
+   "type": "memories",
+   "at": 12,
+   "count": 96,
+   "goal": 100,
+   "goal_at": 13,
+   "rule1": "1 SEGUIDOR",
+   "rule2": "= 1 RECUERDO",
+   "follow": "+ SEGUIR"
+  },
+  {
+   "type": "choice",
+   "at": 14,
+   "b_at": 15,
+   "vote_at": 16,
+   "tom_at": 17
+  },
+  {
+   "type": "sleep",
+   "at": 18,
+   "sink_at": "+0.5",
+   "next_at": [
+    18,
+    4
+   ]
+  }
+ ],
+ "texts": {
+  "marcos": "MARCOS",
+  "lucia": "LUCÍA",
+  "remembers": "LE RECUERDA",
+  "date_small": "1 dic.",
+  "date_big": "Martes, 1 dic.",
+  "q": "¿QUÉ HACE DANIEL?",
+  "vote": "¡VOTA EN COMENTARIOS!",
+  "tom": "¡TU VOTO DECIDE!",
+  "chose": "DECIDIÓ EL BUCLE",
+  "chosen": "b",
+  "a1": "QUITÁRSELO",
+  "a1s": [
+   "Quitarle el reloj",
+   "esta noche"
+  ],
+  "b1": "AYUDARLA",
+  "b1s": [
+   "Ayudarla a buscar",
+   "a su hermano"
+  ],
+  "sister": "IRENE",
+  "ep_next": "EPISODIO 12 · MAÑANA",
+  "a_word": "DANIEL",
+  "a_sub": [
+   "Daniel vela",
+   "con el reloj"
+  ],
+  "b_word": "IRENE",
+  "b_sub": [
+   "Irene lo intenta",
+   "otra vez"
+  ],
+  "luq": "¿LUCÍA?",
+  "ep3": "EPISODIO 12 · MAÑANA"
+ },
+ "lang": "es",
+ "episode": 11,
+ "title": "REINICIO",
+ "hud": "EPISODIO 11  ·  BUCLE 12",
+ "hud_color": "red",
+ "voice": "em_alex",
+ "kokoro_lang": "es",
+ "speed": 1.0,
+ "output_name": "REINICIO_ep11_es.mp4",
+ "options": [
+  "DANIEL",
+  "IRENE"
+ ]
+}
