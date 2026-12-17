@@ -1,0 +1,117 @@
+{
+ "format": "divulgacion",
+ "episode": 1,
+ "output_name": "DISCOVERY_01_en.mp4",
+ "voice": "am_adam",
+ "kokoro_lang": "en-us",
+ "topic": "Nuevo pariente de los cocodrilos del tamaño de un gato, cazador terrestre de hace 100 millones de años (Formación Wayan, Idaho); primer gobiosúquido de Norteamérica",
+ "kicker": "Science · Paleontology",
+ "source": "Source: University of Utah · Journal of Vertebrate Paleontology",
+ "sources": [
+  "https://www.eldiario.es/spin/descubren-estados-unidos-pariente-cocodrilos-tamano-gato-cazaba-tierra-firme-100-millones-anos-pm_1_13735062.html",
+  "https://www.infobae.com/america/ciencia-america/2026/12/15/media-poco-mas-de-90-centimetros-se-movia-como-un-gato-pero-era-un-reptil-la-nueva-especie-que-podria-reescribir-la-historia-de-los-cocodrilos/"
+ ],
+ "accent": "verde",
+ "scenes": [
+  {
+   "kind": "hook",
+   "say": "A tiny crocodile that hunted like a cat. It lived about one hundred million years ago, among the dinosaurs.",
+   "world": "desierto",
+   "obj": "skull",
+   "big": "IT HUNTED\nLIKE A *CAT*",
+   "tag": "100 million years ago"
+  },
+  {
+   "kind": "place",
+   "say": "Its remains turned up in Idaho, in the United States, in rocks called the Wayan Formation.",
+   "world": "campo",
+   "place": "IDAHO (USA)",
+   "tag": "Wayan Formation"
+  },
+  {
+   "kind": "object",
+   "say": "Paleontologists studied the back of a beautifully preserved skull. It is a brand new species, an extinct relative of crocodiles.",
+   "world": "lab",
+   "obj": "skull",
+   "labels": [
+    "PARTIAL SKULL",
+    "NEW SPECIES",
+    "CROCODILE RELATIVE"
+   ],
+   "anim": "spin"
+  },
+  {
+   "kind": "number",
+   "say": "It was just over ninety centimeters long, about three feet. It had long legs and lived on dry land, not in the water.",
+   "world": "campo",
+   "value": "90",
+   "sub": "centimeters long",
+   "obj": "bone"
+  },
+  {
+   "kind": "object",
+   "say": "It was a small, fast predator. It hunted mammals, lizards and baby dinosaurs.",
+   "world": "campo",
+   "obj": "dino",
+   "title": "ON THE *MENU*",
+   "labels": [
+    "MAMMALS",
+    "LIZARDS",
+    "BABY DINOSAURS"
+   ],
+   "anim": "still",
+   "size": 0.8
+  },
+  {
+   "kind": "place",
+   "say": "Its family was already known from Mongolia, China... and Spain. But it had never been found in North America.",
+   "world": "noche",
+   "place": "SPAIN",
+   "tag": "Its relatives lived here"
+  },
+  {
+   "kind": "compare",
+   "say": "The same rocks held another relative, huge and semi-aquatic. Its skull alone is about one point two meters long, like the biggest crocodiles alive today.",
+   "world": "desierto",
+   "title": "ANOTHER *GIANT*",
+   "items": [
+    {
+     "obj": "person",
+     "size": 1.75,
+     "label": "PERSON 1.75 m"
+    },
+    {
+     "obj": "skull",
+     "size": 1.2,
+     "label": "ITS SKULL 1.2 m"
+    }
+   ]
+  },
+  {
+   "kind": "people",
+   "say": "For the University of Utah team, the fossil record tells a much more diverse story. Many crocodiles looked nothing like today's.",
+   "world": "museo",
+   "who": [
+    "cientifica",
+    "explorador"
+   ],
+   "quote": "A MUCH MORE DIVERSE STORY",
+   "attrib": "University of Utah",
+   "obj": "skull"
+  },
+  {
+   "kind": "question",
+   "say": "The big mystery: how did its family reach America? Over a land bridge, by swimming, or some other way? Tell me in the comments.",
+   "world": "noche",
+   "obj": "earth",
+   "big": "HOW DID IT\nREACH *AMERICA*?",
+   "options": [
+    "LAND BRIDGE",
+    "SWIMMING",
+    "ANOTHER WAY"
+   ],
+   "cta": "COMMENT BELOW",
+   "size": 0.6
+  }
+ ]
+}

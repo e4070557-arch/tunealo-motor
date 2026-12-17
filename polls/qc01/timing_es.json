@@ -1,0 +1,41 @@
+{
+ "segments": [
+  {
+   "kind": "intro",
+   "say": "Piénsalo bien, no hay vuelta atrás.",
+   "cap": "PIÉNSALO BIEN, NO HAY VUELTA ATRÁS.",
+   "gap": 0.6,
+   "start": 0.0,
+   "end": 2.044
+  },
+  {
+   "kind": "q",
+   "n": 0,
+   "say": "¿Pizza con piña toda tu vida… o no volver a comer pizza nunca más?",
+   "cap": "¿PIZZA CON PIÑA TODA TU VIDA… O NO VOLVER A COMER PIZZA NUNCA MÁS?",
+   "gap": 2.8,
+   "start": 2.644,
+   "end": 6.408
+  },
+  {
+   "kind": "r",
+   "n": 0,
+   "say": "Cincuenta y dos por ciento: adiós a la pizza.",
+   "cap": "52%: ADIÓS A LA PIZZA.",
+   "gap": 0.75,
+   "start": 9.208,
+   "end": 11.802
+  },
+  {
+   "kind": "outro",
+   "n": 0,
+   "say": "¿Tú qué harías? Escribe A o B.",
+   "cap": "¿TÚ QUÉ HARÍAS? ESCRIBE A O B.",
+   "gap": 0.45,
+   "start": 12.552,
+   "end": 14.232
+  }
+ ],
+ "duration": 14.832,
+ "boundaries_without_pause": []
+}

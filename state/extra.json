@@ -4,8 +4,8 @@
   "multiball": 7,
   "queprefieres": 6,
   "verdadmentira": 4,
-  "qc": 0,
-  "divulgacion": 0
+  "qc": 1,
+  "divulgacion": 1
  },
  "history": [
   {
@@ -907,6 +907,117 @@
     "duration": 69.17
    },
    "notes": "ARENA ring (arco de pinchos girando en la pared; el que más tiempo llevaba sin usarse, s02), CAP 1000, THEME retro. Programado 21:00 a las 9:53: TikTok TuDecides, YouTube TuDecides, YouTube YouDecide. TikTok YouDecide (EN) no está en Buffer (límite de 3 canales)."
+  },
+  {
+   "date": "2026-12-17",
+   "slot": "15:30",
+   "format": "qc",
+   "folder": "polls/qc01",
+   "nn": 1,
+   "theme": "space",
+   "layout": "cards",
+   "titles": {
+    "es": "¿Pizza con piña para siempre o adiós pizza?"
+   },
+   "urls": {
+    "es": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/polls/QPCORTO_01_es.mp4"
+   },
+   "buffer_ids": [
+    "6b23a2c939c237793f9d21e3"
+   ],
+   "details": {
+    "questions": [
+     "pizza con piña toda tu vida o no volver a comer pizza nunca"
+    ],
+    "intro_say": "Piénsalo bien, no hay vuelta atrás.",
+    "title": "SOLO UNA VIDA",
+    "intro_big": "PARA SIEMPRE",
+    "intro_small": "¿QUÉ ELIGES?",
+    "emoji": "🍕",
+    "pa": 48,
+    "duration": 14.83
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "slot": "21:00",
+   "format": "divulgacion",
+   "folder": "divul/d01",
+   "nn": 1,
+   "accent": "verde",
+   "titles": {
+    "es": "Hallan un pariente del cocodrilo que cazaba como un gato 🐊 ¿Cómo llegó a América?",
+    "en": "Scientists find a crocodile relative that hunted like a cat 🐊 How did it get to America?"
+   },
+   "urls": {
+    "es": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/divul/DIVULGA_01_es.mp4",
+    "en": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/divul/DISCOVERY_01_en.mp4"
+   },
+   "buffer_ids": [
+    "6b23a52b55f1532d230a7647",
+    "6b23a52b92ff9b69bfb3f3f8",
+    "6b23a52cab6e7f6c76b6d131"
+   ],
+   "details": {
+    "topic": "Nuevo pariente de los cocodrilos del tamaño de un gato, cazador terrestre de hace 100 millones de años (Formación Wayan, Idaho); primer gobiosúquido de Norteamérica",
+    "sources": [
+     "https://www.eldiario.es/spin/descubren-estados-unidos-pariente-cocodrilos-tamano-gato-cazaba-tierra-firme-100-millones-anos-pm_1_13735062.html",
+     "https://www.infobae.com/america/ciencia-america/2026/12/15/media-poco-mas-de-90-centimetros-se-movia-como-un-gato-pero-era-un-reptil-la-nueva-especie-que-podria-reescribir-la-historia-de-los-cocodrilos/",
+     "https://foro3d.com/2026/diciembre/descrito-un-nuevo-pariente-de-los-cocodrilos-que-vivio-en-idaho-hace-1.html"
+    ],
+    "hook": "Un cocodrilo diminuto que cazaba como un gato.",
+    "scenes": [
+     {
+      "kind": "hook",
+      "world": "desierto",
+      "obj": "skull"
+     },
+     {
+      "kind": "place",
+      "world": "campo",
+      "obj": null
+     },
+     {
+      "kind": "object",
+      "world": "lab",
+      "obj": "skull"
+     },
+     {
+      "kind": "number",
+      "world": "campo",
+      "obj": "bone"
+     },
+     {
+      "kind": "object",
+      "world": "campo",
+      "obj": "dino"
+     },
+     {
+      "kind": "place",
+      "world": "noche",
+      "obj": null
+     },
+     {
+      "kind": "compare",
+      "world": "desierto",
+      "obj": null
+     },
+     {
+      "kind": "people",
+      "world": "museo",
+      "obj": "skull"
+     },
+     {
+      "kind": "question",
+      "world": "noche",
+      "obj": "earth"
+     }
+    ],
+    "duration": {
+     "es": 68.03,
+     "en": 66.53
+    }
+   }
   }
  ]
 }

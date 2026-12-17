@@ -1,0 +1,117 @@
+{
+ "format": "divulgacion",
+ "episode": 1,
+ "output_name": "DIVULGA_01_es.mp4",
+ "voice": "em_alex",
+ "kokoro_lang": "es",
+ "topic": "Nuevo pariente de los cocodrilos del tamaño de un gato, cazador terrestre de hace 100 millones de años (Formación Wayan, Idaho); primer gobiosúquido de Norteamérica",
+ "kicker": "Ciencia · Paleontología",
+ "source": "Fuente: Universidad de Utah · Journal of Vertebrate Paleontology",
+ "sources": [
+  "https://www.eldiario.es/spin/descubren-estados-unidos-pariente-cocodrilos-tamano-gato-cazaba-tierra-firme-100-millones-anos-pm_1_13735062.html",
+  "https://www.infobae.com/america/ciencia-america/2026/12/15/media-poco-mas-de-90-centimetros-se-movia-como-un-gato-pero-era-un-reptil-la-nueva-especie-que-podria-reescribir-la-historia-de-los-cocodrilos/"
+ ],
+ "accent": "verde",
+ "scenes": [
+  {
+   "kind": "hook",
+   "say": "Un cocodrilo diminuto que cazaba como un gato. Vivió hace unos cien millones de años, entre dinosaurios.",
+   "world": "desierto",
+   "obj": "skull",
+   "big": "CAZABA COMO\nUN *GATO*",
+   "tag": "Hace 100 millones de años"
+  },
+  {
+   "kind": "place",
+   "say": "Sus restos aparecieron en Idaho, en Estados Unidos, en unas rocas llamadas Formación Wayan.",
+   "world": "campo",
+   "place": "IDAHO (EE. UU.)",
+   "tag": "Formación Wayan"
+  },
+  {
+   "kind": "object",
+   "say": "Los paleontólogos estudiaron la parte de atrás de un cráneo muy bien conservado. Es una especie nueva, pariente extinta de los cocodrilos.",
+   "world": "lab",
+   "obj": "skull",
+   "labels": [
+    "CRÁNEO PARCIAL",
+    "ESPECIE NUEVA",
+    "PARIENTE DEL COCODRILO"
+   ],
+   "anim": "spin"
+  },
+  {
+   "kind": "number",
+   "say": "Medía poco más de noventa centímetros. Tenía patas largas y vivía en tierra firme, no en el agua.",
+   "world": "campo",
+   "value": "90",
+   "sub": "centímetros de largo",
+   "obj": "bone"
+  },
+  {
+   "kind": "object",
+   "say": "Era un depredador pequeño y rápido. Cazaba mamíferos, lagartos y crías de dinosaurio.",
+   "world": "campo",
+   "obj": "dino",
+   "title": "SU *MENÚ*",
+   "labels": [
+    "MAMÍFEROS",
+    "LAGARTOS",
+    "CRÍAS DE DINOSAURIO"
+   ],
+   "anim": "still",
+   "size": 0.8
+  },
+  {
+   "kind": "place",
+   "say": "Su familia ya se conocía en Mongolia, en China... y en España. Pero nunca había aparecido en Norteamérica.",
+   "world": "noche",
+   "place": "ESPAÑA",
+   "tag": "Aquí ya había parientes suyos"
+  },
+  {
+   "kind": "compare",
+   "say": "En las mismas rocas salió otro pariente, enorme y semiacuático. Solo su cráneo mide un metro veinte, como el de los cocodrilos más grandes de hoy.",
+   "world": "desierto",
+   "title": "OTRO *GIGANTE*",
+   "items": [
+    {
+     "obj": "person",
+     "size": 1.75,
+     "label": "PERSONA 1,75 m"
+    },
+    {
+     "obj": "skull",
+     "size": 1.2,
+     "label": "SU CRÁNEO 1,2 m"
+    }
+   ]
+  },
+  {
+   "kind": "people",
+   "say": "Para la Universidad de Utah, el registro fósil cuenta una historia mucho más diversa. Hubo cocodrilos muy distintos a los de hoy.",
+   "world": "museo",
+   "who": [
+    "cientifica",
+    "explorador"
+   ],
+   "quote": "CUENTA UNA HISTORIA MUCHO MÁS DIVERSA",
+   "attrib": "Universidad de Utah",
+   "obj": "skull"
+  },
+  {
+   "kind": "question",
+   "say": "La gran duda: ¿cómo llegó su familia hasta América? ¿Por un puente de tierra, nadando, o por otro camino? Te leo en comentarios.",
+   "world": "noche",
+   "obj": "earth",
+   "big": "¿CÓMO LLEGÓ\nA *AMÉRICA*?",
+   "options": [
+    "PUENTE DE TIERRA",
+    "NADANDO",
+    "OTRO CAMINO"
+   ],
+   "cta": "COMÉNTALO ABAJO",
+   "size": 0.6
+  }
+ ]
+}

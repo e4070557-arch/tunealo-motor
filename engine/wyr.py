@@ -506,6 +506,7 @@ class Outro(Scene):
         self.fol = text_layer(SPEC["end_follow"], mont(40, 800), ACCENT, stroke=4)
         self.nums = []
         n = len(SPEC["questions"]) + 1               # chips 0..N
+        labs = ["A", "B"] if len(SPEC["questions"]) == 1 else [str(i) for i in range(n)]  # TikTok corto: chips A/B
         self.cs = 130 if n <= 6 else 112                # chip size
         self.sp = 148 if n <= 6 else 124                # chip spacing (fits 1080 wide)
         for i in range(n):
@@ -513,7 +514,7 @@ class Outro(Scene):
             cs = self.cs
             c = Image.new("RGBA", (cs, cs), (0, 0, 0, 0))
             ImageDraw.Draw(c).ellipse((0, 0, cs - 1, cs - 1), fill=col + (255,), outline=(255, 255, 255, 255), width=6)
-            tl = text_layer(str(i), anton(int(80 * cs / 130)), (20, 20, 28), pad=0)
+            tl = text_layer(labs[i], anton(int(80 * cs / 130)), (20, 20, 28), pad=0)
             c.alpha_composite(tl, ((cs - tl.width) // 2, (cs - tl.height) // 2 - 6))
             self.nums.append(c)
 

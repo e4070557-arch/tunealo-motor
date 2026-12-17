@@ -1,0 +1,15 @@
+{
+ "lang": "es", "voice": "em_alex", "kokoro_lang": "es", "speed": 1.07, "theme": "space",
+ "output_name": "QPCORTO_01_es.mp4",
+ "title": "SOLO UNA VIDA", "q_label": "ELIGE YA", "or": "O", "fake_note": "*encuesta ficticia",
+ "intro": {"say": "Piénsalo bien, no hay vuelta atrás.",
+           "cap": "PIÉNSALO BIEN, NO HAY VUELTA ATRÁS.",
+           "big": "PARA SIEMPRE", "small": "¿QUÉ ELIGES?", "emoji": "🍕", "layout": "cards"},
+ "questions": [
+  {"q": "¿Pizza con piña toda tu vida… o no volver a comer pizza nunca más?",
+   "A": {"emoji": "🍍", "label": "PIZZA CON PIÑA", "sub": "TODA TU VIDA"}, "B": {"emoji": "🚫", "label": "ADIÓS PIZZA", "sub": "PARA SIEMPRE"},
+   "pa": 48, "r_say": "Cincuenta y dos por ciento: adiós a la pizza.", "r_cap": "52%: ADIÓS A LA PIZZA."}
+ ],
+ "outro": [{"say": "¿Tú qué harías? Escribe A o B.", "cap": "¿TÚ QUÉ HARÍAS? ESCRIBE A O B."}],
+ "end_big": "¿A O B?", "end_cta": "¡COMÉNTALO ABAJO!", "end_follow": "TÚ DECIDES"
+}
