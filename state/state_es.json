@@ -1,5 +1,5 @@
 {
- "day_published": 14,
+ "day_published": 15,
  "patches": [
   {
    "finish": "primer",
@@ -75,6 +75,9 @@
   },
   {
    "scoop": true
+  },
+  {
+   "mirrors": "black"
   }
  ],
  "history": [
@@ -334,6 +337,25 @@
    ],
    "title": "Tunealo -- CAP 14 -- Goteras",
    "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/ep14/CHATARRA_ep14_es.mp4",
+   "winner_letter": "B",
+   "tiktok_id": "7719948037405166887",
+   "youtube_id": null,
+   "votes": {
+    "A": 0,
+    "B": 0,
+    "letter": "B",
+    "by": "leo"
+   }
+  },
+  {
+   "day": 15,
+   "date": "2026-12-17",
+   "options": [
+    "LEO",
+    "RAMÓN"
+   ],
+   "title": "Tunealo -- CAP 15 -- Sin matrícula",
+   "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/ep15/CHATARRA_ep15_es.mp4",
    "winner_letter": null,
    "tiktok_id": null,
    "youtube_id": null
