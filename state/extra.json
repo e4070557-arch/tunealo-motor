@@ -1,9 +1,9 @@
 {
  "counters": {
   "race": 2,
-  "multiball": 7,
+  "multiball": 8,
   "queprefieres": 6,
-  "verdadmentira": 4,
+  "verdadmentira": 5,
   "qc": 1,
   "divulgacion": 1
  },
@@ -1018,6 +1018,108 @@
      "en": 66.53
     }
    }
+  },
+  {
+   "date": "2026-12-17",
+   "slot": "13:00-en",
+   "format": "verdadmentira",
+   "folder": "polls/vm05",
+   "nn": 5,
+   "theme": "forest",
+   "layout": "stack",
+   "titles": {
+    "en": "True or False quiz: 5 Earth & sky facts ⚡ Can you score 5/5?"
+   },
+   "hooks": {
+    "en": {
+     "title": "TRUST YOUR GUT?",
+     "big": "EARTH & SKY QUIZ",
+     "small": "KEEP YOUR OWN SCORE",
+     "emoji": "🌩️"
+    }
+   },
+   "urls": {},
+   "buffer_ids": [],
+   "scheduled": false,
+   "details": {
+    "statements": [
+     "El Sahara es el desierto más grande de la Tierra. (M)",
+     "Un rayo está más caliente que la superficie del Sol. (V)",
+     "Australia es más ancha que la Luna. (V)",
+     "Las ventanas antiguas son más gruesas abajo porque el vidrio fluye. (M)",
+     "La luz del Sol tarda unos 8 minutos en llegar a la Tierra. (V)"
+    ],
+    "statements_en": [
+     "The Sahara is the biggest desert on Earth.",
+     "Lightning is hotter than the surface of the Sun.",
+     "Australia is wider than the Moon.",
+     "Old windows are thicker at the bottom because glass flows.",
+     "Sunlight takes about 8 minutes to reach Earth."
+    ],
+    "intro_say": "Five claims about our planet and the sky. Some are real, some are myths. Keep score!",
+    "duration": {
+     "en": 73.8
+    },
+    "theme": "forest",
+    "layout": "stack",
+    "voice": "am_adam"
+   },
+   "notes": "Solo EN (OPERACION_EN). opening_ok: probados split+ocean/neon/sunset, cards+neon/forest/sunset, stack+ocean/forest/neon, spotlight+ocean/sunset/forest/neon: false; stack+forest con big 'EARTH & SKY QUIZ' y emoji 🌩️ ok (mín. 0,103 vs qp05). NO PROGRAMADO: esta ejecución no tenía acceso de escritura a e4070557-arch/tunealo-videos (la tarea no lo tiene añadido; push denegado por el proxy) y uploads.buffer.com está bloqueado en la red, así que el mp4 no llegó a Buffer. Vídeo enviado al usuario como archivo para subirlo a mano."
+  },
+  {
+   "date": "2026-12-17",
+   "slot": "18:00-en",
+   "format": "multiball",
+   "folder": "satisfying/s08",
+   "nn": 8,
+   "theme": "sunset",
+   "titles": {
+    "en": "Will 2 spinning saws turn 1 ball into 800? Every hit multiplies it #satisfying"
+   },
+   "hooks": {
+    "en": {
+     "title": "WILL THE SAWS MAKE 800?",
+     "sub": "EVERY SAW HIT SPLITS THE BALL IN TWO",
+     "end1": "WATCH IT AGAIN?"
+    }
+   },
+   "urls": {},
+   "buffer_ids": [],
+   "scheduled": false,
+   "details": {
+    "seed": 1,
+    "day_seed": 61225,
+    "params": {
+     "CAP": 800,
+     "BR": 13.0,
+     "OMEGA": 1.4989672564399517,
+     "SPAN": 0.767944870877505,
+     "COOL": 3.455212800211042,
+     "DEEP": 2.6047599729458883,
+     "NCRUSH": 1,
+     "HUE0": 0.5535483571488438,
+     "KICK": 673.3824984456035,
+     "ARENA": "blade",
+     "NSIDES": 6,
+     "SPIKED": 1,
+     "NBLADE": 2,
+     "NPEG": 4,
+     "PRING": 0.55,
+     "PEGR": 28.0,
+     "CPEG": 0,
+     "NPINZ": 1,
+     "PER": 2.0,
+     "AMAX": 1.0471975511965976,
+     "NPIST": 3,
+     "PD": 242.00000000000003,
+     "HR": 62.0,
+     "GH": 1250.0,
+     "SWIRL": 0.32
+    },
+    "t_cap": 61.25,
+    "duration": 69.5
+   },
+   "notes": "Solo EN (OPERACION_EN). ARENA blade (2 sierras; el más antiguo sin usar, s03), CAP 800, THEME sunset. NO PROGRAMADO: esta ejecución no tenía acceso de escritura a e4070557-arch/tunealo-videos (la tarea no lo tiene añadido; push denegado por el proxy) y uploads.buffer.com está bloqueado en la red, así que el mp4 no llegó a Buffer. Vídeo enviado al usuario como archivo para subirlo a mano."
   }
  ]
 }

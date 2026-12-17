@@ -1,0 +1,122 @@
+{
+ "segments": [
+  {
+   "kind": "intro",
+   "say": "Five claims about our planet and the sky. Some are real, some are myths. Keep score!",
+   "cap": "5 CLAIMS ABOUT OUR PLANET AND THE SKY. SOME ARE REAL, SOME ARE MYTHS. KEEP SCORE!",
+   "gap": 0.6,
+   "start": 0.0,
+   "end": 4.524
+  },
+  {
+   "kind": "q",
+   "n": 0,
+   "say": "One. The Sahara is the biggest desert on Earth. True… or false?",
+   "cap": "ONE. THE SAHARA IS THE BIGGEST DESERT ON EARTH. TRUE… OR FALSE?",
+   "gap": 2.8,
+   "start": 5.124,
+   "end": 8.516
+  },
+  {
+   "kind": "r",
+   "n": 0,
+   "say": "False! Seventy-two percent fell for it. Deserts are about low rain, not heat, and Antarctica is bigger.",
+   "cap": "FALSE! 72% FELL FOR IT. DESERTS ARE ABOUT LOW RAIN, NOT HEAT, AND ANTARCTICA IS BIGGER.",
+   "gap": 0.75,
+   "start": 11.316,
+   "end": 16.954
+  },
+  {
+   "kind": "q",
+   "n": 1,
+   "say": "Two. Lightning is hotter than the surface of the Sun. True… or false?",
+   "cap": "TWO. LIGHTNING IS HOTTER THAN THE SURFACE OF THE SUN. TRUE… OR FALSE?",
+   "gap": 2.8,
+   "start": 17.704,
+   "end": 21.176
+  },
+  {
+   "kind": "r",
+   "n": 1,
+   "say": "True! Lightning heats the air to about thirty thousand degrees, around five times hotter than the Sun's surface.",
+   "cap": "TRUE! LIGHTNING HEATS THE AIR TO ABOUT 30,000°C, AROUND 5 TIMES HOTTER THAN THE SUN'S SURFACE.",
+   "gap": 0.75,
+   "start": 23.976,
+   "end": 29.733
+  },
+  {
+   "kind": "q",
+   "n": 2,
+   "say": "Three. Australia is wider than the Moon. True… or false?",
+   "cap": "THREE. AUSTRALIA IS WIDER THAN THE MOON. TRUE… OR FALSE?",
+   "gap": 2.8,
+   "start": 30.483,
+   "end": 33.412
+  },
+  {
+   "kind": "r",
+   "n": 2,
+   "say": "True! Australia is about four thousand kilometers across. The Moon, about three thousand five hundred.",
+   "cap": "TRUE! AUSTRALIA IS ABOUT 4,000 KM ACROSS. THE MOON, ABOUT 3,500 KM.",
+   "gap": 0.75,
+   "start": 36.212,
+   "end": 42.101
+  },
+  {
+   "kind": "q",
+   "n": 3,
+   "say": "Four. Old windows are thicker at the bottom because glass flows. True… or false?",
+   "cap": "FOUR. OLD WINDOWS ARE THICKER AT THE BOTTOM BECAUSE GLASS FLOWS. TRUE… OR FALSE?",
+   "gap": 2.8,
+   "start": 42.851,
+   "end": 47.174
+  },
+  {
+   "kind": "r",
+   "n": 3,
+   "say": "False! Old glass was made uneven, and builders put the thick edge down. Glass doesn't flow.",
+   "cap": "FALSE! OLD GLASS WAS MADE UNEVEN, AND BUILDERS PUT THE THICK EDGE DOWN. GLASS DOESN'T FLOW.",
+   "gap": 0.75,
+   "start": 49.974,
+   "end": 54.916
+  },
+  {
+   "kind": "q",
+   "n": 4,
+   "say": "Last one. Sunlight takes about eight minutes to reach Earth. True… or false?",
+   "cap": "LAST ONE. SUNLIGHT TAKES ABOUT EIGHT MINUTES TO REACH EARTH. TRUE… OR FALSE?",
+   "gap": 2.8,
+   "start": 55.666,
+   "end": 59.451
+  },
+  {
+   "kind": "r",
+   "n": 4,
+   "say": "True! The sunlight you see right now left the Sun about eight minutes ago.",
+   "cap": "TRUE! THE SUNLIGHT YOU SEE RIGHT NOW LEFT THE SUN ABOUT 8 MINUTES AGO.",
+   "gap": 0.75,
+   "start": 62.251,
+   "end": 65.781
+  },
+  {
+   "kind": "outro",
+   "n": 0,
+   "say": "What's your score? Comment three, four, or a perfect five.",
+   "cap": "WHAT'S YOUR SCORE? COMMENT 3, 4, OR A PERFECT 5.",
+   "gap": 0.45,
+   "start": 66.531,
+   "end": 69.373
+  },
+  {
+   "kind": "outro",
+   "n": 1,
+   "say": "New quiz every day at this time. Subscribe, and you decide.",
+   "cap": "NEW QUIZ EVERY DAY AT THIS TIME. SUBSCRIBE, AND YOU DECIDE.",
+   "gap": 0.45,
+   "start": 69.823,
+   "end": 73.202
+  }
+ ],
+ "duration": 73.802,
+ "boundaries_without_pause": []
+}

@@ -1,0 +1,126 @@
+{
+ "mode": "tf",
+ "lang": "en",
+ "voice": "am_adam",
+ "kokoro_lang": "en-us",
+ "speed": 1.05,
+ "theme": "forest",
+ "output_name": "TRUEORFALSE_05_en.mp4",
+ "title": "TRUST YOUR GUT?",
+ "q_label": "CLAIM {n}/5",
+ "or": "OR",
+ "fake_note": "*made-up percentages",
+ "intro": {
+  "say": "Five claims about our planet and the sky. Some are real, some are myths. Keep score!",
+  "cap": "5 CLAIMS ABOUT OUR PLANET AND THE SKY. SOME ARE REAL, SOME ARE MYTHS. KEEP SCORE!",
+  "big": "EARTH & SKY QUIZ",
+  "small": "KEEP YOUR OWN SCORE",
+  "emoji": "🌩️",
+  "layout": "stack"
+ },
+ "questions": [
+  {
+   "q": "One. The Sahara is the biggest desert on Earth. True… or false?",
+   "statement": "The Sahara is the biggest desert on Earth.",
+   "answer": "B",
+   "A": {
+    "emoji": "👍",
+    "label": "TRUE",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "👎",
+    "label": "FALSE",
+    "sub": ""
+   },
+   "pa": 72,
+   "r_say": "False! Seventy-two percent fell for it. Deserts are about low rain, not heat, and Antarctica is bigger.",
+   "r_cap": "FALSE! 72% FELL FOR IT. DESERTS ARE ABOUT LOW RAIN, NOT HEAT, AND ANTARCTICA IS BIGGER."
+  },
+  {
+   "q": "Two. Lightning is hotter than the surface of the Sun. True… or false?",
+   "statement": "Lightning is hotter than the surface of the Sun.",
+   "answer": "A",
+   "A": {
+    "emoji": "👍",
+    "label": "TRUE",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "👎",
+    "label": "FALSE",
+    "sub": ""
+   },
+   "pa": 38,
+   "r_say": "True! Lightning heats the air to about thirty thousand degrees, around five times hotter than the Sun's surface.",
+   "r_cap": "TRUE! LIGHTNING HEATS THE AIR TO ABOUT 30,000°C, AROUND 5 TIMES HOTTER THAN THE SUN'S SURFACE."
+  },
+  {
+   "q": "Three. Australia is wider than the Moon. True… or false?",
+   "statement": "Australia is wider than the Moon.",
+   "answer": "A",
+   "A": {
+    "emoji": "👍",
+    "label": "TRUE",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "👎",
+    "label": "FALSE",
+    "sub": ""
+   },
+   "pa": 31,
+   "r_say": "True! Australia is about four thousand kilometers across. The Moon, about three thousand five hundred.",
+   "r_cap": "TRUE! AUSTRALIA IS ABOUT 4,000 KM ACROSS. THE MOON, ABOUT 3,500 KM."
+  },
+  {
+   "q": "Four. Old windows are thicker at the bottom because glass flows. True… or false?",
+   "statement": "Old windows are thicker at the bottom because glass flows.",
+   "answer": "B",
+   "A": {
+    "emoji": "👍",
+    "label": "TRUE",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "👎",
+    "label": "FALSE",
+    "sub": ""
+   },
+   "pa": 57,
+   "r_say": "False! Old glass was made uneven, and builders put the thick edge down. Glass doesn't flow.",
+   "r_cap": "FALSE! OLD GLASS WAS MADE UNEVEN, AND BUILDERS PUT THE THICK EDGE DOWN. GLASS DOESN'T FLOW."
+  },
+  {
+   "q": "Last one. Sunlight takes about eight minutes to reach Earth. True… or false?",
+   "statement": "Sunlight takes about 8 minutes to reach Earth.",
+   "answer": "A",
+   "A": {
+    "emoji": "👍",
+    "label": "TRUE",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "👎",
+    "label": "FALSE",
+    "sub": ""
+   },
+   "pa": 54,
+   "r_say": "True! The sunlight you see right now left the Sun about eight minutes ago.",
+   "r_cap": "TRUE! THE SUNLIGHT YOU SEE RIGHT NOW LEFT THE SUN ABOUT 8 MINUTES AGO."
+  }
+ ],
+ "outro": [
+  {
+   "say": "What's your score? Comment three, four, or a perfect five.",
+   "cap": "WHAT'S YOUR SCORE? COMMENT 3, 4, OR A PERFECT 5."
+  },
+  {
+   "say": "New quiz every day at this time. Subscribe, and you decide.",
+   "cap": "NEW QUIZ EVERY DAY AT THIS TIME. SUBSCRIBE, AND YOU DECIDE."
+  }
+ ],
+ "end_big": "WHAT'S YOUR SCORE?",
+ "end_cta": "COMMENT 3, 4 OR 5!",
+ "end_follow": "SUBSCRIBE · YOU DECIDE"
+}
