@@ -1,0 +1,424 @@
+{
+ "phrases": [
+  "Marcos saluda desde un tren que no existe.",
+  "Trece vueltas del mismo martes: siete y catorce, uno de diciembre.",
+  "Cada vez que Daniel se duerme, el día se reinicia… y alguien desaparece.",
+  "Marcos fue el primero. Solo Lucía, su hermana, le recuerda.",
+  "Esta vez decidió el bucle: Daniel velaría con el reloj.",
+  "A medianoche bajó con Irene a la estación abandonada.",
+  "A las tres y treinta y tres, las vías temblaron.",
+  "Llegó un tren con las ventanas encendidas.",
+  "Dentro iban los desaparecidos, inmóviles.",
+  "Y en la última ventana, Marcos le saludaba.",
+  "Las puertas se abrieron. Si sube, quizá encuentre a Marcos.",
+  "Si espera despierto, quizá rompa el bucle… y el tren no vuelva.",
+  "Ya sois noventa y ocho recuerdos de Marcos.",
+  "Dos más, y estará más cerca de volver.",
+  "¿Debe Daniel SUBIR al tren…",
+  "o ESPERAR con el reloj?",
+  "Escribe SUBIR o ESPERAR en los comentarios.",
+  "Aprovecha ahora que hay pocos votos: tu voto puede decidir la historia.",
+  "Mañana, una radio vieja dirá su nombre… con voz conocida."
+ ],
+ "scenes": [
+  {
+   "type": "beat",
+   "at": 0,
+   "bg": "metro",
+   "dim": 0.15,
+   "chars": [
+    {
+     "who": "pax1",
+     "x": 190,
+     "s": 0.76,
+     "pose": "stand",
+     "expr": "neutral",
+     "look": 1,
+     "ghost": 0.45
+    },
+    {
+     "who": "pax2",
+     "x": 890,
+     "s": 0.76,
+     "pose": "stand",
+     "expr": "neutral",
+     "look": -1,
+     "ghost": 0.45
+    },
+    {
+     "who": "marcos",
+     "x": 540,
+     "s": 0.84,
+     "pose": "wave",
+     "expr": "happy",
+     "look": 0,
+     "ghost": 0.85
+    }
+   ],
+   "props": [
+    {
+     "kind": "flash",
+     "at": 0
+    },
+    {
+     "kind": "pill",
+     "x": 540,
+     "y": 1140,
+     "at": [
+      0,
+      3
+     ],
+     "text": "UN TREN QUE NO EXISTE",
+     "color": "red",
+     "size": 38
+    }
+   ]
+  },
+  {
+   "type": "wake",
+   "at": 1,
+   "badge": "× 13",
+   "badge_at": [
+    1,
+    0
+   ]
+  },
+  {
+   "type": "loop",
+   "at": 2,
+   "sleep_at": [
+    2,
+    4
+   ],
+   "spin_at": [
+    2,
+    7
+   ],
+   "vanish_at": [
+    2,
+    11
+   ]
+  },
+  {
+   "type": "recap",
+   "at": 3,
+   "vanish_at": [
+    3,
+    1
+   ],
+   "lucia_at": [
+    3,
+    5
+   ]
+  },
+  {
+   "type": "voted",
+   "at": 4,
+   "check_at": [
+    4,
+    5
+   ],
+   "sub_at": "+1.2"
+  },
+  {
+   "type": "beat",
+   "at": 5,
+   "bg": "station",
+   "dust": true,
+   "dim": 0.25,
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 270,
+     "s": 0.78,
+     "pose": "stand",
+     "expr": "worried",
+     "look": 1,
+     "enter_at": 5,
+     "from": -160
+    },
+    {
+     "who": "irene",
+     "x": 800,
+     "s": 0.8,
+     "pose": "think",
+     "expr": "worried",
+     "look": -1,
+     "appear_at": [
+      5,
+      4
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "pill",
+     "x": 540,
+     "y": 1140,
+     "at": [
+      5,
+      1
+     ],
+     "text": "MEDIANOCHE",
+     "color": "cyan",
+     "size": 38,
+     "until": [
+      5,
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 6,
+   "bg": "station",
+   "dim": 0.4,
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 220,
+     "s": 0.76,
+     "pose": "stand",
+     "expr": "surprised",
+     "look": 1
+    },
+    {
+     "who": "irene",
+     "x": 420,
+     "s": 0.78,
+     "pose": "stand",
+     "expr": "worried",
+     "look": 1
+    }
+   ],
+   "props": [
+    {
+     "kind": "flash",
+     "at": [
+      6,
+      7
+     ]
+    },
+    {
+     "kind": "pill",
+     "x": 540,
+     "y": 1140,
+     "at": [
+      6,
+      8
+     ],
+     "text": "LAS VÍAS TIEMBLAN",
+     "color": "red",
+     "size": 38,
+     "until": 7
+    },
+    {
+     "kind": "flash",
+     "at": 7
+    },
+    {
+     "kind": "exclaim",
+     "x": 770,
+     "y": 560,
+     "at": 7
+    },
+    {
+     "kind": "pill",
+     "x": 540,
+     "y": 1140,
+     "at": [
+      7,
+      1
+     ],
+     "text": "VENTANAS ENCENDIDAS",
+     "color": "amber",
+     "size": 38
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 8,
+   "bg": "metro",
+   "dim": 0.35,
+   "chars": [
+    {
+     "who": "madre",
+     "x": 180,
+     "s": 0.76,
+     "pose": "stand",
+     "expr": "neutral",
+     "look": 1,
+     "ghost": 0.5
+    },
+    {
+     "who": "cw3",
+     "x": 450,
+     "s": 0.76,
+     "pose": "stand",
+     "expr": "neutral",
+     "look": 1,
+     "ghost": 0.5
+    },
+    {
+     "who": "marcos",
+     "x": 820,
+     "s": 0.82,
+     "pose": "wave",
+     "expr": "happy",
+     "look": -1,
+     "appear_at": 9,
+     "label": "MARCOS",
+     "label_color": "amber",
+     "label_size": 72,
+     "label_y": 480
+    }
+   ],
+   "props": [
+    {
+     "kind": "pill",
+     "x": 540,
+     "y": 1140,
+     "at": [
+      8,
+      1
+     ],
+     "text": "LOS DESAPARECIDOS",
+     "color": "grey",
+     "size": 38
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 10,
+   "bg": "station",
+   "dim": 0.2,
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 280,
+     "s": 0.8,
+     "pose": "think",
+     "expr": "thinking",
+     "look": 1
+    }
+   ],
+   "props": [
+    {
+     "kind": "flash",
+     "at": 10
+    },
+    {
+     "kind": "pill",
+     "x": 540,
+     "y": 1140,
+     "at": [
+      10,
+      2
+     ],
+     "text": "LAS PUERTAS SE ABREN",
+     "color": "cyan",
+     "size": 38,
+     "until": 11
+    },
+    {
+     "kind": "clock",
+     "x": 760,
+     "y": 820,
+     "at": 11,
+     "text": "3:34",
+     "color": "amber"
+    },
+    {
+     "kind": "pill",
+     "x": 540,
+     "y": 1140,
+     "at": [
+      11,
+      9
+     ],
+     "text": "¿Y SI NO VUELVE?",
+     "color": "red",
+     "size": 38
+    }
+   ]
+  },
+  {
+   "type": "memories",
+   "at": 12,
+   "count": 98,
+   "goal": 100,
+   "goal_at": 13,
+   "rule1": "1 SEGUIDOR",
+   "rule2": "= 1 RECUERDO",
+   "follow": "+ SEGUIR"
+  },
+  {
+   "type": "choice",
+   "at": 14,
+   "b_at": 15,
+   "vote_at": 16,
+   "tom_at": 17
+  },
+  {
+   "type": "sleep",
+   "at": 18,
+   "sink_at": "+0.5",
+   "next_at": [
+    18,
+    4
+   ]
+  }
+ ],
+ "texts": {
+  "marcos": "MARCOS",
+  "lucia": "LUCÍA",
+  "remembers": "LE RECUERDA",
+  "date_small": "1 dic.",
+  "date_big": "Martes, 1 dic.",
+  "q": "¿QUÉ HACE DANIEL?",
+  "vote": "¡VOTA EN COMENTARIOS!",
+  "tom": "¡TU VOTO DECIDE!",
+  "chose": "DECIDIÓ EL BUCLE",
+  "chosen": "a",
+  "a1": "DANIEL",
+  "a1s": [
+   "Daniel vela",
+   "con el reloj"
+  ],
+  "b1": "IRENE",
+  "b1s": [
+   "Irene lo intenta",
+   "otra vez"
+  ],
+  "sister": "DANIEL VELA EL RELOJ",
+  "ep_next": "EPISODIO 13 · MAÑANA",
+  "a_word": "SUBIR",
+  "a_sub": [
+   "Subir al tren",
+   "de Marcos"
+  ],
+  "b_word": "ESPERAR",
+  "b_sub": [
+   "Esperar despierto",
+   "con el reloj"
+  ],
+  "luq": "¿LUCÍA?",
+  "ep3": "EPISODIO 13 · MAÑANA"
+ },
+ "lang": "es",
+ "episode": 12,
+ "title": "REINICIO",
+ "hud": "EPISODIO 12  ·  BUCLE 13",
+ "hud_color": "red",
+ "voice": "em_alex",
+ "kokoro_lang": "es",
+ "speed": 1.0,
+ "output_name": "REINICIO_ep12_es.mp4",
+ "options": [
+  "SUBIR",
+  "ESPERAR"
+ ]
+}
