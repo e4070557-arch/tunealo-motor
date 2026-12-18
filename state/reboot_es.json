@@ -1,5 +1,5 @@
 {
- "ep_published": 11,
+ "ep_published": 12,
  "history": [
   {
    "ep": 1,
@@ -198,6 +198,19 @@
     0,
     0
    ]
+  },
+  {
+   "ep": 12,
+   "date": "2026-12-18",
+   "options": [
+    "SUBIR",
+    "ESPERAR"
+   ],
+   "title": "Reinicio -- CAP 12 -- El tren de las 3:33",
+   "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-motor/main/reboot/videos/ep12/REINICIO_ep12_es.mp4",
+   "winner_letter": null,
+   "tiktok_id": null,
+   "youtube_id": null
   }
  ]
 }
