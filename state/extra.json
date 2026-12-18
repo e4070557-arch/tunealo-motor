@@ -1,10 +1,10 @@
 {
  "counters": {
   "race": 2,
-  "multiball": 8,
+  "multiball": 9,
   "queprefieres": 6,
   "verdadmentira": 5,
-  "qc": 1,
+  "qc": 2,
   "divulgacion": 1
  },
  "history": [
@@ -1120,6 +1120,136 @@
     "duration": 69.5
    },
    "notes": "Solo EN (OPERACION_EN). ARENA blade (2 sierras; el más antiguo sin usar, s03), CAP 800, THEME sunset. NO PROGRAMADO: esta ejecución no tenía acceso de escritura a e4070557-arch/tunealo-videos (la tarea no lo tiene añadido; push denegado por el proxy) y uploads.buffer.com está bloqueado en la red, así que el mp4 no llegó a Buffer. Vídeo enviado al usuario como archivo para subirlo a mano."
+  },
+  {
+   "date": "2026-12-18",
+   "slot": "15:30",
+   "format": "qc",
+   "folder": "polls/qc02",
+   "nn": 2,
+   "theme": "candy",
+   "layout": "split",
+   "titles": {
+    "es": "¿Un millón hoy o 1.000 € al mes de por vida?"
+   },
+   "urls": {
+    "es": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/polls/QPCORTO_02_es.mp4"
+   },
+   "buffer_ids": [
+    "6b24f48687fe2d6a447bf21f"
+   ],
+   "details": {
+    "questions": [
+     "un millón de euros hoy o mil euros al mes toda la vida"
+    ],
+    "intro_say": "Dos fortunas. Solo te llevas una.",
+    "title": "DINERO PARA SIEMPRE",
+    "intro_big": "¿CUÁL COBRAS?",
+    "intro_small": "SIN TRAMPAS",
+    "emoji": "💸",
+    "pa": 53,
+    "duration": 14.7
+   },
+   "notes": "Programado en Buffer solo en TikTok TuDecides a las 15:30. check_opening ahora también compara con los qc (antes 'qc' no estaba en POLL_FORMATS)."
+  },
+  {
+   "date": "2026-12-18",
+   "slot": "21:00",
+   "format": "multiball",
+   "folder": "satisfying/s09",
+   "nn": 9,
+   "theme": "ocean",
+   "theme_en": "neon",
+   "titles": {
+    "es": "El pentágono que pincha: cada toque la duplica ¿llega a 500? #satisfying",
+    "en": "The spiky hexagon: one ball, one spiky wall… can it become 800? #satisfying"
+   },
+   "hooks": {
+    "es": {
+     "title": "EL PENTÁGONO QUE PINCHA",
+     "sub": "UN SOLO LADO PINCHA… ¿LLEGARÁ A 500?",
+     "end1": "¿OTRA VUELTA?"
+    },
+    "en": {
+     "title": "THE SPIKY HEXAGON",
+     "sub": "ONE SPIKY WALL… CAN ONE BALL BECOME 800?",
+     "end1": "ONE MORE SPIN?"
+    }
+   },
+   "urls": {
+    "es": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/satisfying/MULTIPLICA_09_es.mp4",
+    "en": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/satisfying/MULTIPLY_09_en.mp4"
+   },
+   "buffer_ids": [
+    "6b24f4864242b7afb63cab93",
+    "6b24f48787fe2d6a447bf22c",
+    "6b24f48793eccca857c4580c"
+   ],
+   "details": {
+    "seed": 0,
+    "day_seed": 61227,
+    "params": {
+     "CAP": 500,
+     "BR": 14.24,
+     "OMEGA": 1.5,
+     "SPAN": 0.767944870877505,
+     "COOL": 0.61474495266206,
+     "DEEP": 14.640217802564884,
+     "NCRUSH": 1,
+     "HUE0": 0.3929524112293259,
+     "KICK": 764.783654616571,
+     "ARENA": "poly",
+     "NSIDES": 5,
+     "SPIKED": 1,
+     "NBLADE": 1,
+     "NPEG": 4,
+     "PRING": 0.55,
+     "PEGR": 28.0,
+     "CPEG": 0,
+     "NPINZ": 1,
+     "PER": 2.0,
+     "AMAX": 1.0471975511965976,
+     "NPIST": 3,
+     "PD": 242.00000000000003,
+     "HR": 62.0,
+     "GH": 1250.0,
+     "SWIRL": 0.32
+    },
+    "t_cap": 61.11666666666667,
+    "duration": 69.37,
+    "seed_en": 0,
+    "day_seed_en": 69146,
+    "params_en": {
+     "CAP": 800,
+     "BR": 12.09,
+     "OMEGA": 1.5,
+     "SPAN": 0.767944870877505,
+     "COOL": 0.36242616532205074,
+     "DEEP": 24.83264416630247,
+     "NCRUSH": 1,
+     "HUE0": 0.8465028549019482,
+     "KICK": 692.7989520664141,
+     "ARENA": "poly",
+     "NSIDES": 6,
+     "SPIKED": 1,
+     "NBLADE": 1,
+     "NPEG": 4,
+     "PRING": 0.55,
+     "PEGR": 28.0,
+     "CPEG": 0,
+     "NPINZ": 1,
+     "PER": 2.0,
+     "AMAX": 1.0471975511965976,
+     "NPIST": 3,
+     "PD": 242.00000000000003,
+     "HR": 62.0,
+     "GH": 1250.0,
+     "SWIRL": 0.32
+    },
+    "t_cap_en": 62.4625,
+    "duration_en": 70.0
+   },
+   "notes": "ARENA poly (el que más tiempo llevaba sin usarse, s04). ES: pentágono, CAP 500, THEME ocean. EN: hexágono, CAP 800, THEME neon (simulación distinta). Programado 21:00: TikTok TuDecides, YouTube TuDecides, YouTube YouDecide. TikTok YouDecide no está en Buffer (límite de 3 canales)."
   }
  ]
 }

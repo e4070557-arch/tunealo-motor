@@ -1,0 +1,15 @@
+{
+ "lang": "es", "voice": "em_alex", "kokoro_lang": "es", "speed": 1.07, "theme": "candy",
+ "output_name": "QPCORTO_02_es.mp4",
+ "title": "DINERO PARA SIEMPRE", "q_label": "ELIGE YA", "or": "O", "fake_note": "*encuesta ficticia",
+ "intro": {"say": "Dos fortunas. Solo te llevas una.",
+           "cap": "DOS FORTUNAS. SOLO TE LLEVAS UNA.",
+           "big": "¿CUÁL COBRAS?", "small": "SIN TRAMPAS", "emoji": "💸", "layout": "split"},
+ "questions": [
+  {"q": "¿Un millón de euros hoy mismo… o mil euros al mes toda tu vida?",
+   "A": {"emoji": "💶", "label": "1 MILLÓN HOY", "sub": "DE GOLPE"}, "B": {"emoji": "🏦", "label": "1.000 € AL MES", "sub": "TODA LA VIDA"},
+   "pa": 53, "r_say": "Cincuenta y tres por ciento: el millón de golpe.", "r_cap": "53%: EL MILLÓN DE GOLPE."}
+ ],
+ "outro": [{"say": "¿Y tú cuál cobras? Escribe A o B.", "cap": "¿Y TÚ CUÁL COBRAS? ESCRIBE A O B."}],
+ "end_big": "¿A O B?", "end_cta": "¡COMÉNTALO ABAJO!", "end_follow": "TÚ DECIDES"
+}

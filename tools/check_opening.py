@@ -27,7 +27,7 @@ OPENING_TIMES = (0.2, 1.0, 2.0, 3.0)
 CROP = (0, 400, 1080, 1290)
 SMALL = (54, 45)
 MIN_DIFF = 0.10
-POLL_FORMATS = ("queprefieres", "verdadmentira")
+POLL_FORMATS = ("queprefieres", "verdadmentira", "qc")   # qc: TikTok corto de las 15:30 (desde el 18-12 también se compara)
 
 
 def norm(s):
