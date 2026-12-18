@@ -32,3 +32,7 @@ cohete/episodes/*/*.mp4
 cohete/episodes/*/*.mp3
 cohete/episodes/*/*.wav
 cohete/__pycache__/
+satisfying/*/en/*.mp4
+satisfying/*/en/*.mp3
+satisfying/*/en/*.npz
+satisfying/*/en/out_*/
