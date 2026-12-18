@@ -1,0 +1,140 @@
+{
+ "segments": [
+  {
+   "kind": "intro",
+   "say": "Six tough calls and no skipping. Let's see if you think like the crowd… or against it.",
+   "cap": "SIX TOUGH CALLS AND NO SKIPPING. LET'S SEE IF YOU THINK LIKE THE CROWD… OR AGAINST IT.",
+   "gap": 0.6,
+   "start": 0.0,
+   "end": 4.391
+  },
+  {
+   "kind": "q",
+   "n": 0,
+   "say": "One. Live in a treehouse… or on a houseboat?",
+   "cap": "ONE. LIVE IN A TREEHOUSE… OR ON A HOUSEBOAT?",
+   "gap": 2.8,
+   "start": 4.991,
+   "end": 7.209
+  },
+  {
+   "kind": "r",
+   "n": 0,
+   "say": "Fifty-one percent: the treehouse, just barely.",
+   "cap": "51%: THE TREEHOUSE, JUST BARELY.",
+   "gap": 0.75,
+   "start": 10.009,
+   "end": 12.467
+  },
+  {
+   "kind": "q",
+   "n": 1,
+   "say": "Two. Hiccups for a whole day… or brain freeze with every sip?",
+   "cap": "TWO. HICCUPS FOR A WHOLE DAY… OR BRAIN FREEZE WITH EVERY SIP?",
+   "gap": 2.8,
+   "start": 13.217,
+   "end": 16.573
+  },
+  {
+   "kind": "r",
+   "n": 1,
+   "say": "Sixty-two percent took brain freeze. A whole day of hiccups? No thanks.",
+   "cap": "62% TOOK BRAIN FREEZE. A WHOLE DAY OF HICCUPS? NO THANKS.",
+   "gap": 0.75,
+   "start": 19.373,
+   "end": 23.439
+  },
+  {
+   "kind": "q",
+   "n": 2,
+   "say": "Three. Always win at board games… or always pick the fastest checkout line?",
+   "cap": "THREE. ALWAYS WIN AT BOARD GAMES… OR ALWAYS PICK THE FASTEST CHECKOUT LINE?",
+   "gap": 2.8,
+   "start": 24.189,
+   "end": 28.347
+  },
+  {
+   "kind": "r",
+   "n": 2,
+   "say": "Fifty-four percent: the fastest line, every single time.",
+   "cap": "54%: THE FASTEST LINE, EVERY SINGLE TIME.",
+   "gap": 0.75,
+   "start": 31.147,
+   "end": 34.467
+  },
+  {
+   "kind": "q",
+   "n": 3,
+   "say": "Four. Explore a jungle nobody has mapped… or an ice cave in the Arctic?",
+   "cap": "FOUR. EXPLORE A JUNGLE NOBODY HAS MAPPED… OR AN ICE CAVE IN THE ARCTIC?",
+   "gap": 2.8,
+   "start": 35.217,
+   "end": 39.405
+  },
+  {
+   "kind": "r",
+   "n": 3,
+   "say": "Fifty-three percent: into the jungle.",
+   "cap": "53%: INTO THE JUNGLE.",
+   "gap": 0.75,
+   "start": 42.205,
+   "end": 44.185
+  },
+  {
+   "kind": "q",
+   "n": 4,
+   "say": "Five. Super strength… or perfect night vision?",
+   "cap": "FIVE. SUPER STRENGTH… OR PERFECT NIGHT VISION?",
+   "gap": 2.8,
+   "start": 44.935,
+   "end": 47.572
+  },
+  {
+   "kind": "r",
+   "n": 4,
+   "say": "No contest: super strength wins with sixty-four percent.",
+   "cap": "NO CONTEST: SUPER STRENGTH WINS WITH 64%.",
+   "gap": 0.75,
+   "start": 50.372,
+   "end": 53.707
+  },
+  {
+   "kind": "q",
+   "n": 5,
+   "say": "And the last one. A suitcase that packs itself… or an umbrella that opens the second it rains?",
+   "cap": "AND THE LAST ONE. A SUITCASE THAT PACKS ITSELF… OR AN UMBRELLA THAT OPENS THE SECOND IT RAINS?",
+   "gap": 2.8,
+   "start": 54.457,
+   "end": 59.87
+  },
+  {
+   "kind": "r",
+   "n": 5,
+   "say": "Fifty-seven percent: the suitcase that packs itself.",
+   "cap": "57%: THE SUITCASE THAT PACKS ITSELF.",
+   "gap": 0.75,
+   "start": 62.67,
+   "end": 65.564
+  },
+  {
+   "kind": "outro",
+   "n": 0,
+   "say": "Count how many times you went with the crowd, and drop that number in the comments, zero to six.",
+   "cap": "COUNT HOW MANY TIMES YOU WENT WITH THE CROWD, AND DROP THAT NUMBER IN THE COMMENTS, 0 TO 6.",
+   "gap": 0.45,
+   "start": 66.314,
+   "end": 71.249
+  },
+  {
+   "kind": "outro",
+   "n": 1,
+   "say": "Follow for a new set tomorrow: here, you decide.",
+   "cap": "FOLLOW FOR A NEW SET TOMORROW: HERE, YOU DECIDE.",
+   "gap": 0.45,
+   "start": 71.699,
+   "end": 74.237
+  }
+ ],
+ "duration": 74.838,
+ "boundaries_without_pause": []
+}

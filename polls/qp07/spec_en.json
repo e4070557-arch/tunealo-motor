@@ -1,0 +1,32 @@
+{
+ "lang": "en", "voice": "am_adam", "kokoro_lang": "en-us", "speed": 1.0, "theme": "space",
+ "output_name": "WOULDYOURATHER_07_en.mp4",
+ "title": "NO SKIPPING ALLOWED", "q_label": "CALL {n}/6", "or": "OR", "fake_note": "*made-up poll",
+ "intro": {"say": "Six tough calls and no skipping. Let's see if you think like the crowd… or against it.",
+           "cap": "SIX TOUGH CALLS AND NO SKIPPING. LET'S SEE IF YOU THINK LIKE THE CROWD… OR AGAINST IT.",
+           "big": "6 TOUGH CALLS", "small": "ARE YOU WITH THE CROWD?", "emoji": "🧭", "layout": "spotlight"},
+ "questions": [
+  {"q": "One. Live in a treehouse… or on a houseboat?",
+   "A": {"emoji": "🌳", "label": "TREEHOUSE", "sub": ""}, "B": {"emoji": "🚤", "label": "HOUSEBOAT", "sub": ""},
+   "pa": 51, "r_say": "Fifty-one percent: the treehouse, just barely.", "r_cap": "51%: THE TREEHOUSE, JUST BARELY."},
+  {"q": "Two. Hiccups for a whole day… or brain freeze with every sip?",
+   "A": {"emoji": "🥴", "label": "HICCUPS ALL DAY", "sub": ""}, "B": {"emoji": "🧊", "label": "BRAIN FREEZE", "sub": "EVERY SIP"},
+   "pa": 38, "r_say": "Sixty-two percent took brain freeze. A whole day of hiccups? No thanks.", "r_cap": "62% TOOK BRAIN FREEZE. A WHOLE DAY OF HICCUPS? NO THANKS."},
+  {"q": "Three. Always win at board games… or always pick the fastest checkout line?",
+   "A": {"emoji": "🎲", "label": "BOARD GAME CHAMP", "sub": ""}, "B": {"emoji": "🛒", "label": "FASTEST LINE", "sub": "EVERY TIME"},
+   "pa": 46, "r_say": "Fifty-four percent: the fastest line, every single time.", "r_cap": "54%: THE FASTEST LINE, EVERY SINGLE TIME."},
+  {"q": "Four. Explore a jungle nobody has mapped… or an ice cave in the Arctic?",
+   "A": {"emoji": "🌴", "label": "WILD JUNGLE", "sub": "UNMAPPED"}, "B": {"emoji": "❄", "label": "ARCTIC ICE CAVE", "sub": ""},
+   "pa": 53, "r_say": "Fifty-three percent: into the jungle.", "r_cap": "53%: INTO THE JUNGLE."},
+  {"q": "Five. Super strength… or perfect night vision?",
+   "A": {"emoji": "💪", "label": "SUPER STRENGTH", "sub": ""}, "B": {"emoji": "🦉", "label": "NIGHT VISION", "sub": ""},
+   "pa": 64, "r_say": "No contest: super strength wins with sixty-four percent.", "r_cap": "NO CONTEST: SUPER STRENGTH WINS WITH 64%."},
+  {"q": "And the last one. A suitcase that packs itself… or an umbrella that opens the second it rains?",
+   "A": {"emoji": "🧳", "label": "SELF-PACKING BAG", "sub": ""}, "B": {"emoji": "☂", "label": "SMART UMBRELLA", "sub": "OPENS BY ITSELF"},
+   "pa": 57, "r_say": "Fifty-seven percent: the suitcase that packs itself.", "r_cap": "57%: THE SUITCASE THAT PACKS ITSELF."}
+ ],
+ "outro": [{"say": "Count how many times you went with the crowd, and drop that number in the comments, zero to six.",
+            "cap": "COUNT HOW MANY TIMES YOU WENT WITH THE CROWD, AND DROP THAT NUMBER IN THE COMMENTS, 0 TO 6."},
+           {"say": "Follow for a new set tomorrow: here, you decide.", "cap": "FOLLOW FOR A NEW SET TOMORROW: HERE, YOU DECIDE."}],
+ "end_big": "WITH THE CROWD?", "end_cta": "SCORE IN THE COMMENTS!", "end_follow": "FOLLOW · YOU DECIDE"
+}

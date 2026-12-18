@@ -1,8 +1,8 @@
 {
  "counters": {
   "race": 2,
-  "multiball": 9,
-  "queprefieres": 6,
+  "multiball": 10,
+  "queprefieres": 7,
   "verdadmentira": 5,
   "qc": 2,
   "divulgacion": 1
@@ -1250,6 +1250,118 @@
     "duration_en": 70.0
    },
    "notes": "ARENA poly (el que más tiempo llevaba sin usarse, s04). ES: pentágono, CAP 500, THEME ocean. EN: hexágono, CAP 800, THEME neon (simulación distinta). Programado 21:00: TikTok TuDecides, YouTube TuDecides, YouTube YouDecide. TikTok YouDecide no está en Buffer (límite de 3 canales)."
+  },
+  {
+   "date": "2026-12-18",
+   "slot": "13:00-en",
+   "format": "queprefieres",
+   "folder": "polls/qp07",
+   "nn": 7,
+   "theme": "space",
+   "layout": "spotlight",
+   "titles": {
+    "en": "Would You Rather quiz: 6 tough choices, no skipping 🧭 Do you think like the crowd?"
+   },
+   "hooks": {
+    "en": {
+     "title": "NO SKIPPING ALLOWED",
+     "big": "6 TOUGH CALLS",
+     "small": "ARE YOU WITH THE CROWD?",
+     "emoji": "🧭"
+    }
+   },
+   "urls": {},
+   "buffer_ids": [],
+   "scheduled": false,
+   "details": {
+    "questions": [
+     "vivir en una casa del árbol o en una casa flotante",
+     "hipo todo un día o congelación cerebral con cada sorbo",
+     "ganar siempre a los juegos de mesa o elegir siempre la cola más rápida del súper",
+     "explorar una jungla sin mapa o una cueva de hielo en el Ártico",
+     "superfuerza o visión nocturna perfecta",
+     "maleta que se hace sola o paraguas que se abre en cuanto llueve"
+    ],
+    "questions_en": [
+     "One. Live in a treehouse… or on a houseboat?",
+     "Two. Hiccups for a whole day… or brain freeze with every sip?",
+     "Three. Always win at board games… or always pick the fastest checkout line?",
+     "Four. Explore a jungle nobody has mapped… or an ice cave in the Arctic?",
+     "Five. Super strength… or perfect night vision?",
+     "And the last one. A suitcase that packs itself… or an umbrella that opens the second it rains?"
+    ],
+    "intro_say": "Six tough calls and no skipping. Let's see if you think like the crowd… or against it.",
+    "pa": [
+     51,
+     38,
+     46,
+     53,
+     64,
+     57
+    ],
+    "duration": {
+     "en": 74.84
+    },
+    "theme": "space",
+    "layout": "spotlight",
+    "voice": "am_adam"
+   },
+   "notes": "opening_ok true a la primera (spotlight+space; mín. 0,115 vs vm03). Solo EN (OPERACION_EN). NO PROGRAMADO: esta ejecución no tenía acceso de escritura a e4070557-arch/tunealo-videos (no añadido a la tarea; push denegado por el proxy), uploads.buffer.com está bloqueado en la red y alojar el mp4 en una rama temporal de tunealo-motor fue bloqueado por el modo automático, así que el mp4 no llegó a Buffer. Vídeo enviado al usuario como archivo para subirlo a mano."
+  },
+  {
+   "date": "2026-12-18",
+   "slot": "18:00-en",
+   "format": "multiball",
+   "folder": "satisfying/s10",
+   "nn": 10,
+   "theme": "forest",
+   "titles": {
+    "en": "One ball vs 6 pegs: every hit splits it… when does it reach 800? #satisfying"
+   },
+   "hooks": {
+    "en": {
+     "title": "ONE BALL VS SIX PEGS",
+     "sub": "EVERY PEG HIT SPLITS IT… WHEN WILL IT HIT 800?",
+     "end1": "DID YOU GUESS IT?"
+    }
+   },
+   "urls": {},
+   "buffer_ids": [],
+   "scheduled": false,
+   "details": {
+    "seed": 4,
+    "day_seed": 61228,
+    "params": {
+     "CAP": 800,
+     "BR": 13.0,
+     "OMEGA": 1.2289453170672175,
+     "SPAN": 0.767944870877505,
+     "COOL": 1.2009472846984872,
+     "DEEP": 7.494084140637002,
+     "NCRUSH": 1,
+     "HUE0": 0.38157495401536934,
+     "KICK": 741.4747471985651,
+     "ARENA": "pegs",
+     "NSIDES": 6,
+     "SPIKED": 1,
+     "NBLADE": 1,
+     "NPEG": 5,
+     "PRING": 0.6702646869744753,
+     "PEGR": 29.82634455186797,
+     "CPEG": 1,
+     "NPINZ": 1,
+     "PER": 2.0,
+     "AMAX": 1.0471975511965976,
+     "NPIST": 3,
+     "PD": 242.00000000000003,
+     "HR": 62.0,
+     "GH": 1250.0,
+     "SWIRL": 0.32
+    },
+    "t_cap": 54.21666666666667,
+    "duration": 62.47
+   },
+   "notes": "ARENA pegs (el que más tiempo llevaba sin usarse, s05; 5 pivotes orbitando + 1 fijo en el centro), CAP 800, THEME forest. Solo EN (OPERACION_EN). NO PROGRAMADO: esta ejecución no tenía acceso de escritura a e4070557-arch/tunealo-videos (no añadido a la tarea; push denegado por el proxy), uploads.buffer.com está bloqueado en la red y alojar el mp4 en una rama temporal de tunealo-motor fue bloqueado por el modo automático, así que el mp4 no llegó a Buffer. Vídeo enviado al usuario como archivo para subirlo a mano."
   }
  ]
 }
