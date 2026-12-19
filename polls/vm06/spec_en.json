@@ -1,0 +1,126 @@
+{
+ "mode": "tf",
+ "lang": "en",
+ "voice": "am_adam",
+ "kokoro_lang": "en-us",
+ "speed": 1.05,
+ "theme": "ocean",
+ "output_name": "TRUEORFALSE_06_en.mp4",
+ "title": "BODY MYTH BUSTERS",
+ "q_label": "CLAIM {n}/5",
+ "or": "OR",
+ "fake_note": "*made-up percentages",
+ "intro": {
+  "say": "Your own body is stranger than you think. Five claims, some are total myths. How many can you call?",
+  "cap": "YOUR OWN BODY IS STRANGER THAN YOU THINK. 5 CLAIMS, SOME ARE TOTAL MYTHS. HOW MANY CAN YOU CALL?",
+  "big": "HUMAN BODY QUIZ",
+  "small": "MYTH OR FACT? YOU CALL IT",
+  "emoji": "🦴",
+  "layout": "rings"
+ },
+ "questions": [
+  {
+   "q": "One. Babies are born with more bones than adults have. True… or false?",
+   "statement": "Babies are born with more bones than adults have.",
+   "answer": "A",
+   "A": {
+    "emoji": "👍",
+    "label": "TRUE",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "👎",
+    "label": "FALSE",
+    "sub": ""
+   },
+   "pa": 34,
+   "r_say": "True! A newborn has around three hundred bones. Many fuse as we grow, so adults have two hundred and six.",
+   "r_cap": "TRUE! A NEWBORN HAS AROUND 300 BONES. MANY FUSE AS WE GROW, SO ADULTS END UP WITH 206."
+  },
+  {
+   "q": "Two. Shaving makes your hair grow back thicker. True… or false?",
+   "statement": "Shaving makes hair grow back thicker.",
+   "answer": "B",
+   "A": {
+    "emoji": "👍",
+    "label": "TRUE",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "👎",
+    "label": "FALSE",
+    "sub": ""
+   },
+   "pa": 61,
+   "r_say": "False! Sixty-one percent fell for it. Shaving cuts the hair at a blunt tip, so it feels coarse, but it is not thicker.",
+   "r_cap": "FALSE! 61% FELL FOR IT. SHAVING CUTS HAIR AT A BLUNT TIP, SO IT FEELS COARSE, BUT IT'S NOT THICKER."
+  },
+  {
+   "q": "Three. Your heart beats about one hundred thousand times a day. True… or false?",
+   "statement": "Your heart beats about 100,000 times a day.",
+   "answer": "A",
+   "A": {
+    "emoji": "👍",
+    "label": "TRUE",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "👎",
+    "label": "FALSE",
+    "sub": ""
+   },
+   "pa": 42,
+   "r_say": "True! At around seventy beats a minute, that adds up to roughly one hundred thousand beats every single day.",
+   "r_cap": "TRUE! AT AROUND 70 BEATS A MINUTE, THAT'S ROUGHLY 100,000 BEATS EVERY SINGLE DAY."
+  },
+  {
+   "q": "Four. Swallowed gum stays in your stomach for seven years. True… or false?",
+   "statement": "Swallowed gum stays in your stomach for 7 years.",
+   "answer": "B",
+   "A": {
+    "emoji": "👍",
+    "label": "TRUE",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "👎",
+    "label": "FALSE",
+    "sub": ""
+   },
+   "pa": 47,
+   "r_say": "False! Your body can't digest gum, but it simply passes through in a few days.",
+   "r_cap": "FALSE! YOUR BODY CAN'T DIGEST GUM, BUT IT PASSES THROUGH IN A FEW DAYS."
+  },
+  {
+   "q": "Last one. Cracking your knuckles causes arthritis. True… or false?",
+   "statement": "Cracking your knuckles causes arthritis.",
+   "answer": "B",
+   "A": {
+    "emoji": "👍",
+    "label": "TRUE",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "👎",
+    "label": "FALSE",
+    "sub": ""
+   },
+   "pa": 66,
+   "r_say": "False! The pop is just gas bubbles in the joint fluid. Studies have found no link between knuckle cracking and arthritis.",
+   "r_cap": "FALSE! THE POP IS JUST GAS BUBBLES IN THE JOINT FLUID. STUDIES FOUND NO LINK TO ARTHRITIS."
+  }
+ ],
+ "outro": [
+  {
+   "say": "So, how many did you call right? Comment your score, from zero to five.",
+   "cap": "SO, HOW MANY DID YOU CALL RIGHT? COMMENT YOUR SCORE, 0 TO 5."
+  },
+  {
+   "say": "A new quiz drops every day. Subscribe, and you decide.",
+   "cap": "A NEW QUIZ DROPS EVERY DAY. SUBSCRIBE, AND YOU DECIDE."
+  }
+ ],
+ "end_big": "HOW MANY DID YOU GET?",
+ "end_cta": "COMMENT 0 TO 5!",
+ "end_follow": "SUBSCRIBE · YOU DECIDE"
+}

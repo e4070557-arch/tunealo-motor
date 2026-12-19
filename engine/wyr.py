@@ -4,7 +4,7 @@ usage:
   python3 engine/wyr.py POLL_DIR LANG voice    # Kokoro voice + SFX -> audio_LANG.mp3 + timing_LANG.json
   python3 engine/wyr.py POLL_DIR LANG stills   # contact sheet -> POLL_DIR/out_LANG/review.jpg
   python3 engine/wyr.py POLL_DIR LANG render   # scenes + final mp4 + ffprobe check
-POLL_DIR/spec_LANG.json: title, q_label, or, fake_note, intro{say,cap,big,small,emoji,layout: cards|stack|split|spotlight},
+POLL_DIR/spec_LANG.json: title, q_label, or, fake_note, intro{say,cap,big,small,emoji,layout: cards|stack|split|spotlight|rings},
 questions[{q, A{emoji,label,sub}, B{...}, pa (percent for A), r_say, r_cap}], outro[{say,cap}], end_*.
 """
 import json, os, re, subprocess, sys
@@ -396,6 +396,27 @@ class Intro(Scene):
         paste_center(img, e, W / 2, 1110 + 10 * np.sin(t * 2.5))
         sk = clamp((t - (SEGS[0]["start"] + 1.4)) / 0.3)
         paste_center(img, self.small, W / 2, 940, sk)
+        return img
+
+    def f_rings(self, lt, t):
+        """Concentric rings in the A/B colours ripple out from the emoji; big text on top, small text below."""
+        img = background(t)
+        layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        d = ImageDraw.Draw(layer)
+        cx, cy = W / 2, 860
+        for i in range(4, -1, -1):
+            k = ease(clamp((lt - 0.07 * i) / 0.5))
+            r = (100 + 58 * i) * k + 8 * np.sin(t * 3 + i)
+            if r < 12:
+                continue
+            col = AMBER if i % 2 == 0 else BLUE
+            d.ellipse((cx - r, cy - r, cx + r, cy + r), outline=col + (230,), width=30)
+        img.alpha_composite(layer)
+        e = scaled(self.think, 0.7 * (popk(lt, 0.15, 0.4) or 0.01))
+        paste_center(img, e, cx, cy + 8 * np.sin(t * 2.5))
+        paste_center(img, scaled(self.big, popk(t, SEGS[0]["start"] + 0.3, 0.35) or 0.01), W / 2, 440)
+        sk = clamp((t - (SEGS[0]["start"] + 1.3)) / 0.3)
+        paste_center(img, self.small, W / 2, 1250 + 20 * (1 - ease(sk)), sk)
         return img
 
     def f_spotlight(self, lt, t):

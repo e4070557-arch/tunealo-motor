@@ -1,9 +1,9 @@
 {
  "counters": {
   "race": 2,
-  "multiball": 10,
+  "multiball": 11,
   "queprefieres": 8,
-  "verdadmentira": 5,
+  "verdadmentira": 6,
   "qc": 3,
   "divulgacion": 1
  },
@@ -1468,6 +1468,122 @@
     }
    },
    "notes": "Rotación: último del hueco multiball (s09), último no-multiball divulgacion d01 → queprefieres. opening_ok solo con candy/spotlight + emoji 🔀 (cards, stack y split en retro/neon/sunset quedaban < 0,10 frente a qp02/vm01/vm02/qp04/qp05; neon/spotlight chocaba en EN con qp07). Programado 21:00 en TikTok TuDecides, YouTube TuDecides (ES) y YouTube YouDecide (EN)."
+  },
+  {
+   "date": "2026-12-19",
+   "slot": "13:00-en",
+   "format": "verdadmentira",
+   "folder": "polls/vm06",
+   "nn": 6,
+   "theme": "ocean",
+   "layout": "rings",
+   "titles": {
+    "en": "True or False quiz: 5 human body myths 🦴 Can you call all 5?"
+   },
+   "hooks": {
+    "en": {
+     "title": "BODY MYTH BUSTERS",
+     "big": "HUMAN BODY QUIZ",
+     "small": "MYTH OR FACT? YOU CALL IT",
+     "emoji": "🦴"
+    }
+   },
+   "urls": {},
+   "buffer_ids": [],
+   "scheduled": false,
+   "details": {
+    "statements": [
+     "Los bebés nacen con más huesos de los que tiene un adulto (V)",
+     "Afeitarse hace que el pelo salga más grueso (M)",
+     "El corazón late unas 100.000 veces al día (V)",
+     "El chicle tragado se queda 7 años en el estómago (M)",
+     "Crujirse los nudillos provoca artritis (M)"
+    ],
+    "statements_en": [
+     "Babies are born with more bones than adults have.",
+     "Shaving makes hair grow back thicker.",
+     "Your heart beats about 100,000 times a day.",
+     "Swallowed gum stays in your stomach for 7 years.",
+     "Cracking your knuckles causes arthritis."
+    ],
+    "answers": [
+     "A",
+     "B",
+     "A",
+     "B",
+     "B"
+    ],
+    "intro_say_en": "Your own body is stranger than you think. Five claims, some are total myths. How many can you call?",
+    "pa": [
+     34,
+     61,
+     42,
+     47,
+     66
+    ],
+    "duration": {
+     "en": 78.5
+    },
+    "theme": "ocean",
+    "layout": "rings",
+    "voice": "am_adam"
+   },
+   "notes": "Rotación 13:00-en: último qp07 (queprefieres) → verdadmentira. Layout nuevo 'rings' (anillos A/B concéntricos) añadido a engine/wyr.py: cards/stack/split/spotlight con ocean, sunset, neon y space quedaban < 0,10 frente a vm01/vm02/qp04/qp05/vm03/qp07/vm05; con rings opening_ok true (mín. 0,146 vs qp05). NO PROGRAMADO: esta ejecución no tenía acceso de escritura a e4070557-arch/tunealo-videos (no está en los repos autorizados de la tarea programada; push denegado por el proxy), uploads.buffer.com está bloqueado en la red (403) y upload_client_file no puede enviar archivos desde este cliente, así que el mp4 no llegó a Buffer. Vídeo enviado al usuario como archivo para subirlo a mano."
+  },
+  {
+   "date": "2026-12-19",
+   "slot": "18:00-en",
+   "format": "multiball",
+   "folder": "satisfying/s11",
+   "nn": 11,
+   "theme": "space",
+   "titles": {
+    "en": "Can one jaw turn 1 ball into 1,000? Every bite splits it #satisfying"
+   },
+   "hooks": {
+    "en": {
+     "title": "CAN ONE JAW MAKE 1,000?",
+     "sub": "EVERY TIME THE JAW BITES IT, IT SPLITS",
+     "end1": "HOW CLOSE WAS YOUR GUESS?"
+    }
+   },
+   "urls": {},
+   "buffer_ids": [],
+   "scheduled": false,
+   "details": {
+    "seed": 1,
+    "day_seed": 61230,
+    "params": {
+     "CAP": 1000,
+     "BR": 11.5,
+     "OMEGA": 1.4021851140572286,
+     "SPAN": 0.767944870877505,
+     "COOL": 0.9221174289930905,
+     "DEEP": 9.760145201709923,
+     "NCRUSH": 1,
+     "HUE0": 0.026182116314198423,
+     "KICK": 692.1249161574806,
+     "ARENA": "pincers",
+     "NSIDES": 6,
+     "SPIKED": 1,
+     "NBLADE": 1,
+     "NPEG": 4,
+     "PRING": 0.55,
+     "PEGR": 28.0,
+     "CPEG": 0,
+     "NPINZ": 1,
+     "PER": 2.0158043410518873,
+     "AMAX": 0.8071905579265026,
+     "NPIST": 3,
+     "PD": 242.00000000000003,
+     "HR": 62.0,
+     "GH": 1250.0,
+     "SWIRL": 0.32
+    },
+    "t_cap": 61.06666666666667,
+    "duration": 69.33
+   },
+   "notes": "ARENA pincers (el que más tiempo llevaba sin usarse, s06; 1 pinza), CAP 1000, THEME space. Solo EN (OPERACION_EN). NO PROGRAMADO: esta ejecución no tenía acceso de escritura a e4070557-arch/tunealo-videos (no está en los repos autorizados de la tarea programada; push denegado por el proxy), uploads.buffer.com está bloqueado en la red (403) y upload_client_file no puede enviar archivos desde este cliente, así que el mp4 no llegó a Buffer. Vídeo enviado al usuario como archivo para subirlo a mano."
   }
  ]
 }

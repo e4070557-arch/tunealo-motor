@@ -1,0 +1,122 @@
+{
+ "segments": [
+  {
+   "kind": "intro",
+   "say": "Your own body is stranger than you think. Five claims, some are total myths. How many can you call?",
+   "cap": "YOUR OWN BODY IS STRANGER THAN YOU THINK. 5 CLAIMS, SOME ARE TOTAL MYTHS. HOW MANY CAN YOU CALL?",
+   "gap": 0.6,
+   "start": 0.0,
+   "end": 5.137
+  },
+  {
+   "kind": "q",
+   "n": 0,
+   "say": "One. Babies are born with more bones than adults have. True… or false?",
+   "cap": "ONE. BABIES ARE BORN WITH MORE BONES THAN ADULTS HAVE. TRUE… OR FALSE?",
+   "gap": 2.8,
+   "start": 5.737,
+   "end": 9.604
+  },
+  {
+   "kind": "r",
+   "n": 0,
+   "say": "True! A newborn has around three hundred bones. Many fuse as we grow, so adults have two hundred and six.",
+   "cap": "TRUE! A NEWBORN HAS AROUND 300 BONES. MANY FUSE AS WE GROW, SO ADULTS END UP WITH 206.",
+   "gap": 0.75,
+   "start": 12.404,
+   "end": 18.421
+  },
+  {
+   "kind": "q",
+   "n": 1,
+   "say": "Two. Shaving makes your hair grow back thicker. True… or false?",
+   "cap": "TWO. SHAVING MAKES YOUR HAIR GROW BACK THICKER. TRUE… OR FALSE?",
+   "gap": 2.8,
+   "start": 19.171,
+   "end": 22.206
+  },
+  {
+   "kind": "r",
+   "n": 1,
+   "say": "False! Sixty-one percent fell for it. Shaving cuts the hair at a blunt tip, so it feels coarse, but it is not thicker.",
+   "cap": "FALSE! 61% FELL FOR IT. SHAVING CUTS HAIR AT A BLUNT TIP, SO IT FEELS COARSE, BUT IT'S NOT THICKER.",
+   "gap": 0.75,
+   "start": 25.006,
+   "end": 31.216
+  },
+  {
+   "kind": "q",
+   "n": 2,
+   "say": "Three. Your heart beats about one hundred thousand times a day. True… or false?",
+   "cap": "THREE. YOUR HEART BEATS ABOUT ONE HUNDRED THOUSAND TIMES A DAY. TRUE… OR FALSE?",
+   "gap": 2.8,
+   "start": 31.966,
+   "end": 36.107
+  },
+  {
+   "kind": "r",
+   "n": 2,
+   "say": "True! At around seventy beats a minute, that adds up to roughly one hundred thousand beats every single day.",
+   "cap": "TRUE! AT AROUND 70 BEATS A MINUTE, THAT'S ROUGHLY 100,000 BEATS EVERY SINGLE DAY.",
+   "gap": 0.75,
+   "start": 38.907,
+   "end": 44.308
+  },
+  {
+   "kind": "q",
+   "n": 3,
+   "say": "Four. Swallowed gum stays in your stomach for seven years. True… or false?",
+   "cap": "FOUR. SWALLOWED GUM STAYS IN YOUR STOMACH FOR SEVEN YEARS. TRUE… OR FALSE?",
+   "gap": 2.8,
+   "start": 45.058,
+   "end": 49.047
+  },
+  {
+   "kind": "r",
+   "n": 3,
+   "say": "False! Your body can't digest gum, but it simply passes through in a few days.",
+   "cap": "FALSE! YOUR BODY CAN'T DIGEST GUM, BUT IT PASSES THROUGH IN A FEW DAYS.",
+   "gap": 0.75,
+   "start": 51.847,
+   "end": 56.028
+  },
+  {
+   "kind": "q",
+   "n": 4,
+   "say": "Last one. Cracking your knuckles causes arthritis. True… or false?",
+   "cap": "LAST ONE. CRACKING YOUR KNUCKLES CAUSES ARTHRITIS. TRUE… OR FALSE?",
+   "gap": 2.8,
+   "start": 56.778,
+   "end": 60.363
+  },
+  {
+   "kind": "r",
+   "n": 4,
+   "say": "False! The pop is just gas bubbles in the joint fluid. Studies have found no link between knuckle cracking and arthritis.",
+   "cap": "FALSE! THE POP IS JUST GAS BUBBLES IN THE JOINT FLUID. STUDIES FOUND NO LINK TO ARTHRITIS.",
+   "gap": 0.75,
+   "start": 63.163,
+   "end": 69.67
+  },
+  {
+   "kind": "outro",
+   "n": 0,
+   "say": "So, how many did you call right? Comment your score, from zero to five.",
+   "cap": "SO, HOW MANY DID YOU CALL RIGHT? COMMENT YOUR SCORE, 0 TO 5.",
+   "gap": 0.45,
+   "start": 70.42,
+   "end": 74.154
+  },
+  {
+   "kind": "outro",
+   "n": 1,
+   "say": "A new quiz drops every day. Subscribe, and you decide.",
+   "cap": "A NEW QUIZ DROPS EVERY DAY. SUBSCRIBE, AND YOU DECIDE.",
+   "gap": 0.45,
+   "start": 74.604,
+   "end": 77.884
+  }
+ ],
+ "duration": 78.484,
+ "boundaries_without_pause": []
+}
