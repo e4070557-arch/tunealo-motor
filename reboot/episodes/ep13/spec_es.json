@@ -1,0 +1,394 @@
+{
+ "phrases": [
+  "Una radio apagada dice el nombre de Daniel.",
+  "Catorce alarmas a las siete y catorce. Siempre martes.",
+  "Si llegas hoy: cuando Daniel duerme, el día se reinicia… y alguien se borra.",
+  "El primero fue Marcos, su mejor amigo; solo Lucía le recuerda.",
+  "Esta vez decidió el bucle: Daniel esperó.",
+  "No subió. El tren se fue con Marcos dentro.",
+  "Veló toda la noche, reloj en mano.",
+  "Pero a las siete y catorce, la alarma sonó igual.",
+  "El reloj no lo decía todo.",
+  "Al menos, no faltaba nadie.",
+  "Entonces la radio se encendió sola.",
+  "Entre el ruido, una voz conocida.",
+  "«Daniel… soy Marcos. Cuantos más me recordáis, mejor me oís.»",
+  "«Necesito más recuerdos para cruzar.»",
+  "Ya sois noventa y nueve recuerdos de Marcos.",
+  "Uno más, y estará más cerca de volver.",
+  "¿Debe Daniel escuchar la RADIO…",
+  "o volver al TREN esta noche?",
+  "Escribe RADIO o TREN en los comentarios.",
+  "Aprovecha ahora que hay pocos votos: tu voto puede decidir la historia.",
+  "Mañana, un abrigo verde aparecerá donde nadie lo dejó."
+ ],
+ "scenes": [
+  {
+   "type": "radio",
+   "at": 0,
+   "badge_at": [
+    0,
+    5
+   ],
+   "text": {
+    "same": "¡DICE «DANIEL»!"
+   }
+  },
+  {
+   "type": "wake",
+   "at": 1,
+   "badge": "× 14",
+   "badge_at": [
+    1,
+    0
+   ]
+  },
+  {
+   "type": "loop",
+   "at": 2,
+   "sleep_at": [
+    2,
+    5
+   ],
+   "spin_at": [
+    2,
+    8
+   ],
+   "vanish_at": [
+    2,
+    11
+   ]
+  },
+  {
+   "type": "recap",
+   "at": 3,
+   "vanish_at": [
+    3,
+    4
+   ],
+   "lucia_at": [
+    3,
+    8
+   ]
+  },
+  {
+   "type": "voted",
+   "at": 4,
+   "check_at": [
+    4,
+    6
+   ],
+   "sub_at": "+1.2"
+  },
+  {
+   "type": "beat",
+   "at": 5,
+   "bg": "station",
+   "dust": true,
+   "dim": 0.25,
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 260,
+     "s": 0.8,
+     "pose": "stand",
+     "expr": "sad",
+     "look": 1
+    },
+    {
+     "who": "marcos",
+     "x": 790,
+     "s": 0.8,
+     "pose": "wave",
+     "expr": "happy",
+     "look": -1,
+     "ghost": 0.55,
+     "vanish_at": [
+      5,
+      8
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "pill",
+     "x": 540,
+     "y": 1140,
+     "at": [
+      5,
+      2
+     ],
+     "text": "EL TREN SE VA",
+     "color": "grey",
+     "size": 38
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 6,
+   "bg": "dark",
+   "dim": 0,
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 300,
+     "s": 0.8,
+     "pose": "think",
+     "expr": "tired",
+     "look": 1
+    }
+   ],
+   "props": [
+    {
+     "kind": "clock",
+     "x": 760,
+     "y": 820,
+     "at": 6,
+     "text": "3:34",
+     "color": "amber"
+    },
+    {
+     "kind": "pill",
+     "x": 540,
+     "y": 1140,
+     "at": [
+      6,
+      3
+     ],
+     "text": "SIN CERRAR LOS OJOS",
+     "color": "cyan",
+     "size": 38
+    }
+   ]
+  },
+  {
+   "type": "again",
+   "at": 7,
+   "ring_at": [
+    7,
+    7
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 8,
+   "bg": "dark",
+   "dim": 0,
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 200,
+     "s": 0.76,
+     "pose": "head",
+     "expr": "confused",
+     "look": 1
+    }
+   ],
+   "props": [
+    {
+     "kind": "note",
+     "x": 650,
+     "y": 830,
+     "at": 8,
+     "write_at": [
+      8,
+      0
+     ],
+     "lines": [
+      "Velar pasadas",
+      "las 3:33…",
+      "¿Y qué más?"
+     ],
+     "red_last": true,
+     "size": 56,
+     "rot": -3
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 9,
+   "bg": "office",
+   "dim": 0,
+   "chars": [
+    {
+     "who": "cw1",
+     "x": 190,
+     "s": 0.76,
+     "pose": "stand",
+     "expr": "neutral",
+     "look": 1
+    },
+    {
+     "who": "daniel",
+     "x": 420,
+     "s": 0.8,
+     "pose": "stand",
+     "expr": "surprised",
+     "look": 1
+    },
+    {
+     "who": "cw2",
+     "x": 650,
+     "s": 0.76,
+     "pose": "coffee",
+     "expr": "happy",
+     "look": -1
+    },
+    {
+     "who": "cw3",
+     "x": 870,
+     "s": 0.76,
+     "pose": "stand",
+     "expr": "neutral",
+     "look": -1
+    }
+   ],
+   "props": [
+    {
+     "kind": "pill",
+     "x": 540,
+     "y": 470,
+     "at": [
+      9,
+      2
+     ],
+     "text": "NO FALTA NADIE",
+     "color": "green",
+     "size": 40
+    }
+   ]
+  },
+  {
+   "type": "radio",
+   "at": 10,
+   "badge_at": 11,
+   "text": {
+    "same": "UNA VOZ CONOCIDA"
+   }
+  },
+  {
+   "type": "beat",
+   "at": 12,
+   "bg": "dark_warm",
+   "dim": 0.1,
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 230,
+     "s": 0.78,
+     "pose": "stand",
+     "expr": "surprised",
+     "look": 1
+    },
+    {
+     "who": "marcos",
+     "x": 790,
+     "s": 0.8,
+     "pose": "wave",
+     "expr": "happy",
+     "look": -1,
+     "ghost": 0.4,
+     "appear_at": [
+      12,
+      1
+     ],
+     "label": "MARCOS",
+     "label_color": "amber",
+     "label_size": 72,
+     "label_y": 480
+    }
+   ],
+   "props": [
+    {
+     "kind": "pill",
+     "x": 540,
+     "y": 1140,
+     "at": 13,
+     "text": "«NECESITO MÁS RECUERDOS»",
+     "color": "red",
+     "size": 36
+    }
+   ]
+  },
+  {
+   "type": "memories",
+   "at": 14,
+   "count": 99,
+   "goal": 100,
+   "goal_at": 15,
+   "rule1": "1 SEGUIDOR",
+   "rule2": "= 1 RECUERDO",
+   "follow": "+ SEGUIR"
+  },
+  {
+   "type": "choice",
+   "at": 16,
+   "b_at": 17,
+   "vote_at": 18,
+   "tom_at": 19
+  },
+  {
+   "type": "threat",
+   "at": 20,
+   "glitch_at": [
+    20,
+    2
+   ],
+   "next_at": [
+    20,
+    5
+   ]
+  }
+ ],
+ "texts": {
+  "marcos": "MARCOS",
+  "lucia": "LUCÍA",
+  "remembers": "LE RECUERDA",
+  "date_small": "1 dic.",
+  "date_big": "Martes, 1 dic.",
+  "q": "¿QUÉ HACE DANIEL?",
+  "vote": "¡VOTA EN COMENTARIOS!",
+  "tom": "¡TU VOTO DECIDE!",
+  "chose": "DECIDIÓ EL BUCLE",
+  "chosen": "b",
+  "a1": "SUBIR",
+  "a1s": [
+   "Subir al tren",
+   "de Marcos"
+  ],
+  "b1": "ESPERAR",
+  "b1s": [
+   "Esperar despierto",
+   "con el reloj"
+  ],
+  "sister": "DANIEL ESPERÓ",
+  "ep_next": "EPISODIO 14 · MAÑANA",
+  "a_word": "RADIO",
+  "a_sub": [
+   "Hablar con Marcos",
+   "por la radio"
+  ],
+  "b_word": "TREN",
+  "b_sub": [
+   "Volver al tren",
+   "esta noche"
+  ],
+  "luq": "¿LUCÍA?",
+  "ep3": "EPISODIO 14 · MAÑANA"
+ },
+ "lang": "es",
+ "episode": 13,
+ "title": "REINICIO",
+ "hud": "EPISODIO 13  ·  BUCLE 14",
+ "hud_color": "red",
+ "voice": "em_alex",
+ "kokoro_lang": "es",
+ "speed": 1.0,
+ "output_name": "REINICIO_ep13_es.mp4",
+ "options": [
+  "RADIO",
+  "TREN"
+ ]
+}
