@@ -1,0 +1,140 @@
+{
+ "segments": [
+  {
+   "kind": "intro",
+   "say": "Sin tercera opción ni comodines: seis encrucijadas y solo vale A o B.",
+   "cap": "SIN TERCERA OPCIÓN NI COMODINES: SEIS ENCRUCIJADAS Y SOLO VALE A O B.",
+   "gap": 0.6,
+   "start": 0.0,
+   "end": 4.152
+  },
+  {
+   "kind": "q",
+   "n": 0,
+   "say": "Uno. ¿Conocer a tu yo del futuro… o a tu yo de cuando eras niño?",
+   "cap": "UNO. ¿CONOCER A TU YO DEL FUTURO… O A TU YO DE CUANDO ERAS NIÑO?",
+   "gap": 2.8,
+   "start": 4.752,
+   "end": 8.116
+  },
+  {
+   "kind": "r",
+   "n": 0,
+   "say": "Cincuenta y dos por ciento: tu yo de niño.",
+   "cap": "52%: TU YO DE NIÑO.",
+   "gap": 0.75,
+   "start": 10.916,
+   "end": 13.276
+  },
+  {
+   "kind": "q",
+   "n": 1,
+   "say": "Dos. ¿Toda la comida fría… o toda muy picante, el resto de tu vida?",
+   "cap": "DOS. ¿TODA LA COMIDA FRÍA… O TODA MUY PICANTE, EL RESTO DE TU VIDA?",
+   "gap": 2.8,
+   "start": 14.026,
+   "end": 17.491
+  },
+  {
+   "kind": "r",
+   "n": 1,
+   "say": "Sesenta y uno por ciento: que pique, pero caliente.",
+   "cap": "61%: QUE PIQUE, PERO CALIENTE.",
+   "gap": 0.75,
+   "start": 20.291,
+   "end": 23.082
+  },
+  {
+   "kind": "q",
+   "n": 2,
+   "say": "Tres. ¿Ser famoso en todo el mundo… o rico sin que nadie sepa quién eres?",
+   "cap": "TRES. ¿SER FAMOSO EN TODO EL MUNDO… O RICO SIN QUE NADIE SEPA QUIÉN ERES?",
+   "gap": 2.8,
+   "start": 23.832,
+   "end": 27.712
+  },
+  {
+   "kind": "r",
+   "n": 2,
+   "say": "Sorpresa: sesenta y nueve por ciento, rico y anónimo.",
+   "cap": "SORPRESA: 69%, RICO Y ANÓNIMO.",
+   "gap": 0.75,
+   "start": 30.512,
+   "end": 33.476
+  },
+  {
+   "kind": "q",
+   "n": 3,
+   "say": "Cuatro. ¿Una semana sin ducharte… o una semana sin poder hablar?",
+   "cap": "CUATRO. ¿UNA SEMANA SIN DUCHARTE… O UNA SEMANA SIN PODER HABLAR?",
+   "gap": 2.8,
+   "start": 34.226,
+   "end": 37.66
+  },
+  {
+   "kind": "r",
+   "n": 3,
+   "say": "Cincuenta y seis por ciento: mejor callado que sin ducha.",
+   "cap": "56%: MEJOR CALLADO QUE SIN DUCHA.",
+   "gap": 0.75,
+   "start": 40.459,
+   "end": 43.75
+  },
+  {
+   "kind": "q",
+   "n": 4,
+   "say": "Cinco. ¿Viajar al pasado a ver dinosaurios… o al futuro a ver el año tres mil?",
+   "cap": "CINCO. ¿VIAJAR AL PASADO A VER DINOSAURIOS… O AL FUTURO A VER EL AÑO TRES MIL?",
+   "gap": 2.8,
+   "start": 44.5,
+   "end": 48.765
+  },
+  {
+   "kind": "r",
+   "n": 4,
+   "say": "Cincuenta y tres por ciento: a ver dinosaurios.",
+   "cap": "53%: A VER DINOSAURIOS.",
+   "gap": 0.75,
+   "start": 51.565,
+   "end": 54.277
+  },
+  {
+   "kind": "q",
+   "n": 5,
+   "say": "Y la última. ¿Un año viajando por el mundo con todo pagado… o tu casa pagada para siempre?",
+   "cap": "Y LA ÚLTIMA. ¿UN AÑO VIAJANDO POR EL MUNDO CON TODO PAGADO… O TU CASA PAGADA PARA SIEMPRE?",
+   "gap": 2.8,
+   "start": 55.027,
+   "end": 60.06
+  },
+  {
+   "kind": "r",
+   "n": 5,
+   "say": "Cincuenta y ocho por ciento: la casa pagada.",
+   "cap": "58%: LA CASA PAGADA.",
+   "gap": 0.75,
+   "start": 62.86,
+   "end": 65.475
+  },
+  {
+   "kind": "outro",
+   "n": 0,
+   "say": "¿Cuántas coincidiste con la mayoría? Pon tu número abajo, del cero al seis.",
+   "cap": "¿CUÁNTAS COINCIDISTE CON LA MAYORÍA? PON TU NÚMERO ABAJO, DEL 0 AL 6.",
+   "gap": 0.45,
+   "start": 66.225,
+   "end": 70.359
+  },
+  {
+   "kind": "outro",
+   "n": 1,
+   "say": "Síguenos: aquí, tú decides.",
+   "cap": "SÍGUENOS: AQUÍ, TÚ DECIDES.",
+   "gap": 0.45,
+   "start": 70.809,
+   "end": 72.374
+  }
+ ],
+ "duration": 72.974,
+ "boundaries_without_pause": []
+}

@@ -1,0 +1,131 @@
+{
+ "lang": "en",
+ "voice": "am_adam",
+ "kokoro_lang": "en-us",
+ "speed": 1.0,
+ "theme": "candy",
+ "output_name": "WOULDYOURATHER_08_en.mp4",
+ "title": "NO THIRD OPTION",
+ "q_label": "CROSSROAD {n}/6",
+ "or": "OR",
+ "fake_note": "*made-up poll",
+ "intro": {
+  "say": "No third option, no lifelines: six crossroads, strictly A or B.",
+  "cap": "NO THIRD OPTION, NO LIFELINES: SIX CROSSROADS, STRICTLY A OR B.",
+  "big": "6 CROSSROADS",
+  "small": "WHICH WAY DO YOU GO?",
+  "emoji": "🔀",
+  "layout": "spotlight"
+ },
+ "questions": [
+  {
+   "q": "One. Meet your future self… or yourself as a little kid?",
+   "A": {
+    "emoji": "🔮",
+    "label": "FUTURE ME",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "🧸",
+    "label": "KID ME",
+    "sub": ""
+   },
+   "pa": 48,
+   "r_say": "Fifty-two percent: the little kid.",
+   "r_cap": "52%: THE LITTLE KID."
+  },
+  {
+   "q": "Two. All your food cold… or all of it super spicy, for the rest of your life?",
+   "A": {
+    "emoji": "🥶",
+    "label": "ALWAYS COLD",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "🌶",
+    "label": "ALWAYS SPICY",
+    "sub": ""
+   },
+   "pa": 39,
+   "r_say": "Sixty-one percent: spicy, as long as it's hot.",
+   "r_cap": "61%: SPICY, AS LONG AS IT'S HOT."
+  },
+  {
+   "q": "Three. Be famous all over the world… or rich with nobody knowing who you are?",
+   "A": {
+    "emoji": "🌟",
+    "label": "WORLD FAMOUS",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "🕶",
+    "label": "SECRETLY RICH",
+    "sub": ""
+   },
+   "pa": 31,
+   "r_say": "Plot twist: sixty-nine percent, secretly rich.",
+   "r_cap": "PLOT TWIST: 69%, SECRETLY RICH."
+  },
+  {
+   "q": "Four. A week without showering… or a week without talking?",
+   "A": {
+    "emoji": "🚿",
+    "label": "NO SHOWER",
+    "sub": "FOR A WEEK"
+   },
+   "B": {
+    "emoji": "🤐",
+    "label": "NO TALKING",
+    "sub": "FOR A WEEK"
+   },
+   "pa": 44,
+   "r_say": "Fifty-six percent: silent, but clean.",
+   "r_cap": "56%: SILENT, BUT CLEAN."
+  },
+  {
+   "q": "Five. Travel back to see dinosaurs… or forward to see the year three thousand?",
+   "A": {
+    "emoji": "🦖",
+    "label": "SEE DINOSAURS",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "🚀",
+    "label": "SEE YEAR 3000",
+    "sub": ""
+   },
+   "pa": 53,
+   "r_say": "Fifty-three percent: off to see the dinosaurs.",
+   "r_cap": "53%: OFF TO SEE THE DINOSAURS."
+  },
+  {
+   "q": "And the last one. A year traveling the world, all paid… or your home paid off forever?",
+   "A": {
+    "emoji": "🌍",
+    "label": "A YEAR OF TRAVEL",
+    "sub": "ALL PAID"
+   },
+   "B": {
+    "emoji": "🏠",
+    "label": "HOME PAID OFF",
+    "sub": "FOREVER"
+   },
+   "pa": 42,
+   "r_say": "Fifty-eight percent: the paid-off home.",
+   "r_cap": "58%: THE PAID-OFF HOME."
+  }
+ ],
+ "outro": [
+  {
+   "say": "How many did you match with the crowd? Drop your number below, zero to six.",
+   "cap": "HOW MANY DID YOU MATCH WITH THE CROWD? DROP YOUR NUMBER BELOW, 0 TO 6."
+  },
+  {
+   "say": "Follow: here, you decide.",
+   "cap": "FOLLOW: HERE, YOU DECIDE."
+  }
+ ],
+ "end_big": "HOW MANY?",
+ "end_cta": "TELL US BELOW!",
+ "end_follow": "FOLLOW · YOU DECIDE"
+}

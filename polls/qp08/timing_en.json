@@ -1,0 +1,140 @@
+{
+ "segments": [
+  {
+   "kind": "intro",
+   "say": "No third option, no lifelines: six crossroads, strictly A or B.",
+   "cap": "NO THIRD OPTION, NO LIFELINES: SIX CROSSROADS, STRICTLY A OR B.",
+   "gap": 0.6,
+   "start": 0.0,
+   "end": 4.051
+  },
+  {
+   "kind": "q",
+   "n": 0,
+   "say": "One. Meet your future self… or yourself as a little kid?",
+   "cap": "ONE. MEET YOUR FUTURE SELF… OR YOURSELF AS A LITTLE KID?",
+   "gap": 2.8,
+   "start": 4.651,
+   "end": 7.671
+  },
+  {
+   "kind": "r",
+   "n": 0,
+   "say": "Fifty-two percent: the little kid.",
+   "cap": "52%: THE LITTLE KID.",
+   "gap": 0.75,
+   "start": 10.471,
+   "end": 12.199
+  },
+  {
+   "kind": "q",
+   "n": 1,
+   "say": "Two. All your food cold… or all of it super spicy, for the rest of your life?",
+   "cap": "TWO. ALL YOUR FOOD COLD… OR ALL OF IT SUPER SPICY, FOR THE REST OF YOUR LIFE?",
+   "gap": 2.8,
+   "start": 12.949,
+   "end": 17.195
+  },
+  {
+   "kind": "r",
+   "n": 1,
+   "say": "Sixty-one percent: spicy, as long as it's hot.",
+   "cap": "61%: SPICY, AS LONG AS IT'S HOT.",
+   "gap": 0.75,
+   "start": 19.995,
+   "end": 22.889
+  },
+  {
+   "kind": "q",
+   "n": 2,
+   "say": "Three. Be famous all over the world… or rich with nobody knowing who you are?",
+   "cap": "THREE. BE FAMOUS ALL OVER THE WORLD… OR RICH WITH NOBODY KNOWING WHO YOU ARE?",
+   "gap": 2.8,
+   "start": 23.639,
+   "end": 27.819
+  },
+  {
+   "kind": "r",
+   "n": 2,
+   "say": "Plot twist: sixty-nine percent, secretly rich.",
+   "cap": "PLOT TWIST: 69%, SECRETLY RICH.",
+   "gap": 0.75,
+   "start": 30.619,
+   "end": 33.378
+  },
+  {
+   "kind": "q",
+   "n": 3,
+   "say": "Four. A week without showering… or a week without talking?",
+   "cap": "FOUR. A WEEK WITHOUT SHOWERING… OR A WEEK WITHOUT TALKING?",
+   "gap": 2.8,
+   "start": 34.128,
+   "end": 37.171
+  },
+  {
+   "kind": "r",
+   "n": 3,
+   "say": "Fifty-six percent: silent, but clean.",
+   "cap": "56%: SILENT, BUT CLEAN.",
+   "gap": 0.75,
+   "start": 39.971,
+   "end": 42.22
+  },
+  {
+   "kind": "q",
+   "n": 4,
+   "say": "Five. Travel back to see dinosaurs… or forward to see the year three thousand?",
+   "cap": "FIVE. TRAVEL BACK TO SEE DINOSAURS… OR FORWARD TO SEE THE YEAR THREE THOUSAND?",
+   "gap": 2.8,
+   "start": 42.97,
+   "end": 47.467
+  },
+  {
+   "kind": "r",
+   "n": 4,
+   "say": "Fifty-three percent: off to see the dinosaurs.",
+   "cap": "53%: OFF TO SEE THE DINOSAURS.",
+   "gap": 0.75,
+   "start": 50.267,
+   "end": 52.886
+  },
+  {
+   "kind": "q",
+   "n": 5,
+   "say": "And the last one. A year traveling the world, all paid… or your home paid off forever?",
+   "cap": "AND THE LAST ONE. A YEAR TRAVELING THE WORLD, ALL PAID… OR YOUR HOME PAID OFF FOREVER?",
+   "gap": 2.8,
+   "start": 53.636,
+   "end": 58.252
+  },
+  {
+   "kind": "r",
+   "n": 5,
+   "say": "Fifty-eight percent: the paid-off home.",
+   "cap": "58%: THE PAID-OFF HOME.",
+   "gap": 0.75,
+   "start": 61.052,
+   "end": 63.114
+  },
+  {
+   "kind": "outro",
+   "n": 0,
+   "say": "How many did you match with the crowd? Drop your number below, zero to six.",
+   "cap": "HOW MANY DID YOU MATCH WITH THE CROWD? DROP YOUR NUMBER BELOW, 0 TO 6.",
+   "gap": 0.45,
+   "start": 63.864,
+   "end": 67.762
+  },
+  {
+   "kind": "outro",
+   "n": 1,
+   "say": "Follow: here, you decide.",
+   "cap": "FOLLOW: HERE, YOU DECIDE.",
+   "gap": 0.45,
+   "start": 68.212,
+   "end": 69.537
+  }
+ ],
+ "duration": 70.137,
+ "boundaries_without_pause": []
+}

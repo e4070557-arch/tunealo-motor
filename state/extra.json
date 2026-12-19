@@ -2,9 +2,9 @@
  "counters": {
   "race": 2,
   "multiball": 10,
-  "queprefieres": 7,
+  "queprefieres": 8,
   "verdadmentira": 5,
-  "qc": 2,
+  "qc": 3,
   "divulgacion": 1
  },
  "history": [
@@ -1362,6 +1362,112 @@
     "duration": 62.47
    },
    "notes": "ARENA pegs (el que más tiempo llevaba sin usarse, s05; 5 pivotes orbitando + 1 fijo en el centro), CAP 800, THEME forest. Solo EN (OPERACION_EN). NO PROGRAMADO: esta ejecución no tenía acceso de escritura a e4070557-arch/tunealo-videos (no añadido a la tarea; push denegado por el proxy), uploads.buffer.com está bloqueado en la red y alojar el mp4 en una rama temporal de tunealo-motor fue bloqueado por el modo automático, así que el mp4 no llegó a Buffer. Vídeo enviado al usuario como archivo para subirlo a mano."
+  },
+  {
+   "date": "2026-12-19",
+   "slot": "15:30",
+   "format": "qc",
+   "folder": "polls/qc03",
+   "nn": 3,
+   "theme": "retro",
+   "layout": "split",
+   "titles": {
+    "es": "¿Tortilla con cebolla o sin cebolla?"
+   },
+   "urls": {
+    "es": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/polls/QPCORTO_03_es.mp4"
+   },
+   "buffer_ids": [
+    "6b264723a35e6e409db0ae61"
+   ],
+   "details": {
+    "questions": [
+     "tortilla de patatas con cebolla o sin cebolla"
+    ],
+    "intro_say": "La pregunta que divide a España.",
+    "title": "EL GRAN DEBATE",
+    "intro_big": "¿CON O SIN?",
+    "intro_small": "ELIGE BANDO",
+    "emoji": "🥔",
+    "pa": 51,
+    "duration": 14.07
+   },
+   "notes": "Programado en Buffer solo en TikTok TuDecides a las 15:30. opening_ok con retro/split (neon/stack, neon/spotlight y sunset/cards no pasaban)."
+  },
+  {
+   "date": "2026-12-19",
+   "slot": "21:00",
+   "format": "queprefieres",
+   "folder": "polls/qp08",
+   "nn": 8,
+   "theme": "candy",
+   "layout": "spotlight",
+   "titles": {
+    "es": "¿Qué prefieres? 6 encrucijadas sin tercera opción 🔀 ¿Piensas como la mayoría?",
+    "en": "Would You Rather quiz: 6 crossroads, no third option 🔀 Do you match the crowd?"
+   },
+   "hooks": {
+    "es": {
+     "title": "SIN TERCERA OPCIÓN",
+     "big": "6 ENCRUCIJADAS",
+     "small": "¿POR DÓNDE TIRAS?",
+     "emoji": "🔀"
+    },
+    "en": {
+     "title": "NO THIRD OPTION",
+     "big": "6 CROSSROADS",
+     "small": "WHICH WAY DO YOU GO?",
+     "emoji": "🔀"
+    }
+   },
+   "urls": {
+    "es": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/polls/QUEPREFIERES_08_es.mp4",
+    "en": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/polls/WOULDYOURATHER_08_en.mp4"
+   },
+   "buffer_ids": [
+    "6b264723d0c4ec9f2a4abdd0",
+    "6b264723b69b913abbb36f57",
+    "6b2647aa26775268ff3c3394"
+   ],
+   "details": {
+    "questions": [
+     "conocer a tu yo del futuro o a tu yo de niño",
+     "toda la comida fría o toda muy picante",
+     "ser famoso en todo el mundo o rico y anónimo",
+     "una semana sin ducharte o una semana sin hablar",
+     "viajar al pasado a ver dinosaurios o al futuro al año 3000",
+     "un año viajando con todo pagado o tu casa pagada para siempre"
+    ],
+    "questions_en": [
+     "One. Meet your future self… or yourself as a little kid?",
+     "Two. All your food cold… or all of it super spicy, for the rest of your life?",
+     "Three. Be famous all over the world… or rich with nobody knowing who you are?",
+     "Four. A week without showering… or a week without talking?",
+     "Five. Travel back to see dinosaurs… or forward to see the year three thousand?",
+     "And the last one. A year traveling the world, all paid… or your home paid off forever?"
+    ],
+    "intro_say": "Sin tercera opción ni comodines: seis encrucijadas y solo vale A o B.",
+    "intro_say_en": "No third option, no lifelines: six crossroads, strictly A or B.",
+    "pa": [
+     48,
+     39,
+     31,
+     44,
+     53,
+     42
+    ],
+    "duration": {
+     "es": 72.97,
+     "en": 70.14
+    },
+    "theme": "candy",
+    "layout": "spotlight",
+    "voice": {
+     "es": "em_alex",
+     "en": "am_adam"
+    }
+   },
+   "notes": "Rotación: último del hueco multiball (s09), último no-multiball divulgacion d01 → queprefieres. opening_ok solo con candy/spotlight + emoji 🔀 (cards, stack y split en retro/neon/sunset quedaban < 0,10 frente a qp02/vm01/vm02/qp04/qp05; neon/spotlight chocaba en EN con qp07). Programado 21:00 en TikTok TuDecides, YouTube TuDecides (ES) y YouTube YouDecide (EN)."
   }
  ]
 }

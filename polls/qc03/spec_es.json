@@ -1,0 +1,47 @@
+{
+ "lang": "es",
+ "voice": "em_alex",
+ "kokoro_lang": "es",
+ "speed": 1.07,
+ "theme": "retro",
+ "output_name": "QPCORTO_03_es.mp4",
+ "title": "EL GRAN DEBATE",
+ "q_label": "SIN EMPATES",
+ "or": "O",
+ "fake_note": "*encuesta ficticia",
+ "intro": {
+  "say": "La pregunta que divide a España.",
+  "cap": "LA PREGUNTA QUE DIVIDE A ESPAÑA.",
+  "big": "¿CON O SIN?",
+  "small": "ELIGE BANDO",
+  "emoji": "🥔",
+  "layout": "split"
+ },
+ "questions": [
+  {
+   "q": "¿Tortilla de patatas con cebolla… o sin cebolla?",
+   "A": {
+    "emoji": "🧅",
+    "label": "CON CEBOLLA",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "🥚",
+    "label": "SIN CEBOLLA",
+    "sub": ""
+   },
+   "pa": 51,
+   "r_say": "Cincuenta y uno por ciento: con cebolla. Por un pelo.",
+   "r_cap": "51%: CON CEBOLLA. POR UN PELO."
+  }
+ ],
+ "outro": [
+  {
+   "say": "¿Tú de qué bando eres? Escribe A o B.",
+   "cap": "¿TÚ DE QUÉ BANDO ERES? ESCRIBE A O B."
+  }
+ ],
+ "end_big": "¿A O B?",
+ "end_cta": "¡COMÉNTALO ABAJO!",
+ "end_follow": "TÚ DECIDES"
+}

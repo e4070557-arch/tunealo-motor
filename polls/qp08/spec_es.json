@@ -1,0 +1,131 @@
+{
+ "lang": "es",
+ "voice": "em_alex",
+ "kokoro_lang": "es",
+ "speed": 1.07,
+ "theme": "candy",
+ "output_name": "QUEPREFIERES_08_es.mp4",
+ "title": "SIN TERCERA OPCIÓN",
+ "q_label": "ENCRUCIJADA {n}/6",
+ "or": "O",
+ "fake_note": "*encuesta ficticia",
+ "intro": {
+  "say": "Sin tercera opción ni comodines: seis encrucijadas y solo vale A o B.",
+  "cap": "SIN TERCERA OPCIÓN NI COMODINES: SEIS ENCRUCIJADAS Y SOLO VALE A O B.",
+  "big": "6 ENCRUCIJADAS",
+  "small": "¿POR DÓNDE TIRAS?",
+  "emoji": "🔀",
+  "layout": "spotlight"
+ },
+ "questions": [
+  {
+   "q": "Uno. ¿Conocer a tu yo del futuro… o a tu yo de cuando eras niño?",
+   "A": {
+    "emoji": "🔮",
+    "label": "YO DEL FUTURO",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "🧸",
+    "label": "YO DE NIÑO",
+    "sub": ""
+   },
+   "pa": 48,
+   "r_say": "Cincuenta y dos por ciento: tu yo de niño.",
+   "r_cap": "52%: TU YO DE NIÑO."
+  },
+  {
+   "q": "Dos. ¿Toda la comida fría… o toda muy picante, el resto de tu vida?",
+   "A": {
+    "emoji": "🥶",
+    "label": "TODO FRÍO",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "🌶",
+    "label": "TODO PICANTE",
+    "sub": ""
+   },
+   "pa": 39,
+   "r_say": "Sesenta y uno por ciento: que pique, pero caliente.",
+   "r_cap": "61%: QUE PIQUE, PERO CALIENTE."
+  },
+  {
+   "q": "Tres. ¿Ser famoso en todo el mundo… o rico sin que nadie sepa quién eres?",
+   "A": {
+    "emoji": "🌟",
+    "label": "FAMA MUNDIAL",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "🕶",
+    "label": "RICO Y ANÓNIMO",
+    "sub": ""
+   },
+   "pa": 31,
+   "r_say": "Sorpresa: sesenta y nueve por ciento, rico y anónimo.",
+   "r_cap": "SORPRESA: 69%, RICO Y ANÓNIMO."
+  },
+  {
+   "q": "Cuatro. ¿Una semana sin ducharte… o una semana sin poder hablar?",
+   "A": {
+    "emoji": "🚿",
+    "label": "SIN DUCHA",
+    "sub": "UNA SEMANA"
+   },
+   "B": {
+    "emoji": "🤐",
+    "label": "SIN HABLAR",
+    "sub": "UNA SEMANA"
+   },
+   "pa": 44,
+   "r_say": "Cincuenta y seis por ciento: mejor callado que sin ducha.",
+   "r_cap": "56%: MEJOR CALLADO QUE SIN DUCHA."
+  },
+  {
+   "q": "Cinco. ¿Viajar al pasado a ver dinosaurios… o al futuro a ver el año tres mil?",
+   "A": {
+    "emoji": "🦖",
+    "label": "VER DINOSAURIOS",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "🚀",
+    "label": "VER EL AÑO 3000",
+    "sub": ""
+   },
+   "pa": 53,
+   "r_say": "Cincuenta y tres por ciento: a ver dinosaurios.",
+   "r_cap": "53%: A VER DINOSAURIOS."
+  },
+  {
+   "q": "Y la última. ¿Un año viajando por el mundo con todo pagado… o tu casa pagada para siempre?",
+   "A": {
+    "emoji": "🌍",
+    "label": "UN AÑO DE VIAJE",
+    "sub": "TODO PAGADO"
+   },
+   "B": {
+    "emoji": "🏠",
+    "label": "CASA PAGADA",
+    "sub": "PARA SIEMPRE"
+   },
+   "pa": 42,
+   "r_say": "Cincuenta y ocho por ciento: la casa pagada.",
+   "r_cap": "58%: LA CASA PAGADA."
+  }
+ ],
+ "outro": [
+  {
+   "say": "¿Cuántas coincidiste con la mayoría? Pon tu número abajo, del cero al seis.",
+   "cap": "¿CUÁNTAS COINCIDISTE CON LA MAYORÍA? PON TU NÚMERO ABAJO, DEL 0 AL 6."
+  },
+  {
+   "say": "Síguenos: aquí, tú decides.",
+   "cap": "SÍGUENOS: AQUÍ, TÚ DECIDES."
+  }
+ ],
+ "end_big": "¿CUÁNTAS VECES?",
+ "end_cta": "¡DÉJALO EN COMENTARIOS!",
+ "end_follow": "SÍGUENOS · TÚ DECIDES"
+}

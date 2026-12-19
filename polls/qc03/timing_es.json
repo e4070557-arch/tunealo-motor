@@ -1,0 +1,41 @@
+{
+ "segments": [
+  {
+   "kind": "intro",
+   "say": "La pregunta que divide a España.",
+   "cap": "LA PREGUNTA QUE DIVIDE A ESPAÑA.",
+   "gap": 0.6,
+   "start": 0.0,
+   "end": 1.889
+  },
+  {
+   "kind": "q",
+   "n": 0,
+   "say": "¿Tortilla de patatas con cebolla… o sin cebolla?",
+   "cap": "¿TORTILLA DE PATATAS CON CEBOLLA… O SIN CEBOLLA?",
+   "gap": 2.8,
+   "start": 2.489,
+   "end": 5.027
+  },
+  {
+   "kind": "r",
+   "n": 0,
+   "say": "Cincuenta y uno por ciento: con cebolla. Por un pelo.",
+   "cap": "51%: CON CEBOLLA. POR UN PELO.",
+   "gap": 0.75,
+   "start": 7.827,
+   "end": 10.692
+  },
+  {
+   "kind": "outro",
+   "n": 0,
+   "say": "¿Tú de qué bando eres? Escribe A o B.",
+   "cap": "¿TÚ DE QUÉ BANDO ERES? ESCRIBE A O B.",
+   "gap": 0.45,
+   "start": 11.442,
+   "end": 13.464
+  }
+ ],
+ "duration": 14.064,
+ "boundaries_without_pause": []
+}
