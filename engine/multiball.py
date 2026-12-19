@@ -48,7 +48,9 @@ TEXT = {
 #   pincers: 1-2 pairs of toothed jaws hinged at the centre that open and close while turning
 #   pistons: 2-4 pistons that punch in from the wall and pull back
 #   hole  : black hole in the centre: gravity pulls to the centre (with a swirl), touching the horizon splits the ball
-ARENAS = ["ring", "poly", "blade", "pegs", "pincers", "pistons", "hole"]
+#   reloj : circle + spiral channel along the wall + 1-2 rotating clock hands that sweep the balls up the channel;
+#           only the balls that come out of the tube at the end of the channel double (rainbow by birth order)
+ARENAS = ["ring", "poly", "blade", "pegs", "pincers", "pistons", "hole", "reloj"]
 ARENA = "ring"
 NSIDES = 6
 SPIKED = 1
@@ -73,6 +75,12 @@ PFR = 0.4                    # fraction of the period the piston is out
 HR = 62.0                    # black hole: event horizon radius
 GH = 1250.0                  # black hole: pull towards the centre (px/s^2)
 SWIRL = 0.32                 # black hole: swirl (target tangential speed = SWIRL * 600 px/s; sign = direction)
+GATE_A = math.radians(70)    # reloj: angle where the channel ends (tube), measured like atan2 on screen (y down)
+HOOK_A = math.radians(112)   # reloj: tip of the hook that curls the channel inwards at the bottom left
+HOOK_R = 0.5                 # reloj: radius of the hook tip (fraction of RAD)
+NHAND = 1                    # reloj: clock hands
+HAND_T = 10.0                # reloj: hand half thickness
+WT = 3.0                     # reloj: wall half thickness
 
 SUBS = {   # default subtitle per arena (override with MB_SUB_ES / MB_SUB_EN)
     "ring": ("CADA VEZ QUE LA APLASTA, SE MULTIPLICA", "EVERY TIME IT GETS CRUSHED, IT MULTIPLIES"),
@@ -82,11 +90,12 @@ SUBS = {   # default subtitle per arena (override with MB_SUB_ES / MB_SUB_EN)
     "pincers": ("SI LA PILLAN LAS PINZAS, SE MULTIPLICA", "IF THE PINCERS CATCH IT, IT MULTIPLIES"),
     "pistons": ("SI LA GOLPEA UN PISTÓN, SE MULTIPLICA", "IF A PISTON HITS IT, IT MULTIPLIES"),
     "hole": ("SI TOCA EL AGUJERO NEGRO, SE MULTIPLICA", "IF IT TOUCHES THE BLACK HOLE, IT MULTIPLIES"),
+    "reloj": ("CADA BOLA QUE SALE DEL TUBO SE DUPLICA", "EVERY BALL THAT COMES OUT OF THE TUBE DOUBLES"),
 }
 
 PARAM_KEYS = ["CAP", "BR", "OMEGA", "SPAN", "COOL", "DEEP", "NCRUSH", "HUE0", "KICK",
               "ARENA", "NSIDES", "SPIKED", "NBLADE", "NPEG", "PRING", "PEGR", "CPEG",
-              "NPINZ", "PER", "AMAX", "NPIST", "PD", "HR", "GH", "SWIRL"]
+              "NPINZ", "PER", "AMAX", "NPIST", "PD", "HR", "GH", "SWIRL", "GATE_A", "HOOK_A", "HOOK_R", "NHAND"]
 
 
 def apply_params(pp):
@@ -348,7 +357,100 @@ def step_hole(pos, vel, ts, cool, bounces):
     return _round_obstacle(pos, vel, cool, CX, CY, 0.0, 0.0, HR + BR, reach, np.array([0.0, -1.0]))
 
 
-STEP = {"hole": step_hole, "ring": step_ring, "poly": step_poly, "blade": step_blade, "pegs": step_pegs,
+# ---------------------------------------------------------------- reloj
+def reloj_r0():
+    """Radius of the inner wall of the channel (channel = single file of balls)."""
+    return RAD - (2 * BR * 1.45 + 2 * WT)
+
+
+def reloj_hook():
+    """Polyline of the hook: from the tip (bottom left, inside) up to the left side where the channel starts."""
+    r0 = reloj_r0()
+    pts = []
+    for k in range(31):
+        th = HOOK_A + (math.pi - HOOK_A) * k / 30
+        f = ((math.pi - th) / (math.pi - HOOK_A)) ** 1.3
+        r = r0 - (r0 - HOOK_R * RAD) * f
+        pts.append((CX + r * math.cos(th), CY + r * math.sin(th)))
+    return np.array(pts)
+
+
+def hand_angles(t):
+    return [-math.pi / 2 + OMEGA * t + 2 * math.pi * j / NHAND for j in range(NHAND)]
+
+
+_RL = {}
+
+
+def step_reloj(pos, vel, ts, cool, bounces):
+    wall_circle(pos, vel, ts, bounces)
+    n = len(pos)
+    flag = _RL.get("flag")
+    if flag is None or len(flag) > n:
+        flag = np.zeros(n, bool)
+    if len(flag) < n:
+        flag = np.concatenate([flag, np.zeros(n - len(flag), bool)])
+    # clock hands (they reach into the channel and push the balls along it)
+    Lh = RAD - BR - 4
+    for ang in hand_angles(ts):
+        u = (math.cos(ang), math.sin(ang))
+        wv = lambda qx, qy: (-OMEGA * (qy - CY), OMEGA * (qx - CX))
+        _segment(pos, vel, cool, CX, CY, CX + Lh * u[0], CY + Lh * u[1], wv, HAND_T + BR, 0.0, np.array([-u[1], u[0]]))
+    # channel wall: arc of radius r0 from the left side (pi) clockwise to GATE_A, plus the hook
+    r0 = reloj_r0()
+    d = pos - (CX, CY)
+    r = np.maximum(np.linalg.norm(d, axis=1), 1e-6)
+    nrm = d / r[:, None]
+    th = np.arctan2(d[:, 1], d[:, 0])
+    lim = BR + WT
+    dd = r - r0
+    m = np.where((th <= GATE_A) & (np.abs(dd) < lim))[0]
+    if len(m):
+        sg = np.where(dd[m] >= 0, 1.0, -1.0)
+        pos[m] = (CX, CY) + nrm[m] * (r0 + sg * lim)[:, None]
+        vn = np.einsum("ij,ij->i", vel[m], nrm[m]) * sg
+        bad = vn < 0
+        vel[m[bad]] -= (1.8 * vn[bad] * sg[bad])[:, None] * nrm[m[bad]]
+    # rounded end of the wall at the tube
+    ex, ey = CX + r0 * math.cos(GATE_A), CY + r0 * math.sin(GATE_A)
+    _round_obstacle(pos, vel, cool, ex, ey, 0.0, 0.0, BR + WT + 2, 0.0, np.array([0.0, -1.0]))
+    hk = _RL.get("hook")
+    if hk is None or _RL.get("hk_key") != (BR, HOOK_A, HOOK_R):
+        hk = reloj_hook()
+        _RL["hook"], _RL["hk_key"] = hk, (BR, HOOK_A, HOOK_R)
+    near = np.where((r < r0 + lim + 2) & (r > HOOK_R * RAD - lim - 2) & (th > HOOK_A - 0.25))[0]
+    if len(near):
+        A, B = hk[:-1], hk[1:]
+        P = pos[near][:, None, :]
+        AB = (B - A)[None]
+        tt = np.clip(np.einsum("ijk,ijk->ij", P - A[None], AB) / np.einsum("ijk,ijk->ij", AB, AB), 0, 1)
+        Q = A[None] + tt[..., None] * AB
+        dist = np.linalg.norm(P - Q, axis=2)
+        k = np.argmin(dist, 1)
+        dm = dist[np.arange(len(near)), k]
+        hit = dm < lim
+        if hit.any():
+            ii = near[hit]
+            q = Q[np.arange(len(near)), k][hit]
+            nn = (pos[ii] - q) / np.maximum(dm[hit], 1e-6)[:, None]
+            pos[ii] = q + nn * lim
+            vn = np.einsum("ij,ij->i", vel[ii], nn)
+            bad = vn < 0
+            vel[ii[bad]] -= (1.8 * vn[bad])[:, None] * nn[bad]
+    # tube: a ball that runs down the end of the channel and comes out past GATE_A doubles
+    d = pos - (CX, CY)
+    r = np.linalg.norm(d, axis=1)
+    th = np.arctan2(d[:, 1], d[:, 0])
+    flag |= (r > r0 + WT) & (th > GATE_A - 0.6) & (th < GATE_A)
+    out = np.where(flag & (th >= GATE_A) & (th < GATE_A + 0.3) & (cool <= 0))[0]
+    flag[out] = False
+    _RL["flag"] = flag
+    inward = -np.stack([np.cos(th[out]), np.sin(th[out])], 1) * 0.8 + np.array([[-0.6, -0.2]])
+    inward /= np.linalg.norm(inward, axis=1)[:, None]
+    return out, inward
+
+
+STEP = {"reloj": step_reloj, "hole": step_hole, "ring": step_ring, "poly": step_poly, "blade": step_blade, "pegs": step_pegs,
         "pincers": step_pincers, "pistons": step_pistons}
 
 
@@ -361,7 +463,8 @@ def simulate(seed, tmax=70.0, record=True):
     pos = np.array([[CX + x0, CY - 120]])
     vel = np.array([[520 * math.sin(ang), -380 * math.cos(ang)]])
     cool = np.array([0.0 if ARENA == "ring" else 2.2])   # interior obstacles: the first ball starts recharging (grey) for 2 s
-    hue = np.array([0.0])
+    hue = np.array([HUE0 if ARENA == "reloj" else 0.0])
+    _RL.clear()
     events, bounces, frames, counts = [], [], [], []
     t_cap, broken = None, False
     shards_t = None
@@ -435,7 +538,10 @@ def simulate(seed, tmax=70.0, record=True):
                         newc = COOL * rng.uniform(0.6, 1.4, len(newp))
                     cool = np.concatenate([cool, newc])
                     base = len(hue)
-                    hue = np.concatenate([hue, (np.arange(len(newp)) + base) * 0.61803 % 1.0])
+                    if ARENA == "reloj":   # rainbow by birth order: the pile turns into colour gradients
+                        hue = np.concatenate([hue, (HUE0 + 0.9 * (np.arange(len(newp)) + base) / CAP) % 1.0])
+                    else:
+                        hue = np.concatenate([hue, (np.arange(len(newp)) + base) * 0.61803 % 1.0])
                     events.append((ts, len(pos), len(newp)))
                     if len(pos) >= CAP:
                         t_cap = ts
@@ -443,7 +549,7 @@ def simulate(seed, tmax=70.0, record=True):
         if record:
             # x, y y si la bola está cargada (se duplica al tocar) o recargando (se dibuja gris): así lo que se ve
             # coincide siempre con la regla
-            frames.append(np.c_[np.clip(np.round(pos), -2000, 9000), (cool <= 0) | broken].astype(np.int16))
+            frames.append(np.c_[np.clip(np.round(pos), -2000, 9000), (cool <= 0) | broken | (ARENA == "reloj")].astype(np.int16))
             counts.append(len(hue))
         if not record and fi % 30 == 0 and t > 66 and t_cap is None:
             break
@@ -553,17 +659,21 @@ def arena_params(rng, arena):
     elif arena == "hole":
         pp.update(HR=float(rng.uniform(55, 72)), SWIRL=float(rng.uniform(0.22, 0.42)) * float(rng.choice([-1, 1])),
                   GH=float(rng.uniform(1100, 1400)), OMEGA=float(rng.uniform(0.8, 1.4)))
+    elif arena == "reloj":
+        pp.update(NHAND=int(rng.choice([1, 1, 2])), OMEGA=float(rng.uniform(1.2, 1.8)),
+                  GATE_A=math.radians(float(rng.uniform(62, 78))), HOOK_R=float(rng.uniform(0.45, 0.58)))
     elif arena == "pegs":
         pp.update(NPEG=int(rng.choice([3, 4, 5, 6])), PRING=float(rng.uniform(0.62, 0.72)), PEGR=float(rng.uniform(26, 34)),
                   CPEG=int(rng.choice([0, 1])), OMEGA=float(rng.uniform(0.6, 1.2)))
     return pp
 
 
-OMEGA_MAX = {"hole": 2.0, "ring": 2.4, "poly": 1.5, "blade": 2.0, "pegs": 1.8, "pincers": 1.6, "pistons": 0.9}
-OMEGA_MIN = {"pistons": 0.15}
+OMEGA_MAX = {"reloj": 2.6, "hole": 2.0, "ring": 2.4, "poly": 1.5, "blade": 2.0, "pegs": 1.8, "pincers": 1.6, "pistons": 0.9}
+OMEGA_MIN = {"pistons": 0.15, "reloj": 0.8}
 PACE = {"ring": dict(DEEP=10.0, COOL=0.4), "poly": dict(DEEP=3.0, COOL=3.0),
         "blade": dict(DEEP=2.0, COOL=4.5), "pegs": dict(DEEP=2.0, COOL=4.5),
-        "pincers": dict(DEEP=2.0, COOL=4.5), "pistons": dict(DEEP=3.0, COOL=3.0), "hole": dict(DEEP=2.0, COOL=4.0)}   # starting point of the tuning loop
+        "pincers": dict(DEEP=2.0, COOL=4.5), "pistons": dict(DEEP=3.0, COOL=3.0), "hole": dict(DEEP=2.0, COOL=4.0),
+        "reloj": dict(DEEP=2.0, COOL=0.6)}   # starting point of the tuning loop
 
 
 def auto(out, day_seed):
@@ -571,7 +681,7 @@ def auto(out, day_seed):
     at 53-62 s (video > 61 s)."""
     rng = np.random.default_rng(day_seed)
     cap = int(rng.choice([500, 800, 1000]))   # metas más bajas con bolas más grandes: se ve bien quién toca y se duplica
-    arena = os.environ.get("ARENA") or str(rng.choice([a for a in ARENAS[1:] if a not in ("hole", "pistons")]))   # hole: only on request; pistons: retirado (con la regla de tocar de verdad no llega a la meta)
+    arena = os.environ.get("ARENA") or str(rng.choice([a for a in ARENAS[1:] if a not in ("hole", "pistons", "reloj")]))   # hole y reloj: solo si se pide (reloj en prueba); pistons: retirado (con la regla de tocar de verdad no llega a la meta)
     assert arena in ARENAS, arena
     pp = dict(CAP=cap, BR={500: 16.0, 800: 13.0, 1000: 11.5}[cap], NCRUSH=1,
               HUE0=float(rng.uniform(0, 1)), KICK=float(rng.uniform(650, 820)), **PACE[arena])
@@ -831,6 +941,48 @@ def renderer(out, lang):
         r = HR + 2
         d.ellipse(((CX - r) * S, (CY - r) * S, (CX + r) * S, (CY + r) * S), fill=(0, 0, 0, 255))
 
+    rl_r0 = reloj_r0() if ARENA == "reloj" else 0
+    rl_ch = RAD - rl_r0
+
+    def draw_reloj(d, t, S, pulse):
+        P = lambda x, y: (x * S, y * S)
+        arc = [P(CX + rl_r0 * math.cos(a), CY + rl_r0 * math.sin(a)) for a in np.linspace(math.pi, 2 * math.pi + GATE_A, 160)]
+        hook = [P(x, y) for x, y in reloj_hook()]
+        wall = hook + arc[1:]
+        d.line(wall, fill=(238, 238, 246, 255), width=int(2 * WT * S) + 2, joint="curve")
+        x, y = wall[-1]
+        rr = (WT + 2) * S
+        d.ellipse((x - rr, y - rr, x + rr, y + rr), fill=(238, 238, 246, 255))
+        x, y = wall[0]
+        d.ellipse((x - rr, y - rr, x + rr, y + rr), fill=(238, 238, 246, 255))
+        # tube at the end of the channel
+        rm = rl_r0 + rl_ch / 2
+        tube = [P(CX + rm * math.cos(a), CY + rm * math.sin(a)) for a in np.linspace(GATE_A - 0.22, GATE_A + 0.03, 20)]
+        glowc = tuple(int(150 + 105 * pulse) for _ in range(3))
+        d.line(tube, fill=glowc + (235,), width=int((rl_ch + 14) * S), joint="curve")
+        d.line(tube, fill=(36, 36, 44, 235), width=int((rl_ch - 2) * S), joint="curve")
+        for x, y in (tube[0], tube[-1]):
+            r2 = (rl_ch / 2 + 7) * S
+            d.ellipse((x - r2, y - r2, x + r2, y + r2), outline=glowc + (255,), width=int(4 * S))
+        # clock hands
+        Lh = RAD - BR - 4
+        for ang in hand_angles(t):
+            u = np.array([math.cos(ang), math.sin(ang)])
+            n_ = np.array([-u[1], u[0]])
+            Q = lambda al, off: ((CX + u[0] * al + n_[0] * off) * S, (CY + u[1] * al + n_[1] * off) * S)
+            d.polygon([Q(0, -HAND_T), Q(Lh, -HAND_T), Q(Lh, HAND_T), Q(0, HAND_T)], fill=(150, 154, 164, 255), outline=(225, 228, 236, 255))
+            d.line([Q(8, -HAND_T * 0.35), Q(Lh - 8, -HAND_T * 0.35)], fill=(205, 208, 216, 255), width=int(3 * S))
+            for al in np.linspace(40, Lh - 12, 6):
+                x, y = Q(al, HAND_T * 0.25)
+                rr = 2.6 * S
+                d.ellipse((x - rr, y - rr, x + rr, y + rr), fill=(90, 92, 100, 255))
+            x, y = Q(Lh, 0)
+            rr = HAND_T * S
+            d.ellipse((x - rr, y - rr, x + rr, y + rr), fill=(150, 154, 164, 255), outline=(225, 228, 236, 255))
+        r = 24
+        d.ellipse(((CX - r) * S, (CY - r) * S, (CX + r) * S, (CY + r) * S), fill=(70, 72, 82, 255), outline=(230, 230, 240, 255), width=4 * S)
+        d.ellipse(((CX - 7) * S, (CY - 7) * S, (CX + 7) * S, (CY + 7) * S), fill=(230, 230, 240, 255))
+
     def obstacles(t, prog):
         """Per-frame layer: everything that moves (crusher, polygon, blades, pegs)."""
         if ARENA == "ring":
@@ -850,6 +1002,8 @@ def renderer(out, lang):
             draw_pistons(d, t, S)
         elif ARENA == "hole":
             draw_hole(d, t, S)
+        elif ARENA == "reloj":
+            draw_reloj(d, t, S, clamp(1 - (t - last_event(t)) / 0.25))
         lay = lay.resize((W, H), Image.LANCZOS)
         glow = lay.filter(ImageFilter.GaussianBlur(12))
         return Image.alpha_composite(glow, lay)
@@ -929,7 +1083,7 @@ def renderer(out, lang):
         # HUD
         paste_center(img, title, W / 2, 255)
         paste_center(img, sub, W / 2, 322)
-        if not broken:
+        if not broken and ARENA != "reloj":
             paste_center(img, legend, W / 2, 372)
         # counter
         pop = clamp(1 - (t - last_event(t)) / 0.18)
