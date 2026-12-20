@@ -1,10 +1,10 @@
 {
  "counters": {
   "race": 2,
-  "multiball": 11,
+  "multiball": 12,
   "queprefieres": 8,
   "verdadmentira": 6,
-  "qc": 3,
+  "qc": 4,
   "divulgacion": 1
  },
  "history": [
@@ -1584,6 +1584,144 @@
     "duration": 69.33
    },
    "notes": "ARENA pincers (el que más tiempo llevaba sin usarse, s06; 1 pinza), CAP 1000, THEME space. Solo EN (OPERACION_EN). NO PROGRAMADO: esta ejecución no tenía acceso de escritura a e4070557-arch/tunealo-videos (no está en los repos autorizados de la tarea programada; push denegado por el proxy), uploads.buffer.com está bloqueado en la red (403) y upload_client_file no puede enviar archivos desde este cliente, así que el mp4 no llegó a Buffer. Vídeo enviado al usuario como archivo para subirlo a mano."
+  },
+  {
+   "date": "2026-12-20",
+   "slot": "15:30",
+   "format": "qc",
+   "folder": "polls/qc04",
+   "nn": 4,
+   "theme": "neon",
+   "layout": "rings",
+   "titles": {
+    "es": "¿Ducha por la mañana o por la noche? 🚿"
+   },
+   "urls": {
+    "es": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/polls/QPCORTO_04_es.mp4"
+   },
+   "buffer_ids": [
+    "6b2795ffba690c34a130d2f4"
+   ],
+   "details": {
+    "questions": [
+     "ducharte siempre por la mañana o siempre por la noche"
+    ],
+    "intro_say": "Esto rompe parejas. Elige ya.",
+    "title": "MAÑANA O NOCHE",
+    "intro_big": "¿CUÁNDO TE DUCHAS?",
+    "intro_small": "NO VALE DECIR LAS DOS",
+    "emoji": "🚿",
+    "pa": 47,
+    "duration": 14.0
+   },
+   "notes": "Programado en Buffer solo en TikTok TuDecides a las 15:30. opening_ok con neon/rings (neon/cards <0,10 vs qc01, neon/stack vs vm04, sunset/cards vs vm02)."
+  },
+  {
+   "date": "2026-12-20",
+   "slot": "21:00",
+   "format": "multiball",
+   "folder": "satisfying/s12",
+   "nn": 12,
+   "theme": "sunset",
+   "theme_en": "forest",
+   "titles": {
+    "es": "La rueda de pinchos: un pinchazo y son dos ¿llega a 1.000? #satisfying",
+    "en": "The spinning spike trap: touch a spike, become two… 800 in time? #satisfying"
+   },
+   "hooks": {
+    "es": {
+     "title": "LA RUEDA DE PINCHOS",
+     "sub": "UN PINCHAZO Y SON DOS… ¿LLEGARÁ A MIL?",
+     "end1": "¿APOSTASTE POR SÍ O POR NO?"
+    },
+    "en": {
+     "title": "THE SPINNING SPIKE TRAP",
+     "sub": "TOUCH A SPIKE, BECOME TWO… 800 IN TIME?",
+     "end1": "DID IT FEEL FAST OR SLOW?"
+    }
+   },
+   "urls": {
+    "es": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/satisfying/MULTIPLICA_12_es.mp4",
+    "en": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/satisfying/MULTIPLY_12_en.mp4"
+   },
+   "buffer_ids": [
+    "6b279742425e7504c4917103",
+    "6b279742425e7504c4917104",
+    "6b279742c7a6e541bd2147d1"
+   ],
+   "details": {
+    "seed": 2,
+    "day_seed": 61233,
+    "params": {
+     "CAP": 1000,
+     "BR": 11.5,
+     "OMEGA": 1.6797557186456191,
+     "SPAN": 0.7145036029743315,
+     "COOL": 0.4,
+     "DEEP": 10.0,
+     "NCRUSH": 1,
+     "HUE0": 0.6274377563301611,
+     "KICK": 788.4824913181596,
+     "ARENA": "ring",
+     "NSIDES": 6,
+     "SPIKED": 1,
+     "NBLADE": 1,
+     "NPEG": 4,
+     "PRING": 0.55,
+     "PEGR": 28.0,
+     "CPEG": 0,
+     "NPINZ": 1,
+     "PER": 2.0,
+     "AMAX": 1.0471975511965976,
+     "NPIST": 3,
+     "PD": 242.00000000000003,
+     "HR": 62.0,
+     "GH": 1250.0,
+     "SWIRL": 0.32,
+     "GATE_A": 1.2217304763960306,
+     "HOOK_A": 1.9547687622336491,
+     "HOOK_R": 0.5,
+     "NHAND": 1
+    },
+    "t_cap": 54.06666666666667,
+    "duration": 62.33,
+    "seed_en": 0,
+    "day_seed_en": 69151,
+    "params_en": {
+     "CAP": 800,
+     "BR": 13.0,
+     "OMEGA": 0.6,
+     "SPAN": 0.8172095948118713,
+     "COOL": 1.468975893296585,
+     "DEEP": 2.7229854609958557,
+     "NCRUSH": 2,
+     "HUE0": 0.30176568263940906,
+     "KICK": 712.4814741344863,
+     "ARENA": "ring",
+     "NSIDES": 6,
+     "SPIKED": 1,
+     "NBLADE": 1,
+     "NPEG": 4,
+     "PRING": 0.55,
+     "PEGR": 28.0,
+     "CPEG": 0,
+     "NPINZ": 1,
+     "PER": 2.0,
+     "AMAX": 1.0471975511965976,
+     "NPIST": 3,
+     "PD": 242.00000000000003,
+     "HR": 62.0,
+     "GH": 1250.0,
+     "SWIRL": 0.32,
+     "GATE_A": 1.2217304763960306,
+     "HOOK_A": 1.9547687622336491,
+     "HOOK_R": 0.5,
+     "NHAND": 1
+    },
+    "t_cap_en": 55.15416666666667,
+    "duration_en": 63.4
+   },
+   "notes": "Rotación 21:00: último del hueco queprefieres (qp08) → multiball. ARENA ring (el que más tiempo llevaba sin usarse, s07 16-12). ES: 1 tramo de pinchos, CAP 1000, THEME sunset (DS 61232 no encontraba variante → 61233). EN: 2 tramos de pinchos, CAP 800, THEME forest (simulación distinta). Programado 21:00: TikTok TuDecides, YouTube TuDecides, YouTube YouDecide."
   }
  ]
 }

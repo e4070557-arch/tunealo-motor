@@ -1,0 +1,47 @@
+{
+ "lang": "es",
+ "voice": "em_alex",
+ "kokoro_lang": "es",
+ "speed": 1.07,
+ "theme": "neon",
+ "output_name": "QPCORTO_04_es.mp4",
+ "title": "MAÑANA O NOCHE",
+ "q_label": "SOLO UNA",
+ "or": "O",
+ "fake_note": "*encuesta ficticia",
+ "intro": {
+  "say": "Esto rompe parejas. Elige ya.",
+  "cap": "ESTO ROMPE PAREJAS. ELIGE YA.",
+  "big": "¿CUÁNDO TE DUCHAS?",
+  "small": "NO VALE DECIR LAS DOS",
+  "emoji": "🚿",
+  "layout": "rings"
+ },
+ "questions": [
+  {
+   "q": "¿Ducharte siempre por la mañana… o siempre por la noche?",
+   "A": {
+    "emoji": "🌅",
+    "label": "POR LA MAÑANA",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "🌙",
+    "label": "POR LA NOCHE",
+    "sub": ""
+   },
+   "pa": 47,
+   "r_say": "Cuarenta y siete por ciento: por la mañana. Gana la noche.",
+   "r_cap": "47%: POR LA MAÑANA. GANA LA NOCHE."
+  }
+ ],
+ "outro": [
+  {
+   "say": "¿Y tú? Escribe A o B.",
+   "cap": "¿Y TÚ? ESCRIBE A O B."
+  }
+ ],
+ "end_big": "¿A O B?",
+ "end_cta": "¡COMÉNTALO ABAJO!",
+ "end_follow": "TÚ DECIDES"
+}
