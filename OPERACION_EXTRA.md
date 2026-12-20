@@ -1,5 +1,9 @@
 # Operación extra diaria: vídeo rápido de las 21:00 (Madrid)
 
+> **YouTube (desde el 20-12-2026): lee `YOUTUBE.md` y haz caso a eso por encima de lo que diga este documento.**
+> Plan gratuito: Buffer solo admite 1 Short cada 24 h por canal y Windsor 1 subida al día.
+> Aquí: el vídeo de las 21:00 va a los dos YouTube por Buffer con la hora calculada en `YOUTUBE.md`; el TikTok corto, solo TikTok.
+
 Instrucciones para Claude en la tarea programada de cada mañana. Además del episodio de Tunealo (18:00,
 `OPERACION_DIARIA.md`) y del episodio de Reinicio/Reboot (13:00, `OPERACION_REBOOT.md`, otra tarea), cada día sale
 **un** vídeo rápido en ES y EN a las 21:00 (participación).

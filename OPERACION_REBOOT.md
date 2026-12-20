@@ -1,5 +1,9 @@
 # Operación diaria: Reinicio (ES) / Reboot (EN)
 
+> **YouTube (desde el 20-12-2026): lee `YOUTUBE.md` y haz caso a eso por encima de lo que diga este documento.**
+> Plan gratuito: Buffer solo admite 1 Short cada 24 h por canal y Windsor 1 subida al día.
+> Aquí: Reinicio **no va a YouTube**; solo TikTok TuDecides por Buffer.
+
 > **Desde el 16-12-2026 (petición del usuario, según las estadísticas): solo ESPAÑOL.** Reboot (EN) queda en pausa:
 > no cuentes votos en inglés, no generes `spec_en`, no renderices ni publiques nada en YouDecide. Ese hueco de
 > YouTube YouDecide lo usa ahora `OPERACION_EN.md`. Donde este documento diga «cada idioma» o «ES y EN», haz solo ES.

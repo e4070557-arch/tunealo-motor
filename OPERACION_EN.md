@@ -1,5 +1,9 @@
 # Operación EN: YouTube YouDecide a las 13:00 y a las 18:00 (Madrid)
 
+> **YouTube (desde el 20-12-2026): lee `YOUTUBE.md` y haz caso a eso por encima de lo que diga este documento.**
+> Plan gratuito: Buffer solo admite 1 Short cada 24 h por canal y Windsor 1 subida al día.
+> Aquí: la tarea de inglés de las 13:00/18:00 queda en pausa (YouDecide solo tiene hueco para el vídeo de las 21:00).
+
 Desde el 16-12-2026 (petición del usuario, según las estadísticas) Reboot y Junker en inglés están en pausa: sacaban
 10-120 visitas en YouTube YouDecide, mientras que los polls y la bola en inglés sacan 900-1.300. Sus dos huecos diarios
 en YouTube YouDecide pasan a ser:

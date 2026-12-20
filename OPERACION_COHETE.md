@@ -1,5 +1,9 @@
 # Operación diaria: «Despega» (serie del cohete, 13:00, solo español)
 
+> **YouTube (desde el 20-12-2026): lee `YOUTUBE.md` y haz caso a eso por encima de lo que diga este documento.**
+> Plan gratuito: Buffer solo admite 1 Short cada 24 h por canal y Windsor 1 subida al día.
+> Aquí: si Despega sustituye a Reinicio, tampoco va a YouTube (solo TikTok), salvo que el usuario cambie el reparto.
+
 Sustituye a Reinicio desde el 17-12-2026 (petición del usuario: serie progresiva y visual, como Tunealo). Nico le
 prometió a su abuela Carmen llevar su foto al espacio (100 km) en 30 capítulos con un cohete que empieza siendo una
 botella de manualidades; cada capítulo la gente vota la siguiente pieza y de vez en cuando hay lanzamiento de prueba
