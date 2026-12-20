@@ -81,6 +81,8 @@ HOOK_R = 0.5                 # reloj: radius of the hook tip (fraction of RAD)
 NHAND = 1                    # reloj: clock hands
 HAND_T = 10.0                # reloj: hand half thickness
 WT = 3.0                     # reloj: wall half thickness
+HSTEP = 0.11                 # reloj: salto de tono cada vez que una bola pasa por el tubo
+NBH = 36                     # tonos (cubos de color) de las bolas
 
 SUBS = {   # default subtitle per arena (override with MB_SUB_ES / MB_SUB_EN)
     "ring": ("CADA VEZ QUE LA APLASTA, SE MULTIPLICA", "EVERY TIME IT GETS CRUSHED, IT MULTIPLIES"),
@@ -90,7 +92,7 @@ SUBS = {   # default subtitle per arena (override with MB_SUB_ES / MB_SUB_EN)
     "pincers": ("SI LA PILLAN LAS PINZAS, SE MULTIPLICA", "IF THE PINCERS CATCH IT, IT MULTIPLIES"),
     "pistons": ("SI LA GOLPEA UN PISTÓN, SE MULTIPLICA", "IF A PISTON HITS IT, IT MULTIPLIES"),
     "hole": ("SI TOCA EL AGUJERO NEGRO, SE MULTIPLICA", "IF IT TOUCHES THE BLACK HOLE, IT MULTIPLIES"),
-    "reloj": ("CADA BOLA QUE SALE DEL TUBO SE DUPLICA", "EVERY BALL THAT COMES OUT OF THE TUBE DOUBLES"),
+    "reloj": ("SI SALE DEL TUBO, SE DUPLICA Y CAMBIA DE COLOR", "OUT OF THE TUBE: IT DOUBLES AND CHANGES COLOUR"),
 }
 
 PARAM_KEYS = ["CAP", "BR", "OMEGA", "SPAN", "COOL", "DEEP", "NCRUSH", "HUE0", "KICK",
@@ -465,7 +467,7 @@ def simulate(seed, tmax=70.0, record=True):
     cool = np.array([0.0 if ARENA == "ring" else 2.2])   # interior obstacles: the first ball starts recharging (grey) for 2 s
     hue = np.array([HUE0 if ARENA == "reloj" else 0.0])
     _RL.clear()
-    events, bounces, frames, counts = [], [], [], []
+    events, bounces, frames, counts, flashes = [], [], [], [], []
     t_cap, broken = None, False
     shards_t = None
     dt = 1.0 / (FPS * SUB)
@@ -518,7 +520,7 @@ def simulate(seed, tmax=70.0, record=True):
             if len(sp) and t_cap is None:
                 room = CAP - len(pos)
                 sp, inw = sp[:max(0, room)], inw[:max(0, room)]
-                newp, newv = [], []
+                newp, newv, newh = [], [], []
                 for k, inward in zip(sp, inw):
                     tang = np.array([-inward[1], inward[0]])
                     spd = KICK * rng.uniform(0.85, 1.1)
@@ -529,6 +531,10 @@ def simulate(seed, tmax=70.0, record=True):
                     newp.append(pos[k] - tang * BR * 1.2)
                     newv.append(v2)
                     cool[k] = COOL if ARENA == "ring" else COOL * rng.uniform(0.6, 1.4)
+                    if ARENA == "reloj":   # al pasar por el tubo las dos bolas cambian de color (siguiente tono)
+                        hue[k] = (hue[k] + HSTEP) % 1.0
+                        newh.append(hue[k])
+                        flashes.append((round(ts, 3), float(pos[k][0]), float(pos[k][1]), float(hue[k])))
                 if newp:
                     pos = np.vstack([pos, newp])
                     vel = np.vstack([vel, newv])
@@ -538,8 +544,8 @@ def simulate(seed, tmax=70.0, record=True):
                         newc = COOL * rng.uniform(0.6, 1.4, len(newp))
                     cool = np.concatenate([cool, newc])
                     base = len(hue)
-                    if ARENA == "reloj":   # rainbow by birth order: the pile turns into colour gradients
-                        hue = np.concatenate([hue, (HUE0 + 0.9 * (np.arange(len(newp)) + base) / CAP) % 1.0])
+                    if ARENA == "reloj":
+                        hue = np.concatenate([hue, np.array(newh)])
                     else:
                         hue = np.concatenate([hue, (np.arange(len(newp)) + base) * 0.61803 % 1.0])
                     events.append((ts, len(pos), len(newp)))
@@ -549,11 +555,14 @@ def simulate(seed, tmax=70.0, record=True):
         if record:
             # x, y y si la bola está cargada (se duplica al tocar) o recargando (se dibuja gris): así lo que se ve
             # coincide siempre con la regla
-            frames.append(np.c_[np.clip(np.round(pos), -2000, 9000), (cool <= 0) | broken | (ARENA == "reloj")].astype(np.int16))
+            cols = [np.clip(np.round(pos), -2000, 9000), (cool <= 0) | broken | (ARENA == "reloj")]
+            if ARENA == "reloj":   # color de cada bola en cada fotograma (cambia al pasar por el tubo)
+                cols.append((hue * NBH).astype(int) % NBH)
+            frames.append(np.c_[tuple(cols)].astype(np.int16))
             counts.append(len(hue))
         if not record and fi % 30 == 0 and t > 66 and t_cap is None:
             break
-    return dict(frames=frames, hues=hue, events=events, bounces=bounces, t_cap=t_cap, shards_t=shards_t,
+    return dict(frames=frames, hues=hue, events=events, bounces=bounces, t_cap=t_cap, shards_t=shards_t, flashes=flashes,
                 dur=len(frames) / FPS if record else None)
 
 
@@ -714,7 +723,7 @@ def run_sim(out, seed):
     r = simulate(seed)
     np.savez_compressed(os.path.join(out, "sim.npz"), *r["frames"], hues=r["hues"])
     meta = dict(seed=seed, params=current_params(), theme=themes.get()["name"], dur=r["dur"], t_cap=r["t_cap"], shards_t=r["shards_t"], events=r["events"],
-                counts=[len(f) for f in r["frames"]], nframes=len(r["frames"]))
+                counts=[len(f) for f in r["frames"]], nframes=len(r["frames"]), flashes=r.get("flashes", []))
     # counts per frame = balls alive before break; after break we show the final total
     json.dump(meta, open(os.path.join(out, "sim.json"), "w"))
     make_audio(r, os.path.join(out, "audio.mp3"))
@@ -767,7 +776,7 @@ def renderer(out, lang):
         return Image.alpha_composite(glow, lay)
     rings = [ring_layer(tuple(int(c * 255) for c in colorsys.hsv_to_rgb(h, 0.55, 1.0))) for h in np.linspace(HUE0, HUE0 + 0.9, 24) % 1.0]
     # balls: shaded sprites per hue bucket
-    NB = 36
+    NB = NBH
     sprites = []
     import look3d
     for b in range(NB):
@@ -1045,6 +1054,7 @@ def renderer(out, lang):
         i = np.searchsorted(ev_t, t) - 1
         return ev_t[i] if i >= 0 else -9
 
+    fl_t = np.array([f[0] for f in meta.get("flashes", [])]) if meta.get("flashes") else None
     end1 = text_layer(L["end1"], anton(78), WHITE, stroke=5)
     end2 = text_layer(L["end2"], mont(36, 800), AMBER, stroke=4)
 
@@ -1068,11 +1078,20 @@ def renderer(out, lang):
         pos = frames[min(fi, len(frames) - 1)]
         alive = len(pos)
         # after the break the arrays are filtered, so hues no longer line up; keep colours stable by index
-        bk = bucket[:alive]
+        bk = pos[:, 3] if pos.shape[1] > 3 else bucket[:alive]
         chg = pos[:, 2] if pos.shape[1] > 2 else np.ones(alive, np.int16)
         for (x, y), b, cg in zip(pos[:, :2], bk, chg):
             if -sw < x < W and -sh < y < H:
                 img.alpha_composite(sprites[b] if cg else grey, (int(x - sw / 2), int(y - sh / 2)))
+        if fl_t is not None and not broken:   # destello del cambio de color al salir del tubo
+            i0, i1 = np.searchsorted(fl_t, t - 0.35), np.searchsorted(fl_t, t)
+            if i1 > i0:
+                dfl = ImageDraw.Draw(img, "RGBA")
+                for (tf, fx, fy, fh) in meta["flashes"][i0:i1][-40:]:
+                    k = (t - tf) / 0.35
+                    rr = BR * (1.2 + 1.6 * k)
+                    cc = tuple(int(c * 255) for c in colorsys.hsv_to_rgb(fh, 0.45, 1.0))
+                    dfl.ellipse((fx - rr, fy - rr, fx + rr, fy + rr), outline=cc + (int(255 * (1 - k)),), width=max(2, int(5 * (1 - k))))
         if broken:
             col = tuple(int(c * 255) for c in colorsys.hsv_to_rgb((HUE0 + 0.9) % 1.0, 0.55, 1.0))
             shards(img, t, col)
