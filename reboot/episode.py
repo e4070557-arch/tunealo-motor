@@ -471,6 +471,41 @@ class BeatS(Scene):
             out = fr.copy()
             out.paste(glass, (24, 24), mask)
             paste_center(img, out, x, y, u)
+        elif kind == "coat":
+            # coat stand with Lucía's green coat hanging; x,y = centre; "s" scale; "sway": True moves it gently
+            def mk():
+                cw, ch = 420, 900
+                b = Image.new("RGBA", (cw, ch), (0, 0, 0, 0))
+                d = ImageDraw.Draw(b)
+                wood, dark = (110, 78, 50, 255), (58, 40, 26, 255)
+                d.rectangle((cw // 2 - 11, 40, cw // 2 + 11, ch - 40), fill=wood, outline=dark, width=3)
+                d.ellipse((cw // 2 - 120, ch - 60, cw // 2 + 120, ch - 20), fill=wood, outline=dark, width=4)
+                for sx in (-1, 1):
+                    d.line((cw // 2, 70, cw // 2 + sx * 70, 30), fill=dark, width=10)
+                d.ellipse((cw // 2 - 20, 22, cw // 2 + 20, 62), fill=wood, outline=dark, width=3)
+                g = tuple(STYLES["lucia"]["top"]) + (255,)
+                gd = tuple(int(v * 0.62) for v in STYLES["lucia"]["top"]) + (255,)
+                cx, top = cw // 2, 92
+                d.polygon([(cx - 70, top + 30), (cx + 70, top + 30), (cx + 150, top + 560), (cx - 150, top + 560)],
+                          fill=g, outline=gd)
+                for sx in (-1, 1):
+                    d.polygon([(cx + sx * 70, top + 30), (cx + sx * 118, top + 60), (cx + sx * 160, top + 440),
+                               (cx + sx * 112, top + 450), (cx + sx * 86, top + 150)], fill=g, outline=gd)
+                    d.polygon([(cx + sx * 6, top + 18), (cx + sx * 64, top + 26), (cx + sx * 40, top + 190)],
+                              fill=gd)
+                d.line((cx, top + 60, cx, top + 560), fill=gd, width=5)
+                d.rectangle((cx - 132, top + 300, cx + 132, top + 330), fill=gd)
+                for yy in (top + 140, top + 230, top + 400, top + 480):
+                    d.ellipse((cx + 14, yy - 10, cx + 34, yy + 10), fill=(236, 214, 150, 255))
+                d.rectangle((cx - 120, top + 380, cx - 50, top + 395), fill=gd)
+                return b
+            L = self.layer(("p", k), mk)
+            sc = p.get("s", 1.0)
+            if sc != 1.0:
+                L = L.resize((int(L.width * sc), int(L.height * sc)))
+            if p.get("sway"):
+                L = L.rotate(math.sin(lt * 1.6) * 1.5, center=(L.width / 2, 0), resample=Image.BICUBIC)
+            paste_center(img, L, x, y, u)
         elif kind == "notes_wall":
             notes = self.layer(("nw",), lambda: [(E3.note_sprite(random.Random(i * 7 + 3), p.get("date", "1 dic.")),
                                                   random.Random(i).uniform(40, 1040), random.Random(i + 99).uniform(420, 1140))

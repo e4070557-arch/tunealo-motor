@@ -1,0 +1,379 @@
+{
+ "phrases": [
+  "Lucía se ha borrado.",
+  "Su abrigo, en cambio, sigue aquí.",
+  "Decimoquinta alarma de las siete y catorce.",
+  "Si llegas ahora: cada noche que Daniel duerme, alguien deja de existir.",
+  "Marcos fue el primero; solo su hermana, Lucía, le recordaba.",
+  "Esta vez decidió el bucle: Daniel se quedó con la radio.",
+  "Toda la noche, la voz de Marcos repitió una sola frase.",
+  "«Cuida de Lucía.»",
+  "Al amanecer, se durmió junto al altavoz.",
+  "Y a las siete y catorce, el número de Lucía ya no existía.",
+  "Corrió al piso de Marcos.",
+  "Colgado en la entrada, su abrigo verde. Todavía caliente.",
+  "En el bolsillo, una nota con su letra:",
+  "«Sigo aquí, al otro lado. No dejes de recordarme.»",
+  "Ya sois noventa y nueve recuerdos de Marcos. Con cien, su voz sonará más fuerte.",
+  "¿Debe Daniel BUSCARLA esta misma noche…",
+  "o ESPERAR a que la radio hable?",
+  "Escribe BUSCARLA o ESPERAR en los comentarios.",
+  "Aprovecha ahora que hay pocos votos: tu voto puede decidir la historia.",
+  "Mañana, alguien en la oficina mirará a Daniel… como a un desconocido."
+ ],
+ "scenes": [
+  {
+   "type": "beat",
+   "at": 0,
+   "bg": "empty_flat",
+   "dim": 0.05,
+   "chars": [
+    {
+     "who": "lucia",
+     "x": 360,
+     "s": 0.82,
+     "pose": "stand",
+     "expr": "worried",
+     "look": 1,
+     "vanish_at": [
+      0,
+      2
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "coat",
+     "x": 740,
+     "y": 800,
+     "at": 0,
+     "s": 0.95,
+     "sway": true
+    },
+    {
+     "kind": "pill",
+     "x": 540,
+     "y": 1150,
+     "at": [
+      1,
+      4
+     ],
+     "text": "SOLO QUEDA SU ABRIGO",
+     "color": "red",
+     "size": 40
+    }
+   ]
+  },
+  {
+   "type": "wake",
+   "at": 2,
+   "badge": "× 15",
+   "badge_at": [
+    2,
+    0
+   ]
+  },
+  {
+   "type": "loop",
+   "at": 3,
+   "sleep_at": [
+    3,
+    7
+   ],
+   "spin_at": [
+    3,
+    8
+   ],
+   "vanish_at": [
+    3,
+    9
+   ]
+  },
+  {
+   "type": "recap",
+   "at": 4,
+   "vanish_at": [
+    4,
+    2
+   ],
+   "lucia_at": [
+    4,
+    7
+   ]
+  },
+  {
+   "type": "voted",
+   "at": 5,
+   "check_at": [
+    5,
+    9
+   ],
+   "sub_at": "+1.2"
+  },
+  {
+   "type": "radio",
+   "at": 6,
+   "badge_at": 7,
+   "text": {
+    "same": "«CUIDA DE LUCÍA»"
+   }
+  },
+  {
+   "type": "beat",
+   "at": 8,
+   "bg": "living",
+   "dim": 0.3,
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 360,
+     "s": 0.8,
+     "pose": "think",
+     "expr": "sleep",
+     "look": 1
+    }
+   ],
+   "props": [
+    {
+     "kind": "zzz",
+     "x": 470,
+     "y": 780,
+     "at": [
+      8,
+      3
+     ]
+    },
+    {
+     "kind": "pill",
+     "x": 540,
+     "y": 1150,
+     "at": [
+      8,
+      1
+     ],
+     "text": "AMANECE",
+     "color": "amber",
+     "size": 38
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 9,
+   "bg": "kitchen",
+   "dim": 0,
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 290,
+     "s": 0.8,
+     "pose": "phone",
+     "expr": "worried",
+     "look": 1,
+     "changes": [
+      {
+       "at": [
+        9,
+        9
+       ],
+       "expr": "surprised"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "phone",
+     "x": 740,
+     "y": 800,
+     "at": 9,
+     "title": "LUCÍA",
+     "lines": [
+      "Llamando…",
+      "",
+      "Este número",
+      "no existe"
+     ],
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 10,
+   "bg": "corridor",
+   "dim": 0,
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 540,
+     "s": 0.8,
+     "pose": "stand",
+     "expr": "worried",
+     "look": 1,
+     "enter_at": 10,
+     "from": -160
+    }
+   ],
+   "props": [
+    {
+     "kind": "exclaim",
+     "x": 640,
+     "y": 470,
+     "at": [
+      10,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 11,
+   "bg": "empty_flat",
+   "dim": 0,
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 290,
+     "s": 0.8,
+     "pose": "stand",
+     "expr": "surprised",
+     "look": 1,
+     "changes": [
+      {
+       "at": 13,
+       "pose": "think",
+       "expr": "sad"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "coat",
+     "x": 720,
+     "y": 790,
+     "at": 11,
+     "s": 0.92
+    },
+    {
+     "kind": "pill",
+     "x": 540,
+     "y": 1150,
+     "at": [
+      11,
+      7
+     ],
+     "text": "TODAVÍA CALIENTE",
+     "color": "amber",
+     "size": 38,
+     "until": [
+      12,
+      0
+     ]
+    },
+    {
+     "kind": "note",
+     "x": 700,
+     "y": 860,
+     "at": [
+      12,
+      4
+     ],
+     "write_at": 13,
+     "lines": [
+      "Sigo aquí,",
+      "al otro lado.",
+      "No dejes de",
+      "recordarme. —L."
+     ],
+     "red_last": true,
+     "size": 56,
+     "rot": -3
+    }
+   ]
+  },
+  {
+   "type": "memories",
+   "at": 14,
+   "count": 99,
+   "goal": 100,
+   "goal_at": [
+    14,
+    9
+   ],
+   "rule1": "1 SEGUIDOR",
+   "rule2": "= 1 RECUERDO",
+   "follow": "+ SEGUIR"
+  },
+  {
+   "type": "choice",
+   "at": 15,
+   "b_at": 16,
+   "vote_at": 17,
+   "tom_at": 18
+  },
+  {
+   "type": "sleep",
+   "at": 19,
+   "sink_at": [
+    19,
+    3
+   ],
+   "next_at": [
+    19,
+    7
+   ]
+  }
+ ],
+ "texts": {
+  "marcos": "MARCOS",
+  "lucia": "LUCÍA",
+  "remembers": "LE RECUERDA",
+  "date_small": "1 dic.",
+  "date_big": "Martes, 1 dic.",
+  "q": "¿QUÉ HACE DANIEL?",
+  "vote": "¡VOTA EN COMENTARIOS!",
+  "tom": "¡TU VOTO DECIDE!",
+  "chose": "DECIDIÓ EL BUCLE",
+  "chosen": "a",
+  "a1": "RADIO",
+  "a1s": [
+   "Hablar con Marcos",
+   "por la radio"
+  ],
+  "b1": "TREN",
+  "b1s": [
+   "Volver al tren",
+   "esta noche"
+  ],
+  "sister": "DANIEL ESCUCHÓ",
+  "ep_next": "EPISODIO 15 · MAÑANA",
+  "a_word": "BUSCARLA",
+  "a_sub": [
+   "Buscar a Lucía",
+   "esta noche"
+  ],
+  "b_word": "ESPERAR",
+  "b_sub": [
+   "Esperar a que",
+   "hable la radio"
+  ],
+  "luq": "¿LUCÍA?",
+  "ep3": "EPISODIO 15 · MAÑANA"
+ },
+ "lang": "es",
+ "episode": 14,
+ "title": "REINICIO",
+ "hud": "EPISODIO 14  ·  BUCLE 15",
+ "hud_color": "red",
+ "voice": "em_alex",
+ "kokoro_lang": "es",
+ "speed": 1.0,
+ "output_name": "REINICIO_ep14_es.mp4",
+ "options": [
+  "BUSCARLA",
+  "ESPERAR"
+ ]
+}

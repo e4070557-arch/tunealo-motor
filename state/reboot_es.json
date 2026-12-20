@@ -226,9 +226,14 @@
    ],
    "title": "Reinicio -- CAP 13 -- La radio dice su nombre",
    "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-motor/main/reboot/videos/ep13/REINICIO_ep13_es.mp4",
-   "winner_letter": null,
-   "tiktok_id": null,
-   "youtube_id": null
+   "winner_letter": "A",
+   "tiktok_id": "7720983842609253671",
+   "youtube_id": null,
+   "winner_by": "loop",
+   "votes": [
+    0,
+    0
+   ]
   }
  ]
 }
