@@ -1,5 +1,5 @@
 {
- "day_published": 17,
+ "day_published": 18,
  "patches": [
   {
    "finish": "primer",
@@ -84,6 +84,9 @@
   },
   {
    "roof": "black"
+  },
+  {
+   "number": true
   }
  ],
  "history": [
@@ -400,6 +403,25 @@
    ],
    "title": "Tunealo -- CAP 17 -- La llave que no abre nada",
    "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/ep17/CHATARRA_ep17_es.mp4",
+   "winner_letter": "A",
+   "tiktok_id": "7721061052720467233",
+   "youtube_id": null,
+   "votes": {
+    "A": 0,
+    "B": 0,
+    "letter": "A",
+    "by": "leo"
+   }
+  },
+  {
+   "day": 18,
+   "date": "2026-12-20",
+   "options": [
+    "MATE",
+    "BRILLO"
+   ],
+   "title": "Tunealo -- CAP 18 -- La taquilla del siete",
+   "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/ep18/CHATARRA_ep18_es.mp4",
    "winner_letter": null,
    "tiktok_id": null,
    "youtube_id": null

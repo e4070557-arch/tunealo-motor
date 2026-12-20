@@ -1,0 +1,534 @@
+{
+ "day": 18,
+ "lang": "es",
+ "title": "CHATARRA",
+ "sign": "TALLER",
+ "voice": "em_alex",
+ "kokoro_lang": "es",
+ "output_name": "CHATARRA_ep18_es.mp4",
+ "hud": "EPISODIO 18  ·  DÍA 18/30  ·  99 $",
+ "badges": {
+  "day": "DÍA 18/30",
+  "money": "99 $"
+ },
+ "labels": {
+  "day1": "DÍA 1",
+  "today": "HOY",
+  "vote": "¡VOTA EN COMENTARIOS!"
+ },
+ "car": {
+  "before": {
+   "body": [
+    38,
+    40,
+    46
+   ],
+   "front_door": [
+    38,
+    40,
+    46
+   ],
+   "rear_door": [
+    38,
+    40,
+    46
+   ],
+   "finish": "gloss",
+   "rust": false,
+   "dents": false,
+   "smoke": false,
+   "hubcap_missing": false,
+   "rims": "chrome",
+   "tires": "normal",
+   "stance": "low",
+   "headlight": "round",
+   "glass": "tinted",
+   "bumper": "classic",
+   "spoiler": "big",
+   "decal": "stripes",
+   "exhaust": "double",
+   "neon": "blue",
+   "seats": "leather",
+   "scoop": true,
+   "mirrors": "black",
+   "plate": "RAMON",
+   "roof": "black",
+   "number": false,
+   "calipers": "none",
+   "fog": "none",
+   "rack": false,
+   "grille": "none",
+   "engine": "none",
+   "emblem": "none",
+   "louvers": false,
+   "skirts": false,
+   "scratch": false
+  },
+  "after": {
+   "body": [
+    38,
+    40,
+    46
+   ],
+   "front_door": [
+    38,
+    40,
+    46
+   ],
+   "rear_door": [
+    38,
+    40,
+    46
+   ],
+   "finish": "gloss",
+   "rust": false,
+   "dents": false,
+   "smoke": false,
+   "hubcap_missing": false,
+   "rims": "chrome",
+   "tires": "normal",
+   "stance": "low",
+   "headlight": "round",
+   "glass": "tinted",
+   "bumper": "classic",
+   "spoiler": "big",
+   "decal": "stripes",
+   "exhaust": "double",
+   "neon": "blue",
+   "seats": "leather",
+   "scoop": true,
+   "mirrors": "black",
+   "plate": "RAMON",
+   "roof": "black",
+   "number": true,
+   "calipers": "none",
+   "fog": "none",
+   "rack": false,
+   "grille": "none",
+   "engine": "none",
+   "emblem": "none",
+   "louvers": false,
+   "skirts": false,
+   "scratch": false
+  }
+ },
+ "winner": {
+  "word": "NÚMERO",
+  "letter": "A",
+  "by": "leo",
+  "votes": {
+   "A": 0,
+   "B": 0
+  },
+  "label": "NADIE VOTÓ: LEO ELIGE"
+ },
+ "brief": {
+  "days_left": 13,
+  "budget": 99,
+  "money_text": "99 $",
+  "twist": "Detrás de una estantería del taller aparece una taquilla con el número 7.",
+  "chars": [
+   "leo"
+  ],
+  "yesterday_options": [
+   "NÚMERO",
+   "LIMPIO"
+  ],
+  "yesterday_part": "dorsal",
+  "winner_word": "NÚMERO",
+  "today_part": "acabado",
+  "today_options": [
+   "MATE",
+   "BRILLO"
+  ]
+ },
+ "phrases": [
+  "Una taquilla escondida… con un siete pintado.",
+  "Día dieciocho, quedan trece, y Leo tiene noventa y nueve dólares: uno por cada seguidor.",
+  "Si llegas ahora: el abuelo le dejó una chatarra, y Leo quiere sacar diez mil dólares en la subasta.",
+  "Ayer nadie votó… así que Leo eligió NÚMERO.",
+  "Ahora luce un siete gigante en la puerta, estilo rally.",
+  "Esta mañana, buscando lija, Leo apartó la vieja estantería del fondo.",
+  "Y detrás, cubierta de polvo, apareció una taquilla metálica.",
+  "En la chapa, el mismo siete que lleva su llave.",
+  "Leo la prueba… pero el candado está tan oxidado que ni entra.",
+  "Lo empapa en aceite y lo deja toda la noche.",
+  "¿Qué escondía el abuelo ahí dentro?",
+  "Toca decidir el acabado de la pintura.",
+  "MATE: un gris sin reflejos, serio y misterioso.",
+  "O BRILLO: el oscuro de espejo que tiene ahora.",
+  "¿Mate… o brillo?",
+  "Escribe MATE o BRILLO en los comentarios.",
+  "Aprovecha ahora que hay pocos votos: tu voto puede decidir la historia.",
+  "Y mañana… alguien en la calle cree reconocer este coche."
+ ],
+ "scenes": [
+  {
+   "type": "beat",
+   "at": 0,
+   "bg": "workshop",
+   "cam_from": "wide",
+   "cam": "left",
+   "car": "none",
+   "dark": 0.28,
+   "chars": [
+    {
+     "who": "leo",
+     "x": 150,
+     "s": 0.55,
+     "pose": "point",
+     "expr": "surprised",
+     "look": 1
+    }
+   ],
+   "props": [
+    {
+     "type": "locker",
+     "at": 0,
+     "x": 720,
+     "y": 830,
+     "s": 1.0,
+     "shelf": true,
+     "shelf_dir": 1
+    }
+   ]
+  },
+  {
+   "type": "intro",
+   "at": 1,
+   "bg": "street",
+   "cam_from": "push",
+   "cam": "wide",
+   "car": "after",
+   "x": 880,
+   "look": -1,
+   "pose": "point",
+   "expr": "happy",
+   "day_xy": [
+    300,
+    560
+   ],
+   "money_xy": [
+    330,
+    710
+   ],
+   "money_word": "noventa"
+  },
+  {
+   "type": "recap",
+   "at": 2
+  },
+  {
+   "type": "chosen",
+   "at": 3,
+   "cam": "door",
+   "swap_at": 4,
+   "swap_word": "siete",
+   "swap_delay": 0.2
+  },
+  {
+   "type": "beat",
+   "at": 5,
+   "bg": "workshop",
+   "cam": "wide",
+   "car": "after",
+   "dark": 0.15,
+   "chars": [
+    {
+     "who": "leo",
+     "x": 190,
+     "s": 0.6,
+     "pose": "hold",
+     "expr": "thinking",
+     "look": 1
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 6,
+   "bg": "workshop",
+   "cam": "push",
+   "car": "none",
+   "dark": 0.32,
+   "props": [
+    {
+     "type": "locker",
+     "at": 6,
+     "x": 540,
+     "y": 820,
+     "s": 1.1,
+     "shelf": true
+    },
+    {
+     "type": "flash",
+     "at": 6,
+     "word": 4
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 7,
+   "bg": "workshop",
+   "cam": "right",
+   "car": "none",
+   "dark": 0.25,
+   "props": [
+    {
+     "type": "locker",
+     "at": 7,
+     "x": 360,
+     "y": 830,
+     "s": 0.95
+    },
+    {
+     "type": "key",
+     "at": 7,
+     "word": 5,
+     "x": 780,
+     "y": 720,
+     "s": 0.8
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 8,
+   "bg": "workshop",
+   "cam": "push",
+   "car": "none",
+   "dark": 0.3,
+   "chars": [
+    {
+     "who": "leo",
+     "x": 830,
+     "s": 0.55,
+     "pose": "head",
+     "expr": "grimace",
+     "look": -1
+    }
+   ],
+   "props": [
+    {
+     "type": "locker",
+     "at": 8,
+     "x": 360,
+     "y": 830,
+     "s": 0.95
+    },
+    {
+     "type": "stamp",
+     "at": 8,
+     "word": 5,
+     "text": "OXIDADO",
+     "small": "CANDADO",
+     "color": [
+      226,
+      58,
+      64
+     ],
+     "x": 400,
+     "y": 1030
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 9,
+   "bg": "workshop",
+   "cam": "right",
+   "car": "none",
+   "dark": 0.55,
+   "chars": [
+    {
+     "who": "leo",
+     "x": 950,
+     "s": 0.55,
+     "pose": "coffee",
+     "expr": "tired",
+     "look": -1
+    }
+   ],
+   "props": [
+    {
+     "type": "locker",
+     "at": 9,
+     "x": 340,
+     "y": 840,
+     "s": 0.9
+    },
+    {
+     "type": "badge",
+     "at": 9,
+     "word": 7,
+     "text": "TODA LA NOCHE",
+     "x": 540,
+     "y": 480
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 10,
+   "bg": "night",
+   "cam": "wide",
+   "car": "after",
+   "dark": 0.3,
+   "props": [
+    {
+     "type": "question",
+     "at": 10,
+     "word": 2,
+     "x": 540,
+     "y": 1000
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 11,
+   "bg": "workshop",
+   "cam": "side",
+   "car": "after",
+   "dark": 0.05,
+   "chars": [
+    {
+     "who": "leo",
+     "x": 860,
+     "s": 0.6,
+     "pose": "think",
+     "expr": "thinking",
+     "look": -1
+    }
+   ],
+   "props": [
+    {
+     "type": "badge",
+     "at": 11,
+     "word": 3,
+     "text": "ACABADO",
+     "x": 540,
+     "y": 480
+    }
+   ]
+  },
+  {
+   "type": "options",
+   "at": 12,
+   "a_at": 12,
+   "a_word": 0,
+   "b_at": 13,
+   "b_word": 1
+  },
+  {
+   "type": "vote",
+   "at": 15
+  },
+  {
+   "type": "end",
+   "at": 17,
+   "bg": "street"
+  }
+ ],
+ "options": {
+  "A": "MATE",
+  "B": "BRILLO",
+  "zoom": "whole",
+  "leo": 1,
+  "A_state": {
+   "body": [
+    38,
+    40,
+    46
+   ],
+   "front_door": [
+    38,
+    40,
+    46
+   ],
+   "rear_door": [
+    38,
+    40,
+    46
+   ],
+   "finish": "matte",
+   "rust": false,
+   "dents": false,
+   "smoke": false,
+   "hubcap_missing": false,
+   "rims": "chrome",
+   "tires": "normal",
+   "stance": "low",
+   "headlight": "round",
+   "glass": "tinted",
+   "bumper": "classic",
+   "spoiler": "big",
+   "decal": "stripes",
+   "exhaust": "double",
+   "neon": "blue",
+   "seats": "leather",
+   "scoop": true,
+   "mirrors": "black",
+   "plate": "RAMON",
+   "roof": "black",
+   "number": true,
+   "calipers": "none",
+   "fog": "none",
+   "rack": false,
+   "grille": "none",
+   "engine": "none",
+   "emblem": "none",
+   "louvers": false,
+   "skirts": false,
+   "scratch": false
+  },
+  "B_state": {
+   "body": [
+    38,
+    40,
+    46
+   ],
+   "front_door": [
+    38,
+    40,
+    46
+   ],
+   "rear_door": [
+    38,
+    40,
+    46
+   ],
+   "finish": "gloss",
+   "rust": false,
+   "dents": false,
+   "smoke": false,
+   "hubcap_missing": false,
+   "rims": "chrome",
+   "tires": "normal",
+   "stance": "low",
+   "headlight": "round",
+   "glass": "tinted",
+   "bumper": "classic",
+   "spoiler": "big",
+   "decal": "stripes",
+   "exhaust": "double",
+   "neon": "blue",
+   "seats": "leather",
+   "scoop": true,
+   "mirrors": "black",
+   "plate": "RAMON",
+   "roof": "black",
+   "number": true,
+   "calipers": "none",
+   "fog": "none",
+   "rack": false,
+   "grille": "none",
+   "engine": "none",
+   "emblem": "none",
+   "louvers": false,
+   "skirts": false,
+   "scratch": false
+  }
+ }
+}

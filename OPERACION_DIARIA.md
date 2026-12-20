@@ -93,7 +93,7 @@ Formato obligatorio (el mismo en los dos idiomas; el inglés es una adaptación 
 
 Props (`props` en `beat`, `interior`, `end`; `at`/`word` = cuándo aparecen; `x`,`y` en píxeles de pantalla):
 `badge` (text, color), `stamp` (text, small, color), `banner` (text), `note`/`letter` (text, sig; se escribe sola),
-`polaroid` (year), `key` (llave del 7), `phone` (text, sub), `money` (text), `plate` (text), `question`, `exclaim`,
+`polaroid` (year), `key` (llave del 7), `locker` (taquilla metálica con número: num, s; `shelf: true` = una estantería se desliza y la descubre, `shelf_dir` -1 izquierda / 1 derecha), `phone` (text, sub), `money` (text), `plate` (text), `question`, `exclaim`,
 `rain`, `flash`, `smokecloud`.
 Poses: stand, hips, point, shrug, think, hold, head (manos a la cabeza), cheer, phone, wave, coffee.
 Expresiones: neutral, happy, sad, worried, surprised, thinking, confused, grimace, tired, sleepy.

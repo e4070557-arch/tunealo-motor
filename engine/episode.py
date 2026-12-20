@@ -462,6 +462,50 @@ def key7():
     return rotated(im, 12)
 
 
+@lru_cache(maxsize=4)
+def locker7(num="7"):
+    """Old metal workshop locker with a stencilled number and a padlock (prop «locker»)."""
+    im = Image.new("RGBA", (380, 700), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    body, edge, shade = (92, 110, 100), (52, 62, 58), (74, 90, 82)
+    d.rounded_rectangle((10, 10, 370, 690), 18, fill=edge)
+    d.rounded_rectangle((22, 22, 358, 678), 12, fill=body)
+    d.rectangle((22, 640, 358, 678), fill=shade)
+    for i in range(5):
+        y = 70 + i * 26
+        d.rounded_rectangle((110, y, 270, y + 12), 6, fill=edge)
+    d.ellipse((100, 230, 280, 410), fill=(236, 232, 218))
+    d.ellipse((112, 242, 268, 398), outline=edge, width=4)
+    d.text((190, 322), num, font=anton(150), fill=(200, 48, 48), anchor="mm")
+    d.rounded_rectangle((300, 420, 328, 540), 10, fill=(170, 176, 172))
+    d.arc((292, 520, 336, 572), 180, 360, fill=(170, 176, 172), width=8)
+    d.rounded_rectangle((288, 548, 340, 604), 8, fill=(214, 170, 60))
+    d.ellipse((308, 566, 320, 578), fill=(90, 66, 20))
+    for (x, y, r) in ((60, 600, 14), (300, 150, 10), (80, 470, 9), (250, 620, 12)):
+        d.ellipse((x - r, y - r, x + r, y + r), fill=(150, 92, 52, 170))
+    return im
+
+
+@lru_cache(maxsize=2)
+def shelf_unit():
+    """Wooden shelf with tins and boxes that slides away to reveal what is behind (option «shelf» of «locker»)."""
+    im = Image.new("RGBA", (440, 760), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    wood, dark = (150, 104, 62), (98, 66, 38)
+    d.rectangle((0, 0, 26, 760), fill=dark)
+    d.rectangle((414, 0, 440, 760), fill=dark)
+    for y in (40, 260, 480, 700):
+        d.rectangle((0, y, 440, y + 26), fill=wood)
+    cols = [(196, 64, 52), (60, 110, 170), (210, 170, 60), (90, 140, 90), (120, 120, 130)]
+    for row, y in enumerate((40, 260, 480, 700)):
+        x = 40
+        for j in range(4 if row < 3 else 0):
+            w, h = 70 + (j * 23 + row * 17) % 40, 90 + (j * 31 + row * 13) % 90
+            d.rounded_rectangle((x, y - h, x + w, y), 8, fill=cols[(j + row) % 5])
+            x += w + 18
+    return im
+
+
 @lru_cache(maxsize=8)
 def phone_card(text, sub=""):
     ph = Image.new("RGBA", (440, 780), (0, 0, 0, 0))
@@ -506,6 +550,12 @@ def draw_prop(img, p, t, lt):
         paste_scaled(img, rotated(polaroid(p.get("year", "1979")), 4 - lt), x, y, k * p.get("s", 0.95))
     elif typ == "key":
         paste_scaled(img, key7(), x, y + 10 * math.sin(lt * 3), k * p.get("s", 1.0))
+    elif typ == "locker":
+        s = p.get("s", 1.0)
+        paste_scaled(img, locker7(str(p.get("num", "7"))), x, y, k * s)
+        if p.get("shelf"):
+            u = ease((t - (t0 or 0) - p.get("shelf_delay", 0.15)) / 0.8)
+            paste_scaled(img, shelf_unit(), x + p.get("shelf_dir", -1) * int(400 * s * u), y + 20 * s, s)
     elif typ == "phone":
         paste_scaled(img, phone_card(p["text"], p.get("sub", "")), x, y, k * p.get("s", 1.0))
     elif typ == "question":
