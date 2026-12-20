@@ -1,0 +1,140 @@
+{
+ "segments": [
+  {
+   "kind": "intro",
+   "say": "Gut instinct only. Six choices, pick the first one that feels right, and no takebacks.",
+   "cap": "GUT INSTINCT ONLY. SIX CHOICES, PICK THE FIRST ONE THAT FEELS RIGHT, AND NO TAKEBACKS.",
+   "gap": 0.6,
+   "start": 0.0,
+   "end": 4.953
+  },
+  {
+   "kind": "q",
+   "n": 0,
+   "say": "One. Always wake up exactly when you want… or never get stuck in traffic again?",
+   "cap": "ONE. ALWAYS WAKE UP EXACTLY WHEN YOU WANT… OR NEVER GET STUCK IN TRAFFIC AGAIN?",
+   "gap": 2.8,
+   "start": 5.553,
+   "end": 10.076
+  },
+  {
+   "kind": "r",
+   "n": 0,
+   "say": "Fifty-six percent: goodbye, traffic jams.",
+   "cap": "56%: GOODBYE, TRAFFIC JAMS.",
+   "gap": 0.75,
+   "start": 12.876,
+   "end": 15.435
+  },
+  {
+   "kind": "q",
+   "n": 1,
+   "say": "Two. Breathe underwater… or fly, but only one meter off the ground?",
+   "cap": "TWO. BREATHE UNDERWATER… OR FLY, BUT ONLY ONE METER OFF THE GROUND?",
+   "gap": 2.8,
+   "start": 16.185,
+   "end": 20.044
+  },
+  {
+   "kind": "r",
+   "n": 1,
+   "say": "Sixty-four percent would rather breathe underwater.",
+   "cap": "64% WOULD RATHER BREATHE UNDERWATER.",
+   "gap": 0.75,
+   "start": 22.844,
+   "end": 25.548
+  },
+  {
+   "kind": "q",
+   "n": 2,
+   "say": "Three. Whisper for the rest of your life… or shout every single word?",
+   "cap": "THREE. WHISPER FOR THE REST OF YOUR LIFE… OR SHOUT EVERY SINGLE WORD?",
+   "gap": 2.8,
+   "start": 26.298,
+   "end": 29.894
+  },
+  {
+   "kind": "r",
+   "n": 2,
+   "say": "Seventy-one percent: whispering. Nobody wants to shout forever.",
+   "cap": "71%: WHISPERING. NOBODY WANTS TO SHOUT FOREVER.",
+   "gap": 0.75,
+   "start": 32.694,
+   "end": 36.249
+  },
+  {
+   "kind": "q",
+   "n": 3,
+   "say": "Four. Live without a microwave… or without a washing machine?",
+   "cap": "FOUR. LIVE WITHOUT A MICROWAVE… OR WITHOUT A WASHING MACHINE?",
+   "gap": 2.8,
+   "start": 36.999,
+   "end": 40.398
+  },
+  {
+   "kind": "r",
+   "n": 3,
+   "say": "Almost a tie: fifty-one percent would give up the microwave.",
+   "cap": "ALMOST A TIE: 51% GIVE UP THE MICROWAVE.",
+   "gap": 0.75,
+   "start": 43.198,
+   "end": 46.577
+  },
+  {
+   "kind": "q",
+   "n": 4,
+   "say": "Five. Know the ending of every movie before it starts… or never get to see a single ending?",
+   "cap": "FIVE. KNOW THE ENDING OF EVERY MOVIE BEFORE IT STARTS… OR NEVER GET TO SEE A SINGLE ENDING?",
+   "gap": 2.8,
+   "start": 47.327,
+   "end": 52.232
+  },
+  {
+   "kind": "r",
+   "n": 4,
+   "say": "Sixty-eight percent: spoilers it is.",
+   "cap": "68%: SPOILERS IT IS.",
+   "gap": 0.75,
+   "start": 55.032,
+   "end": 57.118
+  },
+  {
+   "kind": "q",
+   "n": 5,
+   "say": "And the last one. Your own private cinema at home… or your own private pool?",
+   "cap": "AND THE LAST ONE. YOUR OWN PRIVATE CINEMA AT HOME… OR YOUR OWN PRIVATE POOL?",
+   "gap": 2.8,
+   "start": 57.868,
+   "end": 62.011
+  },
+  {
+   "kind": "r",
+   "n": 5,
+   "say": "Fifty-five percent: the pool wins.",
+   "cap": "55%: THE POOL WINS.",
+   "gap": 0.75,
+   "start": 64.811,
+   "end": 66.82
+  },
+  {
+   "kind": "outro",
+   "n": 0,
+   "say": "Which one made you hesitate the longest? Type its number in the comments.",
+   "cap": "WHICH ONE MADE YOU HESITATE THE LONGEST? TYPE ITS NUMBER IN THE COMMENTS.",
+   "gap": 0.45,
+   "start": 67.57,
+   "end": 71.276
+  },
+  {
+   "kind": "outro",
+   "n": 1,
+   "say": "Follow: here, you decide.",
+   "cap": "FOLLOW: HERE, YOU DECIDE.",
+   "gap": 0.45,
+   "start": 71.726,
+   "end": 73.05
+  }
+ ],
+ "duration": 73.65,
+ "boundaries_without_pause": []
+}

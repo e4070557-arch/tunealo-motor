@@ -1,0 +1,131 @@
+{
+ "lang": "en",
+ "voice": "am_adam",
+ "kokoro_lang": "en-us",
+ "speed": 1.0,
+ "theme": "candy",
+ "output_name": "WOULDYOURATHER_09_en.mp4",
+ "title": "SNAP DECISIONS",
+ "q_label": "CHOICE {n}/6",
+ "or": "OR",
+ "fake_note": "*made-up poll",
+ "intro": {
+  "say": "Gut instinct only. Six choices, pick the first one that feels right, and no takebacks.",
+  "cap": "GUT INSTINCT ONLY. SIX CHOICES, PICK THE FIRST ONE THAT FEELS RIGHT, AND NO TAKEBACKS.",
+  "big": "6 SNAP CHOICES",
+  "small": "FIRST ANSWER COUNTS",
+  "emoji": "🎲",
+  "layout": "rings"
+ },
+ "questions": [
+  {
+   "q": "One. Always wake up exactly when you want… or never get stuck in traffic again?",
+   "A": {
+    "emoji": "🌅",
+    "label": "PERFECT WAKE-UP",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "🚦",
+    "label": "NO TRAFFIC EVER",
+    "sub": ""
+   },
+   "pa": 44,
+   "r_say": "Fifty-six percent: goodbye, traffic jams.",
+   "r_cap": "56%: GOODBYE, TRAFFIC JAMS."
+  },
+  {
+   "q": "Two. Breathe underwater… or fly, but only one meter off the ground?",
+   "A": {
+    "emoji": "🐠",
+    "label": "WATER BREATHER",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "🎈",
+    "label": "LOW FLYER",
+    "sub": "ONE METER UP"
+   },
+   "pa": 64,
+   "r_say": "Sixty-four percent would rather breathe underwater.",
+   "r_cap": "64% WOULD RATHER BREATHE UNDERWATER."
+  },
+  {
+   "q": "Three. Whisper for the rest of your life… or shout every single word?",
+   "A": {
+    "emoji": "🤫",
+    "label": "ONLY WHISPER",
+    "sub": "FOREVER"
+   },
+   "B": {
+    "emoji": "📢",
+    "label": "ONLY SHOUT",
+    "sub": "FOREVER"
+   },
+   "pa": 71,
+   "r_say": "Seventy-one percent: whispering. Nobody wants to shout forever.",
+   "r_cap": "71%: WHISPERING. NOBODY WANTS TO SHOUT FOREVER."
+  },
+  {
+   "q": "Four. Live without a microwave… or without a washing machine?",
+   "A": {
+    "emoji": "🥡",
+    "label": "NO MICROWAVE",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "🧺",
+    "label": "NO WASHER",
+    "sub": ""
+   },
+   "pa": 51,
+   "r_say": "Almost a tie: fifty-one percent would give up the microwave.",
+   "r_cap": "ALMOST A TIE: 51% GIVE UP THE MICROWAVE."
+  },
+  {
+   "q": "Five. Know the ending of every movie before it starts… or never get to see a single ending?",
+   "A": {
+    "emoji": "📖",
+    "label": "KNOW EVERY ENDING",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "🚫",
+    "label": "NEVER SEE ENDINGS",
+    "sub": ""
+   },
+   "pa": 68,
+   "r_say": "Sixty-eight percent: spoilers it is.",
+   "r_cap": "68%: SPOILERS IT IS."
+  },
+  {
+   "q": "And the last one. Your own private cinema at home… or your own private pool?",
+   "A": {
+    "emoji": "🎬",
+    "label": "HOME CINEMA",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "🏊",
+    "label": "HOME POOL",
+    "sub": ""
+   },
+   "pa": 45,
+   "r_say": "Fifty-five percent: the pool wins.",
+   "r_cap": "55%: THE POOL WINS."
+  }
+ ],
+ "outro": [
+  {
+   "say": "Which one made you hesitate the longest? Type its number in the comments.",
+   "cap": "WHICH ONE MADE YOU HESITATE THE LONGEST? TYPE ITS NUMBER IN THE COMMENTS."
+  },
+  {
+   "say": "Follow: here, you decide.",
+   "cap": "FOLLOW: HERE, YOU DECIDE."
+  }
+ ],
+ "end_big": "WHICH ONE?",
+ "end_cta": "COMMENT THE NUMBER!",
+ "end_follow": "FOLLOW · YOU DECIDE"
+}

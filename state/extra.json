@@ -1,8 +1,8 @@
 {
  "counters": {
   "race": 2,
-  "multiball": 12,
-  "queprefieres": 8,
+  "multiball": 13,
+  "queprefieres": 9,
   "verdadmentira": 6,
   "qc": 4,
   "divulgacion": 1
@@ -1722,6 +1722,122 @@
     "duration_en": 63.4
    },
    "notes": "Rotación 21:00: último del hueco queprefieres (qp08) → multiball. ARENA ring (el que más tiempo llevaba sin usarse, s07 16-12). ES: 1 tramo de pinchos, CAP 1000, THEME sunset (DS 61232 no encontraba variante → 61233). EN: 2 tramos de pinchos, CAP 800, THEME forest (simulación distinta). Programado 21:00: TikTok TuDecides, YouTube TuDecides, YouTube YouDecide."
+  },
+  {
+   "date": "2026-12-20",
+   "slot": "13:00-en",
+   "format": "queprefieres",
+   "folder": "polls/qp09",
+   "nn": 9,
+   "theme": "candy",
+   "layout": "rings",
+   "titles": {
+    "en": "Would You Rather game: 6 snap decisions 🎲 Which one made you hesitate?"
+   },
+   "hooks": {
+    "en": {
+     "title": "SNAP DECISIONS",
+     "big": "6 SNAP CHOICES",
+     "small": "FIRST ANSWER COUNTS",
+     "emoji": "🎲"
+    }
+   },
+   "urls": {},
+   "buffer_ids": [],
+   "scheduled": false,
+   "details": {
+    "questions_en": [
+     "One. Always wake up exactly when you want… or never get stuck in traffic again?",
+     "Two. Breathe underwater… or fly, but only one meter off the ground?",
+     "Three. Whisper for the rest of your life… or shout every single word?",
+     "Four. Live without a microwave… or without a washing machine?",
+     "Five. Know the ending of every movie before it starts… or never get to see a single ending?",
+     "And the last one. Your own private cinema at home… or your own private pool?"
+    ],
+    "questions": [
+     "despertarte siempre a la hora que quieras o no volver a pillar un atasco",
+     "respirar bajo el agua o volar pero solo a un metro del suelo",
+     "solo susurrar toda la vida o gritar cada palabra",
+     "vivir sin microondas o sin lavadora",
+     "saber el final de cada peli antes de empezar o no ver nunca ningún final",
+     "cine privado en casa o piscina privada en casa"
+    ],
+    "intro_say_en": "Gut instinct only. Six choices, pick the first one that feels right, and no takebacks.",
+    "pa": [
+     44,
+     64,
+     71,
+     51,
+     68,
+     45
+    ],
+    "duration": {
+     "en": 73.67
+    },
+    "theme": "candy",
+    "layout": "rings",
+    "voice": "am_adam"
+   },
+   "notes": "Rotación 13:00-en: último vm06 (verdadmentira) → queprefieres. opening_ok solo con candy/rings (mín. 0,106 vs qp06): retro/cards, ocean/split, retro/split, retro/stack, ocean/stack, retro/spotlight, retro/rings, candy/cards y ocean/cards quedaban < 0,10. NO PROGRAMADO: esta ejecución no tenía acceso de escritura a e4070557-arch/tunealo-videos (no está en los repos autorizados de la tarea programada; push denegado por el proxy) y uploads.buffer.com está bloqueado en la red (403), así que el mp4 no llegó a Buffer. Vídeo enviado al usuario como archivo para subirlo a mano."
+  },
+  {
+   "date": "2026-12-20",
+   "slot": "18:00-en",
+   "format": "multiball",
+   "folder": "satisfying/s13",
+   "nn": 13,
+   "theme": "retro",
+   "titles": {
+    "en": "The clock that makes 1,000 balls? Every ball out of the tube doubles #satisfying"
+   },
+   "hooks": {
+    "en": {
+     "title": "CAN THIS CLOCK MAKE 1,000?",
+     "sub": "OUT OF THE TUBE: IT DOUBLES AND CHANGES COLOR",
+     "end1": "DID YOU CALL IT?"
+    }
+   },
+   "urls": {},
+   "buffer_ids": [],
+   "scheduled": false,
+   "details": {
+    "seed": 0,
+    "day_seed": 61240,
+    "params": {
+     "CAP": 1000,
+     "BR": 11.5,
+     "OMEGA": 1.3642274797120062,
+     "SPAN": 0.767944870877505,
+     "COOL": 0.49766810766345976,
+     "DEEP": 2.4112455299455937,
+     "NCRUSH": 1,
+     "HUE0": 0.9417536440840449,
+     "KICK": 770.6823710969584,
+     "ARENA": "reloj",
+     "NSIDES": 6,
+     "SPIKED": 1,
+     "NBLADE": 1,
+     "NPEG": 4,
+     "PRING": 0.55,
+     "PEGR": 28.0,
+     "CPEG": 0,
+     "NPINZ": 1,
+     "PER": 2.0,
+     "AMAX": 1.0471975511965976,
+     "NPIST": 3,
+     "PD": 242.00000000000003,
+     "HR": 62.0,
+     "GH": 1250.0,
+     "SWIRL": 0.32,
+     "GATE_A": 1.3040336793358869,
+     "HOOK_A": 1.9547687622336491,
+     "HOOK_R": 0.5460449587018322,
+     "NHAND": 1
+    },
+    "t_cap": 61.791666666666664,
+    "duration": 70.0
+   },
+   "notes": "ARENA reloj (primera vez en la rotación: aprobado y con prioridad desde el commit 28c50e9 de las 10:26; el último fue ring), 1 aguja, CAP 1000, THEME retro. Solo EN (OPERACION_EN). DS 61240 (61233 ya lo usó s12). NO PROGRAMADO: esta ejecución no tenía acceso de escritura a e4070557-arch/tunealo-videos (no está en los repos autorizados de la tarea programada; push denegado por el proxy) y uploads.buffer.com está bloqueado en la red (403), así que el mp4 no llegó a Buffer. Vídeo enviado al usuario como archivo para subirlo a mano."
   }
  ]
 }
