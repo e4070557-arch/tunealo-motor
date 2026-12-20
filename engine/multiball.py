@@ -50,7 +50,10 @@ TEXT = {
 #   hole  : black hole in the centre: gravity pulls to the centre (with a swirl), touching the horizon splits the ball
 #   reloj : circle + spiral channel along the wall + 1-2 rotating clock hands that sweep the balls up the channel;
 #           only the balls that come out of the tube at the end of the channel double (rainbow by birth order)
-ARENAS = ["ring", "poly", "blade", "pegs", "pincers", "pistons", "hole", "reloj"]
+#   molino: windmill of 2-4 sails turning in the centre that flings the balls; a ball that falls into the blue portal
+#           comes out of the orange portal doubled (and both change colour)
+ARENAS = ["ring", "poly", "blade", "pegs", "pincers", "pistons", "hole", "reloj", "molino"]
+RAINBOW = ("reloj", "molino")   # escenarios de «un solo punto que multiplica»: color por pasadas, sin bolas grises
 ARENA = "ring"
 NSIDES = 6
 SPIKED = 1
@@ -83,6 +86,13 @@ HAND_T = 10.0                # reloj: hand half thickness
 WT = 3.0                     # reloj: wall half thickness
 HSTEP = 0.11                 # reloj: salto de tono cada vez que una bola pasa por el tubo
 NBH = 36                     # tonos (cubos de color) de las bolas
+NSAIL = 4                    # molino: aspas
+SAIL_L = 0.85                # molino: largo del aspa (fracción de RAD)
+SAIL_T = 11.0                # molino: medio grosor del aspa
+PORT_R = 40.0                # molino: radio de los portales
+PORT_A = math.radians(150)   # molino: portal azul (entrada), ángulo en pantalla
+PORT_B = math.radians(-35)   # molino: portal naranja (salida)
+PORT_F = 0.72                # molino: distancia de los portales al centro (fracción de RAD)
 
 SUBS = {   # default subtitle per arena (override with MB_SUB_ES / MB_SUB_EN)
     "ring": ("CADA VEZ QUE LA APLASTA, SE MULTIPLICA", "EVERY TIME IT GETS CRUSHED, IT MULTIPLIES"),
@@ -93,11 +103,13 @@ SUBS = {   # default subtitle per arena (override with MB_SUB_ES / MB_SUB_EN)
     "pistons": ("SI LA GOLPEA UN PISTÓN, SE MULTIPLICA", "IF A PISTON HITS IT, IT MULTIPLIES"),
     "hole": ("SI TOCA EL AGUJERO NEGRO, SE MULTIPLICA", "IF IT TOUCHES THE BLACK HOLE, IT MULTIPLIES"),
     "reloj": ("SI SALE DEL TUBO, SE DUPLICA Y CAMBIA DE COLOR", "OUT OF THE TUBE: IT DOUBLES AND CHANGES COLOUR"),
+    "molino": ("ENTRA POR EL AZUL, SALE DOBLE POR EL NARANJA", "IN THROUGH BLUE, OUT DOUBLED THROUGH ORANGE"),
 }
 
 PARAM_KEYS = ["CAP", "BR", "OMEGA", "SPAN", "COOL", "DEEP", "NCRUSH", "HUE0", "KICK",
               "ARENA", "NSIDES", "SPIKED", "NBLADE", "NPEG", "PRING", "PEGR", "CPEG",
-              "NPINZ", "PER", "AMAX", "NPIST", "PD", "HR", "GH", "SWIRL", "GATE_A", "HOOK_A", "HOOK_R", "NHAND"]
+              "NPINZ", "PER", "AMAX", "NPIST", "PD", "HR", "GH", "SWIRL", "GATE_A", "HOOK_A", "HOOK_R", "NHAND",
+              "NSAIL", "SAIL_L", "PORT_R", "PORT_A", "PORT_B", "PORT_F"]
 
 
 def apply_params(pp):
@@ -452,7 +464,37 @@ def step_reloj(pos, vel, ts, cool, bounces):
     return out, inward
 
 
-STEP = {"reloj": step_reloj, "hole": step_hole, "ring": step_ring, "poly": step_poly, "blade": step_blade, "pegs": step_pegs,
+# ---------------------------------------------------------------- molino
+def portal_xy(a):
+    return CX + PORT_F * RAD * math.cos(a), CY + PORT_F * RAD * math.sin(a)
+
+
+def sail_angles(t):
+    return [OMEGA * t + 2 * math.pi * j / NSAIL for j in range(NSAIL)]
+
+
+def step_molino(pos, vel, ts, cool, bounces):
+    wall_circle(pos, vel, ts, bounces)
+    Ls = SAIL_L * RAD
+    for ang in sail_angles(ts):
+        u = (math.cos(ang), math.sin(ang))
+        wv = lambda qx, qy: (-OMEGA * (qy - CY), OMEGA * (qx - CX))
+        _segment(pos, vel, cool, CX, CY, CX + Ls * u[0], CY + Ls * u[1], wv, SAIL_T + BR, 0.0, np.array([-u[1], u[0]]))
+    _round_obstacle(pos, vel, cool, CX, CY, 0.0, 0.0, 30 + BR, 0.0, np.array([0.0, -1.0]))
+    ax, ay = portal_xy(PORT_A)
+    bx, by = portal_xy(PORT_B)
+    d = np.linalg.norm(pos - (ax, ay), axis=1)
+    inn = np.where((d < PORT_R - BR * 0.4) & (cool <= 0))[0]
+    if not len(inn):
+        return inn, np.zeros((0, 2))
+    out_dir = np.array([CX - bx, CY - by - 0.6 * RAD])   # sale hacia el centro y hacia arriba
+    out_dir /= np.linalg.norm(out_dir)
+    _RL.setdefault("enter", []).extend((round(ts, 3), float(pos[k][0]), float(pos[k][1])) for k in inn)
+    pos[inn] = (bx, by) + out_dir * (PORT_R * 0.3)
+    return inn, np.tile(out_dir, (len(inn), 1))
+
+
+STEP = {"molino": step_molino, "reloj": step_reloj, "hole": step_hole, "ring": step_ring, "poly": step_poly, "blade": step_blade, "pegs": step_pegs,
         "pincers": step_pincers, "pistons": step_pistons}
 
 
@@ -465,7 +507,7 @@ def simulate(seed, tmax=70.0, record=True):
     pos = np.array([[CX + x0, CY - 120]])
     vel = np.array([[520 * math.sin(ang), -380 * math.cos(ang)]])
     cool = np.array([0.0 if ARENA == "ring" else 2.2])   # interior obstacles: the first ball starts recharging (grey) for 2 s
-    hue = np.array([HUE0 if ARENA == "reloj" else 0.0])
+    hue = np.array([HUE0 if ARENA in RAINBOW else 0.0])
     _RL.clear()
     events, bounces, frames, counts, flashes = [], [], [], [], []
     t_cap, broken = None, False
@@ -531,7 +573,7 @@ def simulate(seed, tmax=70.0, record=True):
                     newp.append(pos[k] - tang * BR * 1.2)
                     newv.append(v2)
                     cool[k] = COOL if ARENA == "ring" else COOL * rng.uniform(0.6, 1.4)
-                    if ARENA == "reloj":   # al pasar por el tubo las dos bolas cambian de color (siguiente tono)
+                    if ARENA in RAINBOW:   # al pasar por el tubo las dos bolas cambian de color (siguiente tono)
                         hue[k] = (hue[k] + HSTEP) % 1.0
                         newh.append(hue[k])
                         flashes.append((round(ts, 3), float(pos[k][0]), float(pos[k][1]), float(hue[k])))
@@ -544,7 +586,7 @@ def simulate(seed, tmax=70.0, record=True):
                         newc = COOL * rng.uniform(0.6, 1.4, len(newp))
                     cool = np.concatenate([cool, newc])
                     base = len(hue)
-                    if ARENA == "reloj":
+                    if ARENA in RAINBOW:
                         hue = np.concatenate([hue, np.array(newh)])
                     else:
                         hue = np.concatenate([hue, (np.arange(len(newp)) + base) * 0.61803 % 1.0])
@@ -555,8 +597,8 @@ def simulate(seed, tmax=70.0, record=True):
         if record:
             # x, y y si la bola está cargada (se duplica al tocar) o recargando (se dibuja gris): así lo que se ve
             # coincide siempre con la regla
-            cols = [np.clip(np.round(pos), -2000, 9000), (cool <= 0) | broken | (ARENA == "reloj")]
-            if ARENA == "reloj":   # color de cada bola en cada fotograma (cambia al pasar por el tubo)
+            cols = [np.clip(np.round(pos), -2000, 9000), (cool <= 0) | broken | (ARENA in RAINBOW)]
+            if ARENA in RAINBOW:   # color de cada bola en cada fotograma (cambia al pasar por el tubo)
                 cols.append((hue * NBH).astype(int) % NBH)
             frames.append(np.c_[tuple(cols)].astype(np.int16))
             counts.append(len(hue))
@@ -668,6 +710,13 @@ def arena_params(rng, arena):
     elif arena == "hole":
         pp.update(HR=float(rng.uniform(55, 72)), SWIRL=float(rng.uniform(0.22, 0.42)) * float(rng.choice([-1, 1])),
                   GH=float(rng.uniform(1100, 1400)), OMEGA=float(rng.uniform(0.8, 1.4)))
+    elif arena == "molino":
+        pp.update(NSAIL=int(rng.choice([3, 4])), OMEGA=float(rng.uniform(1.1, 1.5)),
+                  PORT_A=math.radians(float(rng.uniform(110, 125))), PORT_B=math.radians(float(rng.uniform(-50, -20))),
+                  PORT_R=float(rng.uniform(44, 52)), PORT_F=0.7, SAIL_L=0.85)
+        if rng.uniform() < 0.5:   # a veces al revés: entra por la derecha abajo, sale por la izquierda arriba
+            pp["PORT_A"], pp["PORT_B"] = math.pi - pp["PORT_A"], math.pi - pp["PORT_B"]
+            pp["OMEGA"] = -pp["OMEGA"]   # las aspas barren el fondo hacia el portal azul
     elif arena == "reloj":
         pp.update(NHAND=int(rng.choice([1, 1, 2])), OMEGA=float(rng.uniform(1.2, 1.8)),
                   GATE_A=math.radians(float(rng.uniform(62, 78))), HOOK_R=float(rng.uniform(0.45, 0.58)))
@@ -677,12 +726,12 @@ def arena_params(rng, arena):
     return pp
 
 
-OMEGA_MAX = {"reloj": 2.6, "hole": 2.0, "ring": 2.4, "poly": 1.5, "blade": 2.0, "pegs": 1.8, "pincers": 1.6, "pistons": 0.9}
-OMEGA_MIN = {"pistons": 0.15, "reloj": 0.8}
+OMEGA_MAX = {"molino": 2.4, "reloj": 2.6, "hole": 2.0, "ring": 2.4, "poly": 1.5, "blade": 2.0, "pegs": 1.8, "pincers": 1.6, "pistons": 0.9}
+OMEGA_MIN = {"pistons": 0.15, "reloj": 0.8, "molino": 0.6}
 PACE = {"ring": dict(DEEP=10.0, COOL=0.4), "poly": dict(DEEP=3.0, COOL=3.0),
         "blade": dict(DEEP=2.0, COOL=4.5), "pegs": dict(DEEP=2.0, COOL=4.5),
         "pincers": dict(DEEP=2.0, COOL=4.5), "pistons": dict(DEEP=3.0, COOL=3.0), "hole": dict(DEEP=2.0, COOL=4.0),
-        "reloj": dict(DEEP=2.0, COOL=0.6)}   # starting point of the tuning loop
+        "reloj": dict(DEEP=2.0, COOL=0.6), "molino": dict(DEEP=2.0, COOL=2.0)}   # starting point of the tuning loop
 
 
 def auto(out, day_seed):
@@ -690,7 +739,7 @@ def auto(out, day_seed):
     at 53-62 s (video > 61 s)."""
     rng = np.random.default_rng(day_seed)
     cap = int(rng.choice([500, 800, 1000]))   # metas más bajas con bolas más grandes: se ve bien quién toca y se duplica
-    arena = os.environ.get("ARENA") or str(rng.choice([a for a in ARENAS[1:] if a not in ("hole", "pistons")]))   # hole: solo si se pide; pistons: retirado (con la regla de tocar de verdad no llega a la meta)
+    arena = os.environ.get("ARENA") or str(rng.choice([a for a in ARENAS[1:] if a not in ("hole", "pistons", "molino")]))   # hole: solo si se pide; molino: en prueba (solo con ARENA=molino); pistons: retirado (con la regla de tocar de verdad no llega a la meta)
     assert arena in ARENAS, arena
     pp = dict(CAP=cap, BR={500: 16.0, 800: 13.0, 1000: 11.5}[cap], NCRUSH=1,
               HUE0=float(rng.uniform(0, 1)), KICK=float(rng.uniform(650, 820)), **PACE[arena])
@@ -992,6 +1041,37 @@ def renderer(out, lang):
         d.ellipse(((CX - r) * S, (CY - r) * S, (CX + r) * S, (CY + r) * S), fill=(70, 72, 82, 255), outline=(230, 230, 240, 255), width=4 * S)
         d.ellipse(((CX - 7) * S, (CY - 7) * S, (CX + 7) * S, (CY + 7) * S), fill=(230, 230, 240, 255))
 
+    def draw_molino(d, t, S, pulse):
+        Ls = SAIL_L * RAD
+        for ang in sail_angles(t):
+            u = np.array([math.cos(ang), math.sin(ang)])
+            n_ = np.array([-u[1], u[0]])
+            Q = lambda al, off: ((CX + u[0] * al + n_[0] * off) * S, (CY + u[1] * al + n_[1] * off) * S)
+            d.polygon([Q(0, -SAIL_T), Q(Ls, -SAIL_T), Q(Ls, SAIL_T), Q(0, SAIL_T)], fill=(120, 84, 56, 255), outline=(230, 205, 170, 255))
+            # vela de lona con listones (a un lado del palo, como un molino)
+            sg = 1 if OMEGA >= 0 else -1
+            w0, w1 = SAIL_T + 2, SAIL_T + 34
+            d.polygon([Q(70, sg * w0), Q(Ls - 14, sg * w0), Q(Ls - 14, sg * w1), Q(90, sg * w1)], fill=(244, 238, 226, 230), outline=(200, 180, 150, 255))
+            for al in np.linspace(95, Ls - 20, 6):
+                d.line([Q(al, sg * w0), Q(al, sg * w1)], fill=(170, 140, 105, 255), width=int(3 * S))
+            x, y = Q(Ls, 0)
+            rr = SAIL_T * S
+            d.ellipse((x - rr, y - rr, x + rr, y + rr), fill=(220, 60, 60, 255), outline=(255, 210, 210, 255))
+        r = 30
+        d.ellipse(((CX - r) * S, (CY - r) * S, (CX + r) * S, (CY + r) * S), fill=(96, 70, 50, 255), outline=(235, 215, 185, 255), width=4 * S)
+        d.ellipse(((CX - 9) * S, (CY - 9) * S, (CX + 9) * S, (CY + 9) * S), fill=(235, 215, 185, 255))
+        for (a, col, spin) in ((PORT_A, (60, 150, 255), 1), (PORT_B, (255, 150, 40), -1)):
+            px, py = portal_xy(a)
+            br = 1.0 + (0.35 * pulse if spin < 0 else 0)
+            for k in range(5):
+                rr = (PORT_R - 4 - k * 7) * S
+                a0 = math.degrees(spin * t * (2.2 + 0.4 * k)) + k * 47
+                cc = tuple(min(255, int(c * br + 40 * k)) for c in col) + (255 - 30 * k,)
+                for j in range(3):
+                    d.arc((px * S - rr, py * S - rr, px * S + rr, py * S + rr), a0 + 120 * j, a0 + 120 * j + 80, fill=cc, width=int(5 * S))
+            rr = (PORT_R + 3) * S
+            d.ellipse((px * S - rr, py * S - rr, px * S + rr, py * S + rr), outline=tuple(min(255, int(c * br)) for c in col) + (255,), width=int(6 * S))
+
     def obstacles(t, prog):
         """Per-frame layer: everything that moves (crusher, polygon, blades, pegs)."""
         if ARENA == "ring":
@@ -1013,6 +1093,8 @@ def renderer(out, lang):
             draw_hole(d, t, S)
         elif ARENA == "reloj":
             draw_reloj(d, t, S, clamp(1 - (t - last_event(t)) / 0.25))
+        elif ARENA == "molino":
+            draw_molino(d, t, S, clamp(1 - (t - last_event(t)) / 0.25))
         lay = lay.resize((W, H), Image.LANCZOS)
         glow = lay.filter(ImageFilter.GaussianBlur(12))
         return Image.alpha_composite(glow, lay)
@@ -1102,7 +1184,7 @@ def renderer(out, lang):
         # HUD
         paste_center(img, title, W / 2, 255)
         paste_center(img, sub, W / 2, 322)
-        if not broken and ARENA != "reloj":
+        if not broken and ARENA not in RAINBOW:
             paste_center(img, legend, W / 2, 372)
         # counter
         pop = clamp(1 - (t - last_event(t)) / 0.18)
