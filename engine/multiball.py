@@ -690,7 +690,7 @@ def auto(out, day_seed):
     at 53-62 s (video > 61 s)."""
     rng = np.random.default_rng(day_seed)
     cap = int(rng.choice([500, 800, 1000]))   # metas más bajas con bolas más grandes: se ve bien quién toca y se duplica
-    arena = os.environ.get("ARENA") or str(rng.choice([a for a in ARENAS[1:] if a not in ("hole", "pistons", "reloj")]))   # hole y reloj: solo si se pide (reloj en prueba); pistons: retirado (con la regla de tocar de verdad no llega a la meta)
+    arena = os.environ.get("ARENA") or str(rng.choice([a for a in ARENAS[1:] if a not in ("hole", "pistons")]))   # hole: solo si se pide; pistons: retirado (con la regla de tocar de verdad no llega a la meta)
     assert arena in ARENAS, arena
     pp = dict(CAP=cap, BR={500: 16.0, 800: 13.0, 1000: 11.5}[cap], NCRUSH=1,
               HUE0=float(rng.uniform(0, 1)), KICK=float(rng.uniform(650, 820)), **PACE[arena])

@@ -72,6 +72,11 @@ siempre «si la bola toca el obstáculo, se multiplica», pero el escenario rota
 - `pegs`: círculo con 3-6 pivotes redondos orbitando dentro (a veces uno fijo en el centro).
 - `pincers`: 1 o 2 pinzas dentadas con bisagra en el centro que se abren y cierran mientras giran.
 - `ring`: el original (círculo + pinchos que giran por la pared; s01-s02).
+- `reloj` (desde el 20-12, aprobado por el usuario): círculo con 1-2 agujas que giran y empujan las bolas por un canal
+  en espiral junto a la pared; **solo se duplica la bola que sale por el tubo del final del canal**, y las dos cambian
+  de color (siguiente tono) con un destello. No tiene bolas grises. Es el estilo que pidió el usuario (obstáculos que
+  se mueven + un único punto que multiplica + arcoíris + el círculo revienta al llenarse): **dale prioridad** y,
+  mientras no haya más escenarios de este estilo, alterna `reloj` con el que más tiempo lleve sin usarse.
 Solo se duplica la bola que toca de verdad el obstáculo y está en color; las grises están recargando (desde el 14-12;
 antes se duplicaban también bolas cercanas sin tocarlo). `pistons` está retirado: con esa regla no llega a la meta.
 Elige el `ARENA` que más tiempo lleve sin usarse (mira `details.params.ARENA` de los últimos `multiball` de `history`;
