@@ -805,7 +805,42 @@ def m_pedestal(c):
     return [P(lathe([(0.0, 0.0), (1.2, 0.0), (1.2, 0.2), (1.0, 0.3), (0.85, 0.35), (0.85, 1.0), (1.05, 1.1), (1.05, 1.25), (0.0, 1.25)], col, 28))]
 
 
-MODELS = dict(dino=m_dino, trex=m_trex, skeleton=m_skeleton, bone=m_bone, skull=m_skull, ammonite=m_ammonite,
+def m_pig(c):
+    """Figurita de cerdito (porcelana blanca si no hay tint)."""
+    col = c or (0.96, 0.95, 0.92); dk = (0.12, 0.1, 0.1); pk = (0.97, 0.80, 0.80) if c is None else tuple(min(1.0, v * 0.93) for v in col)
+    m = M(ellipsoid(1.3, 0.85, 0.85, col), T(0, 1.25, 0))
+    m += M(ellipsoid(0.62, 0.58, 0.6, col), T(1.25, 1.55, 0))
+    m += M(cylinder(0.28, 0.32, pk, 16), T(1.75, 1.45, 0), RZ(-math.pi / 2), T(0, -0.16, 0))
+    for s in (-1, 1):
+        m += M(sphere(0.06, dk), T(1.98, 1.5, s * 0.1))
+        m += M(sphere(0.07, dk), T(1.62, 1.78, s * 0.3))
+        m += M(cylinder(0.2, 0.42, pk, 10, r2=0.02), T(1.2, 1.95, s * 0.32), RZ(-0.8), RX(s * -0.3))
+        for x in (0.75, -0.75):
+            m += M(cylinder(0.24, 0.65, col, 12, r2=0.2), T(x, 0, s * 0.45))
+    m += tube(bezier((-1.25, 1.45, 0), (-1.75, 1.9, 0.2), (-1.55, 1.55, -0.2), 10), np.linspace(0.08, 0.04, 10), col)
+    return [P(m, 0.05)]
+
+
+def m_hut(c):
+    """Cabaña de fondo rehundido: foso en el suelo, paredes bajas de tablas y tejado de paja a dos aguas."""
+    wood = c or (0.50, 0.34, 0.20); thatch = (0.80, 0.66, 0.36); dirt = (0.42, 0.30, 0.20)
+    m = box((3.6, 0.12, 2.6), dirt, (0, 0.06, 0))
+    for k in range(9):
+        x = -1.6 + k * 0.4
+        sh = 0.92 + 0.08 * ((k * 7) % 3) / 2
+        for z in (-1.15, 1.15):
+            m += box((0.36, 0.9 * sh, 0.14), tuple(v * sh for v in wood), (x, 0.45 * sh + 0.1, z))
+    for z in (-0.8, -0.4, 0.0, 0.4, 0.8):
+        m += box((0.14, 0.9, 0.36), wood, (-1.7, 0.55, z))
+    for z in (-0.8, -0.4, 0.4, 0.8):
+        m += box((0.14, 0.9, 0.36), wood, (1.7, 0.55, z))
+    m += box((0.06, 0.7, 0.5), (0.22, 0.14, 0.08), (1.72, 0.45, 0.0))
+    m += wedge(3.0, 1.9, 4.0, thatch).transformed(chain(T(0, 1.0, 0), RY(math.pi / 2)))
+    m += box((0.16, 0.16, 4.1), (0.36, 0.24, 0.14), (0, 2.92, 0)).transformed(RY(math.pi / 2))
+    return [P(m)]
+
+
+MODELS = dict(pig=m_pig, hut=m_hut, dino=m_dino, trex=m_trex, skeleton=m_skeleton, bone=m_bone, skull=m_skull, ammonite=m_ammonite,
               planet=m_planet, earth=m_earth, moon=m_moon, sun=m_sun, asteroid=m_asteroid, rocket=m_rocket,
               satellite=m_satellite, telescope=m_telescope, blackhole=m_blackhole, virus=m_virus, cell=m_cell,
               dna=m_dna, brain=m_brain, heart=m_heart, pill=m_pill, flask=m_flask, microscope=m_microscope,

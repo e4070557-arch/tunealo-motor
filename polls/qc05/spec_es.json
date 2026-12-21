@@ -1,0 +1,47 @@
+{
+ "lang": "es",
+ "voice": "em_alex",
+ "kokoro_lang": "es",
+ "speed": 1.07,
+ "theme": "forest",
+ "output_name": "QPCORTO_05_es.mp4",
+ "title": "DURO O BLANDO",
+ "q_label": "SOLO UNA",
+ "or": "O",
+ "fake_note": "*encuesta ficticia",
+ "intro": {
+  "say": "Solo un turrón en Nochebuena. Elige.",
+  "cap": "SOLO UN TURRÓN EN NOCHEBUENA. ELIGE.",
+  "big": "¿QUÉ TURRÓN?",
+  "small": "EL OTRO NO LO PRUEBAS",
+  "emoji": "🎄",
+  "layout": "cards"
+ },
+ "questions": [
+  {
+   "q": "¿Turrón duro… o turrón blando?",
+   "A": {
+    "emoji": "🥜",
+    "label": "TURRÓN DURO",
+    "sub": "DE ALICANTE"
+   },
+   "B": {
+    "emoji": "🍯",
+    "label": "TURRÓN BLANDO",
+    "sub": "DE JIJONA"
+   },
+   "pa": 49,
+   "r_say": "Cuarenta y nueve por ciento: el duro. El blando gana por los pelos.",
+   "r_cap": "49%: DURO. GANA EL BLANDO POR LOS PELOS."
+  }
+ ],
+ "outro": [
+  {
+   "say": "¿Y tú? Escribe A o B.",
+   "cap": "¿Y TÚ? ESCRIBE A O B."
+  }
+ ],
+ "end_big": "¿A O B?",
+ "end_cta": "¡COMÉNTALO ABAJO!",
+ "end_follow": "TÚ DECIDES"
+}

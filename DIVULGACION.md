@@ -71,7 +71,8 @@ vídeo y que cuadren con la historia (fósiles: desierto/cueva/museo/lab; espaci
 **Objetos** (`obj`): dino (saurópodo), trex, skeleton, bone, skull, ammonite, mammoth, planet, earth, moon, sun,
 asteroid, rocket, satellite, telescope, blackhole, virus, cell, dna, brain, heart, pill, flask, microscope, robot,
 chip, battery, solar, turbine, phone, tree, mountain, volcano, iceberg, whale, fish, bug, car, train, plane, ship,
-bus, building, house, tower, coin, chest, amphora, gem, book, pyramid, trophy, drop, cloud, atom, bulb.
+bus, building, house, tower, coin, chest, amphora, gem, book, pyramid, trophy, drop, cloud, atom, bulb,
+pig (figurita de cerdito, blanca), hut (cabaña de madera con tejado de paja; añadidos el 21-12).
 `python3 engine/divul.py - - catalog` los pinta todos en `/tmp/divul_catalog.jpg`. Elige el que mejor represente
 cada escena; si ninguno encaja, usa uno genérico del tema (flask, microscope, book, earth) y apóyate en las etiquetas.
 

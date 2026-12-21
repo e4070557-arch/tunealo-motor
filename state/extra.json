@@ -4,8 +4,8 @@
   "multiball": 13,
   "queprefieres": 9,
   "verdadmentira": 6,
-  "qc": 4,
-  "divulgacion": 1
+  "qc": 5,
+  "divulgacion": 2
  },
  "history": [
   {
@@ -1838,6 +1838,130 @@
     "duration": 70.0
    },
    "notes": "ARENA reloj (primera vez en la rotación: aprobado y con prioridad desde el commit 28c50e9 de las 10:26; el último fue ring), 1 aguja, CAP 1000, THEME retro. Solo EN (OPERACION_EN). DS 61240 (61233 ya lo usó s12). NO PROGRAMADO: esta ejecución no tenía acceso de escritura a e4070557-arch/tunealo-videos (no está en los repos autorizados de la tarea programada; push denegado por el proxy) y uploads.buffer.com está bloqueado en la red (403), así que el mp4 no llegó a Buffer. Vídeo enviado al usuario como archivo para subirlo a mano."
+  },
+  {
+   "date": "2026-12-21",
+   "slot": "21:00",
+   "format": "divulgacion",
+   "folder": "divul/d02",
+   "nn": 2,
+   "accent": "naranja",
+   "titles": {
+    "es": "Hallan en Madrid un cerdito chino de hace 1.600 años 🐷 ¿Cómo llegó hasta aquí?",
+    "en": "A 1,600-year-old Chinese pig turns up near Madrid 🐷 How did it get there?"
+   },
+   "urls": {
+    "es": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/divul/DIVULGA_02_es.mp4",
+    "en": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/divul/DISCOVERY_02_en.mp4"
+   },
+   "buffer_ids": [
+    "6b28ec3f30e66d73ec821db4",
+    "6b28ec3f78db52723b9ee06e",
+    "6b28ec407a0966409e088e33"
+   ],
+   "buffer_due": {
+    "tiktok_es": "21:00",
+    "youtube_es": "21:06",
+    "youtube_en": "21:06"
+   },
+   "details": {
+    "topic": "Poblado del siglo V en El Salmoral (Parla, Madrid) atribuido a los alanos: 15 cabañas de fondo rehundido, +400 fosas, pozos, figurita china de protoporcelana con forma de cerdito",
+    "sources": [
+     "https://archaeologymag.com/2026/12/sunken-huts-near-madrid-may-reveal-alan-settlement/",
+     "https://www.xataka.com/magnet/hallan-madrid-poblado-alano-siglo-v-primero-descubierto-peninsula-iberica",
+     "https://okdiario.com/historia/asombroso-hallazgo-parla-madrid-aparece-poblado-15-cabanas-madera-del-siglo-v-ollas-cocina-hornos-restos-vasijas-21406415",
+     "https://donporque.com/asentamiento-alano-parla-el-salmoral/"
+    ],
+    "hook": "Un cerdito chino apareció bajo tierra en Madrid.",
+    "scenes": [
+     {
+      "kind": "hook",
+      "world": "noche",
+      "obj": "pig"
+     },
+     {
+      "kind": "place",
+      "world": "campo",
+      "obj": "hut"
+     },
+     {
+      "kind": "object",
+      "world": "campo",
+      "obj": "hut"
+     },
+     {
+      "kind": "timeline",
+      "world": "desierto",
+      "obj": null
+     },
+     {
+      "kind": "object",
+      "world": "museo",
+      "obj": "amphora"
+     },
+     {
+      "kind": "number",
+      "world": "cueva",
+      "obj": "amphora"
+     },
+     {
+      "kind": "number",
+      "world": "campo",
+      "obj": "drop"
+     },
+     {
+      "kind": "object",
+      "world": "lab",
+      "obj": "pig"
+     },
+     {
+      "kind": "object",
+      "world": "museo",
+      "obj": "dna"
+     },
+     {
+      "kind": "question",
+      "world": "noche",
+      "obj": "pig"
+     }
+    ],
+    "new_objects": [
+     "pig",
+     "hut"
+    ],
+    "duration": {
+     "es": 66.17,
+     "en": 63.17
+    }
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "slot": "15:30",
+   "format": "qc",
+   "folder": "polls/qc05",
+   "nn": 5,
+   "theme": "forest",
+   "titles": {
+    "es": "¿Turrón duro o turrón blando? 🎄"
+   },
+   "urls": {
+    "es": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/polls/QPCORTO_05_es.mp4"
+   },
+   "buffer_ids": [
+    "6b28ec3e30e66d73ec821db2"
+   ],
+   "details": {
+    "theme": "forest",
+    "layout": "cards",
+    "intro": "Solo un turrón en Nochebuena. Elige.",
+    "title": "DURO O BLANDO",
+    "questions": [
+     "turrón duro (de Alicante) o turrón blando (de Jijona)"
+    ],
+    "pa": 49,
+    "duration": 13.57
+   }
   }
  ]
 }

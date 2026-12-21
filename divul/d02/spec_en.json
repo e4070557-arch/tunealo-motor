@@ -1,0 +1,143 @@
+{
+ "format": "divulgacion",
+ "episode": 2,
+ "output_name": "DISCOVERY_02_en.mp4",
+ "voice": "am_adam",
+ "kokoro_lang": "en-us",
+ "topic": "Poblado del siglo V en El Salmoral (Parla, Madrid) atribuido a los alanos: 15 cabañas de fondo rehundido, +400 fosas, pozos, figurita china de protoporcelana con forma de cerdito",
+ "kicker": "Science · Archaeology · Spain",
+ "source": "Source: Audema · Pablo de Olavide Univ. · UAM",
+ "sources": [
+  "https://archaeologymag.com/2026/12/sunken-huts-near-madrid-may-reveal-alan-settlement/",
+  "https://www.xataka.com/magnet/hallan-madrid-poblado-alano-siglo-v-primero-descubierto-peninsula-iberica",
+  "https://okdiario.com/historia/asombroso-hallazgo-parla-madrid-aparece-poblado-15-cabanas-madera-del-siglo-v-ollas-cocina-hornos-restos-vasijas-21406415",
+  "https://donporque.com/asentamiento-alano-parla-el-salmoral/"
+ ],
+ "accent": "naranja",
+ "scenes": [
+  {
+   "kind": "hook",
+   "say": "A Chinese pig turned up underground near Madrid. It comes from a village over sixteen hundred years old.",
+   "world": "noche",
+   "obj": "pig",
+   "big": "A *CHINESE* PIG\nNEAR MADRID",
+   "tag": "Over 1,600 years old"
+  },
+  {
+   "kind": "place",
+   "say": "The site is El Salmoral, in Parla. Archaeologists from Audema and two universities dug up about ten thousand square meters.",
+   "world": "campo",
+   "place": "PARLA (MADRID)",
+   "tag": "El Salmoral site",
+   "obj": "hut"
+  },
+  {
+   "kind": "object",
+   "say": "They found fifteen wooden huts, with floors dug into the ground so the homes sat half buried.",
+   "world": "campo",
+   "obj": "hut",
+   "title": "15 *HUTS*",
+   "labels": [
+    "WOODEN",
+    "SUNKEN FLOORS",
+    "HALF BURIED"
+   ],
+   "anim": "spin",
+   "size": 2.2,
+   "cam": "pull"
+  },
+  {
+   "kind": "timeline",
+   "say": "They date to the early fifth century. The team thinks they were Alans, nomads who reached Iberia in the year four hundred and nine.",
+   "world": "desierto",
+   "title": "WHO *LIVED* HERE?",
+   "points": [
+    {
+     "when": "YEAR 409",
+     "label": "THE ALANS ARRIVE",
+     "obj": "mountain"
+    },
+    {
+     "when": "5TH CENTURY",
+     "label": "THE VILLAGE",
+     "obj": "hut"
+    },
+    {
+     "when": "2022",
+     "label": "THE PIG TURNS UP",
+     "obj": "pig"
+    }
+   ]
+  },
+  {
+   "kind": "object",
+   "say": "They cooked in pots made right there, and even had a spouted jug for milking.",
+   "world": "museo",
+   "title": "MADE *ON SITE*",
+   "obj": "amphora",
+   "labels": [
+    "COOKING POTS",
+    "MILKING JUG"
+   ],
+   "anim": "spin",
+   "size": 2.0
+  },
+  {
+   "kind": "number",
+   "say": "There are also more than four hundred pits for storage, baking and making pottery.",
+   "world": "cueva",
+   "value": "+400",
+   "sub": "pits: storage, baking, pottery",
+   "obj": "amphora",
+   "size": 1.8
+  },
+  {
+   "kind": "number",
+   "say": "They were herders: about a hundred animals per home, drinking over five thousand liters of water a day.",
+   "world": "campo",
+   "value": "5,000",
+   "sub": "liters of water a day per home",
+   "obj": "drop"
+  },
+  {
+   "kind": "object",
+   "say": "And the little pig is proto-porcelain of Chinese origin. It may have traveled the Silk Road.",
+   "world": "lab",
+   "obj": "pig",
+   "title": "THE *PIG*",
+   "labels": [
+    "PROTO-PORCELAIN",
+    "CHINESE ORIGIN",
+    "SILK ROAD?"
+   ],
+   "anim": "spin",
+   "cam": "orbit",
+   "size": 2.0
+  },
+  {
+   "kind": "object",
+   "say": "It could be the first Alan village ever documented in Iberia. Next step: looking for ancient DNA.",
+   "world": "museo",
+   "obj": "dna",
+   "title": "THE *FIRST*?",
+   "labels": [
+    "AN ALAN VILLAGE",
+    "NEXT STEP: DNA"
+   ],
+   "anim": "spin"
+  },
+  {
+   "kind": "question",
+   "say": "So how did the pig get to Madrid? Along the Silk Road, as a gift, or in the Alans' own luggage? Tell me in the comments.",
+   "world": "noche",
+   "obj": "pig",
+   "big": "HOW DID THE\n*PIG* GET HERE?",
+   "options": [
+    "SILK ROAD",
+    "A GIFT",
+    "THEIR LUGGAGE"
+   ],
+   "cta": "COMMENT BELOW"
+  }
+ ]
+}

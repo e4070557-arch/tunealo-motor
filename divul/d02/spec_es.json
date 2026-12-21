@@ -1,0 +1,143 @@
+{
+ "format": "divulgacion",
+ "episode": 2,
+ "output_name": "DIVULGA_02_es.mp4",
+ "voice": "em_alex",
+ "kokoro_lang": "es",
+ "topic": "Poblado del siglo V en El Salmoral (Parla, Madrid) atribuido a los alanos: 15 cabañas de fondo rehundido, +400 fosas, pozos, figurita china de protoporcelana con forma de cerdito",
+ "kicker": "Ciencia · Arqueología · España",
+ "source": "Fuente: Audema · U. Pablo de Olavide · UAM",
+ "sources": [
+  "https://archaeologymag.com/2026/12/sunken-huts-near-madrid-may-reveal-alan-settlement/",
+  "https://www.xataka.com/magnet/hallan-madrid-poblado-alano-siglo-v-primero-descubierto-peninsula-iberica",
+  "https://okdiario.com/historia/asombroso-hallazgo-parla-madrid-aparece-poblado-15-cabanas-madera-del-siglo-v-ollas-cocina-hornos-restos-vasijas-21406415",
+  "https://donporque.com/asentamiento-alano-parla-el-salmoral/"
+ ],
+ "accent": "naranja",
+ "scenes": [
+  {
+   "kind": "hook",
+   "say": "Un cerdito chino apareció bajo tierra en Madrid. Viene de un poblado de hace más de mil seiscientos años.",
+   "world": "noche",
+   "obj": "pig",
+   "big": "UN CERDITO\n*CHINO* EN MADRID",
+   "tag": "Hace más de 1.600 años"
+  },
+  {
+   "kind": "place",
+   "say": "Fue en El Salmoral, en Parla, donde arqueólogos de Audema y dos universidades excavaron unos diez mil metros cuadrados.",
+   "world": "campo",
+   "place": "PARLA (MADRID)",
+   "tag": "Yacimiento de El Salmoral",
+   "obj": "hut"
+  },
+  {
+   "kind": "object",
+   "say": "Han salido quince cabañas de madera, con el suelo excavado en la tierra para estar medio enterradas.",
+   "world": "campo",
+   "obj": "hut",
+   "title": "15 *CABAÑAS*",
+   "labels": [
+    "DE MADERA",
+    "SUELO HUNDIDO",
+    "MEDIO ENTERRADAS"
+   ],
+   "anim": "spin",
+   "size": 2.2,
+   "cam": "pull"
+  },
+  {
+   "kind": "timeline",
+   "say": "Son de principios del siglo cinco, y creen que eran alanos, un pueblo nómada llegado a la península en el año cuatrocientos nueve.",
+   "world": "desierto",
+   "title": "¿QUIÉNES *ERAN*?",
+   "points": [
+    {
+     "when": "AÑO 409",
+     "label": "LLEGAN LOS ALANOS",
+     "obj": "mountain"
+    },
+    {
+     "when": "SIGLO V",
+     "label": "EL POBLADO",
+     "obj": "hut"
+    },
+    {
+     "when": "2022",
+     "label": "APARECE EL CERDITO",
+     "obj": "pig"
+    }
+   ]
+  },
+  {
+   "kind": "object",
+   "say": "Usaban ollas de cocina fabricadas allí mismo, y hasta una jarra con pico para ordeñar.",
+   "world": "museo",
+   "title": "HECHO *ALLÍ MISMO*",
+   "obj": "amphora",
+   "labels": [
+    "OLLAS DE COCINA",
+    "JARRA PARA ORDEÑAR"
+   ],
+   "anim": "spin",
+   "size": 2.0
+  },
+  {
+   "kind": "number",
+   "say": "Además hay más de cuatrocientas fosas para almacenar, hornear y fabricar cerámica.",
+   "world": "cueva",
+   "value": "+400",
+   "sub": "fosas: almacén, horno y cerámica",
+   "obj": "amphora",
+   "size": 1.8
+  },
+  {
+   "kind": "number",
+   "say": "Eran ganaderos: unos cien animales por casa, que bebían más de cinco mil litros de agua al día.",
+   "world": "campo",
+   "value": "5.000",
+   "sub": "litros de agua al día por casa",
+   "obj": "drop"
+  },
+  {
+   "kind": "object",
+   "say": "Y el cerdito es de protoporcelana de origen chino. Pudo llegar por la Ruta de la Seda.",
+   "world": "lab",
+   "obj": "pig",
+   "title": "EL *CERDITO*",
+   "labels": [
+    "PROTOPORCELANA",
+    "ORIGEN: CHINA",
+    "¿RUTA DE LA SEDA?"
+   ],
+   "anim": "spin",
+   "cam": "orbit",
+   "size": 2.0
+  },
+  {
+   "kind": "object",
+   "say": "Podría ser el primer poblado alano documentado en la península. Ahora toca buscar ADN antiguo.",
+   "world": "museo",
+   "obj": "dna",
+   "title": "¿EL *PRIMERO*?",
+   "labels": [
+    "POBLADO ALANO",
+    "PRÓXIMO PASO: ADN"
+   ],
+   "anim": "spin"
+  },
+  {
+   "kind": "question",
+   "say": "¿Cómo llegó el cerdito hasta Madrid? ¿Por la Ruta de la Seda, como regalo, o en el equipaje de los alanos? Te leo en comentarios.",
+   "world": "noche",
+   "obj": "pig",
+   "big": "¿CÓMO LLEGÓ\nEL *CERDITO*?",
+   "options": [
+    "RUTA DE LA SEDA",
+    "UN REGALO",
+    "EN SU EQUIPAJE"
+   ],
+   "cta": "COMÉNTALO ABAJO"
+  }
+ ]
+}
