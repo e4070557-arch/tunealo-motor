@@ -506,6 +506,48 @@ class BeatS(Scene):
             if p.get("sway"):
                 L = L.rotate(math.sin(lt * 1.6) * 1.5, center=(L.width / 2, 0), resample=Image.BICUBIC)
             paste_center(img, L, x, y, u)
+        elif kind == "idcard":
+            # work ID card on a lanyard; "name" fades out from "erase_at" (absolute ref); "blank": True = no name,
+            # no photo from the start; "s" scale; "header" text on the blue band
+            cw, ch = 560, 360
+
+            def mk(with_name, with_photo):
+                b = Image.new("RGBA", (cw, ch + 150), (0, 0, 0, 0))
+                d = ImageDraw.Draw(b)
+                d.line((cw // 2 - 60, 0, cw // 2, 150), fill=(40, 90, 170, 255), width=14)
+                d.line((cw // 2 + 60, 0, cw // 2, 150), fill=(40, 90, 170, 255), width=14)
+                d.rounded_rectangle((cw // 2 - 34, 130, cw // 2 + 34, 170), 8, fill=(160, 165, 175, 255))
+                d.rounded_rectangle((0, 150, cw, 150 + ch), 30, fill=(246, 246, 242, 255), outline=(60, 64, 72, 255), width=6)
+                d.rounded_rectangle((0, 150, cw, 240), 30, fill=(40, 90, 170, 255))
+                d.rectangle((3, 210, cw - 3, 240), fill=(40, 90, 170, 255))
+                d.text((cw // 2, 196), p.get("header", "ACCESO PERSONAL"), font=mont(34, 850), fill=WHITE, anchor="mm")
+                d.rounded_rectangle((34, 268, 194, 478), 14, fill=(214, 218, 226, 255), outline=(150, 156, 168, 255), width=4)
+                if with_photo:
+                    d.ellipse((84, 296, 144, 356), fill=(120, 128, 142, 255))
+                    d.rounded_rectangle((60, 364, 168, 478), 40, fill=(52, 92, 170, 255))
+                for yy in (400, 446):
+                    d.line((226, yy, cw - 40, yy), fill=(200, 204, 212, 255), width=4)
+                if with_name:
+                    f = anton(p.get("size", 84))
+                    d.text((226, 340), p.get("name", "DANIEL"), font=f, fill=(24, 26, 32, 255), anchor="lm")
+                    d.text((228, 424), p.get("sub", ""), font=mont(28, 700), fill=(90, 96, 110, 255), anchor="lm")
+                return b
+
+            blank = bool(p.get("blank"))
+            full = self.layer(("p", k, "full"), lambda: mk(not blank, not blank))
+            empty = self.layer(("p", k, "empty"), lambda: mk(False, False))
+            ea = when(p.get("erase_at"), self.start)
+            a = clamp((t - ea) / p.get("erase_dur", 1.0)) if ea is not None else (1.0 if blank else 0.0)
+            L = full.copy()
+            if a > 0:
+                L = Image.blend(full, empty, a) if a < 1 else empty.copy()
+                if 0 < a < 1 and fi % 5 in (0, 1):
+                    L = L.transform(L.size, Image.AFFINE, (1, 0, -10, 0, 1, 0))
+            sc = p.get("s", 1.0)
+            if sc != 1.0:
+                L = L.resize((int(L.width * sc), int(L.height * sc)))
+            L = L.rotate(math.sin(lt * 1.4) * 2.5 + p.get("rot", 0), center=(L.width / 2, 0), resample=Image.BICUBIC)
+            paste_center(img, L, x, y, u)
         elif kind == "notes_wall":
             notes = self.layer(("nw",), lambda: [(E3.note_sprite(random.Random(i * 7 + 3), p.get("date", "1 dic.")),
                                                   random.Random(i).uniform(40, 1040), random.Random(i + 99).uniform(420, 1140))
