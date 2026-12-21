@@ -1,5 +1,5 @@
 {
- "day_published": 18,
+ "day_published": 19,
  "patches": [
   {
    "finish": "primer",
@@ -87,6 +87,9 @@
   },
   {
    "number": true
+  },
+  {
+   "finish": "gloss"
   }
  ],
  "history": [
@@ -422,9 +425,28 @@
    ],
    "title": "Tunealo -- CAP 18 -- La taquilla del siete",
    "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/ep18/CHATARRA_ep18_es.mp4",
+   "winner_letter": "B",
+   "tiktok_id": "7721432265900805415",
+   "youtube_id": "Xv7padlc_lM",
+   "votes": {
+    "A": 0,
+    "B": 0,
+    "letter": "B",
+    "by": "leo"
+   }
+  },
+  {
+   "day": 19,
+   "date": "2026-12-21",
+   "options": [
+    "ROJAS",
+    "AMARILLAS"
+   ],
+   "title": "Tunealo -- CAP 19 -- El extraño del rally",
+   "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/ep19/CHATARRA_ep19_es.mp4",
    "winner_letter": null,
    "tiktok_id": null,
-   "youtube_id": null
+   "youtube_id": "sFzUOyl7qYY"
   }
  ]
 }
