@@ -1,5 +1,5 @@
 {
- "ep_published": 15,
+ "ep_published": 16,
  "history": [
   {
    "ep": 1,
@@ -262,6 +262,24 @@
    ],
    "title": "Reinicio -- CAP 15 -- La tarjeta en blanco",
    "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-motor/main/reboot/videos/ep15/REINICIO_ep15_es.mp4",
+   "winner_letter": "A",
+   "tiktok_id": "7721726027386424609",
+   "youtube_id": null,
+   "winner_by": "loop",
+   "votes": [
+    0,
+    0
+   ]
+  },
+  {
+   "ep": 16,
+   "date": "2026-12-22",
+   "options": [
+    "QUEDARSE",
+    "VOLVER"
+   ],
+   "title": "Reinicio -- CAP 16 -- El otro martes",
+   "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-motor/main/reboot/videos/ep16/REINICIO_ep16_es.mp4",
    "winner_letter": null,
    "tiktok_id": null,
    "youtube_id": null
