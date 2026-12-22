@@ -1,0 +1,47 @@
+{
+ "lang": "es",
+ "voice": "em_alex",
+ "kokoro_lang": "es",
+ "speed": 1.07,
+ "theme": "ocean",
+ "output_name": "QPCORTO_06_es.mp4",
+ "title": "LA GRAN DUDA DEL BAÑO",
+ "q_label": "SOLO UNA",
+ "or": "O",
+ "fake_note": "*encuesta ficticia",
+ "intro": {
+  "say": "Hay casas que discuten por esto.",
+  "cap": "HAY CASAS QUE DISCUTEN POR ESTO.",
+  "big": "¿CÓMO LO PONES?",
+  "small": "SOLO HAY UNA FORMA BUENA",
+  "emoji": "🧻",
+  "layout": "spotlight"
+ },
+ "questions": [
+  {
+   "q": "El rollo de papel: ¿la hoja por delante… o por detrás?",
+   "A": {
+    "emoji": "🔼",
+    "label": "POR DELANTE",
+    "sub": "LA HOJA CAE HACIA TI"
+   },
+   "B": {
+    "emoji": "🔽",
+    "label": "POR DETRÁS",
+    "sub": "PEGADA A LA PARED"
+   },
+   "pa": 53,
+   "r_say": "Cincuenta y tres por ciento: por delante. Casi empate, y nadie cede.",
+   "r_cap": "53%: POR DELANTE. CASI EMPATE."
+  }
+ ],
+ "outro": [
+  {
+   "say": "¿Y en tu casa? Escribe A o B.",
+   "cap": "¿Y EN TU CASA? ESCRIBE A O B."
+  }
+ ],
+ "end_big": "¿A O B?",
+ "end_cta": "¡DEFIÉNDELO ABAJO!",
+ "end_follow": "TÚ DECIDES"
+}

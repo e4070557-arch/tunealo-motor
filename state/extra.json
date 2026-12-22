@@ -1,10 +1,10 @@
 {
  "counters": {
   "race": 2,
-  "multiball": 13,
+  "multiball": 14,
   "queprefieres": 9,
   "verdadmentira": 6,
-  "qc": 5,
+  "qc": 6,
   "divulgacion": 2
  },
  "history": [
@@ -1962,6 +1962,175 @@
     "pa": 49,
     "duration": 13.57
    }
+  },
+  {
+   "date": "2026-12-22",
+   "slot": "15:30",
+   "format": "qc",
+   "folder": "polls/qc06",
+   "nn": 6,
+   "theme": "ocean",
+   "layout": "spotlight",
+   "titles": {
+    "es": "¿Papel higiénico por delante o por detrás? 🧻"
+   },
+   "hooks": {
+    "es": {
+     "title": "LA GRAN DUDA DEL BAÑO",
+     "big": "¿CÓMO LO PONES?",
+     "small": "SOLO HAY UNA FORMA BUENA",
+     "emoji": "🧻"
+    }
+   },
+   "urls": {
+    "es": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/polls/QPCORTO_06_es.mp4"
+   },
+   "buffer_ids": [
+    "6b2a3934d4200784d2d3e5aa"
+   ],
+   "buffer_due": {
+    "tiktok_es": "15:30"
+   },
+   "details": {
+    "theme": "ocean",
+    "layout": "spotlight",
+    "intro": {
+     "say": "Hay casas que discuten por esto."
+    },
+    "title": "LA GRAN DUDA DEL BAÑO",
+    "questions": [
+     "rollo de papel higiénico con la hoja por delante o por detrás"
+    ],
+    "pa": [
+     53
+    ],
+    "duration": 15.24
+   },
+   "notes": "opening_ok true (mín. 0,106 vs vm03). sunset/stack, space/stack y ocean/stack quedaban < 0,10 vs qp05/vm04; space/split y sunset/split < 0,10 vs qc03; space/spotlight descartado por repetir pareja de qp07."
+  },
+  {
+   "date": "2026-12-22",
+   "slot": "21:00",
+   "format": "multiball",
+   "folder": "satisfying/s14",
+   "nn": 14,
+   "theme": "neon",
+   "theme_en": "ocean",
+   "titles": {
+    "es": "Una sierra contra una bola: cada corte la parte en dos ¿llega a 800? #satisfying",
+    "en": "One saw vs one ball: every cut makes two… can it hit 1,000? #satisfying"
+   },
+   "hooks": {
+    "es": {
+     "title": "UNA SIERRA, UNA BOLA",
+     "sub": "CADA CORTE LA PARTE EN DOS… ¿LLEGA A 800?",
+     "end1": "¿PENSABAS QUE LO LOGRABA?"
+    },
+    "en": {
+     "title": "ONE SAW VS ONE BALL",
+     "sub": "EVERY CUT MAKES TWO… CAN IT HIT 1,000?",
+     "end1": "SAW IT COMING?"
+    }
+   },
+   "urls": {
+    "es": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/satisfying/MULTIPLICA_14_es.mp4",
+    "en": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/satisfying/MULTIPLY_14_en.mp4"
+   },
+   "buffer_ids": [
+    "6b2a3ab0ab866dbb53ebc516",
+    "6b2a3ab0080fe2ef03afb5ac",
+    "6b2a3ab1daea0103b522133c"
+   ],
+   "buffer_due": {
+    "tiktok_es": "21:00",
+    "youtube_es": "23:17",
+    "youtube_en": "23:17"
+   },
+   "details": {
+    "seed": 3,
+    "day_seed": 61236,
+    "params": {
+     "CAP": 800,
+     "BR": 13.0,
+     "OMEGA": 1.9370991791867322,
+     "SPAN": 0.767944870877505,
+     "COOL": 2.037039133268899,
+     "DEEP": 4.418177271615507,
+     "NCRUSH": 1,
+     "HUE0": 0.28825144432299465,
+     "KICK": 767.0666909351945,
+     "ARENA": "blade",
+     "NSIDES": 6,
+     "SPIKED": 1,
+     "NBLADE": 1,
+     "NPEG": 4,
+     "PRING": 0.55,
+     "PEGR": 28.0,
+     "CPEG": 0,
+     "NPINZ": 1,
+     "PER": 2.0,
+     "AMAX": 1.0471975511965976,
+     "NPIST": 3,
+     "PD": 242.00000000000003,
+     "HR": 62.0,
+     "GH": 1250.0,
+     "SWIRL": 0.32,
+     "GATE_A": 1.2217304763960306,
+     "HOOK_A": 1.9547687622336491,
+     "HOOK_R": 0.5,
+     "NHAND": 1,
+     "NSAIL": 4,
+     "SAIL_L": 0.85,
+     "PORT_R": 40.0,
+     "PORT_A": 2.6179938779914944,
+     "PORT_B": -0.6108652381980153,
+     "PORT_F": 0.72
+    },
+    "t_cap": 62.72083333333334,
+    "duration": 70.0,
+    "seed_en": 1,
+    "day_seed_en": 69155,
+    "params_en": {
+     "CAP": 1000,
+     "BR": 11.5,
+     "OMEGA": 1.6045599619284683,
+     "SPAN": 0.767944870877505,
+     "COOL": 1.5640897084003347,
+     "DEEP": 5.754145655241674,
+     "NCRUSH": 1,
+     "HUE0": 0.513993936884794,
+     "KICK": 795.3530166548167,
+     "ARENA": "blade",
+     "NSIDES": 6,
+     "SPIKED": 1,
+     "NBLADE": 1,
+     "NPEG": 4,
+     "PRING": 0.55,
+     "PEGR": 28.0,
+     "CPEG": 0,
+     "NPINZ": 1,
+     "PER": 2.0,
+     "AMAX": 1.0471975511965976,
+     "NPIST": 3,
+     "PD": 242.00000000000003,
+     "HR": 62.0,
+     "GH": 1250.0,
+     "SWIRL": 0.32,
+     "GATE_A": 1.2217304763960306,
+     "HOOK_A": 1.9547687622336491,
+     "HOOK_R": 0.5,
+     "NHAND": 1,
+     "NSAIL": 4,
+     "SAIL_L": 0.85,
+     "PORT_R": 40.0,
+     "PORT_A": 2.6179938779914944,
+     "PORT_B": -0.6108652381980153,
+     "PORT_F": 0.72
+    },
+    "t_cap_en": 60.7625,
+    "duration_en": 69.0
+   },
+   "notes": "Rotación 21:00: último del hueco divulgacion (d02) → multiball. ARENA blade: el último multiball fue reloj (s13), así que toca alternar con el que más tiempo llevaba sin usarse (blade, s08 17-12); el próximo multiball debería ser reloj. ES: 1 sierra, CAP 800, THEME neon. EN: 1 sierra, CAP 1000, THEME ocean (simulación distinta). YouTube a las 23:17 por la ventana de 24 h de Buffer gratis (último envío 21-12 23:11)."
   }
  ]
 }
