@@ -1,5 +1,5 @@
 {
- "day_published": 19,
+ "day_published": 20,
  "patches": [
   {
    "finish": "primer",
@@ -90,6 +90,9 @@
   },
   {
    "finish": "gloss"
+  },
+  {
+   "calipers": "red"
   }
  ],
  "history": [
@@ -444,9 +447,28 @@
    ],
    "title": "Tunealo -- CAP 19 -- El extraño del rally",
    "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/ep19/CHATARRA_ep19_es.mp4",
+   "winner_letter": "A",
+   "tiktok_id": "7721803402849701153",
+   "youtube_id": "sFzUOyl7qYY",
+   "votes": {
+    "A": 3,
+    "B": 0,
+    "letter": "A",
+    "by": "votes"
+   }
+  },
+  {
+   "day": 20,
+   "date": "2026-12-22",
+   "options": [
+    "AMARILLOS",
+    "BLANCOS"
+   ],
+   "title": "Tunealo -- CAP 20 -- La carta del abuelo",
+   "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/ep20/CHATARRA_ep20_es.mp4",
    "winner_letter": null,
    "tiktok_id": null,
-   "youtube_id": "sFzUOyl7qYY"
+   "youtube_id": "Z_1GqACPvMs"
   }
  ]
 }
