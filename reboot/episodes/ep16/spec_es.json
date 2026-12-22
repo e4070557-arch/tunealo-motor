@@ -1,0 +1,586 @@
+{
+ "phrases": [
+  "Lucía le esperaba bajo cien relojes parados.",
+  "La alarma de las siete y catorce ya va por diecisiete martes.",
+  "Para quien llega hoy: si Daniel duerme, el día se reinicia… y alguien desaparece.",
+  "Se llevó a Marcos y a Lucía. Ahora borra el nombre de Daniel.",
+  "Esta vez decidió el bucle: Daniel escribió su nombre.",
+  "En su mano, en las paredes. Daniel. Daniel. Daniel.",
+  "A las tres y treinta y tres, la tinta empezó a brillar.",
+  "La pared se abrió como una cortina… y cruzó al otro martes.",
+  "Allí nadie olvida. Allí siempre son las tres y treinta y tres.",
+  "Y en el vestíbulo, con su abrigo verde, estaba Lucía.",
+  "«Aquí estamos todos», le dijo. «Marcos también.»",
+  "Ya sois ciento dos recuerdos de Marcos. Con doscientos cincuenta, estará más cerca.",
+  "Pero si se queda, su martes podría olvidarle.",
+  "¿Debe Daniel QUEDARSE con Lucía…",
+  "o VOLVER antes de que amanezca?",
+  "Escribe QUEDARSE o VOLVER en los comentarios.",
+  "Aprovecha ahora que hay pocos votos: tu voto puede decidir la historia.",
+  "Mañana, Marcos contará de quién era el reloj… y cómo pararlo."
+ ],
+ "scenes": [
+  {
+   "type": "beat",
+   "at": 0,
+   "bg": "lobby",
+   "dim": 0.25,
+   "dust": true,
+   "chars": [
+    {
+     "who": "lucia",
+     "x": 770,
+     "s": 0.68,
+     "pose": "stand",
+     "expr": "sad",
+     "look": -1,
+     "changes": [
+      {
+       "at": [
+        0,
+        3
+       ],
+       "expr": "happy"
+      }
+     ]
+    },
+    {
+     "who": "daniel",
+     "s": 0.68,
+     "pose": "stand",
+     "expr": "surprised",
+     "look": 1,
+     "x": 290,
+     "enter_at": 0,
+     "from": -170,
+     "enter_dur": 0.9
+    }
+   ],
+   "props": [
+    {
+     "kind": "clock",
+     "x": 170,
+     "y": 475,
+     "at": 0,
+     "text": "3:33",
+     "layer": "back"
+    },
+    {
+     "kind": "clock",
+     "x": 500,
+     "y": 475,
+     "at": 0,
+     "text": "3:33",
+     "layer": "back"
+    },
+    {
+     "kind": "clock",
+     "x": 820,
+     "y": 475,
+     "at": 0,
+     "text": "3:33",
+     "layer": "back"
+    },
+    {
+     "kind": "clock",
+     "x": 530,
+     "y": 800,
+     "at": [
+      0,
+      3
+     ],
+     "text": "3:33",
+     "layer": "back"
+    },
+    {
+     "kind": "clock",
+     "x": 540,
+     "y": 1120,
+     "at": [
+      0,
+      5
+     ],
+     "text": "3:33"
+    }
+   ]
+  },
+  {
+   "type": "wake",
+   "at": 1,
+   "badge": "× 17",
+   "badge_at": [
+    1,
+    8
+   ]
+  },
+  {
+   "type": "loop",
+   "at": 2,
+   "sleep_at": [
+    2,
+    5
+   ],
+   "spin_at": [
+    2,
+    9
+   ],
+   "vanish_at": [
+    2,
+    13
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 3,
+   "bg": "dark",
+   "dim": 0,
+   "chars": [
+    {
+     "who": "marcos",
+     "x": 230,
+     "s": 0.7,
+     "pose": "stand",
+     "expr": "neutral",
+     "look": 1,
+     "vanish_at": [
+      3,
+      3
+     ],
+     "label": "MARCOS",
+     "label_color": "cyan",
+     "label_y": 500
+    },
+    {
+     "who": "lucia",
+     "x": 540,
+     "s": 0.7,
+     "pose": "stand",
+     "expr": "sad",
+     "look": 0,
+     "vanish_at": [
+      3,
+      6
+     ],
+     "label": "LUCÍA",
+     "label_color": "amber",
+     "label_y": 500
+    },
+    {
+     "who": "daniel",
+     "s": 0.7,
+     "pose": "head",
+     "expr": "worried",
+     "look": -1,
+     "x": 850,
+     "glitch_at": [
+      3,
+      12
+     ],
+     "label": "DANIEL",
+     "label_color": "red",
+     "label_y": 500,
+     "label_at": [
+      3,
+      10
+     ]
+    }
+   ],
+   "props": []
+  },
+  {
+   "type": "voted",
+   "at": 4,
+   "check_at": [
+    4,
+    5
+   ],
+   "sub_at": "+1.2"
+  },
+  {
+   "type": "beat",
+   "at": 5,
+   "bg": "office",
+   "dim": 0.1,
+   "chars": [
+    {
+     "who": "daniel",
+     "s": 0.8,
+     "pose": "think",
+     "expr": "thinking",
+     "look": 1,
+     "x": 260
+    }
+   ],
+   "props": [
+    {
+     "kind": "note",
+     "x": 700,
+     "y": 760,
+     "at": 5,
+     "lines": [
+      "DANIEL",
+      "DANIEL",
+      "DANIEL"
+     ],
+     "size": 64
+    },
+    {
+     "kind": "label",
+     "x": 700,
+     "y": 470,
+     "at": [
+      5,
+      6
+     ],
+     "text": "DANIEL",
+     "color": "cyan",
+     "size": 96
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 6,
+   "bg": "office",
+   "dim": 0.55,
+   "chars": [
+    {
+     "who": "daniel",
+     "s": 0.8,
+     "pose": "stand",
+     "expr": "worried",
+     "look": 1,
+     "x": 260,
+     "changes": [
+      {
+       "at": [
+        6,
+        8
+       ],
+       "pose": "head",
+       "expr": "surprised"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "clock",
+     "x": 700,
+     "y": 620,
+     "at": 6,
+     "text": "3:33",
+     "ring_at": [
+      6,
+      4
+     ]
+    },
+    {
+     "kind": "label",
+     "x": 700,
+     "y": 900,
+     "at": [
+      6,
+      8
+     ],
+     "text": "DANIEL",
+     "color": "yellow",
+     "size": 110
+    },
+    {
+     "kind": "flash",
+     "at": [
+      6,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 7,
+   "bg": "dark_warm",
+   "dim": 0,
+   "chars": [
+    {
+     "who": "daniel",
+     "s": 0.8,
+     "pose": "stand",
+     "expr": "surprised",
+     "look": 1,
+     "x": 420,
+     "enter_at": [
+      7,
+      3
+     ],
+     "from": -170
+    }
+   ],
+   "props": [
+    {
+     "kind": "loop",
+     "x": 540,
+     "y": 800,
+     "at": 7,
+     "color": "purple",
+     "layer": "back"
+    },
+    {
+     "kind": "label",
+     "x": 540,
+     "y": 440,
+     "at": [
+      7,
+      8
+     ],
+     "text": "EL OTRO MARTES",
+     "color": "purple",
+     "size": 92
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 8,
+   "bg": "street",
+   "dim": 0.15,
+   "dust": true,
+   "chars": [
+    {
+     "who": "madre",
+     "x": 200,
+     "s": 0.62,
+     "pose": "stand",
+     "expr": "happy",
+     "look": 1,
+     "ghost": 0.8
+    },
+    {
+     "who": "cw3",
+     "x": 430,
+     "s": 0.62,
+     "pose": "stand",
+     "expr": "neutral",
+     "look": 1,
+     "ghost": 0.8
+    },
+    {
+     "who": "pax1",
+     "x": 660,
+     "s": 0.62,
+     "pose": "stand",
+     "expr": "neutral",
+     "look": -1,
+     "ghost": 0.8
+    },
+    {
+     "who": "pax2",
+     "x": 880,
+     "s": 0.62,
+     "pose": "stand",
+     "expr": "happy",
+     "look": -1,
+     "ghost": 0.8
+    }
+   ],
+   "props": [
+    {
+     "kind": "pill",
+     "x": 540,
+     "y": 425,
+     "at": 8,
+     "text": "NADIE OLVIDA",
+     "color": "green",
+     "size": 48
+    },
+    {
+     "kind": "big",
+     "x": 540,
+     "y": 575,
+     "at": [
+      8,
+      5
+     ],
+     "text": "3:33"
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 9,
+   "bg": "lobby",
+   "dim": 0.2,
+   "chars": [
+    {
+     "who": "lucia",
+     "x": 700,
+     "s": 0.8,
+     "pose": "stand",
+     "expr": "sad",
+     "look": -1,
+     "appear_at": [
+      9,
+      6
+     ],
+     "changes": [
+      {
+       "at": 10,
+       "pose": "wave",
+       "expr": "happy"
+      }
+     ],
+     "label": "LUCÍA",
+     "label_color": "green",
+     "label_y": 440,
+     "label_at": [
+      9,
+      9
+     ]
+    },
+    {
+     "who": "daniel",
+     "s": 0.8,
+     "pose": "stand",
+     "expr": "surprised",
+     "look": 1,
+     "x": 280,
+     "changes": [
+      {
+       "at": 10,
+       "expr": "happy"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "pill",
+     "x": 540,
+     "y": 1110,
+     "at": [
+      10,
+      5
+     ],
+     "text": "MARCOS TAMBIÉN",
+     "color": "cyan",
+     "size": 48
+    }
+   ]
+  },
+  {
+   "type": "memories",
+   "at": 11,
+   "count": 102,
+   "goal": 250,
+   "goal_at": [
+    11,
+    8
+   ],
+   "rule1": "1 SEGUIDOR",
+   "rule2": "= 1 RECUERDO",
+   "follow": "+ SEGUIR"
+  },
+  {
+   "type": "beat",
+   "at": 12,
+   "bg": "dark_red",
+   "dim": 0,
+   "chars": [
+    {
+     "who": "daniel",
+     "s": 0.8,
+     "pose": "head",
+     "expr": "worried",
+     "look": 0,
+     "x": 540,
+     "glitch_at": [
+      12,
+      5
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "label",
+     "x": 540,
+     "y": 470,
+     "at": [
+      12,
+      6
+     ],
+     "text": "¿LE OLVIDARÁN?",
+     "color": "red",
+     "size": 86
+    }
+   ]
+  },
+  {
+   "type": "choice",
+   "at": 13,
+   "b_at": 14,
+   "vote_at": 15,
+   "tom_at": 16
+  },
+  {
+   "type": "sleep",
+   "at": 17,
+   "sink_at": [
+    17,
+    3
+   ],
+   "next_at": [
+    17,
+    6
+   ]
+  }
+ ],
+ "texts": {
+  "marcos": "MARCOS",
+  "lucia": "LUCÍA",
+  "remembers": "LE RECUERDA",
+  "date_small": "1 dic.",
+  "date_big": "Martes, 1 dic.",
+  "q": "¿QUÉ HACE DANIEL?",
+  "vote": "¡VOTA EN COMENTARIOS!",
+  "tom": "¡TU VOTO DECIDE!",
+  "chose": "DECIDIÓ EL BUCLE",
+  "chosen": "a",
+  "a1": "ESCRIBIR",
+  "a1s": [
+   "Escribir su nombre",
+   "por todas partes"
+  ],
+  "b1": "HUIR",
+  "b1s": [
+   "Huir antes de",
+   "que le olviden"
+  ],
+  "sister": "DANIEL LO ESCRIBIÓ",
+  "ep_next": "EPISODIO 17 · MAÑANA",
+  "a_word": "QUEDARSE",
+  "a_sub": [
+   "Quedarse con Lucía",
+   "en el otro martes"
+  ],
+  "b_word": "VOLVER",
+  "b_sub": [
+   "Volver antes de",
+   "que amanezca"
+  ],
+  "luq": "¿LUCÍA?",
+  "ep3": "EPISODIO 17 · MAÑANA"
+ },
+ "lang": "es",
+ "episode": 16,
+ "title": "REINICIO",
+ "hud": "EPISODIO 16  ·  BUCLE 17",
+ "hud_color": "red",
+ "voice": "em_alex",
+ "kokoro_lang": "es",
+ "speed": 1.0,
+ "output_name": "REINICIO_ep16_es.mp4",
+ "options": [
+  "QUEDARSE",
+  "VOLVER"
+ ]
+}
