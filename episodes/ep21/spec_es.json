@@ -1,0 +1,416 @@
+{
+ "day": 21,
+ "lang": "es",
+ "title": "CHATARRA",
+ "sign": "TALLER",
+ "voice": "M5",
+ "kokoro_lang": "es",
+ "output_name": "CHATARRA_ep21_es.mp4",
+ "hud": "EPISODIO 21  ·  DÍA 21/30  ·  105 $",
+ "badges": {
+  "day": "DÍA 21/30",
+  "money": "105 $"
+ },
+ "labels": {
+  "day1": "DÍA 1",
+  "today": "HOY",
+  "vote": "¡VOTA EN COMENTARIOS!"
+ },
+ "car": {
+  "before": {
+   "body": [
+    38,
+    40,
+    46
+   ],
+   "front_door": [
+    38,
+    40,
+    46
+   ],
+   "rear_door": [
+    38,
+    40,
+    46
+   ],
+   "finish": "gloss",
+   "rust": false,
+   "dents": false,
+   "smoke": false,
+   "hubcap_missing": false,
+   "rims": "chrome",
+   "tires": "normal",
+   "stance": "low",
+   "headlight": "round",
+   "glass": "tinted",
+   "bumper": "classic",
+   "spoiler": "big",
+   "decal": "stripes",
+   "exhaust": "double",
+   "neon": "blue",
+   "seats": "leather",
+   "scoop": true,
+   "mirrors": "black",
+   "plate": "RAMON",
+   "roof": "black",
+   "number": true,
+   "calipers": "red",
+   "fog": "none",
+   "rack": false,
+   "grille": "none",
+   "engine": "none",
+   "emblem": "none",
+   "louvers": false,
+   "skirts": false,
+   "scratch": false
+  },
+  "after": {
+   "body": [
+    38,
+    40,
+    46
+   ],
+   "front_door": [
+    38,
+    40,
+    46
+   ],
+   "rear_door": [
+    38,
+    40,
+    46
+   ],
+   "finish": "gloss",
+   "rust": false,
+   "dents": false,
+   "smoke": false,
+   "hubcap_missing": false,
+   "rims": "chrome",
+   "tires": "normal",
+   "stance": "low",
+   "headlight": "round",
+   "glass": "tinted",
+   "bumper": "classic",
+   "spoiler": "big",
+   "decal": "stripes",
+   "exhaust": "double",
+   "neon": "blue",
+   "seats": "leather",
+   "scoop": true,
+   "mirrors": "black",
+   "plate": "RAMON",
+   "roof": "black",
+   "number": true,
+   "calipers": "red",
+   "fog": "yellow",
+   "rack": false,
+   "grille": "none",
+   "engine": "none",
+   "emblem": "none",
+   "louvers": false,
+   "skirts": false,
+   "scratch": false
+  }
+ },
+ "winner": {
+  "word": "AMARILLOS",
+  "letter": "A",
+  "by": "leo",
+  "votes": {
+   "A": 0,
+   "B": 0
+  },
+  "label": "NADIE VOTÓ: LEO ELIGE"
+ },
+ "brief": {
+  "days_left": 10,
+  "budget": 105,
+  "money_text": "105 $",
+  "twist": "La carta lo revela: es «La Flecha», el prototipo P-03 que ganó el rally de 1979.",
+  "chars": [
+   "leo",
+   "abuelo"
+  ],
+  "yesterday_options": [
+   "AMARILLOS",
+   "BLANCOS"
+  ],
+  "yesterday_part": "antinieblas",
+  "winner_word": "AMARILLOS",
+  "today_part": "baca",
+  "today_options": [
+   "BACA",
+   "NADA"
+  ]
+ },
+ "phrases": [
+  "Este coche no debería existir.",
+  "Lo dice la carta del abuelo… y Leo por fin la lee.",
+  "Día veintiuno, quedan diez, y ciento cinco dólares: uno por cada seguidor.",
+  "Si eres nuevo: Leo heredó una chatarra y necesita diez mil dólares en la subasta.",
+  "Nadie votó ayer… así que Leo eligió AMARILLOS.",
+  "Y el morro se enciende con luz dorada.",
+  "La carta dice: «Solo hicimos tres prototipos».",
+  "El primero y el segundo acabaron aplastados.",
+  "El tercero, el P, cero, tres… debía acabar igual.",
+  "Pero antes corrió el rally de mil novecientos setenta y nueve… y ganó.",
+  "Esa noche, el abuelo lo sacó de la fábrica y lo escondió.",
+  "Lo llamaba La Flecha.",
+  "Y Leo ya no ve una chatarra.",
+  "Para el techo, BACA: como los rallies de antes.",
+  "O NADA: el techo limpio, sin tocar.",
+  "¿Baca… o nada?",
+  "Escribe BACA o NADA en los comentarios.",
+  "Aprovecha ahora que hay pocos votos: tu voto puede decidir la historia.",
+  "Y mañana… el secreto llega a quien no debía."
+ ],
+ "scenes": [
+  {
+   "type": "3d",
+   "at": 0,
+   "bg": "prensa",
+   "cam": "ras de suelo, prensa bajando",
+   "que": "la prensa hidráulica baja sobre el coche negro del 7 y frena a un palmo del techo"
+  },
+  {
+   "type": "3d",
+   "at": 1,
+   "bg": "taller-noche",
+   "cam": "cenital sobre el banco",
+   "que": "la carta manuscrita del abuelo, la luz de la lámpara la recorre"
+  },
+  {
+   "type": "3d",
+   "at": 1,
+   "bg": "taller-noche",
+   "cam": "primer plano de Leo",
+   "que": "Leo lee la carta y se queda helado"
+  },
+  {
+   "type": "3d",
+   "at": 2,
+   "bg": "banco",
+   "cam": "macro del bote de cristal",
+   "que": "monedas cayendo en el bote; 105 $; calendario con 10 días"
+  },
+  {
+   "type": "3d",
+   "at": 3,
+   "bg": "subasta",
+   "cam": "desde detrás del mazo",
+   "que": "la chatarra del día 1 en la tarima y el mazo gigante que golpea"
+  },
+  {
+   "type": "3d",
+   "at": 4,
+   "bg": "plató",
+   "cam": "urna vacía",
+   "que": "urna transparente con cero papeletas, sale una polilla"
+  },
+  {
+   "type": "3d",
+   "at": 4,
+   "bg": "taller-foco",
+   "cam": "macro del morro",
+   "que": "destello: aparecen los antinieblas amarillos y se encienden"
+  },
+  {
+   "type": "3d",
+   "at": 6,
+   "bg": "fábrica 1979",
+   "cam": "travelling lateral",
+   "que": "tres prototipos crema en fila: P-01, P-02, P-03"
+  },
+  {
+   "type": "3d",
+   "at": 7,
+   "bg": "fábrica 1979",
+   "cam": "frontal a la prensa",
+   "que": "la prensa aplasta un prototipo y luego otro"
+  },
+  {
+   "type": "3d",
+   "at": 8,
+   "bg": "fábrica 1979",
+   "cam": "macro de la placa",
+   "que": "placa P-03 y sello rojo DESTRUIR"
+  },
+  {
+   "type": "3d",
+   "at": 9,
+   "bg": "rally",
+   "cam": "a ras de suelo, el coche pasa por encima",
+   "que": "el abuelo corre con el prototipo"
+  },
+  {
+   "type": "3d",
+   "at": 9,
+   "bg": "rally",
+   "cam": "meta",
+   "que": "cruza la meta, trofeo y confeti"
+  },
+  {
+   "type": "3d",
+   "at": 10,
+   "bg": "calle-noche",
+   "cam": "lateral en silencio",
+   "que": "el abuelo empuja el coche con las luces apagadas"
+  },
+  {
+   "type": "3d",
+   "at": 10,
+   "bg": "taller-noche",
+   "cam": "salto en el tiempo",
+   "que": "el coche crema se vuelve chatarra bajo el polvo"
+  },
+  {
+   "type": "3d",
+   "at": 11,
+   "bg": "taller-foco",
+   "cam": "contrapicado",
+   "que": "LA FLECHA: haz de luz que recorre el coche de punta a punta"
+  },
+  {
+   "type": "3d",
+   "at": 12,
+   "bg": "taller-calido",
+   "cam": "desde dentro del coche",
+   "que": "Leo visto a través del parabrisas, cambia la cara"
+  },
+  {
+   "type": "3d",
+   "at": 13,
+   "bg": "calle-tarde",
+   "cam": "grúa a la altura del techo",
+   "que": "la baca cae sobre el techo y encaja"
+  },
+  {
+   "type": "3d",
+   "at": 14,
+   "bg": "calle-noche",
+   "cam": "travelling sobre el techo",
+   "que": "techo limpio con reflejos de farolas"
+  },
+  {
+   "type": "3d",
+   "at": 15,
+   "bg": "plató",
+   "cam": "frontal",
+   "que": "A y B juntos con las tarjetas"
+  },
+  {
+   "type": "3d",
+   "at": 16,
+   "bg": "plató",
+   "cam": "arco lateral",
+   "que": "cada opción se ilumina por turnos"
+  },
+  {
+   "type": "3d",
+   "at": 18,
+   "bg": "oscuridad",
+   "cam": "móvil en la noche",
+   "que": "un móvil reproduce el vídeo de La Flecha; detrás se encienden unos faros rojos"
+  }
+ ],
+ "options": {
+  "A": "BACA",
+  "B": "NADA",
+  "zoom": "roof",
+  "leo": 1,
+  "A_state": {
+   "body": [
+    38,
+    40,
+    46
+   ],
+   "front_door": [
+    38,
+    40,
+    46
+   ],
+   "rear_door": [
+    38,
+    40,
+    46
+   ],
+   "finish": "gloss",
+   "rust": false,
+   "dents": false,
+   "smoke": false,
+   "hubcap_missing": false,
+   "rims": "chrome",
+   "tires": "normal",
+   "stance": "low",
+   "headlight": "round",
+   "glass": "tinted",
+   "bumper": "classic",
+   "spoiler": "big",
+   "decal": "stripes",
+   "exhaust": "double",
+   "neon": "blue",
+   "seats": "leather",
+   "scoop": true,
+   "mirrors": "black",
+   "plate": "RAMON",
+   "roof": "black",
+   "number": true,
+   "calipers": "red",
+   "fog": "yellow",
+   "rack": true,
+   "grille": "none",
+   "engine": "none",
+   "emblem": "none",
+   "louvers": false,
+   "skirts": false,
+   "scratch": false
+  },
+  "B_state": {
+   "body": [
+    38,
+    40,
+    46
+   ],
+   "front_door": [
+    38,
+    40,
+    46
+   ],
+   "rear_door": [
+    38,
+    40,
+    46
+   ],
+   "finish": "gloss",
+   "rust": false,
+   "dents": false,
+   "smoke": false,
+   "hubcap_missing": false,
+   "rims": "chrome",
+   "tires": "normal",
+   "stance": "low",
+   "headlight": "round",
+   "glass": "tinted",
+   "bumper": "classic",
+   "spoiler": "big",
+   "decal": "stripes",
+   "exhaust": "double",
+   "neon": "blue",
+   "seats": "leather",
+   "scoop": true,
+   "mirrors": "black",
+   "plate": "RAMON",
+   "roof": "black",
+   "number": true,
+   "calipers": "red",
+   "fog": "yellow",
+   "rack": false,
+   "grille": "none",
+   "engine": "none",
+   "emblem": "none",
+   "louvers": false,
+   "skirts": false,
+   "scratch": false
+  }
+ }
+}

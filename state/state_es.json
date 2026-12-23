@@ -1,5 +1,5 @@
 {
- "day_published": 20,
+ "day_published": 21,
  "patches": [
   {
    "finish": "primer",
@@ -93,6 +93,9 @@
   },
   {
    "calipers": "red"
+  },
+  {
+   "fog": "yellow"
   }
  ],
  "history": [
@@ -466,9 +469,28 @@
    ],
    "title": "Tunealo -- CAP 20 -- La carta del abuelo",
    "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/ep20/CHATARRA_ep20_es.mp4",
+   "winner_letter": "A",
+   "tiktok_id": "7722174437667147047",
+   "youtube_id": "Z_1GqACPvMs",
+   "votes": {
+    "A": 0,
+    "B": 0,
+    "letter": "A",
+    "by": "leo"
+   }
+  },
+  {
+   "day": 21,
+   "date": "2026-12-23",
+   "options": [
+    "BACA",
+    "NADA"
+   ],
+   "title": "Tunealo -- CAP 21 -- La Flecha",
+   "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/ep21/CHATARRA_ep21_es.mp4",
    "winner_letter": null,
    "tiktok_id": null,
-   "youtube_id": "Z_1GqACPvMs"
+   "youtube_id": "-Ql9IndUtNM"
   }
  ]
 }
