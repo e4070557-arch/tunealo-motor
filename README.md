@@ -43,3 +43,5 @@ se bloquea); por eso la comprobación del arranque se hace en un proceso aparte 
 `motor3d/` (Three.js en Chromium sin GPU): `core.js` (render, acabado, cámara, textos), `people.js` (reparto de todas las
 series), `car.js` (el coche por piezas en 3D), `sets.js` (escenarios y objetos), `sfx.py` (efectos), `render.py`. Guía:
 **[DIRECCION_3D.md](DIRECCION_3D.md)**. Ejemplo completo: `examples/ep20_3d/`. Lo usa Tunealo; el resto sigue con su motor.
+
+`motor3d/rocket.js` (cohete por piezas) y `motor3d/sets_despega.js` (garaje, patio, club, cielo, rótulos): serie **Despega**, ver [OPERACION_COHETE.md](OPERACION_COHETE.md).

@@ -65,7 +65,7 @@ Estados: `spec.car.before`, `spec.car.after`, `spec.options.A_state`, `spec.opti
 baca/techo con cámara a y=2,4; persiana/alerón tres cuartos trasero; faldones y emblema de lado y a baja altura.
 
 ### Personajes: `person(grupo, nombre, resolución=1)` (1.4-2 si va en primer plano)
-Tunealo: leo, abuelo, bruno, marta. (También están los de Reinicio y Despega.) Son recortes 2D: siempre miran a cámara
+Tunealo: leo, abuelo, bruno, marta. Despega: nico, carmen, paco, lola. (También están los de Reinicio.) Son recortes 2D: siempre miran a cámara
 (`.at(x,y,z,escala,flip,giroY)`, flip -1 = espejo). `.pose({...})`: `pose` stand coffee phone strap wave shrug head think hips
 point hold cheer cross up · `expr` neutral happy laugh sad worried surprised scared thinking confused angry sly grimace tired
 sleepy sleep proud · `look:[x,y]` (-1…1) · `blink:blink(t)` · `walk:t*9` · `talk:t` · `hand` mug phone wrench key letter hammer ·
@@ -85,6 +85,25 @@ un motor, una grúa, una lona, una cámara de tele… Si va a repetirse, añáde
 ### Sonido (`sfx`): `[nombre, segundo, ganancia?]`
 whoosh impact pop ding coin click metal creak paper riser heart engine ignition pass_by horn ratchet alarm crowd gavel tick
 spark; `['amb','taller'|'misterio'|'calido'|'viento']`, `['ritmo',92]`. La voz siempre manda (se atenúan solos).
+
+## Despega (el cohete)
+Ejemplo completo: `cohete/episodes/ep01/shots.js`. Chapas: `hud:['DESPEGA',['CAPÍTULO N/30','RÉCORD 45 m']]`.
+- `makeRocket(escenario.s, parches)`: mismos parches que la biblia (`spec.rocket.before`, `spec.rocket.after`,
+  `[...spec.rocket.after, spec.options.A_patch]`). `.at(x,y,z,escala,giro,inclinación)`, `.flame(0-1.3,t)` (chorro de agua o fuego
+  según el motor), `.doblar(0-1)` (aletas), `.H` y `.r` (altura y radio reales en metros), `.hide()`. La botella mide 36 cm:
+  junto a personajes usa escala 1,7-2,6; desde el tubo de PVC baja a 1,3 y con aluminio a 1.
+- `makePad(escenario.s, cohete, escala)`: rampa según la pieza `pad`; el cohete se apoya en `pd.top`.
+- `garaje()` luz `dia` `noche` `desvan` `foco`: banco en el centro (tablero y=0,90, z -1,9…-1,1; personajes detrás en z=-2,15).
+- `patio()` `dia` `tarde` `amanecer` `noche`: lanza en (0,0,0.2); huerto de Paco en x 2,6…6,4 (hilera de lechugas libre en x=4,95),
+  tapia lateral en x=2,35; Paco asomado: `.at(3.0,.42,-1.3,1.02,-1,-.75)`.
+- `club()` mismas horas: rampa en el origen, `.gente.visible=true` (público de espaldas; cámara a z≥8,5).
+- `cielo()`: `.alt(h, v)` pone el cielo de esa altura (0 a 100.000 m; `v` crece para que pasen las nubes). Cohete en el origen y
+  cámara alrededor. En el espacio mira hacia abajo (cámara y≈1,4, mira y≈0,45) para que se vea la Tierra.
+- Rótulos: `altimetro(h, récordAnterior, k)` (escala 1 m → 100 km), `grafica(spec.test.chart, k)`, `fmtAlt(m)`.
+- Objetos: `dibujo(g,w)`, `foto(g,w,clásica)`, `baul(g)` (`.open`), `bomba(g)` (`.bomb(0-1)`).
+- El chorro sale hacia abajo desde la tobera: posado en la rampa queda bajo el suelo; se ve en cuanto despega (en el arranque usa `Puffs`).
+- Lanzamiento: cuenta atrás con un plano por número, plano a ras de suelo en el «uno», despegue con `Puffs`, subida en `cielo()`
+  con el altímetro (la altura en pantalla llega a `test.alt` en la palabra que la dice) y la caída o el paracaídas.
 
 ## Reglas de dirección
 1. **Un plano nuevo cada 2-5 s, 16-22 por episodio.** Alterna tamaños: detalle, primer plano, plano medio, general.

@@ -1,9 +1,8 @@
 {
- "format": "cohete",
  "ep": 1,
  "day": 1,
  "lang": "es",
- "voice": "em_alex",
+ "voice": "M5",
  "kokoro_lang": "es",
  "output_name": "DESPEGA_ep01_es.mp4",
  "series": "Despega",
@@ -65,116 +64,32 @@
   ],
   "test": "4 m NUEVO RÉCORD"
  },
+ "phrases": [
+  "Esta botella va a llegar al espacio.",
+  "No es una broma: es una promesa.",
+  "Nico tiene diecinueve años, y su abuela Carmen lleva toda la vida mirando las estrellas.",
+  "Ayer, en el desván, apareció un dibujo que ella hizo de niña…",
+  "un cohete, con su cara en la ventanilla.",
+  "Y Nico se lo prometió: tu foto subirá a cien kilómetros, donde empieza el espacio.",
+  "Tiene treinta capítulos, y vosotros elegís cada pieza.",
+  "Lo malo es el presupuesto: una botella, cartón y cartulina.",
+  "Al otro lado de la tapia, el vecino Paco se ríe: eso no pasa del tejado.",
+  "Primera prueba. Tres… dos… uno… ¡despega!",
+  "¡Cuatro metros! Y aterriza en el huerto de Paco.",
+  "El problema está claro: las aletas de cartón se han doblado.",
+  "Hay que cambiarlas. ¿Mejor de MADERA… o de PLÁSTICO?",
+  "Escribe MADERA o PLÁSTICO en los comentarios.",
+  "Aprovecha ahora que hay pocos votos: tu voto puede decidir la historia.",
+  "Y mañana… Paco viene a por explicaciones."
+ ],
  "scenes": [
   {
-   "kind": "beat",
-   "world": "garaje",
-   "cam": "close",
-   "fx": "flash",
-   "big": "¿ESTA BOTELLA…\n*AL ESPACIO?*",
-   "say": "Esta botella quiere llegar al espacio. Y no es una broma."
-  },
-  {
-   "kind": "context",
-   "world": "patio",
-   "chars": [
-    {
-     "who": "nico",
-     "pose": "point",
-     "expr": "happy"
-    },
-    {
-     "who": "carmen",
-     "pose": "stand",
-     "expr": "happy"
-    }
-   ],
-   "say": "Nico tiene diecinueve años y una promesa: llevar la foto de su abuela Carmen a cien kilómetros de altura, donde empieza el espacio. Tiene treinta capítulos, y vosotros elegís cada pieza del cohete."
-  },
-  {
-   "kind": "beat",
-   "world": "garaje",
-   "cam": "push",
-   "rocket": "none",
-   "icon": "star",
-   "label": "El dibujo de Carmen",
-   "chars": [
-    {
-     "who": "carmen",
-     "pose": "hold",
-     "expr": "sad"
-    },
-    {
-     "who": "nico",
-     "pose": "stand",
-     "expr": "surprised"
-    }
-   ],
-   "say": "Todo empezó en el desván, con un dibujo que Carmen hizo de niña: un cohete con su cara en la ventanilla."
-  },
-  {
-   "kind": "beat",
-   "world": "garaje",
-   "cam": "orbit",
-   "fx": "sparks",
-   "label": "Botella + cartón + cartulina",
-   "chars": [
-    {
-     "who": "nico",
-     "pose": "hold",
-     "expr": "thinking"
-    }
-   ],
-   "say": "Nico no tiene presupuesto, así que tira de manualidades: una botella de agua, aletas de cartón y una punta de cartulina roja."
-  },
-  {
-   "kind": "beat",
-   "world": "patio",
-   "cam": "low",
-   "chars": [
-    {
-     "who": "paco",
-     "pose": "hips",
-     "expr": "grimace"
-    }
-   ],
-   "icon": "warn",
-   "say": "Desde la tapia, el vecino Paco refunfuña: eso no sube ni al tejado."
-  },
-  {
-   "kind": "beat",
-   "world": "patio",
-   "cam": "close",
-   "label": "Las aletas se doblan",
-   "chars": [
-    {
-     "who": "nico",
-     "pose": "shrug",
-     "expr": "worried"
-    }
-   ],
-   "say": "La abuela le pasa la bomba de la bici. Pero Nico ya ve el primer problema: las aletas de cartón se doblan solo con mirarlas."
-  },
-  {
-   "kind": "options",
-   "world": "garaje",
-   "say": "¿Aletas de madera o de plástico? Escribe MADERA o PLÁSTICO en los comentarios. Aprovecha ahora que hay pocos votos: tu voto puede decidir la historia."
-  },
-  {
-   "kind": "launch",
-   "chars": [
-    {
-     "who": "nico",
-     "pose": "cheer",
-     "expr": "happy"
-    },
-    {
-     "who": "carmen",
-     "pose": "cheer",
-     "expr": "surprised"
-    }
-   ],
-   "say": "Antes, primera prueba con lo que hay. Tres, dos, uno… ¡despega! Cuatro metros… y aterriza en el huerto de Paco. Mañana, Paco viene a por explicaciones."
+   "type": "3d",
+   "at": 0,
+   "bg": "cielo-espacio",
+   "cam": "la botella flota ante la Tierra",
+   "que": "una botella con punta de cartulina en órbita; corte seco al banco del garaje"
   }
- ]
+ ],
+ "title": "DESPEGA"
 }

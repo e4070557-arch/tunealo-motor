@@ -109,7 +109,7 @@ def prepare(lang, ep, vj):
     after_p = patches + new
     after = RK.make_state(after_p)
     rec_before = max([t["alt"] for t in st["tests"]], default=0)
-    spec = dict(format="cohete", ep=ep, day=ep, lang=lang, voice=cfg["voice"], kokoro_lang=cfg["kokoro_lang"],
+    spec = dict(ep=ep, day=ep, lang=lang, voice=cfg["voice"], kokoro_lang=cfg["kokoro_lang"],
                 output_name=f"{cfg['prefix']}_ep{ep:02d}_{lang}.mp4", series=BIBLE["series"][lang],
                 rocket=dict(before=before_p_json(patches), after=before_p_json(after_p)),
                 winner=winner, record_before=rec_before, accent=["naranja", "azul", "verde", "morado", "rojo", "turquesa"][ep % 6])
@@ -131,13 +131,13 @@ def prepare(lang, ep, vj):
                          winner_word=winner["word"] if winner else None,
                          options=[spec["options"]["A"], spec["options"]["B"]] if dd.get("vote") else None,
                          test=f"{spec['test']['alt_text']}{' (contratiempo: ' + dd['mishap'] + ')' if dd.get('mishap') else ''}{' NUEVO RÉCORD' if spec['test']['record'] else ''}" if dd["test"] else None)
-    spec["scenes"] = []
+    spec["phrases"], spec["scenes"] = [], []
     d = os.path.join(HERE, "episodes", f"ep{ep:02d}")
     os.makedirs(d, exist_ok=True)
     p = os.path.join(d, f"spec_{lang}.json")
     if os.path.exists(p):
         old = json.load(open(p, encoding="utf-8"))
-        spec["scenes"] = old.get("scenes", [])
+        spec["phrases"], spec["scenes"] = old.get("phrases", []), old.get("scenes", [])
     json.dump(spec, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump(dict(after_patches=after_p, winner_letter=winner["letter"] if winner else None, votes=vj or None,
                    options=[spec["options"]["A"], spec["options"]["B"]] if dd.get("vote") else None,
