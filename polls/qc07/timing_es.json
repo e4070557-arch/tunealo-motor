@@ -1,0 +1,41 @@
+{
+ "segments": [
+  {
+   "kind": "intro",
+   "say": "Tu grupo de amigos lleva años discutiendo esto.",
+   "cap": "TU GRUPO DE AMIGOS LLEVA AÑOS DISCUTIENDO ESTO.",
+   "gap": 0.6,
+   "start": 0.0,
+   "end": 2.805
+  },
+  {
+   "kind": "q",
+   "n": 0,
+   "say": "¿Mandar siempre audios… o escribir siempre mensajes?",
+   "cap": "¿MANDAR SIEMPRE AUDIOS… O ESCRIBIR SIEMPRE MENSAJES?",
+   "gap": 2.8,
+   "start": 3.405,
+   "end": 6.707
+  },
+  {
+   "kind": "r",
+   "n": 0,
+   "say": "Cincuenta y tres por ciento: mensajes escritos. Los audios largos pierden.",
+   "cap": "53%: MENSAJES. LOS AUDIOS PIERDEN.",
+   "gap": 0.75,
+   "start": 9.507,
+   "end": 14.479
+  },
+  {
+   "kind": "outro",
+   "n": 0,
+   "say": "¿De qué bando eres? Escribe A o B.",
+   "cap": "¿DE QUÉ BANDO ERES? ESCRIBE A O B.",
+   "gap": 0.45,
+   "start": 15.229,
+   "end": 17.033
+  }
+ ],
+ "duration": 17.633,
+ "boundaries_without_pause": []
+}

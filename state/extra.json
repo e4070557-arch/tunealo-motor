@@ -2,9 +2,9 @@
  "counters": {
   "race": 2,
   "multiball": 14,
-  "queprefieres": 9,
+  "queprefieres": 10,
   "verdadmentira": 6,
-  "qc": 6,
+  "qc": 7,
   "divulgacion": 2
  },
  "history": [
@@ -2131,6 +2131,128 @@
     "duration_en": 69.0
    },
    "notes": "Rotación 21:00: último del hueco divulgacion (d02) → multiball. ARENA blade: el último multiball fue reloj (s13), así que toca alternar con el que más tiempo llevaba sin usarse (blade, s08 17-12); el próximo multiball debería ser reloj. ES: 1 sierra, CAP 800, THEME neon. EN: 1 sierra, CAP 1000, THEME ocean (simulación distinta). YouTube a las 23:17 por la ventana de 24 h de Buffer gratis (último envío 21-12 23:11)."
+  },
+  {
+   "date": "2026-12-23",
+   "slot": "15:30",
+   "format": "qc",
+   "folder": "polls/qc07",
+   "nn": 7,
+   "theme": "sunset",
+   "layout": "rings",
+   "titles": {
+    "es": "¿Audios o mensajes? 🎙"
+   },
+   "hooks": {
+    "es": {
+     "big": "¿AUDIO O TEXTO?",
+     "small": "NO HAY TÉRMINO MEDIO",
+     "emoji": "🎙",
+     "title": "LA GUERRA DEL WHATSAPP"
+    }
+   },
+   "urls": {
+    "es": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/polls/QPCORTO_07_es.mp4"
+   },
+   "buffer_ids": [
+    "6b2b8ca0d2c51bc382508b02"
+   ],
+   "buffer_due": {
+    "tiktok_es": "15:30"
+   },
+   "details": {
+    "theme": "sunset",
+    "layout": "rings",
+    "intro": {
+     "say": "Tu grupo de amigos lleva años discutiendo esto."
+    },
+    "title": "LA GUERRA DEL WHATSAPP",
+    "questions": [
+     "mandar siempre audios o escribir siempre mensajes (WhatsApp)"
+    ],
+    "pa": [
+     47
+    ],
+    "duration": 17.63,
+    "voice": "M5"
+   },
+   "notes": "Voz M5 (Supertonic). opening_ok true (mín. 0,115 vs qc04). split (sunset/space/candy), cards (sunset/retro/candy), spotlight, stack y rings con intro corta quedaban < 0,10; pasó sunset/rings alargando intro.say para que a los 3 s siga la intro."
+  },
+  {
+   "date": "2026-12-23",
+   "slot": "21:00",
+   "format": "queprefieres",
+   "folder": "polls/qp10",
+   "nn": 10,
+   "theme": "forest",
+   "layout": "bands",
+   "titles": {
+    "es": "¿Qué prefieres? 5 dilemas sin escapatoria 🚪 ¿Cuál te ha dolido más? #shorts",
+    "en": "Would You Rather: 5 dilemmas, zero escape 🚪 Which one hurt the most? #shorts"
+   },
+   "hooks": {
+    "es": {
+     "title": "CERO ESCAPATORIA",
+     "big": "SIN ESCAPATORIA",
+     "small": "ELIGE EN 3 SEGUNDOS",
+     "emoji": "🚪"
+    },
+    "en": {
+     "title": "ZERO ESCAPE",
+     "big": "NO WAY OUT",
+     "small": "PICK IN 3 SECONDS",
+     "emoji": "🚪"
+    }
+   },
+   "urls": {
+    "es": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/polls/QUEPREFIERES_10_es.mp4",
+    "en": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/polls/WOULDYOURATHER_10_en.mp4"
+   },
+   "buffer_ids": [
+    "6b2b8e1fd2c51bc382518b0c",
+    "6b2b8e20f246ed45ed084241",
+    "6b2b8e20d2c51bc382518b24"
+   ],
+   "buffer_due": {
+    "tiktok_es": "21:00",
+    "youtube_es": "23:23",
+    "youtube_en": "23:23"
+   },
+   "details": {
+    "theme": "forest",
+    "layout": "bands",
+    "intro": {
+     "say": "Cinco dilemas sin escapatoria. Elige rápido y mira si piensas como la mayoría.",
+     "say_en": "Five dilemmas with no way out. Choose fast and see if you think like the majority."
+    },
+    "questions": [
+     "vivir sin queso o sin chocolate",
+     "hablar con tu mascota 10 min al día o que viva el doble",
+     "que el móvil lea en voz alta cada mensaje o historial de búsquedas público",
+     "revivir tu mejor recuerdo o borrar el peor",
+     "que te regalen siempre lo que pides o siempre sorpresa"
+    ],
+    "questions_full_es": [
+     "¿Vivir sin queso… o vivir sin chocolate?",
+     "¿Hablar con tu mascota diez minutos al día… o que viva el doble de años?",
+     "¿Que tu móvil lea en voz alta cada mensaje… o que tu historial de búsquedas sea público?",
+     "¿Revivir tu mejor recuerdo cuando quieras… o borrar tu peor recuerdo para siempre?",
+     "¿Que te regalen siempre lo que pides… o siempre una sorpresa?"
+    ],
+    "pa": [
+     46,
+     41,
+     64,
+     55,
+     47
+    ],
+    "duration": {
+     "es": 71.0,
+     "en": 68.93
+    },
+    "voice": "M5"
+   },
+   "notes": "5 preguntas (con M5 y 6 preguntas salía 86,9 s). Nuevo layout 'bands' (dos franjas horizontales A/B) añadido a engine/wyr.py: con los 5 layouts anteriores ninguna pareja tema/layout pasaba la comprobación visual (mín. < 0,10 vs qp04/qp05/vm06/qc07). bands/forest: mín. 0,192 ES, 0,186 EN; 0,24 vs qc07."
   }
  ]
 }

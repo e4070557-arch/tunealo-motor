@@ -1,0 +1,122 @@
+{
+ "segments": [
+  {
+   "kind": "intro",
+   "say": "Five dilemmas with no way out. Choose fast and see if you think like the majority.",
+   "cap": "FIVE DILEMMAS WITH NO WAY OUT. CHOOSE FAST AND SEE IF YOU THINK LIKE THE MAJORITY.",
+   "gap": 0.6,
+   "start": 0.0,
+   "end": 5.12
+  },
+  {
+   "kind": "q",
+   "n": 0,
+   "say": "One. Live without cheese… or live without chocolate?",
+   "cap": "ONE. LIVE WITHOUT CHEESE… OR LIVE WITHOUT CHOCOLATE?",
+   "gap": 2.8,
+   "start": 5.72,
+   "end": 9.206
+  },
+  {
+   "kind": "r",
+   "n": 0,
+   "say": "Fifty-four percent: goodbye, chocolate.",
+   "cap": "54%: GOODBYE, CHOCOLATE.",
+   "gap": 0.75,
+   "start": 12.006,
+   "end": 14.309
+  },
+  {
+   "kind": "q",
+   "n": 1,
+   "say": "Two. Talk to your pet for ten minutes a day… or have it live twice as long?",
+   "cap": "TWO. TALK TO YOUR PET FOR TEN MINUTES A DAY… OR HAVE IT LIVE TWICE AS LONG?",
+   "gap": 2.8,
+   "start": 15.059,
+   "end": 20.174
+  },
+  {
+   "kind": "r",
+   "n": 1,
+   "say": "Fifty-nine percent: let it live twice as long.",
+   "cap": "59%: TWICE AS LONG.",
+   "gap": 0.75,
+   "start": 22.974,
+   "end": 25.652
+  },
+  {
+   "kind": "q",
+   "n": 2,
+   "say": "Three. Your phone reads every message out loud… or your search history goes public?",
+   "cap": "THREE. YOUR PHONE READS EVERY MESSAGE OUT LOUD… OR YOUR SEARCH HISTORY GOES PUBLIC?",
+   "gap": 2.8,
+   "start": 26.402,
+   "end": 32.009
+  },
+  {
+   "kind": "r",
+   "n": 2,
+   "say": "Surprise: sixty-four percent let it read the messages.",
+   "cap": "SURPRISE: 64%, READ THE TEXTS.",
+   "gap": 0.75,
+   "start": 34.809,
+   "end": 38.18
+  },
+  {
+   "kind": "q",
+   "n": 3,
+   "say": "Four. Relive your best memory whenever you want… or erase your worst one forever?",
+   "cap": "FOUR. RELIVE YOUR BEST MEMORY WHENEVER YOU WANT… OR ERASE YOUR WORST ONE FOREVER?",
+   "gap": 2.8,
+   "start": 38.93,
+   "end": 44.366
+  },
+  {
+   "kind": "r",
+   "n": 3,
+   "say": "Fifty-five percent: relive the best one.",
+   "cap": "55%: RELIVE THE BEST.",
+   "gap": 0.75,
+   "start": 47.166,
+   "end": 49.526
+  },
+  {
+   "kind": "q",
+   "n": 4,
+   "say": "Five. Always get exactly the gift you asked for… or always a surprise?",
+   "cap": "FIVE. ALWAYS GET EXACTLY THE GIFT YOU ASKED FOR… OR ALWAYS A SURPRISE?",
+   "gap": 2.8,
+   "start": 50.276,
+   "end": 55.378
+  },
+  {
+   "kind": "r",
+   "n": 4,
+   "say": "Fifty-three percent: a surprise, even if it misses sometimes.",
+   "cap": "53%: A SURPRISE, EVEN IF IT MISSES.",
+   "gap": 0.75,
+   "start": 58.178,
+   "end": 62.07
+  },
+  {
+   "kind": "outro",
+   "n": 0,
+   "say": "Your turn: which dilemma hurt the most? Drop its number below.",
+   "cap": "YOUR TURN: WHICH DILEMMA HURT THE MOST? DROP ITS NUMBER BELOW.",
+   "gap": 0.45,
+   "start": 62.82,
+   "end": 66.608
+  },
+  {
+   "kind": "outro",
+   "n": 1,
+   "say": "Follow for more dilemmas.",
+   "cap": "FOLLOW FOR MORE DILEMMAS.",
+   "gap": 0.45,
+   "start": 67.058,
+   "end": 68.333
+  }
+ ],
+ "duration": 68.933,
+ "boundaries_without_pause": []
+}

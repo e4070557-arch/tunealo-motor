@@ -1,0 +1,115 @@
+{
+ "lang": "en",
+ "voice": "M5",
+ "kokoro_lang": "en-us",
+ "speed": 1.0,
+ "theme": "forest",
+ "output_name": "WOULDYOURATHER_10_en.mp4",
+ "title": "ZERO ESCAPE",
+ "q_label": "DILEMMA {n}/5",
+ "or": "OR",
+ "fake_note": "*made-up poll",
+ "intro": {
+  "say": "Five dilemmas with no way out. Choose fast and see if you think like the majority.",
+  "big": "NO WAY OUT",
+  "small": "PICK IN 3 SECONDS",
+  "emoji": "🚪",
+  "layout": "bands",
+  "cap": "FIVE DILEMMAS WITH NO WAY OUT. CHOOSE FAST AND SEE IF YOU THINK LIKE THE MAJORITY."
+ },
+ "questions": [
+  {
+   "q": "One. Live without cheese… or live without chocolate?",
+   "A": {
+    "emoji": "🧀",
+    "label": "NO CHEESE",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "🍫",
+    "label": "NO CHOCOLATE",
+    "sub": ""
+   },
+   "pa": 46,
+   "r_say": "Fifty-four percent: goodbye, chocolate.",
+   "r_cap": "54%: GOODBYE, CHOCOLATE."
+  },
+  {
+   "q": "Two. Talk to your pet for ten minutes a day… or have it live twice as long?",
+   "A": {
+    "emoji": "🐶",
+    "label": "TALK TO YOUR PET",
+    "sub": "10 MIN A DAY"
+   },
+   "B": {
+    "emoji": "⏳",
+    "label": "TWICE THE LIFE",
+    "sub": ""
+   },
+   "pa": 41,
+   "r_say": "Fifty-nine percent: let it live twice as long.",
+   "r_cap": "59%: TWICE AS LONG."
+  },
+  {
+   "q": "Three. Your phone reads every message out loud… or your search history goes public?",
+   "A": {
+    "emoji": "📢",
+    "label": "READS YOUR TEXTS",
+    "sub": "OUT LOUD"
+   },
+   "B": {
+    "emoji": "🔍",
+    "label": "PUBLIC HISTORY",
+    "sub": ""
+   },
+   "pa": 64,
+   "r_say": "Surprise: sixty-four percent let it read the messages.",
+   "r_cap": "SURPRISE: 64%, READ THE TEXTS."
+  },
+  {
+   "q": "Four. Relive your best memory whenever you want… or erase your worst one forever?",
+   "A": {
+    "emoji": "🎞",
+    "label": "RELIVE THE BEST",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "🧽",
+    "label": "ERASE THE WORST",
+    "sub": ""
+   },
+   "pa": 55,
+   "r_say": "Fifty-five percent: relive the best one.",
+   "r_cap": "55%: RELIVE THE BEST."
+  },
+  {
+   "q": "Five. Always get exactly the gift you asked for… or always a surprise?",
+   "A": {
+    "emoji": "📝",
+    "label": "WHAT YOU ASKED",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "🎁",
+    "label": "A SURPRISE",
+    "sub": ""
+   },
+   "pa": 47,
+   "r_say": "Fifty-three percent: a surprise, even if it misses sometimes.",
+   "r_cap": "53%: A SURPRISE, EVEN IF IT MISSES."
+  }
+ ],
+ "outro": [
+  {
+   "say": "Your turn: which dilemma hurt the most? Drop its number below.",
+   "cap": "YOUR TURN: WHICH DILEMMA HURT THE MOST? DROP ITS NUMBER BELOW."
+  },
+  {
+   "say": "Follow for more dilemmas.",
+   "cap": "FOLLOW FOR MORE DILEMMAS."
+  }
+ ],
+ "end_big": "WHICH ONE HURT?",
+ "end_cta": "DROP THE NUMBER!",
+ "end_follow": "FOLLOW · YOU DECIDE"
+}

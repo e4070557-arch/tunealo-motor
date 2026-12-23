@@ -1,0 +1,122 @@
+{
+ "segments": [
+  {
+   "kind": "intro",
+   "say": "Cinco dilemas sin escapatoria. Elige rápido y mira si piensas como la mayoría.",
+   "cap": "CINCO DILEMAS SIN ESCAPATORIA. ELIGE RÁPIDO Y MIRA SI PIENSAS COMO LA MAYORÍA.",
+   "gap": 0.6,
+   "start": 0.0,
+   "end": 5.19
+  },
+  {
+   "kind": "q",
+   "n": 0,
+   "say": "Uno. ¿Vivir sin queso… o vivir sin chocolate?",
+   "cap": "UNO. ¿VIVIR SIN QUESO… O VIVIR SIN CHOCOLATE?",
+   "gap": 2.8,
+   "start": 5.79,
+   "end": 8.798
+  },
+  {
+   "kind": "r",
+   "n": 0,
+   "say": "Cincuenta y cuatro por ciento: adiós al chocolate.",
+   "cap": "54%: ADIÓS AL CHOCOLATE.",
+   "gap": 0.75,
+   "start": 11.598,
+   "end": 14.751
+  },
+  {
+   "kind": "q",
+   "n": 1,
+   "say": "Dos. ¿Hablar con tu mascota diez minutos al día… o que viva el doble de años?",
+   "cap": "DOS. ¿HABLAR CON TU MASCOTA DIEZ MINUTOS AL DÍA… O QUE VIVA EL DOBLE DE AÑOS?",
+   "gap": 2.8,
+   "start": 15.501,
+   "end": 20.527
+  },
+  {
+   "kind": "r",
+   "n": 1,
+   "say": "Cincuenta y nueve por ciento: que viva el doble.",
+   "cap": "59%: QUE VIVA EL DOBLE.",
+   "gap": 0.75,
+   "start": 23.327,
+   "end": 26.218
+  },
+  {
+   "kind": "q",
+   "n": 2,
+   "say": "Tres. ¿Que tu móvil lea en voz alta cada mensaje… o que tu historial de búsquedas sea público?",
+   "cap": "TRES. ¿QUE TU MÓVIL LEA EN VOZ ALTA CADA MENSAJE… O QUE TU HISTORIAL DE BÚSQUEDAS SEA PÚBLICO?",
+   "gap": 2.8,
+   "start": 26.968,
+   "end": 32.979
+  },
+  {
+   "kind": "r",
+   "n": 2,
+   "say": "Sorpresa: sesenta y cuatro por ciento, que lea los mensajes.",
+   "cap": "SORPRESA: 64%, QUE LEA LOS MENSAJES.",
+   "gap": 0.75,
+   "start": 35.779,
+   "end": 39.686
+  },
+  {
+   "kind": "q",
+   "n": 3,
+   "say": "Cuatro. ¿Revivir tu mejor recuerdo cuando quieras… o borrar tu peor recuerdo para siempre?",
+   "cap": "CUATRO. ¿REVIVIR TU MEJOR RECUERDO CUANDO QUIERAS… O BORRAR TU PEOR RECUERDO PARA SIEMPRE?",
+   "gap": 2.8,
+   "start": 40.436,
+   "end": 46.277
+  },
+  {
+   "kind": "r",
+   "n": 3,
+   "say": "Cincuenta y cinco por ciento: revivir el mejor.",
+   "cap": "55%: REVIVIR EL MEJOR.",
+   "gap": 0.75,
+   "start": 49.077,
+   "end": 52.031
+  },
+  {
+   "kind": "q",
+   "n": 4,
+   "say": "Cinco. ¿Que te regalen siempre lo que pides… o siempre una sorpresa?",
+   "cap": "CINCO. ¿QUE TE REGALEN SIEMPRE LO QUE PIDES… O SIEMPRE UNA SORPRESA?",
+   "gap": 2.8,
+   "start": 52.781,
+   "end": 57.241
+  },
+  {
+   "kind": "r",
+   "n": 4,
+   "say": "Cincuenta y tres por ciento: sorpresa, aunque a veces falle.",
+   "cap": "53%: SORPRESA, AUNQUE FALLE.",
+   "gap": 0.75,
+   "start": 60.041,
+   "end": 63.672
+  },
+  {
+   "kind": "outro",
+   "n": 0,
+   "say": "Ahora tú: ¿qué dilema te ha dolido más? Escribe su número abajo.",
+   "cap": "AHORA TÚ: ¿QUÉ DILEMA TE HA DOLIDO MÁS? ESCRIBE SU NÚMERO ABAJO.",
+   "gap": 0.45,
+   "start": 64.422,
+   "end": 68.46
+  },
+  {
+   "kind": "outro",
+   "n": 1,
+   "say": "Síguenos para más dilemas.",
+   "cap": "SÍGUENOS PARA MÁS DILEMAS.",
+   "gap": 0.45,
+   "start": 68.91,
+   "end": 70.39
+  }
+ ],
+ "duration": 70.99,
+ "boundaries_without_pause": []
+}

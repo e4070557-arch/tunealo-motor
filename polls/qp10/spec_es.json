@@ -1,0 +1,115 @@
+{
+ "lang": "es",
+ "voice": "M5",
+ "kokoro_lang": "es",
+ "speed": 1.0,
+ "theme": "forest",
+ "output_name": "QUEPREFIERES_10_es.mp4",
+ "title": "CERO ESCAPATORIA",
+ "q_label": "DILEMA {n}/5",
+ "or": "O",
+ "fake_note": "*encuesta ficticia",
+ "intro": {
+  "say": "Cinco dilemas sin escapatoria. Elige rápido y mira si piensas como la mayoría.",
+  "big": "SIN ESCAPATORIA",
+  "small": "ELIGE EN 3 SEGUNDOS",
+  "emoji": "🚪",
+  "layout": "bands",
+  "cap": "CINCO DILEMAS SIN ESCAPATORIA. ELIGE RÁPIDO Y MIRA SI PIENSAS COMO LA MAYORÍA."
+ },
+ "questions": [
+  {
+   "q": "Uno. ¿Vivir sin queso… o vivir sin chocolate?",
+   "A": {
+    "emoji": "🧀",
+    "label": "SIN QUESO",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "🍫",
+    "label": "SIN CHOCOLATE",
+    "sub": ""
+   },
+   "pa": 46,
+   "r_say": "Cincuenta y cuatro por ciento: adiós al chocolate.",
+   "r_cap": "54%: ADIÓS AL CHOCOLATE."
+  },
+  {
+   "q": "Dos. ¿Hablar con tu mascota diez minutos al día… o que viva el doble de años?",
+   "A": {
+    "emoji": "🐶",
+    "label": "HABLAR CON ELLA",
+    "sub": "10 MIN AL DÍA"
+   },
+   "B": {
+    "emoji": "⏳",
+    "label": "EL DOBLE DE VIDA",
+    "sub": ""
+   },
+   "pa": 41,
+   "r_say": "Cincuenta y nueve por ciento: que viva el doble.",
+   "r_cap": "59%: QUE VIVA EL DOBLE."
+  },
+  {
+   "q": "Tres. ¿Que tu móvil lea en voz alta cada mensaje… o que tu historial de búsquedas sea público?",
+   "A": {
+    "emoji": "📢",
+    "label": "LEE TUS MENSAJES",
+    "sub": "EN VOZ ALTA"
+   },
+   "B": {
+    "emoji": "🔍",
+    "label": "HISTORIAL PÚBLICO",
+    "sub": ""
+   },
+   "pa": 64,
+   "r_say": "Sorpresa: sesenta y cuatro por ciento, que lea los mensajes.",
+   "r_cap": "SORPRESA: 64%, QUE LEA LOS MENSAJES."
+  },
+  {
+   "q": "Cuatro. ¿Revivir tu mejor recuerdo cuando quieras… o borrar tu peor recuerdo para siempre?",
+   "A": {
+    "emoji": "🎞",
+    "label": "REVIVIR EL MEJOR",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "🧽",
+    "label": "BORRAR EL PEOR",
+    "sub": ""
+   },
+   "pa": 55,
+   "r_say": "Cincuenta y cinco por ciento: revivir el mejor.",
+   "r_cap": "55%: REVIVIR EL MEJOR."
+  },
+  {
+   "q": "Cinco. ¿Que te regalen siempre lo que pides… o siempre una sorpresa?",
+   "A": {
+    "emoji": "📝",
+    "label": "LO QUE PIDES",
+    "sub": ""
+   },
+   "B": {
+    "emoji": "🎁",
+    "label": "SORPRESA",
+    "sub": ""
+   },
+   "pa": 47,
+   "r_say": "Cincuenta y tres por ciento: sorpresa, aunque a veces falle.",
+   "r_cap": "53%: SORPRESA, AUNQUE FALLE."
+  }
+ ],
+ "outro": [
+  {
+   "say": "Ahora tú: ¿qué dilema te ha dolido más? Escribe su número abajo.",
+   "cap": "AHORA TÚ: ¿QUÉ DILEMA TE HA DOLIDO MÁS? ESCRIBE SU NÚMERO ABAJO."
+  },
+  {
+   "say": "Síguenos para más dilemas.",
+   "cap": "SÍGUENOS PARA MÁS DILEMAS."
+  }
+ ],
+ "end_big": "¿CUÁL DOLIÓ MÁS?",
+ "end_cta": "¡ESCRIBE EL NÚMERO!",
+ "end_follow": "SÍGUENOS · TÚ DECIDES"
+}

@@ -4,7 +4,7 @@ usage:
   python3 engine/wyr.py POLL_DIR LANG voice    # Kokoro voice + SFX -> audio_LANG.mp3 + timing_LANG.json
   python3 engine/wyr.py POLL_DIR LANG stills   # contact sheet -> POLL_DIR/out_LANG/review.jpg
   python3 engine/wyr.py POLL_DIR LANG render   # scenes + final mp4 + ffprobe check
-POLL_DIR/spec_LANG.json: title, q_label, or, fake_note, intro{say,cap,big,small,emoji,layout: cards|stack|split|spotlight|rings},
+POLL_DIR/spec_LANG.json: title, q_label, or, fake_note, intro{say,cap,big,small,emoji,layout: cards|stack|split|spotlight|rings|bands},
 questions[{q, A{emoji,label,sub}, B{...}, pa (percent for A), r_say, r_cap}], outro[{say,cap}], end_*.
 """
 import json, os, re, subprocess, sys
@@ -416,6 +416,31 @@ class Intro(Scene):
         paste_center(img, scaled(self.big, popk(t, SEGS[0]["start"] + 0.3, 0.35) or 0.01), W / 2, 440)
         sk = clamp((t - (SEGS[0]["start"] + 1.3)) / 0.3)
         paste_center(img, self.small, W / 2, 1250 + 20 * (1 - ease(sk)), sk)
+        return img
+
+    def f_bands(self, lt, t):
+        """Two horizontal bands: A slides in from the left at the top, B from the right at the bottom; the big text
+        sits on the dark strip between them and the emoji rides on the A band (added 23-12-2026)."""
+        img = background(t)
+        ka = ease(clamp(lt / 0.45))
+        kb = ease(clamp((lt - 0.15) / 0.45))
+        layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        d = ImageDraw.Draw(layer)
+        wob = int(10 * np.sin(t * 2.4))
+        d.rounded_rectangle((int(-60 + (W + 20) * (ka - 1)), 430 + wob, int(-60 + (W + 20) * ka) - 40, 760 + wob), 60,
+                            fill=AMBER + (230,))
+        d.rounded_rectangle((int(W + 60 - (W + 20) * kb) + 40, 970 - wob, int(W + 60 + (W + 20) * (1 - kb)), 1290 - wob), 60,
+                            fill=BLUE + (230,))
+        img.alpha_composite(layer)
+        for j, L in enumerate(("A", "B")):
+            tl = text_layer(L, anton(230), (20, 20, 28), pad=0)
+            x = 190 + (W + 20) * (ka - 1) if j == 0 else W - 190 + (W + 20) * (1 - kb)
+            paste_center(img, tl, x, (595 + wob) if j == 0 else (1130 - wob), ka if j == 0 else kb)
+        e = scaled(self.think, 0.85 * (popk(lt, 0.5, 0.4) or 0.01))
+        paste_center(img, e, W / 2 + 130, 595 + wob + 8 * np.sin(t * 3))
+        paste_center(img, scaled(self.big, popk(t, SEGS[0]["start"] + 0.4, 0.35) or 0.01), W / 2, 865)
+        sk = clamp((t - (SEGS[0]["start"] + 1.3)) / 0.3)
+        paste_center(img, self.small, W / 2 - 50, 1130 - wob, sk)
         return img
 
     def f_spotlight(self, lt, t):

@@ -1,0 +1,47 @@
+{
+ "lang": "es",
+ "voice": "M5",
+ "kokoro_lang": "es",
+ "speed": 1.0,
+ "theme": "sunset",
+ "output_name": "QPCORTO_07_es.mp4",
+ "title": "LA GUERRA DEL WHATSAPP",
+ "q_label": "SOLO UNA",
+ "or": "O",
+ "fake_note": "*encuesta ficticia",
+ "intro": {
+  "say": "Tu grupo de amigos lleva años discutiendo esto.",
+  "cap": "TU GRUPO DE AMIGOS LLEVA AÑOS DISCUTIENDO ESTO.",
+  "big": "¿AUDIO O TEXTO?",
+  "small": "NO HAY TÉRMINO MEDIO",
+  "emoji": "🎙",
+  "layout": "rings"
+ },
+ "questions": [
+  {
+   "q": "¿Mandar siempre audios… o escribir siempre mensajes?",
+   "A": {
+    "emoji": "🎧",
+    "label": "AUDIOS",
+    "sub": "AUNQUE SEAN LARGOS"
+   },
+   "B": {
+    "emoji": "⌨",
+    "label": "MENSAJES",
+    "sub": "AUNQUE TARDES MÁS"
+   },
+   "pa": 47,
+   "r_say": "Cincuenta y tres por ciento: mensajes escritos. Los audios largos pierden.",
+   "r_cap": "53%: MENSAJES. LOS AUDIOS PIERDEN."
+  }
+ ],
+ "outro": [
+  {
+   "say": "¿De qué bando eres? Escribe A o B.",
+   "cap": "¿DE QUÉ BANDO ERES? ESCRIBE A O B."
+  }
+ ],
+ "end_big": "¿A O B?",
+ "end_cta": "¡DEFIÉNDELO ABAJO!",
+ "end_follow": "TÚ DECIDES"
+}
