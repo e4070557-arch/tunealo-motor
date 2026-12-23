@@ -1,5 +1,12 @@
 # Operación comentarios: responder y moderar (13:20, 18:20, 21:20 Madrid)
 
+> **Desde el 27-12-2026 (cuando `state/reboot_es.json` llega al episodio 20) la serie de las 13:00 es «Despega»**, no Reinicio:
+> Nico quiere llevar la foto de su abuela Carmen al espacio (100 km) con un cohete que empieza siendo una botella, y la
+> audiencia vota cada pieza. Identifica sus vídeos con `cohete/state_es.json` (`history`: título y `options`) y responde con lo
+> que cuentan los `phrases` de `cohete/episodes/epNN/spec_es.json`, sin destripar lo que viene en `cohete/bible.json`. Si preguntan
+> cómo se fabrica un motor o combustible, no lo expliques: di que los motores los presta un club de cohetería.
+> Reinicio terminó con su episodio 20: si preguntan por él, di que la historia ya tiene final y que se puede ver entera en el perfil.
+
 Objetivo: que cada vídeo tenga conversación en sus primeras horas (lo que más empuja el algoritmo) sin parecer un bot.
 Todo con el conector **Windsor.ai for Social Media**. Las respuestas son públicas y salen con el nombre de la cuenta.
 
