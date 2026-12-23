@@ -1,5 +1,18 @@
 # Operación diaria: Tunealo (ES) / Junker (EN)
 
+> **MOTOR 3D (desde el 23-12-2026, petición del usuario): los episodios se dirigen plano a plano con `motor3d/`.**
+> Lee `DIRECCION_3D.md` y `examples/ep20_3d/shots.js`. Cambia lo siguiente de este documento y nada más:
+> - **Hora de la tarea: 15:37** (antes 17:03), porque el render tarda ~35 min. Los votos se cuentan al empezar.
+> - §2: el guion (`phrases`) se escribe igual. La tabla de `scenes`, los props y las zonas seguras antiguas ya no se usan:
+>   `scenes` es el guion gráfico (una entrada por plano) y el montaje va en `episodes/epNN/shots.js`.
+> - §3: `voice` igual que siempre; en lugar de `engine/episode.py … stills|render` usa `motor3d/render.py … stills`,
+>   `opening` (tiene que dar `"opening_ok": true`) y `render 540` repetido hasta `"ok": true`.
+> - **Plan B:** si a las **17:15** el render 3D no ha empezado o falla algo que no sabes arreglar, no dejes el día sin
+>   episodio: escribe `scenes` con el formato antiguo (tabla de §2) y usa `engine/episode.py … stills` y `render`
+>   (~10 min). Dilo en el resumen, con el error. Si a las 17:55 sigue renderizando en 3D y va bien, termina y programa
+>   TikTok y YouTube para 10 minutos después de acabar.
+> - §5: sube también `shots.js` (los `out3d_*` no) y cualquier mejora útil de `motor3d/`.
+
 > **YouTube (desde el 20-12-2026): lee `YOUTUBE.md` y haz caso a eso por encima de lo que diga este documento.**
 > Plan gratuito: Buffer solo admite 1 Short cada 24 h por canal y Windsor 1 subida al día.
 > Aquí: Tunealo va a YouTube TuDecides por **Windsor** (no por Buffer); TikTok sigue por Buffer.

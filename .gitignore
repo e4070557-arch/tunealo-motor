@@ -36,3 +36,9 @@ satisfying/*/en/*.mp4
 satisfying/*/en/*.mp3
 satisfying/*/en/*.npz
 satisfying/*/en/out_*/
+motor3d/node_modules/
+**/__pycache__/
+
+out3d_*/
+motor3d/node_modules/
+examples/*/*.mp4

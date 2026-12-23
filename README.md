@@ -38,3 +38,8 @@ se bloquea); por eso la comprobación del arranque se hace en un proceso aparte 
 
 ## Divulgación (desde el 17-12-2026)
 `engine/divul.py` + `engine/props3d.py` (biblioteca de objetos y mundos 3D) + `engine/lv.py` (utilidades 2D): noticia científica real contada en ~65 s con escenas 3D. Procedimiento: `DIVULGACION.md`. Prueba en el hueco de las 21:00 en lugar de ¿Verdad o mentira? hasta el 30-12.
+
+## Motor 3D con dirección plano a plano (desde el 23-12-2026)
+`motor3d/` (Three.js en Chromium sin GPU): `core.js` (render, acabado, cámara, textos), `people.js` (reparto de todas las
+series), `car.js` (el coche por piezas en 3D), `sets.js` (escenarios y objetos), `sfx.py` (efectos), `render.py`. Guía:
+**[DIRECCION_3D.md](DIRECCION_3D.md)**. Ejemplo completo: `examples/ep20_3d/`. Lo usa Tunealo; el resto sigue con su motor.
