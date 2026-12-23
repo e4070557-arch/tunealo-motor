@@ -6,7 +6,7 @@ calidad y de sintaxis: el episodio 20 rehecho como piloto). No copies sus planos
 
 ## Flujo
 ```
-pip install --break-system-packages -q kokoro-onnx soundfile playwright pillow
+pip install --break-system-packages -q playwright pillow        # además de lo de OPERACION_DIARIA.md §0 (voz)
 (cd motor3d && npm i --silent)
 python3 engine/episode.py episodes/epNN es voice           # igual que siempre: audio_es.mp3 + timing_es.json
 #   -> escribe episodes/epNN/shots.js
