@@ -6,7 +6,7 @@ Motor de vídeo de la serie interactiva **Tunealo** (TikTok/YouTube TuDecides, e
 - `engine/render.py`, `engine/chars.py`: motor «A o B» (subtítulos, cabecera, render por escenas, personajes).
   Personajes de esta serie: `leo`, `abuelo`, `bruno`, `marta`.
 - `engine/car.py`: el coche por piezas (cada voto es un parche del estado).
-- `engine/episode.py`: episodio genérico a partir de `episodes/epNN/spec_LANG.json` (voz Kokoro, revisión, render).
+- `engine/episode.py`: episodio genérico a partir de `episodes/epNN/spec_LANG.json` (voz M5 de Supertonic, revisión, render).
 - `bible.json` (de `tools/make_bible.py`): giros y votaciones de los 30 días.
 - `state/`: estado de cada idioma (día publicado, piezas, historial, IDs de vídeo).
 - `tools/`: contar votos, preparar el día, cerrar el día.

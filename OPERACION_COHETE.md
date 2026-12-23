@@ -15,7 +15,7 @@ seguridad: **no publiques nada** y explica qué falló y en qué paso.
 ## 0. Entorno
 1. `add_repo` (access `push`) de `e4070557-arch/tunealo-motor` y `e4070557-arch/tunealo-videos`; clónalos en
    `/home/claude/` (`tunealo-videos` con `--depth 1 --filter=blob:none`).
-2. `pip install --break-system-packages -q kokoro-onnx soundfile moderngl` y el modelo de voz en `tunealo-motor/models/`
+2. `pip install --break-system-packages -q sherpa-onnx==2.0.4 num2words==0.5.14 soundfile moderngl` y el modelo de voz en `tunealo-motor/models/`
    (mismos comandos que `OPERACION_DIARIA.md`, paso 0.3).
 3. `N = cohete/state_es.json.ep_published + 1`. Si `history[-1].date` es hoy en Madrid, ya salió: termina con una
    línea. Si `N > 30`, la temporada terminó: no generes nada y avísalo.
@@ -37,7 +37,7 @@ Lee los specs de los capítulos anteriores para no contradecirte. Nada de explic
 
 ## 3. Voz, revisión y render
 ```
-python3 cohete/episode.py cohete/episodes/epNN es voice    # valida el spec y el arranque; voz em_alex; 61,5-68 s
+python3 cohete/episode.py cohete/episodes/epNN es voice    # valida el spec y el arranque; voz M5; 61,5-68 s
 python3 cohete/episode.py cohete/episodes/epNN es stills   # out_es/review.jpg + opening_es.jpg ("opening_ok": true)
 python3 cohete/episode.py cohete/episodes/epNN es render   # ~8-10 min; última línea "ok": true
 ```

@@ -167,9 +167,8 @@ def validate(spec):
 # ======================================================================= voice
 def make_voice():
     import soundfile as sf
-    from kokoro_onnx import Kokoro
-    md = os.path.join(ROOT, "models")
-    k = Kokoro(os.path.join(md, "kokoro-v1.0.onnx"), os.path.join(md, "voices-v1.0.bin"))
+    import tts
+    k = tts.load()
     out, t, scenes, words = [], 0.0, [], []
     allsc = X.spec["scenes"]
     for si, sc in enumerate(allsc):
@@ -179,7 +178,7 @@ def make_voice():
             say = re.sub(r"\b([A-ZÁÉÍÓÚÑ]{2,})\b", lambda m: m.group(1).lower(), ph)
             a, _ = k.create(say, voice=X.spec["voice"], speed=X.spec.get("speed", 1.0), lang=X.spec["kokoro_lang"])
             idx = np.where(np.abs(a) > 0.01)[0]
-            a = a[max(0, idx[0] - 240): idx[-1] + 480].astype(np.float32)
+            a = a[max(0, idx[0] - int(0.01 * SR)): idx[-1] + int(0.02 * SR)].astype(np.float32)
             d = len(a) / SR
             phs.append([round(t, 3), round(t + d, 3), ph])
             ws = ph.split()
@@ -226,7 +225,7 @@ def make_voice():
         if n > 0 and i0 >= 0:
             mix[i0:i0 + n] += sig[:n]
     nz = rng.normal(0, 1, int(0.45 * SR)).astype(np.float32)
-    nz = np.convolve(nz, np.ones(30) / 30, "same")
+    nz = np.convolve(nz, np.ones(55) / 55, "same")
     whoosh = (nz * np.sin(np.linspace(0, np.pi, len(nz))) ** 2 * 0.12).astype(np.float32)
     ding = DV.tone(1046.5, 0.9, 0.3, 0.10) + DV.tone(1568, 0.9, 0.2, 0.05)
     beep = DV.tone(880, 0.18, 0.08, 0.10)

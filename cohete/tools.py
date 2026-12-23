@@ -16,7 +16,7 @@ sys.path.insert(0, HERE)
 import rocket as RK
 
 BIBLE = json.load(open(os.path.join(HERE, "bible.json"), encoding="utf-8"))
-CFG = dict(es=dict(voice="em_alex", kokoro_lang="es", prefix="DESPEGA", own_users=["tudecides01011", "TuDecides"],
+CFG = dict(es=dict(voice="M5", kokoro_lang="es", prefix="DESPEGA", own_users=["tudecides01011", "TuDecides"],
                    chose="VOSOTROS ELEGISTEIS", nico="NADIE VOTÓ: NICO ELIGE", tie="EMPATE: NICO ELIGE",
                    yt_title="Despega -- CAP {n} -- {hook}"))
 

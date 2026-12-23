@@ -7,7 +7,7 @@
 > **Desde el 16-12-2026 (petición del usuario, según las estadísticas): solo ESPAÑOL.** Reboot (EN) queda en pausa:
 > no cuentes votos en inglés, no generes `spec_en`, no renderices ni publiques nada en YouDecide. Ese hueco de
 > YouTube YouDecide lo usa ahora `OPERACION_EN.md`. Donde este documento diga «cada idioma» o «ES y EN», haz solo ES.
-> **Episodios más cortos:** 165-185 palabras, voz de 61,5-66 s (antes 190-220 palabras y 75-90 s: la gente se iba a los
+> **Episodios más cortos:** 150-160 palabras, voz de 61,5-66 s (antes 190-220 palabras y 75-90 s: la gente se iba a los
 > 5-7 s). **Gancho en el primer segundo:** la primera frase (≤ 8 palabras) es lo más sorprendente o raro del episodio,
 > nunca contexto («Daniel despierta…», el resumen); en pantalla, la primera escena ya enseña esa acción.
 
@@ -21,8 +21,8 @@ falló y en qué paso.
 ## 0. Entorno
 1. `add_repo` (access `push`) de `e4070557-arch/tunealo-motor` y `e4070557-arch/tunealo-videos`; clónalos en
    `/home/claude/` (`tunealo-videos` con `--depth 1 --filter=blob:none`).
-2. `pip install --break-system-packages -q kokoro-onnx soundfile moderngl` (moderngl: escenarios 3D por OpenGL software, sin GPU)
-3. Modelo de voz en `tunealo-motor/models/` (mismos comandos que `OPERACION_DIARIA.md`, paso 0.3).
+2. `pip install --break-system-packages -q sherpa-onnx==2.0.4 num2words==0.5.14 soundfile moderngl` (moderngl: escenarios 3D por OpenGL software, sin GPU)
+3. Modelo de voz en `tunealo-motor/models/` (se descarga solo; mira `OPERACION_DIARIA.md`, paso 0.3).
 4. `N = state/reboot_es.json.ep_published + 1` (igual en EN). Si `history[-1].date` es hoy en Madrid, ya salió:
    termina con una línea. Si `N > 20` (`season_length`), no generes nada: avisa de que la temporada terminó.
 
@@ -61,7 +61,7 @@ Solo si `N > 1`. Para cada idioma, el episodio que cierra la votación es `histo
      puede decidir la historia.» / EN «Comment X or Y below.» + «Get in now while there are few votes: your vote could
      decide the story.»
   8. Gancho para mañana (inspirado en `twist_tomorrow`, sin destriparlo).
-  165-185 palabras (desde el 16-12). **Más de 61,5 s de voz y menos de 67 s**: si `voice` avisa de que es más corto, añade una o dos frases al desarrollo.
+  150-160 palabras (desde el 16-12). **Más de 61,5 s de voz y menos de 67 s**: si `voice` avisa de que es más corto, añade una o dos frases al desarrollo.
 - Escenas: **la primera es una escena de la acción de hoy** (`beat` u otra del giro), con una combinación (tipo, `bg`)
   que no repita la primera escena de ninguno de los 7 episodios anteriores; después `wake` (`badge` «× N+1»), `loop`
   o `recap`, `voted`, luego 4-6 `beat` con los escenarios y
@@ -70,7 +70,7 @@ Solo si `N > 1`. Para cada idioma, el episodio que cierra la votación es `histo
 
 ## 3. Voz, revisión y render (por idioma)
 ```
-python3 reboot/episode.py reboot/episodes/epNN LANG voice     # Kokoro: em_alex (es) / am_adam (en)
+python3 reboot/episode.py reboot/episodes/epNN LANG voice     # voz M5 (Supertonic)
 python3 reboot/episode.py reboot/episodes/epNN LANG stills    # -> reboot/episodes/epNN/out_LANG/review.jpg
 python3 reboot/episode.py reboot/episodes/epNN LANG render    # escenas + mp4 + comprobación
 ```

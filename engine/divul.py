@@ -26,7 +26,7 @@ W, H, FPS = 1080, 1920, 30
 lv.W, lv.H = W, H
 RS = 0.75                       # escala del render 3D (se reescala a 1080x1920)
 RW, RH = int(W * RS), int(H * RS)
-SR = 24000
+SR = 44100  # igual que tts.SR
 KINDS = ("hook", "object", "place", "compare", "number", "list", "people", "timeline", "question")
 CAMS = ("orbit", "push", "crane", "pull", "low", "top", "drift")
 ACC = {"rojo": (200, 46, 46), "naranja": (232, 140, 36), "azul": (40, 110, 210), "verde": (34, 150, 90),
@@ -163,9 +163,8 @@ def elem_times(t0, t1, n, lead=0.35):
 
 def make_voice():
     import soundfile as sf
-    from kokoro_onnx import Kokoro
-    md = os.path.join(ROOT, "models")
-    k = Kokoro(os.path.join(md, "kokoro-v1.0.onnx"), os.path.join(md, "voices-v1.0.bin"))
+    import tts
+    k = tts.load()
     klang = X.spec.get("kokoro_lang", "es" if X.lang == "es" else "en-us")
     out, t, scenes, words = [], 0.0, [], []
     for si, sc in enumerate(X.spec["scenes"]):
@@ -174,7 +173,7 @@ def make_voice():
             say = re.sub(r"\b([A-ZÁÉÍÓÚÑ]{2,})\b", lambda m: m.group(1).lower(), ph)
             a, _ = k.create(say, voice=X.spec["voice"], speed=X.spec.get("speed", 1.0), lang=klang)
             idx = np.where(np.abs(a) > 0.01)[0]
-            a = a[max(0, idx[0] - 240): idx[-1] + 480].astype(np.float32)
+            a = a[max(0, idx[0] - int(0.01 * SR)): idx[-1] + int(0.02 * SR)].astype(np.float32)
             d = len(a) / SR
             phs.append([round(t, 3), round(t + d, 3), ph])
             ws = ph.split()
@@ -208,7 +207,7 @@ def make_voice():
         if n > 0 and i0 >= 0:
             mix[i0:i0 + n] += sig[:n]
     nz = rng.normal(0, 1, int(0.45 * SR)).astype(np.float32)
-    nz = np.convolve(nz, np.ones(30) / 30, "same")
+    nz = np.convolve(nz, np.ones(55) / 55, "same")
     whoosh = (nz * np.sin(np.linspace(0, np.pi, len(nz))) ** 2 * 0.13).astype(np.float32)
     pop = tone(880, 0.12, 0.03, 0.07) + tone(1320, 0.12, 0.02, 0.04)
     boom = tone(55, 1.2, 0.45, 0.30) + tone(110, 1.2, 0.25, 0.10)

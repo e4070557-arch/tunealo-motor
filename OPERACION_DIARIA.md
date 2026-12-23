@@ -7,7 +7,7 @@
 > **Desde el 16-12-2026 (petición del usuario, según las estadísticas): solo ESPAÑOL.** Junker (EN) queda en pausa:
 > no cuentes votos en inglés, no generes `spec_en`, no renderices ni publiques nada en YouDecide. Ese hueco de
 > YouTube YouDecide lo usa ahora `OPERACION_EN.md`. Donde este documento diga «cada idioma» o «ES y EN», haz solo ES.
-> **Episodios más cortos:** 165-185 palabras, voz de 61,5-66 s (antes 190-220 palabras y 75-90 s: la gente se iba a los
+> **Episodios más cortos:** 150-160 palabras, voz de 61,5-66 s (antes 190-220 palabras y 75-90 s: la gente se iba a los
 > 5-7 s). **Gancho en el primer segundo:** la primera frase (≤ 8 palabras) es lo más sorprendente o raro del episodio,
 > nunca contexto («Día…», «Leo…»); en pantalla, la primera escena ya enseña esa acción.
 
@@ -22,13 +22,13 @@ Si algo falla y no puedes arreglarlo con seguridad: **no publiques nada**. Avisa
 1. Añade los dos repos con permiso de escritura (`add_repo`, access `push`):
    `e4070557-arch/tunealo-motor` y `e4070557-arch/tunealo-videos`. Clónalos en `/home/claude/`.
    En `tunealo-videos` usa `git clone --depth 1 --filter=blob:none` (guarda vídeos de días anteriores).
-2. `pip install --break-system-packages -q kokoro-onnx soundfile moderngl` (moderngl: escenarios 3D por OpenGL software, sin GPU)
-3. Modelo de voz (no está en el repo):
-   ```
-   mkdir -p models && cd models
-   curl -sL -O https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
-   curl -sL -O https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
-   ```
+2. `pip install --break-system-packages -q sherpa-onnx==2.0.4 num2words==0.5.14 soundfile moderngl` (moderngl: escenarios 3D por OpenGL software, sin GPU)
+3. Voz (desde el 23-12-2026, petición del usuario): **M5 de Supertonic 3** en español y en inglés, en todos los vídeos
+   (antes Alex/Adam de Kokoro). La genera `engine/tts.py`, que descarga solo los modelos en `models/` la primera vez.
+   - En los specs: `"voice": "M5"`. No uses ya `em_alex` ni `am_adam`.
+   - Cada frase se comprueba con un transcriptor y se repite si no se entiende. Si `voice` imprime `REVISAR dicción`,
+     mira si es solo un nombre propio o una cifra; si se entiende otra cosa, cambia esas palabras y repite `voice`.
+   - M5 habla más despacio que Alex: por eso los guiones llevan menos palabras. No subas `speed` para compensar.
 4. Día de hoy: `N = state_es.json.day_published + 1` (debe coincidir con EN).
    Si `history[-1].date` es la fecha de hoy en Madrid, el episodio de hoy ya salió: no hagas nada y
    termina con una línea («Hoy ya hay episodio publicado»).
@@ -54,7 +54,7 @@ Para cada idioma (`es`, `en`), el episodio que cierra la votación es la última
 Formato obligatorio (el mismo en los dos idiomas; el inglés es una adaptación natural, no literal):
 - Narrador único en tercera persona, sin diálogos. Frases cortas; cada elemento de `phrases` es un tramo
   de voz (se genera por separado y entre tramos hay pausa). Usa «…» para suspense.
-- 165-185 palabras (61,5-66 s; desde el 16-12). **El vídeo tiene que pasar de 61 s** (TikTok Creator Rewards no paga vídeos de menos de
+- 150-160 palabras (61,5-66 s; desde el 16-12). **El vídeo tiene que pasar de 61 s** (TikTok Creator Rewards no paga vídeos de menos de
   1 minuto): tras generar la voz mira `duration` en `timing_LANG.json`; si es menor de 61,5 s, alarga el desarrollo con
   una o dos frases y vuelve a generarla. Números escritos con letras («dieciséis dólares», «sixteen dollars»).
 - **El arranque no se repite nunca, ni en texto ni en imagen** (para que TikTok y YouTube no lo traten como el mismo
@@ -107,7 +107,7 @@ Ejemplo completo: `examples/ep02_ensayo/spec_es.json` (su arranque es el antiguo
 
 ## 3. Voz, revisión y render (por idioma)
 ```
-python3 engine/episode.py episodes/epNN LANG voice     # Kokoro: Alex (es) / Adam (en)
+python3 engine/episode.py episodes/epNN LANG voice     # voz M5 (Supertonic)
 python3 engine/episode.py episodes/epNN LANG stills    # -> episodes/epNN/out_LANG/review.jpg
 ```
 - `voice` comprueba antes el arranque de texto y la primera escena; si falla, imprime los problemas y no genera nada.

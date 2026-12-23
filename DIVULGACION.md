@@ -24,7 +24,7 @@ la misma noticia (adaptación natural, no literal).
 5. Si no encuentras ninguna noticia que cumpla todo esto, haz ese día `verdadmentira` como antes y dilo al final.
 
 ## 2. Guion (`divul/dNN/spec_es.json` y `spec_en.json`)
-- 170-195 palabras, **62-68 s de voz** (`voice` lo mide; fuera de 61,5-70 s no sigue).
+- 155-170 palabras en español y 175-190 en inglés (voz M5, más pausada que la anterior), **62-68 s de voz** (`voice` lo mide; fuera de 61,5-70 s no sigue).
 - **Gancho en el primer segundo**: la primera frase tiene 8 palabras como mucho y es lo más sorprendente
   («Bajo una montaña de Lleida dormía un gigante.»), nunca contexto («Hoy os traigo una noticia…»).
 - Orden: gancho → dónde/quién → qué encontraron → por qué importa (un número, una comparación de tamaño o una
@@ -38,7 +38,7 @@ la misma noticia (adaptación natural, no literal).
 ```json
 {
  "format": "divulgacion", "episode": NN, "output_name": "DIVULGA_NN_es.mp4",
- "voice": "em_alex", "kokoro_lang": "es",
+ "voice": "M5", "kokoro_lang": "es",
  "topic": "Cuello de titanosaurio en Isona (Lleida)",
  "kicker": "Ciencia · España", "source": "Fuente: EFE · Institut Català de Paleontologia",
  "sources": ["https://...", "https://..."],
@@ -46,7 +46,7 @@ la misma noticia (adaptación natural, no literal).
  "scenes": [ { "kind": "hook", "say": "...", "world": "desierto", "obj": "skeleton", "big": "UN TITÁN\nBAJO *LLEIDA*", "tag": "+70 millones de años" }, ... ]
 }
 ```
-EN: `"voice": "am_adam"`, `"kokoro_lang": "en-us"`, `"output_name": "DISCOVERY_NN_en.mp4"`, `kicker` en inglés
+EN: `"voice": "M5"`, `"kokoro_lang": "en-us"`, `"output_name": "DISCOVERY_NN_en.mp4"`, `kicker` en inglés
 («Science · Spain»), mismo `episode`, mismas escenas traducidas. `accent`: rojo, naranja, azul, verde, morado,
 turquesa, amarillo (cambia cada vídeo). `*palabra*` en `big`/`title` la pinta en amarillo; `\n` parte la línea.
 

@@ -7,7 +7,7 @@
 `record_before`, `accent` y un `brief` con lo que el guion tiene que contar. Tú solo escribes `scenes`.
 
 ## Guion (todas las `say` juntas)
-- **165-190 palabras, voz de 61,5-68 s** (`voice` lo comprueba).
+- **155-168 palabras, voz de 61,5-68 s** (`voice` lo comprueba).
 - **Gancho en el primer segundo**: la primera frase (≤ 8 palabras) es lo más llamativo de hoy, nunca contexto.
 - **Contexto SIEMPRE** (escena `context`, entre las 3 primeras): quién es Nico, la promesa a la abuela Carmen (su foto a
   100 km, donde empieza el espacio), cuántos capítulos van/quedan y que la gente elige cada pieza. **Reescrito cada día**

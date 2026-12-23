@@ -14,16 +14,16 @@ import race_sim as S
 import themes
 
 W, H, FPS = 1080, 1920, 30
-SR = 24000
+SR = 44100  # igual que tts.SR
 TOP = 400                          # world y=-400 is image row 0
 
 TXT = {
-    "es": dict(voice="em_alex", kl="es", title="¿QUÉ COLOR GANA?", sub="COMENTA TU COLOR ANTES DE LA SALIDA",
+    "es": dict(voice="M5", kl="es", title="¿QUÉ COLOR GANA?", sub="COMENTA TU COLOR ANTES DE LA SALIDA",
                intro="Elige un color… y escríbelo en los comentarios antes de que empiece la carrera.",
                outro="¡Gana el {n}! ¿Acertaste? Comenta si tu color ganó… y síguenos para la próxima carrera.",
                go="¡YA!", win="¡GANA EL {N}!", rank="CLASIFICACIÓN", follow="SÍGUENOS · TÚ DECIDES",
                finish="META", name="CARRERA_COLORES_01_es.mp4"),
-    "en": dict(voice="am_adam", kl="en-us", title="WHICH COLOR WINS?", sub="COMMENT YOUR COLOR BEFORE THE START",
+    "en": dict(voice="M5", kl="en-us", title="WHICH COLOR WINS?", sub="COMMENT YOUR COLOR BEFORE THE START",
                intro="Pick a color… and drop it in the comments before the race starts.",
                outro="{N2} wins! Did you call it? Comment if your color won… and follow for the next race.",
                go="GO!", win="{N} WINS!", rank="FINAL RESULTS", follow="FOLLOW · YOU DECIDE",
@@ -38,14 +38,13 @@ def cname(i, lang):
 
 
 def kokoro():
-    from kokoro_onnx import Kokoro
-    md = os.path.join(HERE, "..", "models")
-    return Kokoro(os.path.join(md, "kokoro-v1.0.onnx"), os.path.join(md, "voices-v1.0.bin"))
+    import tts
+    return tts.load()
 
 
 def trim(a):
     idx = np.where(np.abs(a) > 0.01)[0]
-    return a[max(0, idx[0] - 240): idx[-1] + 480].astype(np.float32)
+    return a[max(0, idx[0] - int(0.01 * SR)): idx[-1] + int(0.02 * SR)].astype(np.float32)
 
 
 def tone(f, d, dec, amp, sr=44100):

@@ -44,17 +44,16 @@ def blink(fi, k=0):
 
 def make_voice():
     import soundfile as sf
-    from kokoro_onnx import Kokoro
-    model_dir = os.environ.get("KOKORO_DIR", os.path.join(HERE, "..", "models"))
-    k = Kokoro(os.path.join(model_dir, "kokoro-v1.0.onnx"), os.path.join(model_dir, "voices-v1.0.bin"))
-    SR = 24000
+    import tts
+    k = tts.load()
+    SR = tts.SR
     out, ph, words, t = [], [], [], 0.0
     lines = SPEC["phrases"]
     for i, line in enumerate(lines):
         say = re.sub(r"\b([A-ZÁÉÍÓÚÑ]{2,})\b", lambda m: m.group(1).lower(), line)
         a, sr = k.create(say, voice=SPEC["voice"], speed=SPEC.get("speed", 1.0), lang=SPEC["kokoro_lang"])
         idx = np.where(np.abs(a) > 0.01)[0]
-        a = a[max(0, idx[0] - 240): idx[-1] + 480] if len(idx) else a
+        a = a[max(0, idx[0] - int(0.01 * SR)): idx[-1] + int(0.02 * SR)] if len(idx) else a
         dur = len(a) / SR
         start = t
         out.append(a)

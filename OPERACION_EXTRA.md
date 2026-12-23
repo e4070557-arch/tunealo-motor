@@ -43,8 +43,8 @@ Objetivo del canal: crecer en seguidores y visitas. Reglas que no se negocian:
 ## 0. Entorno
 1. `add_repo` (access `push`) de `e4070557-arch/tunealo-motor` y `e4070557-arch/tunealo-videos`; clónalos en
    `/home/claude/` (`tunealo-videos` con `--depth 1 --filter=blob:none`).
-2. `pip install --break-system-packages -q kokoro-onnx soundfile scipy moderngl`
-3. Modelo de voz en `tunealo-motor/models/` (mismos comandos que en `OPERACION_DIARIA.md`, paso 0.3).
+2. `pip install --break-system-packages -q sherpa-onnx==2.0.4 num2words==0.5.14 soundfile scipy moderngl`
+3. Modelo de voz en `tunealo-motor/models/` (se descarga solo; mira `OPERACION_DIARIA.md`, paso 0.3).
 4. Fecha de hoy en Madrid = D. Lee `state/extra.json`. Solo el hueco de las 21:00: si ya hay una entrada
    con `date == D` y ese `slot`, ese hueco ya está hecho: sáltalo.
 5. Formato del hueco de las 21:00 (mira las entradas de `history` con `slot` 21:00):
@@ -107,7 +107,7 @@ Todo el procedimiento (elegir y verificar la noticia, guion, escenas 3D, comando
 
 ### queprefieres → carpeta `polls/qpNN`  |  verdadmentira → carpeta `polls/vmNN`
 Escribe tú `spec_es.json` y `spec_en.json` copiando la estructura de `polls/qp02/` (queprefieres) o de
-`polls/test_tf/spec_es.json` (verdadmentira, `"mode": "tf"`). Claves: `voice` (em_alex / am_adam),
+`polls/test_tf/spec_es.json` (verdadmentira, `"mode": "tf"`). Claves: `voice` (`M5` en los dos idiomas),
 `kokoro_lang` (es / en-us), `output_name` (`QUEPREFIERES_NN_es.mp4`, `WOULDYOURATHER_NN_en.mp4`,
 `VERDADOMENTIRA_NN_es.mp4`, `TRUEORFALSE_NN_en.mp4`), `title`, `q_label` («PREGUNTA {n}/7»), `or`,
 `fake_note` («*encuesta ficticia» / «*made-up poll» / «*porcentajes ficticios» / «*made-up percentages»),

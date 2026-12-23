@@ -45,23 +45,22 @@ def segments():
     return s
 
 
-def tone(freq, dur, decay, amp, sr=24000):
+def tone(freq, dur, decay, amp, sr=44100):
     t = np.arange(int(dur * sr)) / sr
     return (amp * np.sin(2 * np.pi * freq * t) * np.exp(-t / decay)).astype(np.float32)
 
 
 def make_voice():
     import soundfile as sf
-    from kokoro_onnx import Kokoro
-    md = os.path.join(HERE, "..", "models")
-    k = Kokoro(os.path.join(md, "kokoro-v1.0.onnx"), os.path.join(md, "voices-v1.0.bin"))
-    SR = 24000
+    import tts
+    k = tts.load()
+    SR = tts.SR
     segs = segments()
     out, t = [], 0.0
     for i, sg in enumerate(segs):
         a, _ = k.create(sg["say"], voice=SPEC["voice"], speed=SPEC.get("speed", 1.0), lang=SPEC["kokoro_lang"])
         idx = np.where(np.abs(a) > 0.01)[0]
-        a = a[max(0, idx[0] - 240): idx[-1] + 480].astype(np.float32)
+        a = a[max(0, idx[0] - int(0.01 * SR)): idx[-1] + int(0.02 * SR)].astype(np.float32)
         sg["start"], sg["end"] = round(t, 3), round(t + len(a) / SR, 3)
         out.append(a)
         t += len(a) / SR
@@ -90,7 +89,7 @@ def make_voice():
         if n > 0:
             mix[i0:i0 + n] += sig[:n]
     nz = rng.normal(0, 1, int(0.35 * SR)).astype(np.float32)
-    nz = np.convolve(nz, np.ones(24) / 24, "same")
+    nz = np.convolve(nz, np.ones(44) / 44, "same")
     env = np.sin(np.linspace(0, np.pi, len(nz))) ** 2
     whoosh = (nz * env * 0.16).astype(np.float32)
     tick = tone(themes.note(TH, 1900), 0.07, 0.012, 0.22) + tone(themes.note(TH, 950), 0.07, 0.02, 0.12)
