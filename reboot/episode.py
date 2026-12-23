@@ -547,6 +547,84 @@ class BeatS(Scene):
                 L = L.resize((int(L.width * sc), int(L.height * sc)))
             L = L.rotate(math.sin(lt * 1.4) * 2.5 + p.get("rot", 0), center=(L.width / 2, 0), resample=Image.BICUBIC)
             paste_center(img, L, x, y, u)
+        elif kind == "pocketwatch":
+            # Marcos's grandfather's gold pocket watch, stopped at 7:14. x,y = centre of the dial; "s" scale;
+            # "crack_at": moment the glass cracks (shake + cracks); "glow": colour of the halo
+            pw = 460
+            C = pw / 2
+
+            def mk():
+                q = 2
+                b = Image.new("RGBA", (pw * q, (pw + 150) * q), (0, 0, 0, 0))
+                d = ImageDraw.Draw(b)
+                el = lambda cx, cy, r, **kw: d.ellipse(((cx - r) * q, (cy - r) * q, (cx + r) * q, (cy + r) * q), **kw)
+                gold, dk, lt_ = (214, 168, 70, 255), (112, 76, 24, 255), (250, 222, 140, 255)
+                cy = C + 150
+                for j in range(5):
+                    el(C + (j % 2) * 10 - 5, 14 + j * 21, 13, outline=gold, width=6 * q)
+                el(C, 128, 34, outline=dk, width=14 * q)
+                el(C, 128, 32, outline=gold, width=9 * q)
+                d.rounded_rectangle(((C - 24) * q, 146 * q, (C + 24) * q, 186 * q), 8 * q, fill=gold, outline=dk, width=3 * q)
+                el(C, cy, 206, fill=dk)
+                el(C, cy, 201, fill=gold)
+                el(C, cy, 184, fill=lt_)
+                el(C, cy, 176, fill=dk)
+                el(C, cy, 171, fill=(248, 240, 216, 255))
+                for m in range(60):
+                    a = math.radians(m * 6 - 90)
+                    r0 = 146 if m % 5 == 0 else 158
+                    d.line(((C + math.cos(a) * r0) * q, (cy + math.sin(a) * r0) * q, (C + math.cos(a) * 165) * q,
+                            (cy + math.sin(a) * 165) * q), fill=(50, 38, 26, 255), width=(7 if m % 5 == 0 else 2) * q)
+                for m, tx in ((0, "12"), (15, "3"), (30, "6"), (45, "9")):
+                    a = math.radians(m * 6 - 90)
+                    d.text(((C + math.cos(a) * 116) * q, (cy + math.sin(a) * 116) * q), tx, font=anton(46 * q),
+                           fill=(50, 38, 26, 255), anchor="mm")
+                for deg, ln, wd in (((7 + 14 / 60) * 30, 88, 15), (14 * 6, 134, 9)):
+                    a = math.radians(deg - 90)
+                    d.line(((C - math.cos(a) * 22) * q, (cy - math.sin(a) * 22) * q, (C + math.cos(a) * ln) * q,
+                            (cy + math.sin(a) * ln) * q), fill=(24, 20, 18, 255), width=wd * q)
+                el(C, cy, 13, fill=(170, 40, 34, 255))
+                return b.resize((pw, pw + 150), Image.LANCZOS)
+
+            def mk_cracks():
+                b = Image.new("RGBA", (pw, pw + 150), (0, 0, 0, 0))
+                d = ImageDraw.Draw(b)
+                rng = random.Random(5)
+                ox, oy = C + 34, C + 150 - 30
+                for j in range(9):
+                    a = j * 2 * math.pi / 9 + rng.uniform(-0.2, 0.2)
+                    x0, y0 = ox, oy
+                    for st in range(4):
+                        a2 = a + rng.uniform(-0.45, 0.45)
+                        x1, y1 = x0 + math.cos(a2) * 46, y0 + math.sin(a2) * 46
+                        if math.hypot(x1 - C, y1 - C - 150) > 168:
+                            break
+                        d.line((x0, y0, x1, y1), fill=(20, 24, 34, 255), width=7)
+                        d.line((x0 + 2, y0 + 2, x1 + 2, y1 + 2), fill=(255, 255, 255, 255), width=3)
+                        x0, y0 = x1, y1
+                return b
+
+            def mk_glow():
+                g = Image.new("L", (900, 900), 0)
+                ImageDraw.Draw(g).ellipse((170, 170, 730, 730), fill=150)
+                g = g.filter(ImageFilter.GaussianBlur(80))
+                out = Image.new("RGBA", (900, 900), tuple(col(p.get("glow", "amber")))[:3] + (0,))
+                out.putalpha(g)
+                return out
+
+            sc = p.get("s", 1.0)
+            ca = when(p.get("crack_at"), self.start)
+            body = self.layer(("p", k), mk)
+            jx = 0
+            if ca is not None and t >= ca:
+                body = body.copy()
+                body.alpha_composite(self.layer(("pc", k), mk_cracks))
+                jx = math.sin(lt * 90) * 14 * (1 - clamp((t - ca) / 0.5))
+            gl = self.layer(("pg", k), mk_glow)
+            paste_center(img, gl.resize((int(900 * sc), int(900 * sc))), x, y, u * (0.75 + 0.25 * math.sin(lt * 3)))
+            body = body.resize((int(pw * sc), int((pw + 150) * sc)), Image.LANCZOS)
+            body = body.rotate(math.sin(lt * 1.8) * 4, center=(body.width / 2, 0), resample=Image.BICUBIC, expand=False)
+            paste_center(img, body, x + jx, y - 75 * sc, u)
         elif kind == "notes_wall":
             notes = self.layer(("nw",), lambda: [(E3.note_sprite(random.Random(i * 7 + 3), p.get("date", "1 dic.")),
                                                   random.Random(i).uniform(40, 1040), random.Random(i + 99).uniform(420, 1140))

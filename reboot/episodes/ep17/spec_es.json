@@ -1,0 +1,528 @@
+{
+ "phrases": [
+  "«Rompe el reloj», le ruega un desaparecido.",
+  "Dieciocho despertares: martes, siete y catorce.",
+  "Si eres nuevo: dormir reinicia el día… y borra a alguien.",
+  "El primero fue Marcos, el mejor amigo de Daniel.",
+  "Esta vez decidió el bucle: Daniel volvió.",
+  "Pero al salir del otro martes, Marcos le frenó.",
+  "«Ese reloj era de mi abuelo.»",
+  "«Solo se para si dos personas lo rompen a la vez… a las siete y catorce.»",
+  "«Dos que se recuerden.»",
+  "Daniel despertó y corrió a la estación: allí estaba el reloj.",
+  "Lucía le recuerda… pero sigue al otro lado.",
+  "Irene está aquí… pero quiere el reloj para recuperar a su hermano.",
+  "Ya sois ciento cinco recuerdos de Marcos. Cada uno le acerca a casa.",
+  "¿Con quién debe romperlo Daniel: con LUCÍA…",
+  "o mejor con IRENE?",
+  "Escribe LUCÍA o IRENE en los comentarios.",
+  "Aprovecha ahora que hay pocos votos: tu voto puede decidir la historia.",
+  "Mañana, una mano se cerrará sobre el reloj… y no querrá soltarlo."
+ ],
+ "scenes": [
+  {
+   "type": "beat",
+   "at": 0,
+   "bg": "living",
+   "dim": 0.3,
+   "chars": [
+    {
+     "who": "daniel",
+     "s": 0.8,
+     "pose": "stand",
+     "expr": "surprised",
+     "look": 1,
+     "x": 215
+    },
+    {
+     "who": "marcos",
+     "s": 0.8,
+     "pose": "stand",
+     "expr": "worried",
+     "look": -1,
+     "x": 865,
+     "ghost": 0.85,
+     "glitch_at": [
+      0,
+      5
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "pocketwatch",
+     "x": 540,
+     "y": 800,
+     "at": 0,
+     "s": 0.95,
+     "crack_at": [
+      0,
+      2
+     ]
+    },
+    {
+     "kind": "flash",
+     "at": [
+      0,
+      2
+     ]
+    },
+    {
+     "kind": "pill",
+     "x": 540,
+     "y": 1150,
+     "at": [
+      0,
+      5
+     ],
+     "text": "UN DESAPARECIDO",
+     "color": "red",
+     "size": 42
+    }
+   ]
+  },
+  {
+   "type": "wake",
+   "at": 1,
+   "badge": "× 18",
+   "badge_at": [
+    1,
+    1
+   ]
+  },
+  {
+   "type": "loop",
+   "at": 2,
+   "sleep_at": [
+    2,
+    3
+   ],
+   "spin_at": [
+    2,
+    4
+   ],
+   "vanish_at": [
+    2,
+    8
+   ]
+  },
+  {
+   "type": "recap",
+   "at": 3,
+   "vanish_at": [
+    3,
+    4
+   ]
+  },
+  {
+   "type": "voted",
+   "at": 4,
+   "check_at": [
+    4,
+    5
+   ],
+   "sub_at": "+1.9"
+  },
+  {
+   "type": "beat",
+   "at": 5,
+   "bg": "corridor",
+   "dim": 0.15,
+   "chars": [
+    {
+     "who": "daniel",
+     "s": 0.8,
+     "pose": "stand",
+     "expr": "worried",
+     "look": 1,
+     "x": 270,
+     "enter_at": 5,
+     "from": -170,
+     "changes": [
+      {
+       "at": [
+        5,
+        6
+       ],
+       "expr": "surprised"
+      }
+     ]
+    },
+    {
+     "who": "marcos",
+     "s": 0.8,
+     "pose": "stand",
+     "expr": "worried",
+     "look": -1,
+     "x": 780,
+     "appear_at": [
+      5,
+      6
+     ],
+     "label": "MARCOS",
+     "label_color": "cyan",
+     "label_y": 440
+    }
+   ],
+   "props": []
+  },
+  {
+   "type": "beat",
+   "at": 6,
+   "bg": "dark_warm",
+   "dim": 0,
+   "chars": [
+    {
+     "who": "marcos",
+     "s": 0.8,
+     "pose": "stand",
+     "expr": "sad",
+     "look": 1,
+     "x": 270
+    }
+   ],
+   "props": [
+    {
+     "kind": "pocketwatch",
+     "x": 725,
+     "y": 880,
+     "at": 6,
+     "s": 0.92
+    },
+    {
+     "kind": "label",
+     "x": 600,
+     "y": 435,
+     "at": [
+      6,
+      4
+     ],
+     "text": "DE SU ABUELO",
+     "color": "amber",
+     "size": 96
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 7,
+   "bg": "dark",
+   "dim": 0,
+   "chars": [
+    {
+     "who": "daniel",
+     "s": 0.8,
+     "pose": "stand",
+     "expr": "thinking",
+     "look": 1,
+     "x": 215
+    },
+    {
+     "who": "cw1",
+     "x": 865,
+     "s": 0.8,
+     "pose": "stand",
+     "expr": "neutral",
+     "look": -1,
+     "ghost": 0.25
+    }
+   ],
+   "props": [
+    {
+     "kind": "question",
+     "x": 865,
+     "y": 480,
+     "at": [
+      7,
+      4
+     ]
+    },
+    {
+     "kind": "pocketwatch",
+     "x": 540,
+     "y": 850,
+     "at": 7,
+     "s": 0.8,
+     "crack_at": [
+      7,
+      7
+     ],
+     "glow": "cyan"
+    },
+    {
+     "kind": "big",
+     "x": 540,
+     "y": 455,
+     "at": [
+      7,
+      11
+     ],
+     "text": "7:14",
+     "size": 130
+    },
+    {
+     "kind": "pill",
+     "x": 540,
+     "y": 1120,
+     "at": [
+      7,
+      4
+     ],
+     "until": 8,
+     "text": "DOS A LA VEZ",
+     "color": "cyan",
+     "size": 46
+    },
+    {
+     "kind": "pill",
+     "x": 540,
+     "y": 1120,
+     "at": 8,
+     "text": "TIENEN QUE RECORDARSE",
+     "color": "purple",
+     "size": 42
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 9,
+   "bg": "station",
+   "dim": 0.1,
+   "dust": true,
+   "chars": [
+    {
+     "who": "daniel",
+     "s": 0.8,
+     "pose": "stand",
+     "expr": "worried",
+     "look": 1,
+     "x": 300,
+     "enter_at": [
+      9,
+      2
+     ],
+     "from": -170,
+     "enter_dur": 1.4,
+     "changes": [
+      {
+       "at": [
+        9,
+        5
+       ],
+       "expr": "surprised"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "pocketwatch",
+     "x": 730,
+     "y": 900,
+     "at": [
+      9,
+      5
+     ],
+     "s": 0.75
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 10,
+   "bg": "dark",
+   "dim": 0,
+   "chars": [
+    {
+     "who": "lucia",
+     "x": 540,
+     "s": 0.8,
+     "pose": "stand",
+     "expr": "happy",
+     "look": 0,
+     "ghost": 0.8,
+     "glitch_at": [
+      10,
+      3
+     ],
+     "changes": [
+      {
+       "at": [
+        10,
+        3
+       ],
+       "expr": "sad"
+      }
+     ],
+     "label": "LUCÍA",
+     "label_color": "green",
+     "label_y": 420
+    }
+   ],
+   "props": [
+    {
+     "kind": "loop",
+     "x": 540,
+     "y": 860,
+     "r": 325,
+     "at": 10,
+     "color": "purple",
+     "layer": "back"
+    },
+    {
+     "kind": "pill",
+     "x": 540,
+     "y": 1130,
+     "at": [
+      10,
+      3
+     ],
+     "text": "AL OTRO LADO",
+     "color": "purple",
+     "size": 44
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 11,
+   "bg": "street",
+   "dim": 0.1,
+   "chars": [
+    {
+     "who": "irene",
+     "x": 300,
+     "s": 0.78,
+     "pose": "stand",
+     "expr": "neutral",
+     "look": 1,
+     "changes": [
+      {
+       "at": [
+        11,
+        3
+       ],
+       "expr": "worried"
+      },
+      {
+       "at": [
+        11,
+        9
+       ],
+       "expr": "sad"
+      }
+     ],
+     "label": "IRENE",
+     "label_color": "red",
+     "label_y": 430
+    }
+   ],
+   "props": [
+    {
+     "kind": "pocketwatch",
+     "x": 740,
+     "y": 800,
+     "at": [
+      11,
+      5
+     ],
+     "s": 0.85
+    },
+    {
+     "kind": "pill",
+     "x": 700,
+     "y": 1100,
+     "at": [
+      11,
+      11
+     ],
+     "text": "SU HERMANO",
+     "color": "red",
+     "size": 42
+    }
+   ]
+  },
+  {
+   "type": "memories",
+   "at": 12,
+   "count": 105,
+   "goal": 250,
+   "goal_at": [
+    12,
+    7
+   ],
+   "rule1": "1 SEGUIDOR",
+   "rule2": "= 1 RECUERDO",
+   "follow": "+ SEGUIR"
+  },
+  {
+   "type": "choice",
+   "at": 13,
+   "b_at": 14,
+   "vote_at": 15,
+   "tom_at": 16
+  },
+  {
+   "type": "sleep",
+   "at": 17,
+   "sink_at": [
+    17,
+    3
+   ],
+   "next_at": [
+    17,
+    7
+   ]
+  }
+ ],
+ "texts": {
+  "marcos": "MARCOS",
+  "lucia": "LUCÍA",
+  "remembers": "LE RECUERDA",
+  "date_small": "1 dic.",
+  "date_big": "Martes, 1 dic.",
+  "q": "¿CON QUIÉN LO ROMPE?",
+  "vote": "¡VOTA EN COMENTARIOS!",
+  "tom": "¡TU VOTO DECIDE!",
+  "chose": "DECIDIÓ EL BUCLE",
+  "chosen": "b",
+  "a1": "QUEDARSE",
+  "a1s": [
+   "Quedarse con Lucía",
+   "en el otro martes"
+  ],
+  "b1": "VOLVER",
+  "b1s": [
+   "Volver antes de",
+   "que amanezca"
+  ],
+  "sister": "DANIEL ELIGIÓ VOLVER",
+  "ep_next": "EPISODIO 18 · MAÑANA",
+  "a_word": "LUCÍA",
+  "a_sub": [
+   "Le recuerda, pero",
+   "está al otro lado"
+  ],
+  "b_word": "IRENE",
+  "b_sub": [
+   "Está aquí, pero",
+   "quiere el reloj"
+  ],
+  "luq": "¿LUCÍA?",
+  "ep3": "EPISODIO 18 · MAÑANA"
+ },
+ "lang": "es",
+ "episode": 17,
+ "title": "REINICIO",
+ "hud": "EPISODIO 17  ·  BUCLE 18",
+ "hud_color": "red",
+ "voice": "M5",
+ "kokoro_lang": "es",
+ "speed": 1.0,
+ "output_name": "REINICIO_ep17_es.mp4",
+ "options": [
+  "LUCÍA",
+  "IRENE"
+ ]
+}

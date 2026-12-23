@@ -56,6 +56,7 @@ palabra (índice desde 0); `[tramo, palabra, segundos]` = con desfase; `"+1.5"` 
   `zzz`, `flash`, `loop` (círculo de flechas; color), `notes_wall` (pared de notas; n, date, dur).
   `mirror` (espejo de pie; w, h, `"layer": "back"`; `reflect`: lista de reflejos `{who, dx, s, pose, expr, look, ghost,
   vanish_at, glitch_at}` dentro del cristal; `reflect: []` = espejo vacío). Ver `ep07`.
+  `pocketwatch` (el reloj de bolsillo dorado parado a las 7:14; s, glow, `crack_at` = se agrieta el cristal). Ver `ep17`.
   Colores: red, cyan, amber, yellow, white, green, purple, grey.
 
 ### Zonas seguras
