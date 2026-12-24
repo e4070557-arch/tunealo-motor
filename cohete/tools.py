@@ -7,6 +7,9 @@ python3 cohete/tools.py prepare LANG EP 'VOTES_JSON'
     Escribe cohete/episodes/epNN/spec_LANG.json con todo lo calculado (estado del cohete antes/después, pieza
     ganadora, opciones de hoy, lanzamiento de prueba con su altura y la gráfica) y "scenes": [] para el guion.
     En el capítulo 1 VOTES_JSON es '{}'.
+python3 cohete/tools.py english EP
+    Versión inglesa («Liftoff») del capítulo EP: crea spec_en.json a partir de spec_es.json (que ya tiene que estar escrito),
+    con phrases vacías. Las palabras inglesas del voto están en EN_VOTES.
 python3 cohete/tools.py commit LANG EP 'TITULO' URL
     Tras publicar: avanza el estado (state_LANG.json).
 """
@@ -19,6 +22,9 @@ BIBLE = json.load(open(os.path.join(HERE, "bible.json"), encoding="utf-8"))
 CFG = dict(es=dict(voice="M5", kokoro_lang="es", prefix="DESPEGA", own_users=["tudecides01011", "TuDecides"],
                    chose="VOSOTROS ELEGISTEIS", nico="NADIE VOTÓ: NICO ELIGE", tie="EMPATE: NICO ELIGE",
                    yt_title="Despega -- CAP {n} -- {hook}"))
+
+# Liftoff (prueba en YouTube YouDecide, caps. 1-3): palabras del voto en inglés, en el mismo orden A, B que la biblia
+EN_VOTES = {1: ("fins", ["WOOD", "PLASTIC"]), 2: ("nose", ["BALL", "CONE"]), 3: ("color", ["RED", "WHITE"])}
 
 
 def state_path(lang):
@@ -51,7 +57,10 @@ def day(ep):
 
 def votes(lang, ep, path):
     v = day(ep)["vote"]
-    words = [stem(strip(w).replace(" ", "")) for w in v[lang]]
+    names = [[strip(w).replace(" ", "")] for w in v[lang]]
+    if ep in EN_VOTES:  # también valen los votos en inglés de YouDecide
+        for n, w in zip(names, EN_VOTES[ep][1]):
+            n.append(w)
     own = {strip(u) for u in CFG[lang]["own_users"]}
     seen, counts = set(), {"A": 0, "B": 0}
     for c in json.load(open(path, encoding="utf-8")):
@@ -59,8 +68,9 @@ def votes(lang, ep, path):
         if user in own:
             continue
         raw = set(re.findall(r"[A-Z0-9]+", strip(c.get("text", ""))))
-        toks = {stem(t) for t in raw}
-        hits = [L for L, w in zip("AB", words) if w in toks]
+        # la palabra exacta o su plural/género; las de 3 letras o menos solo exactas («con» no es CONO)
+        toks = {stem(t) for t in raw if len(t) > 3}
+        hits = [L for L, ws in zip("AB", names) if any(w in raw or (len(w) > 3 and stem(w) in toks) for w in ws)]
         if not hits and len(raw) == 1 and raw <= {"A", "B"}:
             hits = list(raw)
         if len(hits) != 1:
@@ -147,6 +157,24 @@ def prepare(lang, ep, vj):
     print(json.dumps(spec["brief"], ensure_ascii=False, indent=1))
 
 
+def english(ep):
+    d = os.path.join(HERE, "episodes", f"ep{ep:02d}")
+    s = json.load(open(os.path.join(d, "spec_es.json"), encoding="utf-8"))
+    part, (a, b) = EN_VOTES[ep]
+    s.update(lang="en", kokoro_lang="en-us", output_name=f"LIFTOFF_ep{ep:02d}_en.mp4", series="Liftoff", title="LIFTOFF")
+    s["options"].update(part=part, A=a, B=b)
+    if s.get("winner"):
+        wp, ws = EN_VOTES[ep - 1]
+        i = "AB".index(s["winner"]["letter"])
+        s["winner"].update(word=ws[i], other=ws[1 - i], part=wp,
+                           label={"votes": "YOU CHOSE", "nico": "NO VOTES: NICO CHOOSES", "tie": "TIE: NICO CHOOSES"}[s["winner"]["by"]])
+    s["phrases_es"] = s["phrases"]
+    p = os.path.join(d, "spec_en.json")
+    s["phrases"] = json.load(open(p, encoding="utf-8")).get("phrases", []) if os.path.exists(p) else []
+    json.dump(s, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print(p, "->", len(s["phrases_es"]), "frases que doblar, una a una")
+
+
 def before_p_json(patches):
     return [dict(p) for p in patches]
 
@@ -174,5 +202,7 @@ if __name__ == "__main__":
         votes(sys.argv[2], int(sys.argv[3]), sys.argv[4])
     elif cmd == "prepare":
         prepare(sys.argv[2], int(sys.argv[3]), json.loads(sys.argv[4]))
+    elif cmd == "english":
+        english(int(sys.argv[2]))
     elif cmd == "commit":
         commit(sys.argv[2], int(sys.argv[3]), sys.argv[4], sys.argv[5])

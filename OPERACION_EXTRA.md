@@ -2,6 +2,10 @@
 
 > **YouTube (desde el 20-12-2026): lee `YOUTUBE.md` y haz caso a eso por encima de lo que diga este documento.**
 > Plan gratuito: Buffer solo admite 1 Short cada 24 h por canal y Windsor 1 subida al día.
+> **25, 26 y 27-12-2026: NADA en inglés en este documento.** Esos tres días el hueco de YouTube YouDecide es de «Liftoff» (Despega en
+> inglés, `OPERACION_COHETE.md` §6). El vídeo de las 21:00 se hace solo en español; en `history` pon el inglés vacío. Desde el 28-12
+> vuelve el inglés con la rotación normal, salvo que el usuario diga otra cosa. El lunes 28 pon en el resumen las visitas de
+> los tres Liftoff (la prueba sigue si 2 de 3 pasan de 800).
 > Aquí: el vídeo de las 21:00 va a los dos YouTube por Buffer con la hora calculada en `YOUTUBE.md`; el TikTok corto, solo TikTok.
 
 Instrucciones para Claude en la tarea programada de cada mañana. Además del episodio de Tunealo (18:00,

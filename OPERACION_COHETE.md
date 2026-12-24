@@ -1,4 +1,4 @@
-# Operación diaria: «Despega» (serie del cohete, 13:00, solo español, solo TikTok)
+# Operación diaria: «Despega» (serie del cohete, 13:00, español, solo TikTok; caps. 1-3 también en inglés, §6)
 
 Sustituye a Reinicio, que el usuario **canceló el 24-12-2026** tras su episodio 18. Despega se estrena el **25-12-2026** a las 13:00.
 Nico le prometió a su abuela Carmen llevar su foto al espacio (100 km) en 30 capítulos con un cohete que
@@ -57,3 +57,30 @@ python3 motor3d/render.py cohete/episodes/epNN es render 540   # repite la orden
 `opening_es.npy/.jpg`, `pending_state_es.json`, `cohete/state_es.json` y las mejoras útiles de `motor3d/`; mp4, mp3 y `out3d_*` no).
 Mensaje final: votos de ayer y pieza ganadora, la pieza que se vota hoy, el resultado de la prueba si la hubo (metros y
 récord), enlace del vídeo y qué quedó programado en Buffer.
+
+## 6. «Liftoff»: prueba en inglés (YouTube YouDecide, capítulos 1-3; aprobada por el usuario el 24-12-2026)
+Los capítulos 1, 2 y 3 salen también en inglés, uno al día (25, 26 y 27 de diciembre), en el hueco diario de YouDecide
+en lugar de la bola o el poll (`OPERACION_EXTRA.md` no hace inglés esos tres días). El 1 está hecho desde el 24-12 y programado.
+**Los capítulos 2 y 3 los hace esta tarea, después de cerrar del todo el español (§5).** Si N no es 2 ni 3, sáltate esta sección.
+Un fallo aquí no afecta al español: si no se puede arreglar, no publiques el inglés y dilo.
+1. `python3 cohete/tools.py english N` → `spec_en.json`. Escribe en `phrases` la traducción natural, **una por cada frase de
+   `phrases_es` y en el mismo orden** (los planos van por número de frase), con las palabras del voto de `options` en MAYÚSCULAS. Voz M5.
+   Nombres: Nico, grandma Carmen, Paco. Arranque de 8 palabras como mucho. Di que «viewers» eligieron, sin citar idiomas.
+2. `cohete/episodes/epNN/shots_en.js` con `doblar()` (`motor3d/doblar.js`; ejemplo: `ep01/shots_en.js`): mismos planos, con el mapa de
+   palabras y de rótulos. Avisa de lo que falte. Cualquier texto que `shots.js` pinte sin `label()` (carteles, papeles)
+   ponlo con `K.tx('español','english')`. Cabecera: `hud:['LIFTOFF',['EPISODE N/30','RECORD 4 M']]`.
+3. ```
+   python3 engine/episode.py cohete/episodes/epNN en voice       # 61,5-70 s
+   python3 tools/align_words.py cohete/episodes/epNN en
+   python3 motor3d/render.py cohete/episodes/epNN en stills      # mira las hojas: nada en español, nada cortado
+   python3 motor3d/render.py cohete/episodes/epNN en opening
+   python3 motor3d/render.py cohete/episodes/epNN en render 540  # repite hasta "ok": true
+   ```
+4. Sube `LIFTOFF_epNN_en.mp4` como en §4.1 y prográmalo en Buffer **solo** en YouTube YouDecide (`6b1163008541f09ecb2f2750`):
+   `dueAt` = el más tarde entre hoy 21:00 y el `sentAt` de su último Short + 24 h + 5 min; si hoy ya hay un Short programado en
+   ese canal, no añadas otro y avisa. `metadata.youtube = {type: short, title, categoryId: "24", madeForKids: false,
+   privacy: public, isAiGenerated: true}`. Título «Liftoff -- Episode N -- <hook> 🚀»; texto con la premisa, «Comment X or Y 👇» y
+   #rocket #space #series #shorts.
+5. Commit + push de `spec_en.json`, `timing_en.json`, `shots_en.js` y `opening_en.*`.
+6. **Criterio acordado:** si 2 de los 3 pasan de 800 visitas, Despega se queda en YouDecide; si se quedan en decenas, vuelven
+   la bola y los polls. Desde el 28-12 vuelve sola la rotación normal hasta que el usuario decida con los datos.

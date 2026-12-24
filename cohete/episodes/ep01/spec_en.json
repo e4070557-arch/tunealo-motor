@@ -1,0 +1,113 @@
+{
+ "ep": 1,
+ "day": 1,
+ "lang": "en",
+ "voice": "M5",
+ "kokoro_lang": "en-us",
+ "output_name": "LIFTOFF_ep01_en.mp4",
+ "series": "Liftoff",
+ "rocket": {
+  "before": [],
+  "after": []
+ },
+ "winner": null,
+ "record_before": 0,
+ "accent": "azul",
+ "options": {
+  "part": "fins",
+  "A": "WOOD",
+  "B": "PLASTIC",
+  "leo": 0,
+  "A_patch": {
+   "fins": "madera"
+  },
+  "B_patch": {
+   "fins": "plastico"
+  },
+  "groups": [
+   "fins"
+  ]
+ },
+ "test": {
+  "alt": 3.8,
+  "alt_text": "4 m",
+  "mishap": null,
+  "record": true,
+  "record_after": 3.8,
+  "chart": [
+   {
+    "ep": 1,
+    "alt": 3.8
+   }
+  ],
+  "world": "patio",
+  "final": false,
+  "launch_time": null
+ },
+ "brief": {
+  "premise": "Nico (19 años) le promete a su abuela Carmen, que de joven trabajó en una estación de antenas que seguía satélites y siempre soñó con el espacio, llevar su foto al espacio —100 km de altura— en 30 capítulos, con un cohete que empieza siendo una botella de manualidades. Cada capítulo la gente vota la siguiente pieza; de vez en cuando hay lanzamiento de prueba y se ve cuántos metros sube.",
+  "twist": "Nico encuentra en el desván un dibujo que hizo la abuela Carmen de niña: un cohete con su cara. Le promete llevar su foto al espacio en 30 capítulos. Monta el primer cohete con una botella, cartón y cartulina. Primera prueba: cae en el huerto de Paco.",
+  "chars": [
+   "nico",
+   "carmen",
+   "paco"
+  ],
+  "eps_left": 29,
+  "record_text": "ninguno todavía",
+  "goal": "100 km",
+  "safety": "Nunca se explica cómo fabricar motores, combustible ni explosivos: los motores se compran o los presta el club, y desde el motor de modelismo grande se lanza solo en el campo del club. No hay heridos, fuego descontrolado ni nada que imitar en casa.",
+  "name": null,
+  "winner_word": null,
+  "options": [
+   "MADERA",
+   "PLÁSTICO"
+  ],
+  "test": "4 m NUEVO RÉCORD"
+ },
+ "phrases": [
+  "This bottle is going to reach space.",
+  "It's not a joke: it's a promise.",
+  "Nico is nineteen, and his grandma Carmen has spent her whole life watching the stars.",
+  "Yesterday, up in the attic, they found a drawing she made as a little girl…",
+  "a rocket, with her own face in the window.",
+  "And Nico made her a promise: your photo will go up one hundred kilometers, to where space begins.",
+  "He has thirty episodes, and you choose every single part.",
+  "The bad news is the budget: one bottle, some cardboard and craft paper.",
+  "On the other side of the wall, Paco, the neighbor, laughs: that won't make it past the roof.",
+  "First test. Three… two… one… liftoff!",
+  "Four meters! And it lands right in Paco's vegetable garden.",
+  "The problem is clear: the cardboard fins have folded.",
+  "They have to be replaced. Should the new ones be WOOD… or PLASTIC?",
+  "Write WOOD or PLASTIC in the comments.",
+  "Do it now, while there are only a few votes: your vote can decide the story.",
+  "And tomorrow… Paco comes looking for answers."
+ ],
+ "scenes": [
+  {
+   "type": "3d",
+   "at": 0,
+   "bg": "cielo-espacio",
+   "cam": "la botella flota ante la Tierra",
+   "que": "una botella con punta de cartulina en órbita; corte seco al banco del garaje"
+  }
+ ],
+ "title": "LIFTOFF",
+ "phrases_es": [
+  "Esta botella va a llegar al espacio.",
+  "No es una broma: es una promesa.",
+  "Nico tiene diecinueve años, y su abuela Carmen lleva toda la vida mirando las estrellas.",
+  "Ayer, en el desván, apareció un dibujo que ella hizo de niña…",
+  "un cohete, con su cara en la ventanilla.",
+  "Y Nico se lo prometió: tu foto subirá a cien kilómetros, donde empieza el espacio.",
+  "Tiene treinta capítulos, y vosotros elegís cada pieza.",
+  "Lo malo es el presupuesto: una botella, cartón y cartulina.",
+  "Al otro lado de la tapia, el vecino Paco se ríe: eso no pasa del tejado.",
+  "Primera prueba. Tres… dos… uno… ¡despega!",
+  "¡Cuatro metros! Y aterriza en el huerto de Paco.",
+  "El problema está claro: las aletas de cartón se han doblado.",
+  "Hay que cambiarlas. ¿Mejor de MADERA… o de PLÁSTICO?",
+  "Escribe MADERA o PLÁSTICO en los comentarios.",
+  "Aprovecha ahora que hay pocos votos: tu voto puede decidir la historia.",
+  "Y mañana… Paco viene a por explicaciones."
+ ]
+}

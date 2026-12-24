@@ -11,7 +11,7 @@ Reparto (3 vídeos al día en YouTube):
 |---|---|---|
 | Tunealo (18:00) | TuDecides | **Windsor** `youtube_upload_video`, cuenta `149061` |
 | Hueco de las 21:00, ES | TuDecides | Buffer, canal `6b1162e68541f09ecb2f266b` |
-| Hueco de las 21:00, EN | YouDecide | Buffer, canal `6b1163008541f09ecb2f2750` |
+| Hueco de las 21:00, EN (**del 25 al 27-12: Liftoff caps. 1-3**, `OPERACION_COHETE.md` §6) | YouDecide | Buffer, canal `6b1163008541f09ecb2f2750` |
 | Reinicio (13:00), TikTok corto (15:30), todo lo demás | — | **no va a YouTube** (solo TikTok TuDecides por Buffer) |
 
 Nadie más usa Windsor para subir a YouTube (gastaría la subida de Tunealo) ni programa otros Shorts en Buffer.

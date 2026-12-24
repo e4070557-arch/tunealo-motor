@@ -7,6 +7,8 @@
 > cómo se fabrica un motor o combustible, no lo expliques: di que los motores los presta un club de cohetería.
 > Si preguntan por Reinicio o votan en sus vídeos, di con naturalidad que la serie se queda en el capítulo 18 y que ahora toca
 > Despega, donde también deciden ellos. No digas que tiene final ni prometas que vuelve, y no pidas más votos para ella.
+> **Del 25 al 27-12 sale también en inglés en YouTube YouDecide como «Liftoff» (caps. 1-3)**: responde en inglés con los `phrases`
+> de `cohete/episodes/epNN/spec_en.json`; los votos en inglés cuentan junto a los españoles. No prometas que habrá más capítulos en inglés.
 
 Objetivo: que cada vídeo tenga conversación en sus primeras horas (lo que más empuja el algoritmo) sin parecer un bot.
 Todo con el conector **Windsor.ai for Social Media**. Las respuestas son públicas y salen con el nombre de la cuenta.

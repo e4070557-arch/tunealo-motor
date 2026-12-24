@@ -2,6 +2,8 @@
 import * as T from 'three';
 import {RoundedBoxGeometry} from 'three/addons/geometries/RoundedBoxGeometry.js';
 export {T};
+/** Textos del decorado según el idioma del vídeo: tx('LUNA','MOON') */
+export const LG=new URLSearchParams(location.search).get('lang')||'es',tx=(es,en)=>LG=='en'?en:es;
 export const W=1080,H=1920,FPS=30,TAU=Math.PI*2;
 export const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),sm=(a,b,x)=>{x=cl((x-a)/(b-a));return x*x*(3-2*x)},mix=(a,b,k)=>a+(b-a)*k;
 export const back=x=>{x=cl(x)-1;return 1+2.7*x*x*x+1.7*x*x},out=x=>1-Math.pow(1-cl(x),3),lerp3=(a,b,k)=>a.map((v,i)=>mix(v,b[i],k));
