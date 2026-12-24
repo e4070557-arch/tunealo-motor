@@ -1,7 +1,7 @@
 # Operación diaria: «Despega» (serie del cohete, 13:00, solo español, solo TikTok)
 
-Sustituye a Reinicio en cuanto este publica su episodio 20 (previsto: Despega se estrena el **27-12-2026**; aprobado por el
-usuario el 23-12). Nico le prometió a su abuela Carmen llevar su foto al espacio (100 km) en 30 capítulos con un cohete que
+Sustituye a Reinicio, que el usuario **canceló el 24-12-2026** tras su episodio 18. Despega se estrena el **25-12-2026** a las 13:00.
+Nico le prometió a su abuela Carmen llevar su foto al espacio (100 km) en 30 capítulos con un cohete que
 empieza siendo una botella de manualidades; cada capítulo la gente vota la siguiente pieza y de vez en cuando hay
 lanzamiento de prueba (caps. 1, 3, 6, 9, 12, 15, 18, 21, 24, 27 y 30) donde se ven los metros que sube.
 Biblia: `cohete/bible.json`. Guion y reglas: `cohete/SPEC.md`. **Motor: `motor3d/`, dirigido plano a plano**: lee entero
@@ -15,7 +15,7 @@ plan B con el motor antiguo: `cohete/episode.py` ya no se usa).
    playwright pillow`; `(cd motor3d && npm i --silent)`.
 2. `N = cohete/state_es.json.ep_published + 1` (si el archivo no existe, N = 1). Si `history[-1].date` es hoy en Madrid, ya
    salió: termina con una línea. Si `N > 30`, la temporada terminó: no generes nada y avísalo.
-3. **Capítulo ya hecho:** si `tunealo-videos` tiene `cohete/epNN/DESPEGA_epNN_es.mp4` y el estado aún no lo cuenta como
+3. **Capítulo ya hecho:** si `curl -sIL` del enlace público de §4.1 da 200 y el estado aún no lo cuenta como
    publicado, no lo rehagas: ve directamente a §4 (el capítulo 1 está terminado desde el 23-12).
 
 ## 1. Votos (Windsor.ai for Social Media), solo si N > 1
@@ -41,6 +41,9 @@ python3 motor3d/render.py cohete/episodes/epNN es render 540   # repite la orden
 ## 4. Subir y programar
 1. Copia `DESPEGA_epNN_es.mp4` a `tunealo-videos/cohete/epNN/`, commit y push; comprueba con `curl -sIL` que
    `https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/cohete/epNN/DESPEGA_epNN_es.mp4` da 200.
+   **Si la tarea no tiene acceso a `tunealo-videos`** (pasó el 23 y el 24-12): el capítulo 1 no lo necesita, su enlace ya funciona.
+   Para los demás, copia el vídeo a `tunealo-motor/cohete/videos/epNN/`, súbelo con `git add -f` y usa el enlace
+   `https://raw.githubusercontent.com/e4070557-arch/tunealo-motor/main/cohete/videos/epNN/DESPEGA_epNN_es.mp4`. Dilo en el resumen.
 2. Título único: «Despega -- CAP N -- <gancho corto>» (cap. 1: «Despega -- CAP 1 -- Una botella al espacio 🚀»).
 3. Buffer (org `6b115f52f9879938bc2f334e`), `create_post`, `mode: customScheduled`, `schedulingType: automatic`,
    `dueAt` = hoy 13:00 con el desfase de Madrid (`get_account.currentTime`; si ya ha pasado, 10 minutos después de ahora),

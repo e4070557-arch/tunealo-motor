@@ -1,5 +1,8 @@
 # Operación diaria: Reinicio (ES) / Reboot (EN)
 
+> **SERIE CANCELADA por el usuario el 24-12-2026, tras el episodio 18. No generes ni publiques ningún episodio más.**
+> El hueco de las 13:00 es de «Despega»: `OPERACION_COHETE.md`.
+
 > **YouTube (desde el 20-12-2026): lee `YOUTUBE.md` y haz caso a eso por encima de lo que diga este documento.**
 > Plan gratuito: Buffer solo admite 1 Short cada 24 h por canal y Windsor 1 subida al día.
 > Aquí: Reinicio **no va a YouTube**; solo TikTok TuDecides por Buffer.
