@@ -1,0 +1,626 @@
+{
+ "phrases": [
+  "Lucía ya solo existe en el espejo.",
+  "Van diecinueve martes, siempre a las siete y catorce.",
+  "¿Eres nuevo? Si Daniel duerme, el día se repite… y alguien se borra.",
+  "Marcos, su mejor amigo, fue el primero. Lucía, la última.",
+  "Esta vez decidió el bucle: Daniel romperá el reloj con Lucía.",
+  "Al otro lado del cristal, ella tenía el mismo reloj.",
+  "«A las siete y catorce, los dos a la vez», susurró.",
+  "Daniel pasó la noche en vela. Faltaba un minuto.",
+  "Una mano se cerró sobre el reloj: Irene.",
+  "«Si lo rompéis, mi hermano no volverá.»",
+  "«Una noche más… y yo misma lo romperé.»",
+  "Pero cada noche, el reloj se lleva a alguien.",
+  "Ya sois ciento catorce recuerdos de Marcos. Necesita más para cruzar.",
+  "¿Debe Daniel DETENERLA ahora mismo…",
+  "o CONFIAR en ella una última vez?",
+  "Escribe DETENERLA o CONFIAR en los comentarios.",
+  "Aprovecha ahora que hay pocos votos: tu voto puede decidir la historia.",
+  "Mañana se abrirá una puerta… y solo podrá cruzarla uno."
+ ],
+ "scenes": [
+  {
+   "type": "beat",
+   "at": 0,
+   "bg": "corridor",
+   "dim": 0.25,
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 240,
+     "s": 0.8,
+     "pose": "stand",
+     "expr": "surprised",
+     "look": 1,
+     "changes": [
+      {
+       "at": [
+        0,
+        4
+       ],
+       "pose": "head"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "mirror",
+     "layer": "back",
+     "x": 690,
+     "y": 830,
+     "w": 400,
+     "h": 800,
+     "at": 0,
+     "reflect": [
+      {
+       "who": "lucia",
+       "dx": 0,
+       "s": 0.78,
+       "expr": "sad",
+       "look": -1,
+       "ghost": 0.95,
+       "pose": "wave"
+      }
+     ]
+    },
+    {
+     "kind": "pill",
+     "x": 690,
+     "y": 1140,
+     "at": [
+      0,
+      2
+     ],
+     "text": "SOLO EN EL REFLEJO",
+     "color": "red",
+     "size": 38
+    }
+   ]
+  },
+  {
+   "type": "wake",
+   "at": 1,
+   "badge": "× 19",
+   "badge_at": [
+    1,
+    1
+   ]
+  },
+  {
+   "type": "loop",
+   "at": 2,
+   "sleep_at": [
+    2,
+    4
+   ],
+   "spin_at": [
+    2,
+    6
+   ],
+   "vanish_at": [
+    2,
+    10
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 3,
+   "bg": "dark",
+   "dim": 0,
+   "chars": [
+    {
+     "who": "marcos",
+     "x": 310,
+     "s": 0.8,
+     "pose": "stand",
+     "expr": "neutral",
+     "look": 1,
+     "vanish_at": [
+      3,
+      5
+     ],
+     "label": "MARCOS",
+     "label_color": "cyan",
+     "label_y": 440
+    },
+    {
+     "who": "lucia",
+     "x": 760,
+     "s": 0.8,
+     "pose": "stand",
+     "expr": "sad",
+     "look": -1,
+     "vanish_at": [
+      3,
+      8
+     ],
+     "label": "LUCÍA",
+     "label_color": "green",
+     "label_y": 440
+    }
+   ],
+   "props": []
+  },
+  {
+   "type": "voted",
+   "at": 4,
+   "check_at": [
+    4,
+    5
+   ],
+   "sub_at": "+2.2"
+  },
+  {
+   "type": "beat",
+   "at": 5,
+   "bg": "corridor",
+   "dim": 0.1,
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 225,
+     "s": 0.8,
+     "pose": "stand",
+     "expr": "surprised",
+     "look": 1
+    }
+   ],
+   "props": [
+    {
+     "kind": "mirror",
+     "layer": "back",
+     "x": 720,
+     "y": 830,
+     "w": 400,
+     "h": 800,
+     "at": 5,
+     "reflect": [
+      {
+       "who": "lucia",
+       "dx": 0,
+       "s": 0.78,
+       "expr": "happy",
+       "look": -1,
+       "ghost": 0.95
+      }
+     ]
+    },
+    {
+     "kind": "pocketwatch",
+     "x": 465,
+     "y": 860,
+     "at": 5,
+     "s": 0.5
+    },
+    {
+     "kind": "pocketwatch",
+     "x": 720,
+     "y": 820,
+     "at": [
+      5,
+      5
+     ],
+     "s": 0.5,
+     "glow": "cyan"
+    },
+    {
+     "kind": "pill",
+     "x": 720,
+     "y": 1140,
+     "at": [
+      5,
+      8
+     ],
+     "text": "EL MISMO RELOJ",
+     "color": "green",
+     "size": 40
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 6,
+   "bg": "dark",
+   "dim": 0,
+   "chars": [],
+   "props": [
+    {
+     "kind": "pocketwatch",
+     "x": 290,
+     "y": 800,
+     "at": 6,
+     "s": 0.9,
+     "crack_at": [
+      6,
+      8
+     ]
+    },
+    {
+     "kind": "pocketwatch",
+     "x": 790,
+     "y": 800,
+     "at": 6,
+     "s": 0.9,
+     "glow": "cyan",
+     "crack_at": [
+      6,
+      8
+     ]
+    },
+    {
+     "kind": "big",
+     "x": 540,
+     "y": 460,
+     "at": [
+      6,
+      2
+     ],
+     "text": "7:14",
+     "size": 150
+    },
+    {
+     "kind": "pill",
+     "x": 290,
+     "y": 1120,
+     "at": [
+      6,
+      5
+     ],
+     "text": "DANIEL",
+     "color": "red",
+     "size": 42
+    },
+    {
+     "kind": "pill",
+     "x": 790,
+     "y": 1120,
+     "at": [
+      6,
+      5
+     ],
+     "text": "LUCÍA",
+     "color": "green",
+     "size": 42
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 7,
+   "bg": "corridor",
+   "dim": 0.4,
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 300,
+     "s": 0.8,
+     "pose": "stand",
+     "expr": "tired",
+     "look": 1,
+     "changes": [
+      {
+       "at": [
+        7,
+        6
+       ],
+       "expr": "worried",
+       "look": 1
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "clock",
+     "x": 720,
+     "y": 500,
+     "at": 7,
+     "text": "7:13",
+     "ring_at": [
+      7,
+      6
+     ]
+    },
+    {
+     "kind": "pocketwatch",
+     "x": 720,
+     "y": 940,
+     "at": 7,
+     "s": 0.65
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 8,
+   "bg": "corridor",
+   "dim": 0.25,
+   "chars": [
+    {
+     "who": "daniel",
+     "x": 225,
+     "s": 0.8,
+     "pose": "stand",
+     "expr": "worried",
+     "look": 1,
+     "changes": [
+      {
+       "at": [
+        8,
+        2
+       ],
+       "expr": "surprised"
+      }
+     ]
+    },
+    {
+     "who": "irene",
+     "x": 830,
+     "s": 0.8,
+     "pose": "stand",
+     "expr": "grimace",
+     "look": -1,
+     "enter_at": 8,
+     "from": 1240,
+     "enter_dur": 1.3,
+     "label": "IRENE",
+     "label_color": "amber",
+     "label_y": 430,
+     "label_at": [
+      8,
+      7
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "pocketwatch",
+     "x": 540,
+     "y": 850,
+     "at": 8,
+     "s": 0.72,
+     "glow": "red"
+    },
+    {
+     "kind": "exclaim",
+     "x": 225,
+     "y": 470,
+     "at": [
+      8,
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 9,
+   "bg": "dark_red",
+   "dim": 0,
+   "chars": [
+    {
+     "who": "irene",
+     "x": 330,
+     "s": 0.8,
+     "pose": "stand",
+     "expr": "sad",
+     "look": 1
+    },
+    {
+     "who": "cw1",
+     "x": 780,
+     "s": 0.8,
+     "pose": "stand",
+     "expr": "sad",
+     "look": -1,
+     "ghost": 0.45,
+     "glitch_at": [
+      9,
+      5
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "pill",
+     "x": 780,
+     "y": 1130,
+     "at": 9,
+     "text": "SU HERMANO",
+     "color": "red",
+     "size": 42
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 10,
+   "bg": "dark_warm",
+   "dim": 0.15,
+   "chars": [
+    {
+     "who": "irene",
+     "x": 290,
+     "s": 0.72,
+     "pose": "stand",
+     "expr": "worried",
+     "look": 1
+    }
+   ],
+   "props": [
+    {
+     "kind": "pocketwatch",
+     "x": 730,
+     "y": 900,
+     "at": 10,
+     "s": 0.85
+    },
+    {
+     "kind": "label",
+     "x": 540,
+     "y": 430,
+     "at": [
+      10,
+      0
+     ],
+     "text": "UNA NOCHE MÁS",
+     "color": "amber",
+     "size": 96
+    }
+   ]
+  },
+  {
+   "type": "beat",
+   "at": 11,
+   "bg": "dark",
+   "dim": 0,
+   "chars": [
+    {
+     "who": "cw2",
+     "x": 200,
+     "s": 0.62,
+     "pose": "stand",
+     "expr": "worried",
+     "look": 1,
+     "vanish_at": [
+      11,
+      2
+     ]
+    },
+    {
+     "who": "madre",
+     "x": 430,
+     "s": 0.62,
+     "pose": "stand",
+     "expr": "worried",
+     "look": 1,
+     "vanish_at": [
+      11,
+      4
+     ]
+    },
+    {
+     "who": "pax1",
+     "x": 660,
+     "s": 0.62,
+     "pose": "stand",
+     "expr": "worried",
+     "look": -1,
+     "vanish_at": [
+      11,
+      6
+     ]
+    },
+    {
+     "who": "pax2",
+     "x": 885,
+     "s": 0.62,
+     "pose": "stand",
+     "expr": "worried",
+     "look": -1,
+     "vanish_at": [
+      11,
+      8
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "label",
+     "x": 540,
+     "y": 470,
+     "at": [
+      11,
+      6
+     ],
+     "text": "¿QUIÉN SERÁ HOY?",
+     "color": "red",
+     "size": 88
+    }
+   ]
+  },
+  {
+   "type": "memories",
+   "at": 12,
+   "count": 114,
+   "goal": 250,
+   "goal_at": [
+    12,
+    7
+   ],
+   "rule1": "1 SEGUIDOR",
+   "rule2": "= 1 RECUERDO",
+   "follow": "+ SEGUIR"
+  },
+  {
+   "type": "choice",
+   "at": 13,
+   "b_at": 14,
+   "vote_at": 15,
+   "tom_at": 16
+  },
+  {
+   "type": "sleep",
+   "at": 17,
+   "sink_at": [
+    17,
+    3
+   ],
+   "next_at": [
+    17,
+    5
+   ]
+  }
+ ],
+ "texts": {
+  "marcos": "MARCOS",
+  "lucia": "LUCÍA",
+  "remembers": "LE RECUERDA",
+  "date_small": "1 dic.",
+  "date_big": "Martes, 1 dic.",
+  "q": "¿QUÉ HACE DANIEL?",
+  "vote": "¡VOTA EN COMENTARIOS!",
+  "tom": "¡TU VOTO DECIDE!",
+  "chose": "DECIDIÓ EL BUCLE",
+  "chosen": "a",
+  "a1": "LUCÍA",
+  "a1s": [
+   "Le recuerda, pero",
+   "está al otro lado"
+  ],
+  "b1": "IRENE",
+  "b1s": [
+   "Está aquí, pero",
+   "quiere el reloj"
+  ],
+  "sister": "LO ROMPERÁ CON LUCÍA",
+  "ep_next": "EPISODIO 19 · MAÑANA",
+  "a_word": "DETENERLA",
+  "a_sub": [
+   "Quitarle el reloj",
+   "y romperlo ya"
+  ],
+  "b_word": "CONFIAR",
+  "b_sub": [
+   "Darle una noche",
+   "más a Irene"
+  ],
+  "luq": "¿LUCÍA?",
+  "ep3": "EPISODIO 19 · MAÑANA"
+ },
+ "lang": "es",
+ "episode": 18,
+ "title": "REINICIO",
+ "hud": "EPISODIO 18  ·  BUCLE 19",
+ "hud_color": "red",
+ "voice": "M5",
+ "kokoro_lang": "es",
+ "speed": 1.0,
+ "output_name": "REINICIO_ep18_es.mp4",
+ "options": [
+  "DETENERLA",
+  "CONFIAR"
+ ]
+}
