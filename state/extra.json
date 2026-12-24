@@ -1,10 +1,10 @@
 {
  "counters": {
   "race": 2,
-  "multiball": 14,
+  "multiball": 15,
   "queprefieres": 10,
   "verdadmentira": 6,
-  "qc": 7,
+  "qc": 8,
   "divulgacion": 2
  },
  "history": [
@@ -2253,6 +2253,180 @@
     "voice": "M5"
    },
    "notes": "5 preguntas (con M5 y 6 preguntas salía 86,9 s). Nuevo layout 'bands' (dos franjas horizontales A/B) añadido a engine/wyr.py: con los 5 layouts anteriores ninguna pareja tema/layout pasaba la comprobación visual (mín. < 0,10 vs qp04/qp05/vm06/qc07). bands/forest: mín. 0,192 ES, 0,186 EN; 0,24 vs qc07."
+  },
+  {
+   "date": "2026-12-24",
+   "slot": "15:30",
+   "format": "qc",
+   "folder": "polls/qc08",
+   "nn": 8,
+   "theme": "retro",
+   "layout": "bands",
+   "titles": {
+    "es": "¿Primero la leche o los cereales? 🥣"
+   },
+   "hooks": {
+    "es": {
+     "title": "EL DEBATE DEL TAZÓN",
+     "big": "¿QUÉ VA PRIMERO?",
+     "small": "ELIGE BANDO",
+     "emoji": "🥣"
+    }
+   },
+   "urls": {
+    "es": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/polls/QPCORTO_08_es.mp4"
+   },
+   "buffer_ids": [
+    "6b2cdc2ea67e7d5caa7f4fb1"
+   ],
+   "buffer_due": {
+    "tiktok_es": "15:30"
+   },
+   "details": {
+    "theme": "retro",
+    "layout": "bands",
+    "intro": {
+     "say": "Un tazón, dos bandos. ¿Cuál es el tuyo?"
+    },
+    "questions": [
+     "primero la leche o primero los cereales"
+    ],
+    "questions_full_es": [
+     "En el tazón: ¿primero la leche… o primero los cereales?"
+    ],
+    "pa": [
+     45
+    ],
+    "duration": {
+     "es": 17.24
+    },
+    "voice": "M5"
+   },
+   "notes": "Con stack (0,091 vs qp05), cards (0,074 vs qc05) y split (0,079 vs qc03) no pasaba la comprobación visual; retro/bands: mín. 0,131 vs qc03."
+  },
+  {
+   "date": "2026-12-24",
+   "slot": "21:00",
+   "format": "multiball",
+   "folder": "satisfying/s15",
+   "nn": 15,
+   "theme": "space",
+   "theme_en": "candy",
+   "titles": {
+    "es": "Este reloj multiplica bolas 🕰️ ¿En qué segundo llega a 800? #satisfying",
+    "en": "One ball trapped inside a clock 🕰️ Which second does it hit 500? #satisfying"
+   },
+   "hooks": {
+    "es": {
+     "title": "ESTE RELOJ MULTIPLICA",
+     "sub": "CADA VUELTA POR EL TUBO SON DOS… ¿HASTA 800?",
+     "end1": "¿EL MINUTO MÁS RÁPIDO?"
+    },
+    "en": {
+     "title": "ONE BALL INSIDE A CLOCK",
+     "sub": "EACH TRIP THROUGH THE TUBE MAKES TWO… UP TO 500?",
+     "end1": "FASTEST MINUTE TODAY?"
+    }
+   },
+   "urls": {
+    "es": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/satisfying/MULTIPLICA_15_es.mp4",
+    "en": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/satisfying/MULTIPLY_15_en.mp4"
+   },
+   "buffer_ids": [
+    "6b2cde4f19ced2050aa34352",
+    "6b2cde4ff4651c6202e70d78",
+    "6b2cde4f2880381f19461709"
+   ],
+   "buffer_due": {
+    "tiktok_es": "21:00",
+    "youtube_es": "23:29",
+    "youtube_en": "23:29"
+   },
+   "details": {
+    "seed": 0,
+    "day_seed": 61239,
+    "params": {
+     "CAP": 800,
+     "BR": 13.0,
+     "OMEGA": 1.3696117167102007,
+     "SPAN": 0.767944870877505,
+     "COOL": 0.8588664939223437,
+     "DEEP": 2.0,
+     "NCRUSH": 1,
+     "HUE0": 0.29566724854240645,
+     "KICK": 799.372769773096,
+     "ARENA": "reloj",
+     "NSIDES": 6,
+     "SPIKED": 1,
+     "NBLADE": 1,
+     "NPEG": 4,
+     "PRING": 0.55,
+     "PEGR": 28.0,
+     "CPEG": 0,
+     "NPINZ": 1,
+     "PER": 2.0,
+     "AMAX": 1.0471975511965976,
+     "NPIST": 3,
+     "PD": 242.00000000000003,
+     "HR": 62.0,
+     "GH": 1250.0,
+     "SWIRL": 0.32,
+     "GATE_A": 1.2695715441840958,
+     "HOOK_A": 1.9547687622336491,
+     "HOOK_R": 0.5362028763709981,
+     "NHAND": 2,
+     "NSAIL": 4,
+     "SAIL_L": 0.85,
+     "PORT_R": 40.0,
+     "PORT_A": 2.6179938779914944,
+     "PORT_B": -0.6108652381980153,
+     "PORT_F": 0.72
+    },
+    "t_cap": 55.770833333333336,
+    "duration": 64.03,
+    "seed_en": 3,
+    "day_seed_en": 69158,
+    "params_en": {
+     "CAP": 500,
+     "BR": 16.0,
+     "OMEGA": 1.2468548280622729,
+     "SPAN": 0.767944870877505,
+     "COOL": 1.0750089841521024,
+     "DEEP": 2.0,
+     "NCRUSH": 1,
+     "HUE0": 0.7430759108569381,
+     "KICK": 797.4242486719763,
+     "ARENA": "reloj",
+     "NSIDES": 6,
+     "SPIKED": 1,
+     "NBLADE": 1,
+     "NPEG": 4,
+     "PRING": 0.55,
+     "PEGR": 28.0,
+     "CPEG": 0,
+     "NPINZ": 1,
+     "PER": 2.0,
+     "AMAX": 1.0471975511965976,
+     "NPIST": 3,
+     "PD": 242.00000000000003,
+     "HR": 62.0,
+     "GH": 1250.0,
+     "SWIRL": 0.32,
+     "GATE_A": 1.3050477569441634,
+     "HOOK_A": 1.9547687622336491,
+     "HOOK_R": 0.5528627020898006,
+     "NHAND": 1,
+     "NSAIL": 4,
+     "SAIL_L": 0.85,
+     "PORT_R": 40.0,
+     "PORT_A": 2.6179938779914944,
+     "PORT_B": -0.6108652381980153,
+     "PORT_F": 0.72
+    },
+    "t_cap_en": 54.25416666666667,
+    "duration_en": 62.5
+   },
+   "notes": "ARENA reloj (prioridad; el anterior fue blade, s14). ES: 2 agujas, CAP 800, space. EN: 1 aguja, CAP 500, candy."
   }
  ]
 }

@@ -1,0 +1,47 @@
+{
+ "lang": "es",
+ "voice": "M5",
+ "kokoro_lang": "es",
+ "speed": 1.0,
+ "theme": "retro",
+ "output_name": "QPCORTO_08_es.mp4",
+ "title": "EL DEBATE DEL TAZÓN",
+ "q_label": "SOLO UNA",
+ "or": "O",
+ "fake_note": "*encuesta ficticia",
+ "intro": {
+  "say": "Un tazón, dos bandos. ¿Cuál es el tuyo?",
+  "cap": "UN TAZÓN, DOS BANDOS. ¿CUÁL ES EL TUYO?",
+  "big": "¿QUÉ VA PRIMERO?",
+  "small": "ELIGE BANDO",
+  "emoji": "🥣",
+  "layout": "bands"
+ },
+ "questions": [
+  {
+   "q": "En el tazón: ¿primero la leche… o primero los cereales?",
+   "A": {
+    "emoji": "🥛",
+    "label": "LECHE",
+    "sub": "LUEGO CEREALES"
+   },
+   "B": {
+    "emoji": "🌾",
+    "label": "CEREALES",
+    "sub": "LUEGO LECHE"
+   },
+   "pa": 45,
+   "r_say": "Cincuenta y cinco por ciento: primero los cereales. La leche no se rinde.",
+   "r_cap": "55%: PRIMERO LOS CEREALES."
+  }
+ ],
+ "outro": [
+  {
+   "say": "¿Tú cómo lo haces? Escribe A o B.",
+   "cap": "¿TÚ CÓMO LO HACES? ESCRIBE A O B."
+  }
+ ],
+ "end_big": "¿A O B?",
+ "end_cta": "¡DEFIÉNDELO ABAJO!",
+ "end_follow": "TÚ DECIDES"
+}

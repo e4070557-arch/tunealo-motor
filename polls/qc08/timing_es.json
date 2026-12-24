@@ -1,0 +1,41 @@
+{
+ "segments": [
+  {
+   "kind": "intro",
+   "say": "Un tazón, dos bandos. ¿Cuál es el tuyo?",
+   "cap": "UN TAZÓN, DOS BANDOS. ¿CUÁL ES EL TUYO?",
+   "gap": 0.6,
+   "start": 0.0,
+   "end": 2.262
+  },
+  {
+   "kind": "q",
+   "n": 0,
+   "say": "En el tazón: ¿primero la leche… o primero los cereales?",
+   "cap": "EN EL TAZÓN: ¿PRIMERO LA LECHE… O PRIMERO LOS CEREALES?",
+   "gap": 2.8,
+   "start": 2.862,
+   "end": 6.43
+  },
+  {
+   "kind": "r",
+   "n": 0,
+   "say": "Cincuenta y cinco por ciento: primero los cereales. La leche no se rinde.",
+   "cap": "55%: PRIMERO LOS CEREALES.",
+   "gap": 0.75,
+   "start": 9.23,
+   "end": 13.997
+  },
+  {
+   "kind": "outro",
+   "n": 0,
+   "say": "¿Tú cómo lo haces? Escribe A o B.",
+   "cap": "¿TÚ CÓMO LO HACES? ESCRIBE A O B.",
+   "gap": 0.45,
+   "start": 14.747,
+   "end": 16.64
+  }
+ ],
+ "duration": 17.24,
+ "boundaries_without_pause": []
+}
