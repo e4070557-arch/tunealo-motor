@@ -73,37 +73,33 @@ RACE_NAME_EN=COLOR_RACE_NN_en.mp4      python3 engine/race.py race/rNN render en
 Si `auto` dice «no race found», prueba `DS+1`. El ganador sale en `race.json` (`order[0]`).
 
 ### multiball → carpeta `satisfying/sNN`
-**Cada vídeo cambia de escenario** (petición del usuario: dos vídeos seguidos no pueden parecer el mismo). La regla es
-siempre «si la bola toca el obstáculo, se multiplica», pero el escenario rota con la variable `ARENA`:
-- `poly`: el recipiente es un polígono que gira entero (5, 6 u 8 lados) con 1-2 lados de pinchos.
-- `blade`: círculo con 1 o 2 sierras girando por el centro.
-- `pegs`: círculo con 3-6 pivotes redondos orbitando dentro (a veces uno fijo en el centro).
-- `pincers`: 1 o 2 pinzas dentadas con bisagra en el centro que se abren y cierran mientras giran.
-- `ring`: el original (círculo + pinchos que giran por la pared; s01-s02).
-- `reloj` (desde el 20-12, aprobado por el usuario): círculo con 1-2 agujas que giran y empujan las bolas por un canal
-  en espiral junto a la pared; **solo se duplica la bola que sale por el tubo del final del canal**, y las dos cambian
-  de color (siguiente tono) con un destello. No tiene bolas grises. Es el estilo que pidió el usuario (obstáculos que
-  se mueven + un único punto que multiplica + arcoíris + el círculo revienta al llenarse): **dale prioridad** y,
-  mientras no haya más escenarios de este estilo, alterna `reloj` con el que más tiempo lleve sin usarse.
-Solo se duplica la bola que toca de verdad el obstáculo y está en color; las grises están recargando (desde el 14-12;
-antes se duplicaban también bolas cercanas sin tocarlo). `pistons` está retirado: con esa regla no llega a la meta.
-Elige el `ARENA` que más tiempo lleve sin usarse (mira `details.params.ARENA` de los últimos `multiball` de `history`;
-los que no tienen `ARENA` son `ring`). No repitas nunca el mismo escenario dos veces seguidas. La semilla del día
-cambia además lados, sierras, pivotes, velocidad, número final (500/800/1000, con bolas más grandes) y colores.
-El subtítulo por defecto ya explica el escenario («SI TOCA LA SIERRA, SE MULTIPLICA»…); el título/gancho lo pones tú.
+**Desde el 25-12-2026 se hace con el motor nuevo `engine/burbujas.py`** (petición del usuario el 24-12: muy satisfactorio, que las
+bolas exploten al dividirse con sonido de pompa, animaciones mucho mejores y bolas menos pesadas). `engine/multiball.py` queda
+solo como plan B: úsalo únicamente si el nuevo falla y no sabes arreglarlo, y dilo en el resumen.
+La bola se hincha, revienta como una pompa (corona de gotas, anillo y «blop» en stereo) y salen dos que crecen con rebote; al llegar a
+la meta el aro se rompe y todas explotan en cadena. Las que están vacías por dentro se rellenan de color mientras recargan.
+
+**Cada vídeo cambia de escenario** (`ARENA`); el que más tiempo lleve sin usarse y nunca el mismo dos veces seguidas (mira
+`details.params.ARENA` en `history`; sin `ARENA` son `ring`). `reloj` tiene prioridad: altérnalo con los demás.
+- `reloj`: agujas que empujan las bolas por un canal; explota la que sale por el tubo. `molino`: aspas y dos portales, entra por el
+  azul y sale doble por el naranja (si `auto` no encuentra variante, prueba otra semilla).
+- `poly`: polígono que gira con lados de pinchos. `ring`: círculo con pinchos. `blade`: sierras. `pegs`: pivotes en órbita.
+  `pincers`: pinzas que se abren y cierran.
 ```
-ARENA=<escenario> THEME=<tema>    python3 engine/multiball.py satisfying/sNN    auto DS
-ARENA=<escenario> THEME=<otro tema> python3 engine/multiball.py satisfying/sNN/en auto $((DS+7919))
-python3 engine/multiball.py satisfying/sNN    stills es
-python3 engine/multiball.py satisfying/sNN/en stills en
-MB_NAME_ES=MULTIPLICA_NN_es.mp4 python3 engine/multiball.py satisfying/sNN    render es
-MB_NAME_EN=MULTIPLY_NN_en.mp4   python3 engine/multiball.py satisfying/sNN/en render en
+ARENA=<escenario> THEME=<tema>      python3 engine/burbujas.py satisfying/sNN    auto DS            # menos de 1 min
+ARENA=<escenario> THEME=<otro tema> python3 engine/burbujas.py satisfying/sNN/en auto $((DS+7919))
+export MB_TITLE_ES="…" MB_SUB_ES="…" MB_END1_ES="…" MB_NAME_ES=MULTIPLICA_NN_es.mp4                  # y las _EN
+python3 engine/burbujas.py satisfying/sNN    stills es      # mira out_es/review.jpg de verdad
+python3 engine/burbujas.py satisfying/sNN    render es      # unos 20 min por idioma
+python3 engine/burbujas.py satisfying/sNN/en stills en ; python3 engine/burbujas.py satisfying/sNN/en render en
 ```
-**Una simulación por idioma** (desde el 16-12): el inglés va en `satisfying/sNN/en`, con otra semilla y otro `THEME`
-(que tampoco esté entre los 3 últimos), para que los dos canales de YouTube no reciban el mismo vídeo. Mismo `ARENA`.
-Guarda en `history` los `params` de los dos (`params` y `params_en`).
-Títulos opcionales por variante (variables `MB_TITLE_ES`, `MB_SUB_ES`, `MB_END1_ES`, y `_EN`), p. ej. con el
-número final: «¿LLEGARÁ A 1000?». El número final está en `sim.json` → `params.CAP`.
+- `render` trabaja por tramos: lánzalo con `timeout` de 600 s y **repite la misma orden, con las mismas variables `MB_*`**, hasta que la
+  última línea diga `"ok": true`. Cambiar un texto o el motor obliga a repetir todos los tramos: revisa `stills` antes.
+- La meta (300, 400 o 500 bolas grandes) está en `sim.json` → `params.CAP`: el título y la descripción tienen que decir ese número.
+- El subtítulo por defecto ya explica la regla («SI TOCA LA SIERRA, EXPLOTA Y SALEN DOS»); si lo cambias, que se siga entendiendo.
+- No hay voz. El sonido (`audio.wav`) lo crea `auto`.
+**Una simulación por idioma**: el inglés en `satisfying/sNN/en`, con otra semilla y otro `THEME` (tampoco entre los 3 últimos),
+para que los dos canales de YouTube no reciban el mismo vídeo. Mismo `ARENA`. Guarda en `history` los dos (`params` y `params_en`).
 
 ### divulgacion → carpeta `divul/dNN`
 Todo el procedimiento (elegir y verificar la noticia, guion, escenas 3D, comandos, publicación e historial) está en

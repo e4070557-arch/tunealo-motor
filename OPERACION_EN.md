@@ -26,7 +26,7 @@ publicación, Buffer, estado) es **igual que en `OPERACION_EXTRA.md`**: léelo e
    revés (si no hay ninguna, `verdadmentira`). Carpeta `polls/vmNN` o `polls/qpNN` con el siguiente número de
    `counters` de ese formato. Preguntas y afirmaciones nuevas: ninguna puede estar en el historial de ningún poll
    (de ningún `slot` ni idioma). `output_name` `TRUEORFALSE_NN_en.mp4` / `WOULDYOURATHER_NN_en.mp4`.
-4. **18:00 — multiball:** carpeta `satisfying/sNN` (siguiente número de `counters.multiball`), solo `auto` + `stills en`
+4. **18:00 — multiball** (motor nuevo `engine/burbujas.py`, ver `OPERACION_EXTRA.md`)**:** carpeta `satisfying/sNN` (siguiente número de `counters.multiball`), solo `auto` + `stills en`
    + `render en` (`MB_NAME_EN=MULTIPLY_NN_en.mp4`). `ARENA` distinto del último multiball de **cualquier** `slot`,
    `THEME` que no esté entre los 3 últimos, título y subtítulo nuevos (`MB_TITLE_EN`, `MB_SUB_EN`).
 5. **Programación:** Buffer, solo el canal de YouTube YouDecide, a las 13:00 y a las 18:00 de hoy (Europe/Madrid).

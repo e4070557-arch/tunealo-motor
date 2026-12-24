@@ -42,3 +42,7 @@ motor3d/node_modules/
 out3d_*/
 motor3d/node_modules/
 examples/*/*.mp4
+
+satisfying/**/audio.wav
+satisfying/**/events.txt
+satisfying/**/*_tmp.mp4
