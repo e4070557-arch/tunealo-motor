@@ -167,7 +167,7 @@ cada vídeo cambia **aspecto, gancho y sonido**:
     pregunta pueden repetir literalmente las de otro poll.
   - `intro.layout` (composición de la intro: `cards` tarjetas A/B giradas, `stack` texto arriba + emoji gigante +
     tarjetas abajo, `split` pantalla partida en diagonal con los colores A/B, `spotlight` escenario oscuro con foco
-    y texto que se escribe solo, `rings` anillos A/B concéntricos alrededor del emoji, desde el 19-12; `bands` dos franjas horizontales A arriba y B abajo con el texto grande entre ellas, desde el 23-12) + `theme`: la pareja no puede repetir la de ninguno de los 7 polls anteriores. Elige
+    y texto que se escribe solo, `rings` anillos A/B concéntricos alrededor del emoji, desde el 19-12; `bands` dos franjas horizontales A arriba y B abajo con el texto grande entre ellas, desde el 23-12; `burst` rayos A/B girando con el emoji en un disco y el texto en una tira inclinada, desde el 25-12) + `theme`: la pareja no puede repetir la de ninguno de los 7 polls anteriores. Elige
     el `layout` que más tiempo lleve sin usarse (los polls sin `layout` son `cards`) y ponlo igual en los dos specs.
   - `stills` imprime `opening_ok`: compara los primeros 3 s con los de todos los polls anteriores
     (`opening_LANG.npy`, diferencia mínima 0,10). Si sale `false`, cambia `layout`, `theme`, `intro.emoji` o los

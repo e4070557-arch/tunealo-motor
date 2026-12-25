@@ -458,6 +458,8 @@ class Shot:
     def b_number(self):
         sp = self.sp
         self.hero = Hero(self.sc, sp["obj"], sp.get("size", 2.4), sp.get("tint")) if sp.get("obj") else None
+        # swarm: N copias pequeñas del objeto detrás (grupos de animales, etc.)
+        self.swarm = [Hero(self.sc, sp["obj"], sp.get("size", 2.4) * 0.62, sp.get("tint")) for _ in range(min(24, sp.get("swarm", 0)))] if sp.get("obj") else []
         self.bars = []
         for k, v in enumerate(sp.get("bars", [])):
             col = tuple(v_ / 255 for v_ in X.acc) if k == len(sp["bars"]) - 1 else (0.75, 0.77, 0.82)
@@ -507,6 +509,8 @@ class Shot:
         y = lift_y(h, info)
         spin = self.sp.get("anim", "spin") if spin is None else spin
         yaw = 0.35 * u if spin == "spin" else 0.15 * math.sin(u * 0.6)
+        if h.name in P3.FLAT:       # pantallas: nunca enseñan el canto ni la parte de atrás
+            yaw = 0.5 + 0.22 * math.sin(u * 0.7)
         bob = 0.08 * h.size * math.sin(u * 1.6) if (h.float or info.get("float")) else 0.0
         e = 1.0
         if intro == "rise":
@@ -523,10 +527,11 @@ class Shot:
         h = self.hero
         y = self._hero_anim(h, u, intro="none")
         ctr = (0, y + h.h * 0.55, 0)
-        dist = max(h.size * 2.6, 3.0)
+        dist = max(h.size * 2.6, 3.0) * self.sp.get("dist", 1.0)
         cam = cam_for("hook", u + 1.2, D + 1.2, ctr, dist, h.size * 0.35, X.seed, self.var)
         p = 0.5 + 0.5 * math.sin(u * 3)
-        self.sc.points.append(((h.size * 0.8, y + h.h + 1.0, h.size * 1.2), (1.0, 0.85, 0.6), (4 + 3 * p) if self.info.get('dark') else (8 + 6 * p), h.size * 2))
+        if not self.info.get("nolight"):
+            self.sc.points.append(((h.size * 0.8, y + h.h + 1.0, h.size * 1.2), (1.0, 0.85, 0.6), (4 + 3 * p) if self.info.get('dark') else (8 + 6 * p), h.size * 2))
         sp = self.sp
         tt = self.labels_at(1)[0] if sp.get("tag") else None
 
@@ -546,7 +551,7 @@ class Shot:
         h = self.hero
         y = self._hero_anim(h, u)
         ctr = (0, y + h.h * 0.5, 0)
-        dist = max(h.size * 2.5, 3.0)
+        dist = max(h.size * 2.5, 3.0) * self.sp.get("dist", 1.0)
         cam = cam_for(self.kind, u, D, ctr, dist, h.size * 0.45, X.seed + self.i, self.var)
         if self.info.get("dark"):
             self.sc.points.append(((h.size, y + h.h + 1.5, h.size * 1.5), (1.0, 0.92, 0.78), 8, h.size * 2.5))
@@ -661,6 +666,12 @@ class Shot:
         sp = self.sp
         if self.hero:
             self._hero_anim(self.hero, u, x=0, z=-1.0 if self.bars else 0)
+        for k, h in enumerate(self.swarm):
+            g = 0.6180339 * (k + 1) % 1
+            e = eback(clamp((u - 0.4 - 0.12 * k) / 0.5))
+            x = -3.6 + 7.2 * ((k * 0.381966 + 0.2) % 1) + 0.35 * (u - 2) * (0.6 + g)
+            y = -0.9 + 3.6 * g + 0.10 * math.sin(u * 1.4 + k * 2)
+            h.at(x, y, -1.6 - 5.5 * ((k * 0.7548776 + 0.1) % 1), 0.10 + 0.12 * math.sin(u * 2.2 + k * 1.7), max(e, 1e-3))
         bars = sp.get("bars", [])
         n = len(bars)
         if n:
@@ -741,14 +752,14 @@ class Shot:
         who = sp.get("who") or ["cientifica"]
         if self.hero:
             self.table.model = np.eye(4, dtype=np.float32)
-            self.hero.at(0, 1.06, 0, 0.3 * u, 1.0)
+            self.hero.at(0, 1.06, 0, 0.18 * math.sin(u * 0.7) if self.hero.name in P3.FLAT else 0.3 * u, 1.0)
         happy = t > self.start + D * 0.55
         xs = [-1.55, 1.55] if len(who) > 1 else [-1.5]
         for k, (w_, x) in enumerate(zip(who[:2], xs)):
             expr = "happy" if happy else ("thinking" if k == 0 else "neutral")
             pose = "point" if (k == 0 and not happy) else ("cheer" if happy and k == 1 else "stand")
             self.sc.bill(person_spr(w_, pose, expr), (x, 0.02, 0.3), 1.85)
-        cam = cam_for("people", u, D, (0, 1.4, 0), 7.5, 0.9, X.seed + self.i, self.var)
+        cam = cam_for("people", u, D, (0, 1.4, 0), 7.5 * sp.get("dist", 1.0), 0.9, X.seed + self.i, self.var)
 
         def ov(img):
             r = A(t, self.start + 0.3, None, "up", d=0.45)

@@ -4,8 +4,8 @@
   "multiball": 15,
   "queprefieres": 10,
   "verdadmentira": 6,
-  "qc": 8,
-  "divulgacion": 2
+  "qc": 9,
+  "divulgacion": 3
  },
  "history": [
   {
@@ -2427,6 +2427,152 @@
     "duration_en": 62.5
    },
    "notes": "ARENA reloj (prioridad; el anterior fue blade, s14). ES: 2 agujas, CAP 800, space. EN: 1 aguja, CAP 500, candy."
+  },
+  {
+   "date": "2026-12-25",
+   "slot": "15:30",
+   "format": "qc",
+   "folder": "polls/qc09",
+   "nn": 9,
+   "theme": "ocean",
+   "layout": "burst",
+   "titles": {
+    "es": "¿Siesta o sobremesa? 🍗"
+   },
+   "hooks": {
+    "es": {
+     "title": "DESPUÉS DEL ATRACÓN",
+     "big": "¿Y AHORA QUÉ?",
+     "small": "COMIDA DE NAVIDAD",
+     "emoji": "🍗"
+    }
+   },
+   "urls": {
+    "es": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/polls/QPCORTO_09_es.mp4"
+   },
+   "buffer_ids": [
+    "6b2e2f761190b2fe848430e0"
+   ],
+   "buffer_due": {
+    "tiktok_es": "15:30"
+   },
+   "details": {
+    "theme": "ocean",
+    "layout": "burst",
+    "intro": {
+     "say": "Mesa llena, barriga llena. ¿Y ahora qué?"
+    },
+    "questions": [
+     "después de comer: siesta en el sofá o sobremesa hasta la cena"
+    ],
+    "questions_full_es": [
+     "Después de comer: ¿siesta en el sofá… o sobremesa hasta la cena?"
+    ],
+    "pa": [
+     48
+    ],
+    "duration": {
+     "es": 17.84
+    },
+    "voice": "M5"
+   },
+   "notes": "Layout nuevo 'burst' (rayos A/B girando, emoji en disco blanco y texto en tira inclinada): de los 6 anteriores solo pasaban bands/candy y rings/candy. burst/ocean: mín. 0,197 vs qc02."
+  },
+  {
+   "date": "2026-12-25",
+   "slot": "21:00",
+   "format": "divulgacion",
+   "folder": "divul/d03",
+   "nn": 3,
+   "accent": "turquesa",
+   "titles": {
+    "es": "Encuentran vivo en YouTube a uno de los tiburones más raros del mundo 🦈 #shorts",
+    "en": ""
+   },
+   "urls": {
+    "es": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/divul/DIVULGA_03_es.mp4",
+    "en": ""
+   },
+   "buffer_ids": [
+    "6b2e30ce1444d0e1aa3922b8",
+    "6b2e30cf1444d0e1aa3923d7"
+   ],
+   "buffer_due": {
+    "tiktok_es": "21:00",
+    "youtube_es": "23:35"
+   },
+   "details": {
+    "topic": "Tiburón de puntas negras de dientes lisos (Carcharhinus leiodon), visto vivo por primera vez por la ciencia gracias a vídeos de YouTube e Instagram grabados en Omán y Kuwait",
+    "sources": [
+     "https://theconversation.com/one-of-the-worlds-rarest-sharks-rediscovered-on-youtube-after-a-100-year-mystery-299166",
+     "https://www.eldebate.com/ciencia/20261224/cientifico-encuentra-gracias-youtube-especie-desaparecida-durante-100-anos_495038.html",
+     "https://www.tiempo.com/noticias/ciencia/un-raro-tiburon-llevaba-100-anos-desaparecido-para-la-ciencia-hasta-que-un-cientifico-lo-ha-encontrado-vivo-en-youtube.html",
+     "https://www.elespectador.com/ambiente/un-tiburon-casi-desconocido-para-la-ciencia-reaparece-en-youtube-tras-un-siglo-de-misterio/",
+     "https://fstoppers.com/nature/scientist-found-one-worlds-rarest-sharks-alive-youtube-fishing-video-906098"
+    ],
+    "hook": "Un tiburón rarísimo apareció en YouTube.",
+    "scenes": [
+     {
+      "kind": "hook",
+      "world": "fondo",
+      "obj": "shark"
+     },
+     {
+      "kind": "timeline",
+      "world": "desierto",
+      "obj": null
+     },
+     {
+      "kind": "number",
+      "world": "museo",
+      "obj": "shark"
+     },
+     {
+      "kind": "people",
+      "world": "lab",
+      "obj": "video"
+     },
+     {
+      "kind": "object",
+      "world": "playa",
+      "obj": "video"
+     },
+     {
+      "kind": "object",
+      "world": "fondo",
+      "obj": "shark"
+     },
+     {
+      "kind": "number",
+      "world": "fondo",
+      "obj": "shark"
+     },
+     {
+      "kind": "object",
+      "world": "fondo",
+      "obj": "coral"
+     },
+     {
+      "kind": "question",
+      "world": "noche",
+      "obj": "video"
+     }
+    ],
+    "new_objects": [
+     "shark",
+     "video",
+     "coral"
+    ],
+    "new_worlds": [
+     "fondo",
+     "playa"
+    ],
+    "duration": {
+     "es": 69.35
+    },
+    "voice": "M5"
+   },
+   "notes": "Solo ES: el hueco EN lo ocupa Liftoff (25-27 dic). Estudio publicado el 11-12 y artículo del autor el 16-12; la prensa española lo cubrió el 23 y 24-12. La noticia del Gran Telescopio Canarias (GTCAO/GRANCAIN, anunciada el 16-12) quedó descartada por fecha."
   }
  ]
 }

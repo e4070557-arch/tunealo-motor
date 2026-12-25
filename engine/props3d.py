@@ -840,7 +840,73 @@ def m_hut(c):
     return [P(m)]
 
 
-MODELS = dict(pig=m_pig, hut=m_hut, dino=m_dino, trex=m_trex, skeleton=m_skeleton, bone=m_bone, skull=m_skull, ammonite=m_ammonite,
+def m_shark(c):
+    """Tiburón de puntas negras: cuerpo amarillo verdoso, vientre claro, puntas de las aletas negras y banda oscura en la cola."""
+    col = c or (0.60, 0.62, 0.42); belly = (0.93, 0.92, 0.82); blk = (0.07, 0.07, 0.08)
+    xs = np.linspace(0, 1, 26)
+    prof = [0.06, 0.26, 0.42, 0.55, 0.64, 0.70, 0.74, 0.76, 0.77, 0.76, 0.74, 0.71, 0.67, 0.62, 0.57, 0.51, 0.46, 0.40, 0.35, 0.30, 0.26, 0.22, 0.19, 0.17, 0.15, 0.13]
+    pts = [(3.4 - 6.6 * x, 1.6 + 0.10 * math.sin(x * 3.0), 0) for x in xs]
+    m = M(tube(pts, np.array(prof), col, 18), S(1, 1, 0.86))
+    pb = [(p[0], p[1] - 0.13 * r / 0.77 - 0.02, 0) for p, r in zip(pts, prof)]
+    m += M(tube(pb[1:], np.array(prof[1:]) * 0.93, belly, 18), S(1, 1, 0.84))
+    def fin(a, b, tip, tcol=blk, k=0.62):
+        """Aleta triangular gruesa a-b-tip con la punta de otro color."""
+        a, b, tip = (np.array(v, float) for v in (a, b, tip))
+        p, q = a + (tip - a) * k, b + (tip - b) * k
+        nn = np.cross(b - a, tip - a); nn = nn / (np.linalg.norm(nn) or 1) * 0.035
+        out = None
+        for sg in (1, -1):
+            for poly, co in (([a, b, q, p], col), ([p, q, tip], tcol)):
+                v = [tuple(w + nn * sg) for w in poly]
+                f = poly_flat(v, co) + poly_flat(v[::-1], co)
+                out = f if out is None else out + f
+        return out
+    m += fin((0.9, 2.25, 0), (-0.55, 2.2, 0), (-0.65, 3.35, 0))                     # dorsal
+    m += fin((-1.75, 2.0, 0), (-2.2, 1.95, 0), (-2.35, 2.35, 0))                    # segunda dorsal
+    m += fin((-1.7, 1.25, 0), (-2.2, 1.35, 0), (-2.35, 0.95, 0))                    # anal
+    for s in (-1, 1):
+        m += fin((1.35, 1.25, s * 0.5), (0.45, 1.25, s * 0.55), (0.0, 0.62, s * 1.95))   # pectorales
+        m += fin((-0.75, 1.1, s * 0.3), (-1.25, 1.15, s * 0.3), (-1.45, 0.8, s * 0.72))  # pélvicas
+        m += M(sphere(0.085, (0.95, 0.93, 0.8)), T(2.62, 1.78, s * 0.42)) + M(sphere(0.055, blk), T(2.66, 1.79, s * 0.475))
+        for g in range(5):                                                              # branquias
+            x = 1.75 - 0.13 * g
+            m += M(box((0.03, 0.42, 0.03), (0.30, 0.31, 0.22)), T(x, 1.62, s * (0.585 + 0.012 * g)), RX(-s * 0.1), RZ(0.15))
+    m += fin((-2.95, 1.75, 0), (-3.3, 1.5, 0), (-4.55, 3.0, 0), col, 0.6)              # cola, lóbulo superior
+    m += fin((-3.1, 1.83, 0), (-3.3, 1.62, 0), (-4.62, 3.06, 0), blk, 0.05).transformed(chain(T(0.03, 0.04, 0), T(-3.1, 1.83, 0), S(1, 1, 1.6), T(3.1, -1.83, 0)))
+    m += fin((-3.05, 1.6, 0), (-3.35, 1.7, 0), (-3.95, 0.75, 0))                    # cola, lóbulo inferior
+    return [P(m, 0.04)]
+
+
+def m_video(c):
+    """Móvil en horizontal reproduciendo un vídeo del mar (botón de reproducir genérico)."""
+    m = box((4.2, 2.3, 0.2), (0.10, 0.10, 0.13), (0, 1.15, 0))
+    scr = box((3.9, 2.05, 0.02), c or (0.10, 0.42, 0.62), (0, 1.15, 0.11))
+    sand = box((3.9, 0.45, 0.02), (0.86, 0.74, 0.50), (0, 0.35, 0.115))
+    sh = M(model("shark")[0][0][0], T(-0.95, 0.72, 0.16), S(1.9, 1.9, 0.05))
+    tri = [(-0.32, 1.6, 0.26), (-0.32, 0.7, 0.26), (0.5, 1.15, 0.26)]
+    disc = M(cylinder(0.78, 0.04, (0.95, 0.25, 0.2), 32), T(0, 1.15, 0.2), RX(math.pi / 2))
+    play = poly_flat(tri, (1, 1, 1)) + poly_flat(tri[::-1], (1, 1, 1))
+    bar = box((3.5, 0.07, 0.02), (0.75, 0.75, 0.75), (0, 0.3, 0.14)) + box((1.4, 0.09, 0.02), (0.95, 0.2, 0.15), (-1.05, 0.3, 0.15))
+    return [P(m), P(scr + sand, 0.7), P(sh, 0.4), P(disc + play + bar, 0.85)]
+
+
+def m_coral(c):
+    """Coral ramificado con base de roca."""
+    rs = random.Random(5); col = c or (0.98, 0.42, 0.42)
+    m = M(rock(0.8, (0.50, 0.46, 0.44), 4, 0.25, 10, 7), T(0, 0.15, 0), S(1.2, 0.5, 1.0))
+    def br(p, a, b, L, r, d):
+        q = (p[0] + L * math.sin(a) * math.cos(b), p[1] + L * math.cos(a), p[2] + L * math.sin(a) * math.sin(b))
+        o = tube([p, tuple((p[i] + q[i]) / 2 for i in range(3)), q], np.array([r, r * 0.9, r * 0.78]), col, 8) + M(sphere(r * 0.8, tuple(min(1, v * 1.15) for v in col), 8, 6), T(*q))
+        if d:
+            for k in range(3 if d > 1 else 2):
+                o += br(q, a * 0.55 + rs.uniform(0.25, 0.6), b + 2.1 * k + rs.uniform(-0.4, 0.4), L * rs.uniform(0.62, 0.8), r * 0.72, d - 1)
+        return o
+    for k in range(5):
+        m += br((0.3 * math.cos(k * 1.26), 0.35, 0.3 * math.sin(k * 1.26)), 0.25 + 0.1 * (k % 3), k * 1.26, 0.85, 0.15, 2)
+    return [P(m, 0.08)]
+
+
+MODELS = dict(shark=m_shark, video=m_video, coral=m_coral, pig=m_pig, hut=m_hut, dino=m_dino, trex=m_trex, skeleton=m_skeleton, bone=m_bone, skull=m_skull, ammonite=m_ammonite,
               planet=m_planet, earth=m_earth, moon=m_moon, sun=m_sun, asteroid=m_asteroid, rocket=m_rocket,
               satellite=m_satellite, telescope=m_telescope, blackhole=m_blackhole, virus=m_virus, cell=m_cell,
               dna=m_dna, brain=m_brain, heart=m_heart, pill=m_pill, flask=m_flask, microscope=m_microscope,
@@ -851,7 +917,10 @@ MODELS = dict(pig=m_pig, hut=m_hut, dino=m_dino, trex=m_trex, skeleton=m_skeleto
               gem=m_gem, book=m_book, pyramid=m_pyramid, trophy=m_trophy, drop=m_drop, cloud=m_cloud, atom=m_atom,
               bulb=m_bulb, pin=m_pin, pedestal=m_pedestal)
 # objetos que flotan (se centran en su altura en lugar de apoyarse en el suelo)
-FLOAT = {"planet", "earth", "moon", "sun", "asteroid", "satellite", "blackhole", "virus", "cell", "atom", "dna", "brain", "heart", "cloud"}
+FLOAT = {"planet", "earth", "moon", "sun", "asteroid", "satellite", "blackhole", "virus", "cell", "atom", "dna", "brain", "heart", "cloud", "shark"}
+
+# objetos planos (pantallas): la cámara siempre los ve de frente
+FLAT = {"video"}
 
 _MC = {}
 
@@ -1098,7 +1167,56 @@ def w_cueva():
     return parts, env, dict(dark=True)
 
 
-WORLDS = dict(campo=w_campo, desierto=w_desierto, museo=w_museo, lab=w_lab, espacio=w_espacio, mar=w_mar,
+def w_fondo():
+    """Fondo marino: arena, rocas, corales y algas con el agua azul alrededor."""
+    rs = random.Random(21)
+    def h(x, z):
+        r = math.hypot(x, z)
+        return 0.16 * math.sin(x * 0.7 + 0.5 * math.sin(z * 0.4)) * math.cos(z * 0.5) + max(0, r - 24) * 0.10 * (1 + math.sin(x * 0.2))
+    parts = [(terrain(160, 160, 60, h, lambda x, z, y: (0.72 + 0.1 * y, 0.68 + 0.1 * y, 0.50 + 0.08 * y)), {})]
+    rk = None
+    for k, (x, z) in enumerate(_scatter(rs, 16, 9, 26)):
+        q = M(rock(rs.uniform(0.6, 2.0), (0.34, 0.42, 0.44), k + 2, 0.28, 9, 6), T(x, 0.1, z))
+        rk = q if rk is None else rk + q
+    cols = ((0.98, 0.42, 0.42), (0.98, 0.62, 0.25), (0.75, 0.42, 0.85), (0.95, 0.55, 0.72))
+    for k, (x, z) in enumerate(_scatter(rs, 14, 6.5, 16)):
+        rk += M(m_coral(cols[k % 4])[0][0], T(x, 0, z), RY(k * 1.7), S(rs.uniform(0.45, 0.85)))
+    for k, (x, z) in enumerate(_scatter(rs, 18, 7, 18)):
+        L = rs.uniform(2.0, 4.5)
+        rk += M(tube(bezier((0, 0, 0), (0.5, L * 0.5, 0.2), (-0.3, L, 0.1), 7), np.linspace(0.13, 0.03, 7), (0.16, 0.50, 0.34), 5), T(x, 0, z), RY(k * 0.9))
+    parts.append((rk, {}))
+    bb = None
+    for _ in range(60):
+        x, z = rs.uniform(-12, 12), rs.uniform(-16, 1)
+        q = M(sphere(rs.uniform(0.03, 0.09), (0.85, 0.97, 1.0), 6, 5), T(x, rs.uniform(0.5, 9), z))
+        bb = q if bb is None else bb + q
+    parts.append((bb, dict(emissive=0.6, alpha=0.5, cast=False)))
+    env = lambda sc: _sky(sc, (0.20, 0.66, 0.84), (0.03, 0.26, 0.48), (-0.25, -1.0, -0.35), (0.95, 1.10, 1.05),
+                          (0.42, 0.68, 0.82), (0.22, 0.34, 0.38), (0.06, 0.38, 0.58), 0.034)
+    return parts, env, dict(dark=False, nolight=True)
+
+
+def w_playa():
+    """Playa: arena delante y el mar detrás."""
+    def h(x, z):
+        return 0.10 * math.sin(x * 0.5) * math.cos(z * 0.6) + (-0.06 * (abs(z + 6)) if z < -6 else 0.0)
+    rs = random.Random(17)
+    parts = [(terrain(160, 120, 60, h, lambda x, z, y: (0.92, 0.80, 0.56) if z > -7 else (0.74, 0.64, 0.46)), {})]
+    parts.append((box((400, 0.1, 200), (0.10, 0.52, 0.68), (0, -0.28, -108)), {}))
+    parts.append((box((400, 0.06, 0.5), (0.97, 0.99, 1.0), (0, -0.18, -8.4)) + box((400, 0.06, 0.25), (0.90, 0.97, 1.0), (0, -0.2, -11.5)), dict(emissive=0.3, cast=False)))
+    rk = None
+    for k, (x, z) in enumerate(((-9, -7), (-12, -10), (11, -9), (14, -6), (-16, -4))):
+        q = M(rock(rs.uniform(1.2, 2.6), (0.62, 0.52, 0.42), k + 5, 0.28, 10, 7), T(x, 0, z))
+        rk = q if rk is None else rk + q
+    for x, z in ((-50, -90), (10, -110), (60, -95)):
+        rk += M(rock(16, (0.66, 0.56, 0.48), int(abs(x)) + 1, 0.3, 12, 8), T(x, -3, z), S(1.6, 0.8, 1))
+    parts.append((rk, {}))
+    env = lambda sc: _sky(sc, (0.26, 0.60, 0.92), (0.98, 0.93, 0.82), (-0.5, -0.85, -0.45), (1.18, 1.08, 0.92),
+                          (0.52, 0.64, 0.80), (0.46, 0.40, 0.28), (0.86, 0.91, 0.95), 0.004)
+    return parts, env, dict(dark=False)
+
+
+WORLDS = dict(fondo=w_fondo, playa=w_playa, campo=w_campo, desierto=w_desierto, museo=w_museo, lab=w_lab, espacio=w_espacio, mar=w_mar,
               ciudad=w_ciudad, nieve=w_nieve, noche=w_noche, cueva=w_cueva)
 _WC = {}
 

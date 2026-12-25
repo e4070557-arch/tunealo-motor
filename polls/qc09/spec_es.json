@@ -1,0 +1,31 @@
+{
+ "lang": "es", "voice": "M5", "kokoro_lang": "es", "speed": 1.0,
+ "theme": "ocean",
+ "output_name": "QPCORTO_09_es.mp4",
+ "title": "DESPUÉS DEL ATRACÓN",
+ "q_label": "SOLO UNA",
+ "or": "O",
+ "fake_note": "*encuesta ficticia",
+ "intro": {
+  "say": "Mesa llena, barriga llena. ¿Y ahora qué?",
+  "cap": "MESA LLENA, BARRIGA LLENA. ¿Y AHORA QUÉ?",
+  "big": "¿Y AHORA QUÉ?",
+  "small": "COMIDA DE NAVIDAD",
+  "emoji": "🍗",
+  "layout": "burst"
+ },
+ "questions": [
+  {
+   "q": "Después de comer: ¿siesta en el sofá… o sobremesa hasta la cena?",
+   "A": {"emoji": "😴", "label": "SIESTA", "sub": "EN EL SOFÁ"},
+   "B": {"emoji": "☕", "label": "SOBREMESA", "sub": "HASTA LA CENA"},
+   "pa": 48,
+   "r_say": "Cincuenta y dos por ciento: sobremesa. La siesta pierde por muy poco.",
+   "r_cap": "52%: SOBREMESA."
+  }
+ ],
+ "outro": [{"say": "¿Tú de qué equipo eres? Escribe A o B.", "cap": "¿TÚ DE QUÉ EQUIPO ERES? ESCRIBE A O B."}],
+ "end_big": "¿A O B?",
+ "end_cta": "¡DEFIENDE TU BANDO!",
+ "end_follow": "TÚ DECIDES"
+}

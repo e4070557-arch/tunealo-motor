@@ -65,16 +65,20 @@ escena), `world`, `cam` (opcional), `tint` (opcional, color [r,g,b] 0-1 del obje
 | `timeline` | 2-4 hitos con fecha, la cámara avanza | `points` [{`when`, `label`, `obj`}], `title` |
 | `question` | objeto + pregunta + 2-3 opciones + «COMÉNTALO ABAJO» | `obj`, `big`, `options`, `cta` |
 
-**Mundos** (`world`): campo, desierto, museo, lab, espacio, mar, ciudad, nieve, noche, cueva. Usa 3-5 distintos por
+**Mundos** (`world`): campo, desierto, museo, lab, espacio, mar, ciudad, nieve, noche, cueva, fondo (fondo marino), playa. Usa 3-5 distintos por
 vídeo y que cuadren con la historia (fósiles: desierto/cueva/museo/lab; espacio: espacio/noche; océano: mar…).
 
 **Objetos** (`obj`): dino (saurópodo), trex, skeleton, bone, skull, ammonite, mammoth, planet, earth, moon, sun,
 asteroid, rocket, satellite, telescope, blackhole, virus, cell, dna, brain, heart, pill, flask, microscope, robot,
 chip, battery, solar, turbine, phone, tree, mountain, volcano, iceberg, whale, fish, bug, car, train, plane, ship,
 bus, building, house, tower, coin, chest, amphora, gem, book, pyramid, trophy, drop, cloud, atom, bulb,
-pig (figurita de cerdito, blanca), hut (cabaña de madera con tejado de paja; añadidos el 21-12).
+pig (figurita de cerdito, blanca), hut (cabaña de madera con tejado de paja; añadidos el 21-12), shark (tiburón de puntas negras), video (pantalla con botón de reproducir, siempre de frente),
+coral (añadidos el 25-12).
 `python3 engine/divul.py - - catalog` los pinta todos en `/tmp/divul_catalog.jpg`. Elige el que mejor represente
 cada escena; si ninguno encaja, usa uno genérico del tema (flask, microscope, book, earth) y apóyate en las etiquetas.
+
+**Extras** (desde el 25-12): `dist` (hook, object, question, people) aleja la cámara si el objeto se corta (1.2-1.8);
+`swarm` en `number` añade N copias pequeñas del objeto detrás (grupos de animales).
 
 **Cámara** (`cam`, opcional; si no, se elige sola): orbit, push, crane, pull, low, top, drift.
 

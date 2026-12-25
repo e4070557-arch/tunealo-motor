@@ -1,0 +1,150 @@
+{
+ "format": "divulgacion",
+ "episode": 3,
+ "output_name": "DIVULGA_03_es.mp4",
+ "voice": "M5",
+ "kokoro_lang": "es",
+ "topic": "Tiburón de puntas negras de dientes lisos (Carcharhinus leiodon), visto vivo por primera vez por la ciencia gracias a vídeos de YouTube e Instagram grabados en Omán y Kuwait",
+ "kicker": "Ciencia · Océanos",
+ "source": "Fuente: The Conversation · Universidad de Bangor",
+ "sources": [
+  "https://theconversation.com/one-of-the-worlds-rarest-sharks-rediscovered-on-youtube-after-a-100-year-mystery-299166",
+  "https://www.eldebate.com/ciencia/20261224/cientifico-encuentra-gracias-youtube-especie-desaparecida-durante-100-anos_495038.html",
+  "https://www.tiempo.com/noticias/ciencia/un-raro-tiburon-llevaba-100-anos-desaparecido-para-la-ciencia-hasta-que-un-cientifico-lo-ha-encontrado-vivo-en-youtube.html",
+  "https://www.elespectador.com/ambiente/un-tiburon-casi-desconocido-para-la-ciencia-reaparece-en-youtube-tras-un-siglo-de-misterio/",
+  "https://fstoppers.com/nature/scientist-found-one-worlds-rarest-sharks-alive-youtube-fishing-video-906098"
+ ],
+ "accent": "turquesa",
+ "scenes": [
+  {
+   "kind": "hook",
+   "say": "Un tiburón rarísimo apareció en YouTube. Hasta entonces, ningún científico lo había visto vivo.",
+   "world": "fondo",
+   "obj": "shark",
+   "size": 3.4,
+   "big": "UN TIBURÓN RARÍSIMO\nEN *YOUTUBE*",
+   "tag": "Nunca visto vivo por la ciencia",
+   "cam": "orbit",
+   "anim": "still",
+   "dist": 1.2
+  },
+  {
+   "kind": "timeline",
+   "say": "El primero se recogió en el sur de Arabia, en mil novecientos dos. En dos mil ocho reapareció en Kuwait, a unos dos mil quinientos kilómetros, en un mercado de pescado.",
+   "world": "desierto",
+   "title": "UN SIGLO DE *MISTERIO*",
+   "points": [
+    {
+     "when": "1902",
+     "label": "SUR DE ARABIA",
+     "obj": "shark",
+     "size": 2.4
+    },
+    {
+     "when": "2008",
+     "label": "MERCADO DE KUWAIT",
+     "obj": "shark",
+     "size": 2.4,
+     "tint": [
+      0.52,
+      0.58,
+      0.62
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "number",
+   "say": "Se conocían unos cincuenta ejemplares. Y todos estaban muertos.",
+   "world": "museo",
+   "value": "UNOS 50",
+   "sub": "ejemplares… todos muertos",
+   "obj": "shark",
+   "size": 3.0
+  },
+  {
+   "kind": "people",
+   "say": "Así que un investigador de la Universidad de Bangor, en Gales, se puso a buscarlo en vídeos de internet.",
+   "world": "lab",
+   "who": [
+    "cientifico"
+   ],
+   "quote": "LO BUSCÓ EN VÍDEOS\nDE INTERNET",
+   "attrib": "Universidad de Bangor (Gales)",
+   "obj": "video",
+   "size": 2.0,
+   "dist": 1.4,
+   "cam": "push"
+  },
+  {
+   "kind": "object",
+   "say": "Y allí estaba. Un pescador aficionado lo había grabado en una playa de Omán, antes de devolverlo vivo al mar.",
+   "world": "playa",
+   "obj": "video",
+   "size": 3.0,
+   "title": "GRABADO EN *OMÁN*",
+   "labels": [
+    "PESCADOR AFICIONADO",
+    "DEVUELTO VIVO AL MAR"
+   ],
+   "anim": "still",
+   "dist": 1.25
+  },
+  {
+   "kind": "object",
+   "say": "Lo reconoció fotograma a fotograma: puntas negras en todas las aletas, una banda oscura en la cola y un tono amarillo verdoso.",
+   "world": "fondo",
+   "obj": "shark",
+   "size": 3.2,
+   "title": "ASÍ LO *RECONOCIÓ*",
+   "labels": [
+    "PUNTAS NEGRAS",
+    "BANDA EN LA COLA",
+    "TONO AMARILLO VERDOSO"
+   ],
+   "anim": "still",
+   "cam": "orbit",
+   "dist": 1.2
+  },
+  {
+   "kind": "number",
+   "say": "Después encontró más vídeos, en Omán y en Kuwait, con grupos de hasta veinte tiburones.",
+   "world": "fondo",
+   "value": "HASTA 20",
+   "sub": "tiburones juntos",
+   "obj": "shark",
+   "size": 2.4,
+   "swarm": 19
+  },
+  {
+   "kind": "object",
+   "say": "¿Por qué importa? Porque está en peligro de extinción, y saber dónde vive puede ayudar a protegerlo de la pesca.",
+   "world": "fondo",
+   "obj": "coral",
+   "size": 2.6,
+   "title": "¿POR QUÉ *IMPORTA*?",
+   "labels": [
+    "EN PELIGRO DE EXTINCIÓN",
+    "SABER DÓNDE VIVE",
+    "PROTEGERLO MEJOR"
+   ],
+   "anim": "spin",
+   "dist": 1.8
+  },
+  {
+   "kind": "question",
+   "say": "¿Dónde crees que se esconde el próximo animal perdido? ¿En el mar, en la selva o en la montaña? Te leo en comentarios.",
+   "world": "noche",
+   "obj": "video",
+   "size": 3.0,
+   "big": "¿DÓNDE ESTÁ\nEL *PRÓXIMO*?",
+   "options": [
+    "MAR",
+    "SELVA",
+    "MONTAÑA"
+   ],
+   "cta": "COMÉNTALO ABAJO",
+   "dist": 1.55
+  }
+ ]
+}

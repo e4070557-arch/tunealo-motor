@@ -1,0 +1,41 @@
+{
+ "segments": [
+  {
+   "kind": "intro",
+   "say": "Mesa llena, barriga llena. ¿Y ahora qué?",
+   "cap": "MESA LLENA, BARRIGA LLENA. ¿Y AHORA QUÉ?",
+   "gap": 0.6,
+   "start": 0.0,
+   "end": 1.96
+  },
+  {
+   "kind": "q",
+   "n": 0,
+   "say": "Después de comer: ¿siesta en el sofá… o sobremesa hasta la cena?",
+   "cap": "DESPUÉS DE COMER: ¿SIESTA EN EL SOFÁ… O SOBREMESA HASTA LA CENA?",
+   "gap": 2.8,
+   "start": 2.56,
+   "end": 6.848
+  },
+  {
+   "kind": "r",
+   "n": 0,
+   "say": "Cincuenta y dos por ciento: sobremesa. La siesta pierde por muy poco.",
+   "cap": "52%: SOBREMESA.",
+   "gap": 0.75,
+   "start": 9.648,
+   "end": 14.346
+  },
+  {
+   "kind": "outro",
+   "n": 0,
+   "say": "¿Tú de qué equipo eres? Escribe A o B.",
+   "cap": "¿TÚ DE QUÉ EQUIPO ERES? ESCRIBE A O B.",
+   "gap": 0.45,
+   "start": 15.096,
+   "end": 17.238
+  }
+ ],
+ "duration": 17.838,
+ "boundaries_without_pause": []
+}

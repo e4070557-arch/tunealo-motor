@@ -4,7 +4,7 @@ usage:
   python3 engine/wyr.py POLL_DIR LANG voice    # Kokoro voice + SFX -> audio_LANG.mp3 + timing_LANG.json
   python3 engine/wyr.py POLL_DIR LANG stills   # contact sheet -> POLL_DIR/out_LANG/review.jpg
   python3 engine/wyr.py POLL_DIR LANG render   # scenes + final mp4 + ffprobe check
-POLL_DIR/spec_LANG.json: title, q_label, or, fake_note, intro{say,cap,big,small,emoji,layout: cards|stack|split|spotlight|rings|bands},
+POLL_DIR/spec_LANG.json: title, q_label, or, fake_note, intro{say,cap,big,small,emoji,layout: cards|stack|split|spotlight|rings|bands|burst},
 questions[{q, A{emoji,label,sub}, B{...}, pa (percent for A), r_say, r_cap}], outro[{say,cap}], end_*.
 """
 import json, os, re, subprocess, sys
@@ -441,6 +441,42 @@ class Intro(Scene):
         paste_center(img, scaled(self.big, popk(t, SEGS[0]["start"] + 0.4, 0.35) or 0.01), W / 2, 865)
         sk = clamp((t - (SEGS[0]["start"] + 1.3)) / 0.3)
         paste_center(img, self.small, W / 2 - 50, 1130 - wob, sk)
+        return img
+
+    def f_burst(self, lt, t):
+        """Comic sunburst: rays in the A/B colours turn around the centre, the emoji on a white disc and the big text on a
+        tilted white strip that slams in below (added 25-12-2026)."""
+        img = background(t)
+        k = ease(clamp(lt / 0.5))
+        cx, cy = W / 2, 700
+        layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        d = ImageDraw.Draw(layer)
+        n, R = 16, 1500 * k
+        for i in range(n):
+            a0, a1 = 2 * np.pi * i / n + 0.28 * t, 2 * np.pi * (i + 1) / n + 0.28 * t
+            d.polygon([(cx, cy), (cx + R * np.cos(a0), cy + R * np.sin(a0)), (cx + R * np.cos(a1), cy + R * np.sin(a1))],
+                      fill=(AMBER if i % 2 == 0 else BLUE) + (225,))
+        mask = Image.new("L", (W, H), 0)
+        ImageDraw.Draw(mask).rectangle((0, 390, W, 1300), fill=255)
+        img.paste(Image.alpha_composite(img, layer), (0, 0), mask)
+        d = ImageDraw.Draw(img)
+        r = 215 * (popk(lt, 0.1, 0.4) or 0.01) + 8 * np.sin(t * 4)
+        d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=(250, 250, 252, 255), outline=(20, 20, 28, 255), width=14)
+        paste_center(img, scaled(self.think, 0.85 * (popk(lt, 0.3, 0.4) or 0.01)), cx, cy + 8 * np.sin(t * 3))
+        I = SPEC["intro"]
+        bk = popk(t, SEGS[0]["start"] + 0.35, 0.35) or 0.01
+        strip = Image.new("RGBA", (980, 210), (0, 0, 0, 0))
+        ImageDraw.Draw(strip).rounded_rectangle((8, 8, 971, 201), 34, fill=(250, 250, 252, 255), outline=(20, 20, 28, 255), width=12)
+        tl = text_layer(I["big"], fit(I["big"], 880, 130), (20, 20, 28), pad=4)
+        strip.alpha_composite(tl, (int(490 - tl.width / 2), int(105 - tl.height / 2)))
+        paste_center(img, scaled(strip.rotate(4, expand=True, resample=Image.BICUBIC), bk), W / 2, 1040)
+        sk = clamp((t - (SEGS[0]["start"] + 1.2)) / 0.3)
+        if sk > 0:
+            sm = text_layer(I["small"], fit(I["small"], 760, 58), (255, 255, 255), pad=4)
+            pl = Image.new("RGBA", (sm.width + 70, sm.height + 34), (0, 0, 0, 0))
+            ImageDraw.Draw(pl).rounded_rectangle((0, 0, pl.width - 1, pl.height - 1), 30, fill=(20, 20, 28, 255))
+            pl.alpha_composite(sm, (35, 17))
+            paste_center(img, pl, W / 2, 1215 + 20 * (1 - ease(sk)), sk)
         return img
 
     def f_spotlight(self, lt, t):
