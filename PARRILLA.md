@@ -83,6 +83,12 @@ python3 engine/episode.py tendencias/tNN en voice ; python3 tools/align_words.py
 - El TikTok inglés (@plantillasexcel.es) no está en Buffer: lo sube el usuario a mano. En los días de tendencia dale el enlace del vídeo EN y el texto.
 - No pagues nada, no conectes ni desconectes cuentas, no borres vídeos publicados y no cambies el nombre ni el perfil de los canales: eso es del usuario.
 
+## Si TikTok frena los vídeos
+Lo normal en TikTok TuDecides son 700-790 visitas. Un vídeo por debajo de 100 no lo ha rechazado el público: casi no se ha enseñado (mira
+`video_impression_sources`). Uno suelto se ignora. Con dos seguidos: no borres ni resubas, no añadas vídeos y deja que el siguiente sea de un formato
+flojo o la bola, nunca la tendencia fuerte. Con tres seguidos, avisa al usuario: solo él ve en TikTok los avisos de recomendación. No uses esos
+vídeos para juzgar un formato.
+
 ## Revisar y cambiar (lunes)
 Con Windsor, la semana anterior por formato: segundos vistos, likes, comentarios y seguidores en TikTok; visitas y suscriptores en YouTube.
 Guárdalo en `state/metrics.json` (`weekly`). Cambia la parrilla solo con **3 vídeos o más** de un formato: quita el que quede último en retención y
