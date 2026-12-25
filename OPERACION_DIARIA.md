@@ -1,5 +1,28 @@
 # Operación diaria: Tunealo (ES) / Junker (EN)
 
+> **ARRANQUE «ASÍ ERA / ASÍ ESTÁ» (desde el cap. 24, petición del usuario el 25-12). Manda sobre la «apertura en frío» y el «gancho en el primer
+> segundo» de §2 y de los avisos de abajo.** Los arranques misteriosos («Algo late debajo de esta lona») no los entiende quien llega nuevo. Ahora:
+> 1. **0-1,7 s:** el coche del día 1 (`BASE`), entero en pantalla, con el rótulo «DÍA 1». Frase de 8 palabras como mucho que diga que así era.
+> 2. **1,7-3,5 s:** el mismo encuadre con el coche de hoy (`spec.car.after`), rótulo «AHORA», destello e `impact`. El cambio se entiende sin sonido.
+> 3. **3,5-8 s:** la regla en una frase («En cada capítulo, vosotros elegís una pieza… y Leo la monta»), con 4-5 piezas cambiando a golpes y su nombre.
+> 4. **Antes del segundo 9:** «Hoy…» y lo que se juega hoy. Después, el giro, «Vosotros elegisteis…», la subasta y el dinero, y el resto como siempre.
+>    El recuento de día y presupuesto y el resumen antiguo ya no van delante: el día se ve en la chapa y el dinero se dice más tarde, en una frase corta.
+>
+> Los planos 1 y 2 van sin cabecera (`hud:false`) y con el coche sin cortar por los lados. Ejemplo que funciona: `examples/arranque_antes_ahora/` (míralo).
+> **La idea es fija, pero cada día cambian las palabras y la imagen** (`tools/check_opening.py` sigue mandando; pon el lugar y la transición en `bg` y `cam`):
+>
+> | cap. | primera frase | dónde y cómo cambia |
+> |---|---|---|
+> | 24 | Este era el coche el primer día. | taller, tres cuartos, corte con destello |
+> | 25 | Mirad cómo llegó este coche al taller. | calle de tarde, una farola pasa por delante y ya es otro |
+> | 26 | Nadie quería subirse a esta chatarra. | plató, de frente, media pantalla cada uno y la línea lo barre |
+> | 27 | Oxidado, abollado y con un faro colgando. | taller a oscuras: se apaga la luz y al encenderse es el de hoy |
+> | 28 | De esto… a esto, en veintiocho días. | plató, la peana gira media vuelta y vuelve cambiado |
+> | 29 | Hace un mes, este coche daba pena. | calle de noche, de lado, entra en un túnel de luz y sale distinto |
+> | 30 | ¿Os acordáis de cómo era este coche? | la subasta, bajo la lona o los focos que haya elegido la audiencia |
+>
+> Si una frase no encaja con el guion de ese día, cámbiala, pero que diga lo mismo: así era.
+
 > **PARRILLA (desde el 26-12-2026): lee antes `PARRILLA.md` y `state/parrilla.json`. Deciden qué se publica y a qué hora, por encima de
 > este documento.** **El día 30 (1-1-2027) SÍ se hace:** es el final, la subasta, dirigido con el motor 3D (`subasta()`, `person` leo/marta/bruno). Sin voto: en lugar de las dos palabras y el cierre fijo, cierra la historia y pregunta qué coche rehacen después. `prepare_day.py` puede no estar pensado para un día sin voto: si falla, arréglalo o escribe el spec a mano con el coche final. El coche se vende por encima de los 10.000 dólares; el precio es ficción y la voz no dice que nadie haya pujado de verdad. Después del 30, nada más.
 
