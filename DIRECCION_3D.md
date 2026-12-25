@@ -78,6 +78,12 @@ sleepy sleep proud · `look:[x,y]` (-1…1) · `blink:blink(t)` · `walk:t*9` ·
 contacto). Lo que falte **constrúyelo** con `M(box(w,h,d,r),mat(color)|glossy(color)|chrome(),[x,y,z],grupo)` y `K.T` (Three.js):
 un motor, una grúa, una lona, una cámara de tele… Si va a repetirse, añádelo a `motor3d/sets.js`.
 
+### Motores (`motor3d/motores.js`, desde el cap. 23; ejemplo: `episodes/ep23/shots.js`)
+`makeMotor(g)` = el original P-03 (poleas hacia +x, trompetas de admisión hacia +z) y `makeV8(g)` = el rival moderno: `.at(x,y,z,giro,escala)`,
+`.late(0-1)` luz interior, `.gira(a)` poleas; solo el original: `.sucio(0-1)` polvo, `.shake(t,k)`, `.placa`. `pale(g)` palé (tablero a y=0,16),
+`placaP03(g,ancho)` chapa grabada, `panal3D(g,ancho,alto)` rejilla de panal real. Escala 1 = 1,05 m de largo. Leo se quema si está justo
+bajo la lámpara (x≈0, z≈0,5) con `calido`: baja la luz a .78.
+
 ### Cámara, acabado y textos
 `look([pos],[mira],fov,t,pulso)` · `move({p,q,f},{p,q,f},k,t,pulso)` · `post({ex,vig,fl,tint,sat})` (sube `ex` a 1,3-1,7 de noche;
 `fl` = destello en un corte: `.5*(1-d/.12)`) · `label(txt,x,y,tamaño,{k,col,bg,rot,font})` · `voteCard('A',palabra,-1,y,k,{s})`.

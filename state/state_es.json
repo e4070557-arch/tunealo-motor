@@ -1,5 +1,5 @@
 {
- "day_published": 22,
+ "day_published": 23,
  "patches": [
   {
    "finish": "primer",
@@ -99,6 +99,9 @@
   },
   {
    "rack": false
+  },
+  {
+   "tires": "slim"
   }
  ],
  "history": [
@@ -510,9 +513,28 @@
    ],
    "title": "Tunealo -- CAP 22 -- Bruno lo sabe",
    "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/ep22/CHATARRA_ep22_es.mp4",
+   "winner_letter": "B",
+   "tiktok_id": "7722916749644975393",
+   "youtube_id": "M5eJruDbXHc",
+   "votes": {
+    "A": 0,
+    "B": 1,
+    "letter": "B",
+    "by": "votes"
+   }
+  },
+  {
+   "day": 23,
+   "date": "2026-12-25",
+   "options": [
+    "PANAL",
+    "BARRAS"
+   ],
+   "title": "Tunealo -- CAP 23 -- El motor bajo la lona",
+   "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/ep23/CHATARRA_ep23_es.mp4",
    "winner_letter": null,
    "tiktok_id": null,
-   "youtube_id": "M5eJruDbXHc"
+   "youtube_id": "JNnpQSvlBgk"
   }
  ]
 }
