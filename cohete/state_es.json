@@ -1,0 +1,24 @@
+{
+ "ep_published": 1,
+ "patches": [],
+ "history": [
+  {
+   "ep": 1,
+   "date": "2026-12-25",
+   "options": [
+    "MADERA",
+    "PLÁSTICO"
+   ],
+   "title": "Despega -- CAP 1 -- Una botella al espacio 🚀",
+   "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/cohete/ep01/DESPEGA_ep01_es.mp4",
+   "winner_letter": null
+  }
+ ],
+ "tests": [
+  {
+   "ep": 1,
+   "alt": 3.8,
+   "mishap": null
+  }
+ ]
+}
