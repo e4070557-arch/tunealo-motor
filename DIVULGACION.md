@@ -1,5 +1,8 @@
 # Divulgación: noticia científica ilustrada en 3D (hueco de las 21:00)
 
+> **PARRILLA (desde el 26-12-2026): lee antes `PARRILLA.md` y `state/parrilla.json`. Deciden qué se publica y a qué hora, por encima de
+> este documento.** Formato retirado: no lo hagas salvo que la parrilla lo pida.
+
 **Prueba del 17-12-2026 al 30-12-2026** (petición del usuario, tras ver que los vídeos de noticias hechos a mano
 —el bebé, el Silbón, el titanosaurio— rinden mejor que la media). Durante la prueba, en el hueco de las 21:00
 `divulgacion` sustituye a `verdadmentira`: bola → divulgación → bola → ¿Qué prefieres? → … El 31-12 se comparan

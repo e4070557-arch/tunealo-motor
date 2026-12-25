@@ -1,5 +1,8 @@
 # Operación diaria: «Despega» (serie del cohete, 13:00, español, solo TikTok; caps. 1-3 también en inglés, §6)
 
+> **PARRILLA (desde el 26-12-2026): lee antes `PARRILLA.md` y `state/parrilla.json`. Deciden qué se publica y a qué hora, por encima de
+> este documento.** Desde el 2-1-2027 Despega sale a las 18:00 en TikTok y también en YouTube TuDecides por Windsor (`YOUTUBE.md`, «Windsor»). La decisión sobre Liftoff (§6.6) la toma el Director el 30-12.
+
 Sustituye a Reinicio, que el usuario **canceló el 24-12-2026** tras su episodio 18. Despega se estrena el **25-12-2026** a las 13:00.
 Nico le prometió a su abuela Carmen llevar su foto al espacio (100 km) en 30 capítulos con un cohete que
 empieza siendo una botella de manualidades; cada capítulo la gente vota la siguiente pieza y de vez en cuando hay

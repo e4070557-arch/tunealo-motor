@@ -1,0 +1,96 @@
+{
+ "dias": {
+  "2026-12-26": {
+   "13": "despega cap. 2",
+   "18": "tunealo cap. 24",
+   "21": {
+    "formato": "tendencia",
+    "tema": "GTA 6: los misterios del mapa",
+    "notas": "Haz también la versión inglesa (para el TikTok inglés a mano y para YouDecide el 29-12). No es violento: ovni, faro, criatura del pantano. Sin crímenes ni asesinos."
+   },
+   "en": {
+    "formato": "liftoff",
+    "notas": "cap. 2, lo hace la tarea Despega"
+   }
+  },
+  "2026-12-27": {
+   "13": "despega cap. 3",
+   "18": "tunealo cap. 25",
+   "21": {
+    "formato": "bola"
+   },
+   "en": {
+    "formato": "liftoff",
+    "notas": "cap. 3, lo hace la tarea Despega"
+   }
+  },
+  "2026-12-28": {
+   "13": "despega cap. 4",
+   "18": "tunealo cap. 26",
+   "21": {
+    "formato": "tendencia",
+    "notas": "Tema libre: lo que más suba ese día. No GTA 6."
+   },
+   "en": {
+    "formato": "igual"
+   }
+  },
+  "2026-12-29": {
+   "13": "despega cap. 5",
+   "18": "tunealo cap. 27",
+   "21": {
+    "formato": "bola"
+   },
+   "en": {
+    "formato": "tendencia-guardada",
+    "notas": "El Director programa en YouDecide el vídeo EN de GTA 6 hecho el 26. La tarea Bola solo hace español."
+   }
+  },
+  "2026-12-30": {
+   "13": "despega cap. 6",
+   "18": "tunealo cap. 28",
+   "21": {
+    "formato": "tendencia",
+    "tema": "Stranger Things: ¿murió Once?",
+    "notas": "Víspera del primer aniversario del final (31-12-2025). SPOILERS. Los creadores lo dejaron abierto a propósito."
+   },
+   "en": {
+    "formato": "igual"
+   },
+   "decidir": "Liftoff: 2 de 3 por encima de 800 visitas"
+  },
+  "2026-12-31": {
+   "13": "despega cap. 7",
+   "18": "tunealo cap. 29",
+   "21": {
+    "formato": "bola",
+    "hora": "20:00",
+    "notas": "Especial Nochevieja: ARENA=reloj, título de campanadas o cuenta atrás. Que YouTube salga el mismo día 31 si las 24 h lo permiten."
+   },
+   "en": {
+    "formato": "igual"
+   },
+   "corto": "Nochevieja: ¿las 12 uvas enteras o peladas y sin pepitas?"
+  },
+  "2027-01-01": {
+   "13": "despega cap. 8",
+   "18": "tunealo cap. 30: la subasta (final)",
+   "21": {
+    "formato": "tendencia"
+   },
+   "en": {
+    "formato": "igual"
+   }
+  },
+  "2027-01-02": {
+   "13": "nada",
+   "18": "despega cap. 9 (TikTok + YouTube TuDecides por Windsor)",
+   "21": {
+    "formato": "bola"
+   },
+   "en": {
+    "formato": "igual"
+   }
+  }
+ }
+}

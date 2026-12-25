@@ -1,5 +1,8 @@
 # Operación diaria: Tunealo (ES) / Junker (EN)
 
+> **PARRILLA (desde el 26-12-2026): lee antes `PARRILLA.md` y `state/parrilla.json`. Deciden qué se publica y a qué hora, por encima de
+> este documento.** **El día 30 (1-1-2027) SÍ se hace:** es el final, la subasta, dirigido con el motor 3D (`subasta()`, `person` leo/marta/bruno). Sin voto: en lugar de las dos palabras y el cierre fijo, cierra la historia y pregunta qué coche rehacen después. `prepare_day.py` puede no estar pensado para un día sin voto: si falla, arréglalo o escribe el spec a mano con el coche final. El coche se vende por encima de los 10.000 dólares; el precio es ficción y la voz no dice que nadie haya pujado de verdad. Después del 30, nada más.
+
 > **MOTOR 3D (desde el 23-12-2026, petición del usuario): los episodios se dirigen plano a plano con `motor3d/`.**
 > Lee `DIRECCION_3D.md` y `examples/ep20_3d/shots.js`. Cambia lo siguiente de este documento y nada más:
 > - **Hora de la tarea: 15:37** (antes 17:03), porque el render tarda ~35 min. Los votos se cuentan al empezar.

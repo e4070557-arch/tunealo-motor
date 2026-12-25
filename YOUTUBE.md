@@ -1,5 +1,8 @@
 # Publicación en YouTube (plan gratuito, desde el 20-12-2026)
 
+> **PARRILLA (desde el 26-12-2026): lee antes `PARRILLA.md` y `state/parrilla.json`. Deciden qué se publica y a qué hora, por encima de
+> este documento.** El reparto de abajo cambia con ella; los límites de Buffer y Windsor siguen igual.
+
 Decisión del usuario: seguir gratis. Límites reales comprobados el 20-12:
 - **Buffer gratis: 1 Short cada 24 h por canal de YouTube** (ventana de 24 h, no día natural: si el anterior salió a
   las 21:02, uno programado a las 21:00 del día siguiente falla con «daily posting limit reached»).

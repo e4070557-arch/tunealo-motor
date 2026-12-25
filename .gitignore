@@ -46,3 +46,8 @@ examples/*/*.mp4
 satisfying/**/audio.wav
 satisfying/**/events.txt
 satisfying/**/*_tmp.mp4
+
+tendencias/*/*.mp4
+tendencias/*/*.mp3
+tendencias/*/*.wav
+tendencias/*/out_*/

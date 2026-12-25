@@ -1,5 +1,8 @@
 # Operación EN: YouTube YouDecide a las 13:00 y a las 18:00 (Madrid)
 
+> **PARRILLA (desde el 26-12-2026): lee antes `PARRILLA.md` y `state/parrilla.json`. Deciden qué se publica y a qué hora, por encima de
+> este documento.** Los huecos de las 13:00 y 18:00 en inglés ya no existen.
+
 > **YouTube (desde el 20-12-2026): lee `YOUTUBE.md` y haz caso a eso por encima de lo que diga este documento.**
 > Plan gratuito: Buffer solo admite 1 Short cada 24 h por canal y Windsor 1 subida al día.
 > Aquí: la tarea de inglés de las 13:00/18:00 queda en pausa (YouDecide solo tiene hueco para el vídeo de las 21:00).
