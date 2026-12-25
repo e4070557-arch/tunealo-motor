@@ -18,14 +18,14 @@ SRC, BIN = os.path.join(HERE, "burbujas.c"), "/tmp/burbujas_bin"
 ARENAS = ["poly", "blade", "pegs", "pincers", "ring", "reloj", "molino"]
 
 TEXT = {"es": dict(title="¿HASTA CUÁNTAS LLEGARÁ?", unit="BOLAS", one="BOLA", end1="¿LO VES OTRA VEZ?", end2="SÍGUENOS · TÚ DECIDES",
-                   name="MULTIPLICA_01_es.mp4", leg="LLENA: EXPLOTA AL TOCAR  ·  VACÍA: RECARGANDO"),
+                   name="MULTIPLICA_01_es.mp4"),
         "en": dict(title="HOW MANY WILL IT REACH?", unit="BALLS", one="BALL", end1="WATCH IT AGAIN?", end2="FOLLOW · YOU DECIDE",
-                   name="MULTIPLY_01_en.mp4", leg="FULL: POPS ON TOUCH  ·  EMPTY: RECHARGING")}
-SUBS = {"ring": ("SI TOCA LOS PINCHOS, EXPLOTA Y SALEN DOS", "IF IT TOUCHES THE SPIKES, IT POPS INTO TWO"),
-        "poly": ("SI TOCA LOS PINCHOS, EXPLOTA Y SALEN DOS", "IF IT TOUCHES THE SPIKES, IT POPS INTO TWO"),
-        "blade": ("SI TOCA LA SIERRA, EXPLOTA Y SALEN DOS", "IF IT TOUCHES THE SAW, IT POPS INTO TWO"),
-        "pegs": ("SI TOCA UN PIVOTE, EXPLOTA Y SALEN DOS", "IF IT HITS A PEG, IT POPS INTO TWO"),
-        "pincers": ("SI LA PILLAN LAS PINZAS, SALEN DOS", "IF THE PINCERS CATCH IT, IT POPS INTO TWO"),
+                   name="MULTIPLY_01_en.mp4")}
+SUBS = {"ring": ("TOCA LOS PINCHOS, EXPLOTA Y SALEN DOS ENFRENTE", "HIT THE SPIKES: IT POPS AND TWO APPEAR ACROSS"),
+        "poly": ("TOCA LOS PINCHOS, EXPLOTA Y SALEN DOS ENFRENTE", "HIT THE SPIKES: IT POPS AND TWO APPEAR ACROSS"),
+        "blade": ("TOCA LA SIERRA, EXPLOTA Y SALEN DOS ENFRENTE", "HIT THE SAW: IT POPS AND TWO APPEAR ACROSS"),
+        "pegs": ("TOCA UN PIVOTE, EXPLOTA Y SALEN DOS ENFRENTE", "HIT A PEG: IT POPS AND TWO APPEAR ACROSS"),
+        "pincers": ("LA PILLAN LAS PINZAS Y SALEN DOS ENFRENTE", "CAUGHT BY THE PINCERS: TWO APPEAR ACROSS"),
         "reloj": ("AL SALIR DEL TUBO EXPLOTA Y SALEN DOS", "OUT OF THE TUBE, IT POPS INTO TWO"),
         "molino": ("ENTRA POR EL AZUL, SALE DOBLE POR EL NARANJA", "IN THROUGH BLUE, OUT DOUBLED THROUGH ORANGE")}
 
@@ -59,8 +59,8 @@ def sim(pp):
     r = subprocess.run([BIN, "sim", *args(pp)], capture_output=True, text=True, timeout=120)
     if r.returncode:
         raise SystemExit(r.stderr)
-    t1, tc, dur, n = r.stdout.split()
-    return float(t1), float(tc), float(dur), int(n)
+    t1, tc, dur, n, gap = r.stdout.split()
+    return float(t1), float(tc), float(dur), int(n), float(gap)
 
 
 def variant(rng, arena):
@@ -71,14 +71,14 @@ def variant(rng, arena):
     if arena == "ring": pp.update(NCRUSH=pick(1, 2), SPAN=round(float(rng.uniform(.7, 1.0)), 3))
     if arena == "poly": pp.update(NSIDES=pick(5, 6, 8)); pp["SPIKED"] = 1 if pp["NSIDES"] == 5 else pick(1, 2)
     if arena == "blade": pp.update(NBLADE=pick(1, 2))
-    if arena == "pegs": pp.update(NPEG=pick(3, 4, 5, 6), PEGR=round(float(rng.uniform(34, 46)), 1), CPEG=pick(0, 1))
+    if arena == "pegs": pp.update(NPEG=pick(1, 2, 3), PEGR=round(float(rng.uniform(36, 52)), 1), PRING=round(float(rng.uniform(.8, 1)), 3))
     if arena == "pincers": pp.update(NPINZ=pick(1, 2), PER=round(float(rng.uniform(1.6, 2.6)), 2), AMAX=round(float(rng.uniform(.9, 1.4)), 3))
     if arena == "reloj": pp.update(NHAND=pick(1, 1, 2), GATE=round(float(rng.uniform(1.08, 1.32)), 3), HOOKR=round(float(rng.uniform(.45, .58)), 3))
     if arena == "molino": pp.update(NSAIL=pick(3, 4), PORTA=round(float(rng.uniform(2.4, 2.9)), 3), PORTB=round(float(rng.uniform(-.9, -.35)), 3), PORTR=round(float(rng.uniform(46, 56)), 1))
     return pp
 
 
-RANGO = {"ring": (1.0, 2.4), "poly": (.8, 2.0), "blade": (.8, 2.0), "pegs": (.7, 1.8), "pincers": (.6, 1.8), "reloj": (.7, 2.0), "molino": (.4, 1.15)}
+RANGO = {"ring": (.12, .7), "poly": (.12, .7), "blade": (.12, 1.0), "pegs": (.15, 1.2), "pincers": (.12, .8), "reloj": (.7, 2.0), "molino": (.4, 1.15)}
 
 
 def auto(out, seed):
@@ -89,36 +89,40 @@ def auto(out, seed):
     theme = os.environ.get("THEME") or str(rng.choice(list(THEMES)))
     assert arena in ARENAS and theme in THEMES, (arena, theme)
     best = None
-    for ronda in range(8):
+    for ronda in range(14):
         base = variant(rng, arena); lo, hi = RANGO[arena]; cands = []
         for _ in range(40):
-            cands.append(dict(base, SEED=int(rng.integers(1, 9999)), OMEGA=round(float(rng.uniform(lo, hi)), 3), COOL=round(float(np.exp(rng.uniform(np.log(.35), np.log(5)))), 3), KICK=round(float(rng.uniform(480, 700)))))
+            c = dict(base, SEED=int(rng.integers(1, 9999)), OMEGA=round(float(rng.uniform(lo, hi)), 3), KICK=round(float(rng.uniform(480, 700))))
+            if arena not in ("reloj", "molino"): c.update(variant(rng, arena), G=round(float(rng.uniform(220, 600))))
+            cands.append(c)
         with ThreadPoolExecutor(os.cpu_count()) as ex:
             res = list(ex.map(sim, cands))
-        for pp, (t1, tc, dur, n) in zip(cands, res):
+        for pp, (t1, tc, dur, n, gap) in zip(cands, res):
             if tc < 0 or not 55.6 <= tc <= 61 or not .4 <= t1 <= 4.2: continue
-            sc = abs(t1 - 1.4) + .1 * abs(tc - 57)
-            if best is None or sc < best[0]: best = (sc, pp, t1, tc, dur)
+            sc = abs(t1 - 1.4) + .1 * abs(tc - 57) + .5 * max(0, gap - 3)  # gap: el rato más largo sin explosiones
+            if best is None or sc < best[0]: best = (sc, pp, t1, tc, dur, gap)
         print(f"ronda {ronda}: {sum(r[1] > 0 for r in res)}/40 llegan; mejor {best and [round(x, 1) for x in best[2:]]}", flush=True)
-        if best and best[2] <= 3.5: break
+        if best and ronda >= 2 and best[0] <= (2.2 if ronda < 6 else 4): break
     if not best: raise SystemExit("no se ha encontrado ninguna variante: prueba otra semilla")
-    _, pp, t1, tc, dur = best
+    _, pp, t1, tc, dur, gap = best
     ev = os.path.join(out, "events.txt")
     subprocess.check_call([BIN, "log", *args(pp), f"OUT={ev}"], stdout=subprocess.DEVNULL)
     json.dump(dict(seed=pp["SEED"], params=pp, theme=theme, t1=t1, t_cap=tc, dur=dur, nframes=round(dur * FPS)), open(os.path.join(out, "sim.json"), "w"), indent=1)
     audio(out)
-    print(json.dumps(dict(arena=arena, theme=theme, meta=pp["CAP"], primera=t1, t_cap=tc, dur=dur)))
+    print(json.dumps(dict(arena=arena, theme=theme, meta=pp["CAP"], primera=t1, t_cap=tc, dur=dur, mayor_pausa=gap)))
 
 
 def events(out):
-    p, f, b, n, x = [], [], [], [], None
+    p, f, b, n, x, sp = [], [], [], [], None, []
     for l in open(os.path.join(out, "events.txt")):
         k, *v = l.split()
         if k == "n": n.append(int(v[1]))
         elif k == "p": p.append((float(v[0]), float(v[1]), int(v[2])))
         elif k == "f": f.append((float(v[0]), float(v[1]), int(v[2])))
         elif k == "b": b.append((float(v[0]), float(v[1]), float(v[2])))
+        elif k == "s": sp.append((float(v[0]), float(v[1])))
         elif k == "x": x = float(v[0])
+    events.sp = sp
     return p, f, b, n, x
 
 
@@ -150,6 +154,9 @@ def audio(out):
         k = int(5.5 * lv + rng.integers(-1, 3)); a = .50 - .24 * lv
         if gap < .02: a *= .55
         put(pop(note(max(0, k)), .075 - .040 * lv, a, rng, .8 + .8 * lv), t, xx, .30)
+    for t, xx in events.sp:   # las dos nuevas se inflan enfrente: dos «blip» redondos y suaves
+        lv = math.log2(max(2, 1 + sum(q[0] <= t for q in p))) / math.log2(cap)
+        for j in (0, 1): put(pop(note(int(2 + 5.5 * lv) + 2 * j) * .75, .055 - .02 * lv, .20 - .12 * lv, rng, .15), t + .05 * j, xx, .5)
     for t, xx, v in b:   # rebotes: toque de goma, muy suave
         tt = np.arange(int(.09 * SR)) / SR; put(min(.10, v / 6500) * np.sin(2 * np.pi * (170 * tt + 1.1 * (1 - np.exp(-tt / .012)))) * np.exp(-tt / .022) * np.minimum(1, tt / .002), t, xx, .2)
     if x:   # final: soplo + cascada de pompas que sube de tono
@@ -191,7 +198,6 @@ class Hud:
         self.ff = lil[0] if lil else f"{fonts}/anton/Anton-Regular.ttf"
         self.F = lambda s: ImageFont.truetype(self.ff, int(s)); self.acc = THEMES[meta["theme"]]["acc"]; self.cache = {}
         self.title = self.fit(L["title"], 88, 960, (255, 255, 255)); self.sub = self.fit(L["sub"], 42, 960, self.acc)
-        self.leg = None if meta["params"]["ARENA"] in ("reloj", "molino") else self.fit(L["leg"], 32, 900, (255, 255, 255))
         self.e1 = self.fit(L["end1"], 92, 960, (255, 255, 255)); self.e2 = self.fit(L["end2"], 48, 900, self.acc)
 
     def text(self, s, size, col):
@@ -223,7 +229,6 @@ class Hud:
         i = np.searchsorted(self.tp, t) - 1; dt = t - self.tp[i] if i >= 0 else 9; pk = 1 + .16 * math.exp(-dt * 9) * math.cos(dt * 22)
         yel = (255, 214, 64)
         if not fin:
-            if self.leg is not None: self.put(a, self.leg, W / 2, 1642, .92)
             self.put(a, self.text(f"{n}", 150, yel if n > 1 else (255, 255, 255)), W / 2, 1468, 1, pk)
             u = self.text(self.L["one"] if n == 1 else self.L["unit"], 48, (255, 255, 255)); self.put(a, u, W / 2, 1572)
         else:

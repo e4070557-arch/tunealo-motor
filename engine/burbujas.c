@@ -48,7 +48,7 @@ static float wrap(float a){while(a>PI)a-=2*PI;while(a<-PI)a+=2*PI;return a;}
 static float R0(){return RAD-(2*BR*1.5f+8);}
 static int parts(float t,Part*p){int n=0;
 #define CAPS(a,l0,l1,rr,ww,to,pe,hz,mt) {float c_=cosf(a),s_=sinf(a);p[n++]=(Part){c_*(l0),s_*(l0),c_*(l1),s_*(l1),rr,ww,to,pe,hz,mt};}
- if(AR==BLADE)for(int j=0;j<NBLADE;j++)CAPS(OMEGA*t+PI*j/NBLADE+.6f,-(RAD-13-1.5f*BR),RAD-13-1.5f*BR,13,OMEGA,8,26,1,2)
+ if(AR==BLADE)for(int j=0;j<NBLADE;j++)CAPS(OMEGA*t+2*PI*j/NBLADE+.6f,24,RAD-13-1.5f*BR,13,OMEGA,8,26,1,2)
  if(AR==PEGS){for(int j=0;j<NPEG;j++)CAPS(OMEGA*t+2*PI*j/NPEG,PRING*(RAD-PEGR-1.5f*BR),PRING*(RAD-PEGR-1.5f*BR),PEGR,OMEGA,0,1,1,2)if(CPEG)CAPS(0,0,0,PEGR*1.15f,0,0,1,1,2)}
  if(AR==PINCERS){float ph=2*PI*t/PER,a0=.05f,a=a0+(AMAX-a0)*(.5f-.5f*cosf(ph)),da=(AMAX-a0)*.5f*sinf(ph)*2*PI/PER;
   for(int j=0;j<NPINZ;j++)for(int s=-1;s<=1;s+=2)CAPS(OMEGA*t+PI*j-PI/2+s*a/2,24,RAD-14-1.5f*BR,14,OMEGA+s*da/2,8,30,1,2)}
@@ -69,7 +69,7 @@ static Ball B[MAXB];static int N;
 typedef struct{float x,y,z,vx,vy,vz,r,life,max,hue;}Drop;static Drop D[MAXD];static int ND;
 typedef struct{float x,y,t,hue,big;}Fx;static Fx FX[4096];static int NFX;
 typedef struct{float x,y,hue,a;}Tr;static Tr TRL[4096];static int NTR;
-static float simt,vt,t1=-1,tcap=-1,tburst=-1,ringk=0;static int total=1,popn=0;static FILE*ev;
+static float simt,vt,t1=-1,tcap=-1,tburst=-1,ringk=0;static float gapmax=0,lastp=0;static int total=1,popn=0;static FILE*ev;
 static void drops(float x,float y,float hue,int n,float sp){for(int i=0;i<n&&ND<MAXD;i++){float a=2*PI*(i+rnd()*.7f)/n,s=sp*ru(.45,1.15),z=ru(-.25,.9);D[ND++]=(Drop){x+cosf(a)*BR*.7f,y+sinf(a)*BR*.7f,BR,cosf(a)*s,sinf(a)*s,z*s*.8f,BR*ru(.16,.42),0,ru(.35,.8),hue+ru(-.03,.03)};}}
 static void blast(int k,float x,float y,float R,float p){for(int i=0;i<N;i++)if(i!=k){float dx=B[i].x-x,dy=B[i].y-y,d=sqrtf(dx*dx+dy*dy)+1e-3f;if(d<R){float q=p*(1-d/R);dx/=d;dy/=d;B[i].vx+=dx*q;B[i].vy+=dy*q;float c=dx*dx-dy*dy,s=2*dx*dy;B[i].d1-=c*q*.02f;B[i].d2-=s*q*.02f;}}}
 static void impact(Ball*b,float nx,float ny,float vn,char wall){ // vn>0
@@ -78,7 +78,22 @@ static void impact(Ball*b,float nx,float ny,float vn,char wall){ // vn>0
 static void hit(Ball*b,float nx,float ny,float d,float wx,float wy,float rest){ // normal hacia fuera del obstáculo, d<0 = dentro
  b->x-=nx*d;b->y-=ny*d;float vn=(b->vx-wx)*nx+(b->vy-wy)*ny;if(vn<0){b->vx-=(1+rest)*vn*nx;b->vy-=(1+rest)*vn*ny;impact(b,nx,ny,-vn,1);}}
 static void touch(Ball*b){if(b->cool<=0&&b->fuse<0&&tcap<0){b->fuse=.075f;}}
+// vuelo al lado contrario: la bola explota donde toca y las dos nuevas cruzan como un chispazo y aparecen enfrente
+typedef struct{float ax,ay,bx,by,t,h0,h1;}Fly;static Fly FL[MAXB];static int NFL;
+#define TFLY .30f
+static float clearance(float x,float y,float t){float m=1e9f,u;Part P[16];int n=parts(t,P);for(int i=0;i<n;i++)if(P[i].haz)m=fminf(m,capd(x,y,P[i].ax,P[i].ay,P[i].bx,P[i].by,&u)-P[i].r-BR);
+ float d=sqrtf(x*x+y*y);if(AR==POLY){for(int k=0;k<NSIDES;k++){float a=-PI/2+OMEGA*t+2*PI*k/NSIDES;m=fminf(m,apo()-(spk(k)?SPIKE:-40)-BR-(x*cosf(a)+y*sinf(a)));}}
+ if(AR==RING){float a=atan2f(y,x);for(int j=0;j<NCRUSH;j++)if(fabsf(wrap(a-(-PI/2+OMEGA*t+2*PI*j/NCRUSH)))<SPAN/2+.12f)m=fminf(m,RAD-SPIKE-BR-d);}
+ return m;}
+static void across(float x,float y,float*ox,float*oy){float a0=atan2f(-y,-x),d=sqrtf(x*x+y*y),lim=(AR==POLY?apo():RAD)-2.3f*BR,best=-1e9f;d=cl(d,.55f*RAD,lim);
+ for(int j=0;j<13;j++)for(int q=0;q<3;q++){float a=a0+(j%2?1:-1)*((j+1)/2)*.12f,rr=d*(1-.16f*q),px=rr*cosf(a),py=rr*sinf(a),c=fminf(clearance(px,py,simt+TFLY),fminf(clearance(px,py,simt+TFLY+.25f),2.6f*BR)),sc=c-6*((j+1)/2)-5*q;if(sc>best){best=sc;*ox=px;*oy=py;}}}
+static void arrive(Fly*f){float x=f->bx,y=f->by,d=sqrtf(x*x+y*y)+1e-3f,ix=-x/d,iy=-y/d,tx=-iy,ty=ix;blast(-1,x,y,BR*4.5f,120);
+ for(int s=-1;s<=1;s+=2){float sp=KICK*ru(.38,.62);Ball c=(Ball){x+s*tx*BR*.6f,y+s*ty*BR*.6f,(ix*.8f+s*tx*.65f)*sp,(iy*.8f+s*ty*.65f)*sp,.30f,1,-1,.25f,6,f->h1+(s>0?.03f:0),0,0,0,0,.8f,0,0,0};B[N++]=c;}
+ if(ev)fprintf(ev,"s %.3f %.1f %d\n",vt,x,total);}
 static void split(int k,float ix,float iy){Ball*b=&B[k];float x=b->x,y=b->y;if(total>=CAP){b->fuse=-1;return;}
+ if(!rainbow()){drops(x,y,b->hue,N<60?16:9,520);if(NFX<4096)FX[NFX++]=(Fx){x,y,vt,b->hue,N<30?1.6f:1.01f};
+  Fly f={x,y,0,0,vt,b->hue,b->hue+HSTEP+ru(-.05,.05)};across(x,y,&f.bx,&f.by);blast(k,x,y,BR*6,N<200?230:150);B[k]=B[--N];FL[NFL++]=f;total++;ringk=1;
+  if(ev)fprintf(ev,"p %.3f %.1f %d\n",vt,x,total);gapmax=fmaxf(gapmax,vt-lastp);lastp=vt;if(t1<0)t1=vt;if(total>=CAP)tcap=vt;return;}
  float l=sqrtf(ix*ix+iy*iy)+1e-6f;ix/=l;iy/=l;float tx=-iy,ty=ix,sp=KICK*ru(.8,1.15);
  drops(x,y,b->hue,CAP>0&&N<60?16:9,520);if(NFX<4096)FX[NFX++]=(Fx){x,y,vt,b->hue,N<30?1.6f:1.01f};
  float h=b->hue+(rainbow()?HSTEP:HSTEP+ru(-.05,.05));float cm=COOL*(rainbow()?1:ru(.6,1.4));
@@ -88,7 +103,7 @@ static void split(int k,float ix,float iy){Ball*b=&B[k];float x=b->x,y=b->y;if(t
  e.cool=e.cmax=COOL*(rainbow()?1:ru(.6,1.4));e.hue=h+(rainbow()?0:.02f);
  blast(k,x,y,BR*6,N<200?230:150);B[k]=c;B[N++]=e;total++;ringk=1;
  if(ev)fprintf(ev,"p %.3f %.1f %d\n",vt,x,total);
- if(t1<0)t1=vt;if(total>=CAP)tcap=vt;}
+ gapmax=fmaxf(gapmax,vt-lastp);lastp=vt;if(t1<0)t1=vt;if(total>=CAP)tcap=vt;}
 static int GX[90*90],NX[MAXB];
 static void step(float dt){Part P[16];int np=parts(simt,P);float r0=R0();
  float gg=tburst>=0?-60:G;
@@ -111,6 +126,7 @@ static void step(float dt){Part P[16];int np=parts(simt,P);float r0=R0();
     float dx=B[j].x-B[i].x,dy=B[j].y-B[i].y,mn=BR*(fminf(1.05f,B[i].grow)+fminf(1.05f,B[j].grow)),d2=dx*dx+dy*dy;if(d2>=mn*mn)continue;
     float d=sqrtf(d2)+1e-5f;dx/=d;dy/=d;float o=(mn-d)*.42f;B[i].x-=dx*o;B[i].y-=dy*o;B[j].x+=dx*o;B[j].y+=dy*o;
     float vn=(B[j].vx-B[i].vx)*dx+(B[j].vy-B[i].vy)*dy;if(vn<0){float im=-(1+(vn<-60?.86f:.2f))*vn*.5f;B[i].vx-=dx*im;B[i].vy-=dy*im;B[j].vx+=dx*im;B[j].vy+=dy*im;impact(&B[i],dx,dy,-vn,0);impact(&B[j],dx,dy,-vn,0);}}}}
+ {int m=0;for(int i=0;i<NFL;i++){if(vt-FL[i].t>=TFLY&&N<MAXB-2)arrive(&FL[i]);else FL[m++]=FL[i];}NFL=m;}
  if(tburst<0)for(int i=0;i<N;i++){Ball*b=&B[i];float rr=BR*fminf(1.05f,b->grow);
   if(AR==POLY){for(int k=0;k<NSIDES;k++){float a=-PI/2+OMEGA*simt+2*PI*k/NSIDES,nx=cosf(a),ny=sinf(a),d=apo()-(spk(k)?SPIKE:0)-rr-(b->x*nx+b->y*ny);if(d<0)hit(b,-nx,-ny,d,-OMEGA*b->y,OMEGA*b->x,.86f);if(spk(k)&&d<1.5f)touch(b);}}
   else{float d=sqrtf(b->x*b->x+b->y*b->y)+1e-5f,nx=b->x/d,ny=b->y/d,lim=RAD-rr;int in=0;
@@ -186,7 +202,7 @@ static float ZOOM=1;static void draw(unsigned char*out,int fi){
  HT=2*BR+12;memset(ACC,0,W*H*sizeof(V));int ns=SPP;
  // mapa de ocupación: sombra de contacto (4), sombra proyectada (3) y color que rebota (0-2)
  memset(OCC,0,OG*OG*20);Snap*sl=&SN[NS-1];
- for(int i=0;i<sl->n;i++){Ball*b=&sl->b[i];V c=pal(b->hue);float r=BR*b->grow,ch=rainbow()||b->cool<=0?1:1-b->cool/b->cmax;for(int q=0;q<2;q++){float x=(b->x+(q?r*.62f:0))/OS+OG*.5f,y=(b->y+(q?r*.95f:0))/OS+OG*.5f,R=r/OS;for(int yy=y-R;yy<=y+R+1;yy++)for(int xx=x-R;xx<=x+R+1;xx++)if(xx>=0&&yy>=0&&xx<OG&&yy<OG&&(xx-x)*(xx-x)+(yy-y)*(yy-y)<R*R){float*o=OCC+(yy*OG+xx)*5;if(q)o[3]=.35f+.65f*ch;else{o[4]=1;o[0]=c.x*ch;o[1]=c.y*ch;o[2]=c.z*ch;}}}}
+ for(int i=0;i<sl->n;i++){Ball*b=&sl->b[i];V c=pal(b->hue);float r=BR*b->grow,ch=1;for(int q=0;q<2;q++){float x=(b->x+(q?r*.62f:0))/OS+OG*.5f,y=(b->y+(q?r*.95f:0))/OS+OG*.5f,R=r/OS;for(int yy=y-R;yy<=y+R+1;yy++)for(int xx=x-R;xx<=x+R+1;xx++)if(xx>=0&&yy>=0&&xx<OG&&yy<OG&&(xx-x)*(xx-x)+(yy-y)*(yy-y)<R*R){float*o=OCC+(yy*OG+xx)*5;if(q)o[3]=.35f+.65f*ch;else{o[4]=1;o[0]=c.x*ch;o[1]=c.y*ch;o[2]=c.z*ch;}}}}
  blur(4);blur(3);
  for(int s=0;s<ns;s++){Snap*S=&SN[ns==1?NS-1:s];float jx=(s==0||s==3?.25f:-.25f)+(s<2?.125f:-.125f),jy=(s<2?.25f:-.25f)+(s==0||s==2?.125f:-.125f);if(ns==1)jx=jy=0;
   DN=parts(S->t,DP);
@@ -213,7 +229,7 @@ static float ZOOM=1;static void draw(unsigned char*out,int fi){
   {int id=omp_get_thread_num(),nt=omp_get_num_threads();int Y0=H*(long)id/nt,Y1=H*(long)(id+1)/nt; // reparte por mitades de pantalla en torno al recipiente
    if(nt==2){Y0=id?(int)CYS:0;Y1=id?H:(int)CYS;}
    for(int i=0;i<tot;i++){V c0;float r,e1=0,e2=0,ch=1,wh=0,hue,vx=0,vy=0;int dp=i>=S->n;
-    if(!dp){Ball*b=&S->b[i];r=BR*b->grow;c0=v3(b->x,b->y,BR+2);vx=b->vx;vy=b->vy;float vv=vx*vx+vy*vy,sp=sqrtf(vv)+1e-3f,k=fminf(.16f,sp*.00014f);e1=b->e1+k*(vx*vx-vy*vy)/(vv+1e-3f);e2=b->e2+k*2*vx*vy/(vv+1e-3f);hue=b->hue;ch=rainbow()||b->cool<=0?1:1-b->cool/b->cmax;wh=b->fuse>=0?1-b->fuse/.075f:b->wh;}
+    if(!dp){Ball*b=&S->b[i];r=BR*b->grow;c0=v3(b->x,b->y,BR+2);vx=b->vx;vy=b->vy;float vv=vx*vx+vy*vy,sp=sqrtf(vv)+1e-3f,k=fminf(.16f,sp*.00014f);e1=b->e1+k*(vx*vx-vy*vy)/(vv+1e-3f);e2=b->e2+k*2*vx*vy/(vv+1e-3f);hue=b->hue;ch=1;wh=b->fuse>=0?1-b->fuse/.075f:b->wh;}
     else{Drop*d=&D[i-S->n];float q=1-d->life/d->max;r=d->r*sqrtf(q);c0=v3(d->x,d->y,d->z);hue=d->hue;wh=.25f*q;}
     float px,py,sc;if(!proj(c0,&px,&py,&sc))continue;float m=sqrtf(e1*e1+e2*e2);if(m>.3f){e1*=.3f/m;e2*=.3f/m;m=.3f;}float R=r*(1+m)*sc+2;int x0=fmaxf(0,px-R),x1=fminf(W-1,px+R),y0=fmaxf(Y0,py-R),y1=fminf(Y1-1,py+R);if(x0>x1||y0>y1)continue;
     float id2=1/(1-m*m),ir=1/r;V alb=pal(hue);float o[5];occ(c0.x,c0.y,o);V L0=sub(O,c0);float iz=sqrtf(1-m*m);
@@ -249,6 +265,10 @@ static float ZOOM=1;static void draw(unsigned char*out,int fi){
    float A=.85f*(1-k*k)*expf(-(d-R)*(d-R)/(w*w));*o=mix(*o,mul(lc,1.15f*ns),A);
    float an=(atan2f(dy,dx)+a0)*ns_/(2*PI);an=(an-floorf(an+.5f))*2*PI/ns_*d;float u=(d-r1)/(r2-r1);if(u>-.1f&&u<1.1f){float hw=U*.17f*(1-k)*sqrtf(fmaxf(0,4*u*(1-u)))*(.5f+.9f*u);float B_=ss(hw+.9f,hw-.7f,fabsf(an))*(hw>.2f);*o=mix(*o,mul(mix(pc,v3(1,1,1),.18f),1.2f*ns),B_);}
    float g=.85f*powf(1-k,6)*expf(-d*d/(GR*GR*.22f));*o=mix(*o,mul(add(pc,v3(.75f,.75f,.75f)),1.2f*ns),g);}}
+ int nj=NFL<5?80:36;float al=NFL<5?.8f:NFL<12?.45f:.28f;for(int i=0;i<NFL;i++){Fly*f=&FL[i];float dx=f->bx-f->ax,dy=f->by-f->ay,L=sqrtf(dx*dx+dy*dy)+1e-3f,k0=cl((vt-f->t)/TFLY,0,1.05f);
+  for(int s=-1;s<=1;s+=2)for(int j=nj-1;j>=0;j--){float u=k0-j*.46f/nj;if(u<0||u>1)continue;u=u*u*(3-2*u);float c=s*sinf(PI*u)*.16f*L,q=1-j/(float)nj;V p3=v3(f->ax+dx*u-dy/L*c,f->ay+dy*u+dx/L*c,BR+150*sinf(PI*u));if(!proj(p3,&px,&py,&sc))continue;
+   float R=BR*sc*(.16f+.66f*q*q);V col=mix(pal(f->h0+(f->h1-f->h0)*u),v3(1,1,1),.12f+.45f*q*q*q);int x0=fmaxf(0,px-R-1),x1=fminf(W-1,px+R+1),y0=fmaxf(0,py-R-1),y1=fminf(H-1,py+R+1);
+   for(int y=y0;y<=y1;y++)for(int x=x0;x<=x1;x++){float d=hypotf(x+.5f-px,y+.5f-py),a=ss(R+.8f,R*.45f,d)*al*(.12f+.88f*q*q);ACC[y*W+x]=mix(ACC[y*W+x],mul(col,1.45f*ns),a);}}}
  // resplandor a 1/4 y revelado
  int w4=W/4,h4=H/4;
 #pragma omp parallel for
@@ -270,7 +290,7 @@ int main(int c,char**a){char*mode=a[1];for(int i=2;i<c;i++){char*e=strchr(a[i],'
  rs=88172645463325252ull^((unsigned long long)(SEED+1)*0x9E3779B97F4A7C15ull);for(int i=0;i<20;i++)rnd();mkhook();mkpal();int dr=!strcmp(mode,"draw");if(!strcmp(mode,"log"))ev=fopen(OUTF,"w");
  if(MAXB<CAP+10){fprintf(stderr,"CAP demasiado grande\n");return 2;}
  float sx=AR==BLADE||AR==PINCERS?(rnd()<.5f?-1:1)*ru(110,210):ru(-120,120);
- B[0]=(Ball){sx,AR==MOLINO?-300:-190,ru(-160,160),-120,0,COOL,-1,1,0,HUE0,0,0,0,0,0,0,0,0};N=1;if(AR==RELOJ){float q=GATE-ru(1.0,1.5),m=(R0()+RAD)*.5f;B[0].x=m*cosf(q);B[0].y=m*sinf(q);B[0].vx=-sinf(q)*150;B[0].vy=cosf(q)*150;B[0].cool=0;}
+ B[0]=(Ball){sx,AR==MOLINO?-300:-190,ru(-160,160),-120,0,COOL,-1,1,0,HUE0,0,0,0,0,0,0,0,0};N=1;if(AR==RELOJ){float q=GATE-ru(1.0,1.5),m=(R0()+RAD)*.5f;B[0].x=m*cosf(q);B[0].y=m*sinf(q);B[0].vx=-sinf(q)*150;B[0].vy=cosf(q)*150;B[0].cool=0;}else if(AR!=MOLINO)B[0].cool=0;
  unsigned char*fb=dr?malloc(W*H*3):0;float slow=1,slowt=-9;int nf=TMAX*FPS,fi,bn=0;ZOOM=1.42f;
  for(fi=0;fi<nf;fi++){vt=fi/(float)FPS;
   // cámara lenta en la primera división y justo antes del final
@@ -291,4 +311,4 @@ int main(int c,char**a){char*mode=a[1];for(int i=2;i<c;i++){char*e=strchr(a[i],'
   if(dr&&fi>=F1)break;
   if(tburst>=0&&vt>tburst+5.3f)break;if(!strcmp(mode,"sim")&&vt>66&&tcap<0)break;}
  if(ev)fclose(ev);
- if(!dr)printf("%.3f %.3f %.3f %d\n",t1,tcap,fi/(float)FPS,total);return 0;}
+ if(!dr)printf("%.3f %.3f %.3f %d %.2f\n",t1,tcap,fi/(float)FPS,total,gapmax);return 0;}

@@ -77,7 +77,9 @@ Si `auto` dice «no race found», prueba `DS+1`. El ganador sale en `race.json` 
 bolas exploten al dividirse con sonido de pompa, animaciones mucho mejores y bolas menos pesadas). `engine/multiball.py` queda
 solo como plan B: úsalo únicamente si el nuevo falla y no sabes arreglarlo, y dilo en el resumen.
 La bola se hincha, revienta como una pompa (corona de gotas, anillo y «blop» en stereo) y salen dos que crecen con rebote; al llegar a
-la meta el aro se rompe y todas explotan en cadena. Las que están vacías por dentro se rellenan de color mientras recargan.
+la meta el aro se rompe y todas explotan en cadena.
+**Sin recarga (petición del usuario, 25-12):** en `poly`, `ring`, `blade`, `pegs` y `pincers` la bola explota donde toca y las dos nuevas
+aparecen **enfrente, al otro lado del círculo**, siempre de color. `reloj` (salen por el tubo) y `molino` (salen por el portal) no cambian.
 
 **Cada vídeo cambia de escenario** (`ARENA`); el que más tiempo lleve sin usarse y nunca el mismo dos veces seguidas (mira
 `details.params.ARENA` en `history`; sin `ARENA` son `ring`). `reloj` tiene prioridad: altérnalo con los demás.
@@ -86,7 +88,7 @@ la meta el aro se rompe y todas explotan en cadena. Las que están vacías por d
 - `poly`: polígono que gira con lados de pinchos. `ring`: círculo con pinchos. `blade`: sierras. `pegs`: pivotes en órbita.
   `pincers`: pinzas que se abren y cierran.
 ```
-ARENA=<escenario> THEME=<tema>      python3 engine/burbujas.py satisfying/sNN    auto DS            # menos de 1 min
+ARENA=<escenario> THEME=<tema>      python3 engine/burbujas.py satisfying/sNN    auto DS            # 1-3 min; si no encuentra variante, otra semilla
 ARENA=<escenario> THEME=<otro tema> python3 engine/burbujas.py satisfying/sNN/en auto $((DS+7919))
 export MB_TITLE_ES="…" MB_SUB_ES="…" MB_END1_ES="…" MB_NAME_ES=MULTIPLICA_NN_es.mp4                  # y las _EN
 python3 engine/burbujas.py satisfying/sNN    stills es      # mira out_es/review.jpg de verdad
@@ -96,7 +98,7 @@ python3 engine/burbujas.py satisfying/sNN/en stills en ; python3 engine/burbujas
 - `render` trabaja por tramos: lánzalo con `timeout` de 600 s y **repite la misma orden, con las mismas variables `MB_*`**, hasta que la
   última línea diga `"ok": true`. Cambiar un texto o el motor obliga a repetir todos los tramos: revisa `stills` antes.
 - La meta (300, 400 o 500 bolas grandes) está en `sim.json` → `params.CAP`: el título y la descripción tienen que decir ese número.
-- El subtítulo por defecto ya explica la regla («SI TOCA LA SIERRA, EXPLOTA Y SALEN DOS»); si lo cambias, que se siga entendiendo.
+- El subtítulo por defecto ya explica la regla («TOCA LA SIERRA, EXPLOTA Y SALEN DOS ENFRENTE»); si lo cambias, que se siga entendiendo.
 - No hay voz. El sonido (`audio.wav`) lo crea `auto`.
 **Una simulación por idioma**: el inglés en `satisfying/sNN/en`, con otra semilla y otro `THEME` (tampoco entre los 3 últimos),
 para que los dos canales de YouTube no reciban el mismo vídeo. Mismo `ARENA`. Guarda en `history` los dos (`params` y `params_en`).
