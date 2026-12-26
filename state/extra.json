@@ -1,7 +1,7 @@
 {
  "counters": {
   "race": 2,
-  "multiball": 15,
+  "multiball": 16,
   "queprefieres": 10,
   "verdadmentira": 6,
   "qc": 9,
@@ -2573,6 +2573,60 @@
     "voice": "M5"
    },
    "notes": "Solo ES: el hueco EN lo ocupa Liftoff (25-27 dic). Estudio publicado el 11-12 y artículo del autor el 16-12; la prensa española lo cubrió el 23 y 24-12. La noticia del Gran Telescopio Canarias (GTCAO/GRANCAIN, anunciada el 16-12) quedó descartada por fecha."
+  },
+  {
+   "date": "2026-12-26",
+   "slot": "21:00",
+   "format": "multiball",
+   "folder": "satisfying/s16",
+   "nn": 16,
+   "theme": "candy",
+   "theme_en": "",
+   "ARENA": "molino",
+   "titles": {
+    "es": "Dos portales y una bola 🔵🟠 Entra una, salen dos: ¿llega a 400? #satisfying",
+    "en": ""
+   },
+   "hooks": {
+    "es": {
+     "title": "DOS PORTALES, UNA BOLA",
+     "sub": "AZUL: ENTRA UNA. NARANJA: SALEN DOS. ¿Y 400?",
+     "end1": "¿LA SEGUISTE HASTA EL FINAL?"
+    }
+   },
+   "urls": {
+    "es": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/satisfying/MULTIPLICA_16_es.mp4",
+    "en": ""
+   },
+   "buffer_ids": [
+    "6b2f84eb2b0a8710742f3108",
+    "6b2f84eb3b7750b7eaeb2f72"
+   ],
+   "buffer_due": {
+    "tiktok_es": "21:00",
+    "youtube_es": "23:41"
+   },
+   "details": {
+    "engine": "burbujas",
+    "seed": 1075,
+    "day_seed": 61242,
+    "params": {
+     "ARENA": "molino",
+     "CAP": 400,
+     "BR": 18,
+     "HUE0": 0.326,
+     "NSAIL": 3,
+     "PORTA": 2.438,
+     "PORTB": -0.806,
+     "PORTR": 46.5,
+     "SEED": 1075,
+     "OMEGA": 0.926,
+     "KICK": 598
+    },
+    "t_cap": 56.417,
+    "duration": 62.87
+   },
+   "notes": "ARENA molino (primera vez; el anterior fue reloj, s15). Meta 400, candy. Solo español: el inglés de hoy es Liftoff cap. 2."
   }
  ]
 }

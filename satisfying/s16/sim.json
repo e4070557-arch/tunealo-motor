@@ -1,0 +1,21 @@
+{
+ "seed": 1075,
+ "params": {
+  "ARENA": "molino",
+  "CAP": 400,
+  "BR": 18,
+  "HUE0": 0.326,
+  "NSAIL": 3,
+  "PORTA": 2.438,
+  "PORTB": -0.806,
+  "PORTR": 46.5,
+  "SEED": 1075,
+  "OMEGA": 0.926,
+  "KICK": 598
+ },
+ "theme": "candy",
+ "t1": 2.733,
+ "t_cap": 56.417,
+ "dur": 62.867,
+ "nframes": 1886
+}
