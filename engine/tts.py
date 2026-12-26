@@ -5,11 +5,13 @@
 
 - Voces Supertonic: F1-F5 y M1-M5. Las antiguas (em_alex, am_adam…, que siguen en specs viejos) se leen con M5.
   Para usar Kokoro a propósito: voice="kokoro:em_alex".
+- «JOVEN»: voz expresiva de Qwen3-TTS (la F que eligió el usuario el 26-12-2026), es y en. Va en un proceso aparte (engine/qwen_worker.py, referencia en
+  engine/voces/f_joven.*). La primera vez instala unos 6 GB y descarga 4,3 GB de huggingface.co; tarda unas 6 veces lo que dura el audio.
 - Los modelos se descargan solos en models/ la primera vez.
 - Cada frase de Supertonic se transcribe con Whisper; si no se entiende bien se repite (hasta 3 tomas) y se queda la mejor.
   Se puede desactivar con TTS_CHECK=0. Si Whisper no se puede descargar, avisa y sigue sin comprobar.
 """
-import difflib, os, re, subprocess, sys, tarfile, unicodedata
+import atexit, difflib, json, os, re, subprocess, sys, tarfile, tempfile, unicodedata
 import numpy as np
 
 SR = 44100
@@ -21,6 +23,9 @@ REL = "https://github.com/k2-fsa/sherpa-onnx/releases/download/"
 SUPER = "sherpa-onnx-supertonic-3-tts-int8-2026-05-11"
 WHISPER = "sherpa-onnx-whisper-base"
 KOKORO = "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/"
+QWEN = "Qwen/Qwen3-TTS-12Hz-1.7B-Base"
+QWEN_VOICES = {"JOVEN": "f_joven"}
+QWEN_DIR = os.environ.get("QWEN_DIR", "/home/claude/qwen")
 SIDS = {f"{g}{i + 1}": b + i for g, b in (("F", 0), ("M", 5)) for i in range(5)}
 
 
@@ -64,6 +69,7 @@ def _resample(a, sr, to):
 class TTS:
     def __init__(self):
         self._st = self._kk = None
+        self._qw = {}
         self._asr = {}
         self._warned = set()
 
@@ -93,6 +99,44 @@ class TTS:
             self._kk = Kokoro(*fs)
         return self._kk
 
+    def _qwen(self, voice):
+        """Arranca (una vez) el proceso de Qwen3-TTS; instala el entorno y el modelo si faltan."""
+        if voice not in self._qw:
+            py, mod = os.path.join(QWEN_DIR, "venv", "bin", "python"), os.path.join(QWEN_DIR, "base")
+            if not os.path.exists(os.path.join(QWEN_DIR, "ok")):
+                os.makedirs(QWEN_DIR, exist_ok=True)
+                sh = lambda *a: subprocess.check_call(a, stdout=sys.stderr, env={**os.environ, "HF_HUB_DISABLE_XET": "1"})
+                if subprocess.call(["which", "uv"], stdout=subprocess.DEVNULL):
+                    sh(sys.executable, "-m", "pip", "install", "--break-system-packages", "-q", "uv")
+                if not os.path.exists(py):
+                    sh("uv", "venv", "-q", "-p", "3.11", os.path.join(QWEN_DIR, "venv"))
+                sh("uv", "pip", "install", "-q", "-p", py, "qwen-tts==0.1.1", "soundfile")
+                sh(os.path.join(QWEN_DIR, "venv", "bin", "hf"), "download", QWEN, "--local-dir", mod)
+                open(os.path.join(QWEN_DIR, "ok"), "w").close()
+            here = os.path.dirname(os.path.abspath(__file__))
+            log = open(os.path.join(QWEN_DIR, "worker.log"), "w")
+            p = subprocess.Popen([py, os.path.join(here, "qwen_worker.py"), mod, os.path.join(here, "voces", QWEN_VOICES[voice])],
+                                 stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=log, text=True)
+            if "ok" not in json.loads(p.stdout.readline() or '{"error": "no arranca"}'):
+                raise RuntimeError("Qwen3-TTS no arranca: mira " + log.name)
+            atexit.register(p.kill)
+            self._qw[voice] = p
+        return self._qw[voice]
+
+    def _qwen_take(self, text, voice, lang, take):
+        import soundfile as sf
+        p = self._qwen(voice)
+        out = tempfile.mktemp(suffix=".wav")
+        p.stdin.write(json.dumps(dict(text=text, lang=lang, seed=14 + take, out=out)) + "\n"); p.stdin.flush()
+        r = json.loads(p.stdout.readline() or '{"error": "el proceso ha muerto"}')
+        if "error" in r:
+            raise RuntimeError("Qwen3-TTS: " + r["error"])
+        a, sr = sf.read(out, dtype="float32"); os.remove(out)
+        on = np.where(np.abs(a) > .008)[0]   # quita silencios largos de los extremos
+        a = a[max(0, on[0] - sr // 25):on[-1] + sr // 12] if len(on) else a
+        rms = float(np.sqrt((a ** 2).mean())) or 1.0
+        return _resample(a * min(.085 / rms, .95 / float(np.abs(a).max())), sr, SR)
+
     def _score(self, a, text, lang):
         """Parecido 0-1 entre lo que se oye y el texto; None si no se puede comprobar."""
         if os.environ.get("TTS_CHECK", "1") == "0":
@@ -120,6 +164,18 @@ class TTS:
         if voice.startswith("kokoro:"):
             a, sr = self._kokoro().create(text, voice=voice.split(":")[1], speed=speed, lang=lang)
             return _resample(a, sr, SR), SR
+        if voice in QWEN_VOICES:
+            lang, best = lang.split("-")[0], None
+            for take in range(3):
+                a = self._qwen_take(text, voice, lang, take)
+                sc = self._score(a, text, lang)
+                if best is None or (sc or 0) > best[0]:
+                    best = (sc or 0, a, getattr(self, "heard", ""))
+                if sc is None or sc >= 0.85:
+                    break
+            else:
+                print(f"REVISAR dicción ({best[0]:.2f}): «{text}» se oye «{best[2]}»", file=sys.stderr)
+            return np.clip(best[1], -0.98, 0.98).astype(np.float32), SR
         if voice not in SIDS:
             if voice not in self._warned:
                 print(f"AVISO: voz «{voice}» sustituida por {DEFAULT_VOICE}", file=sys.stderr)
