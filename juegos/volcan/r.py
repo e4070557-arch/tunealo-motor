@@ -7,7 +7,7 @@ class H(S):
 sv=ThreadingHTTPServer(('127.0.0.1',0),functools.partial(H,directory='/home/claude/volcan'));threading.Thread(target=sv.serve_forever,daemon=True).start()
 p=sync_playwright().start();b=p.chromium.launch();g=b.new_page();err=[]
 g.on('pageerror',lambda e:err.append(str(e)));g.on('console',lambda m:err.append(m.text) if m.type=='error' and '404' not in m.text else None)
-g.goto(f'http://127.0.0.1:{sv.server_port}/index.html')
+g.goto(f'http://127.0.0.1:{sv.server_port}/'+os.environ.get('PG','index.html')+'')
 for _ in range(600):
     if err:sys.exit('ERR '+'\n'.join(err)[:1500])
     if g.evaluate('!!window.ready'):break
@@ -16,6 +16,7 @@ def fr(t):
     d=g.evaluate('t=>window.frame(t)',t)
     if err:sys.exit('ERR '+'\n'.join(err)[:1500])
     return base64.b64decode(d.split(',')[1])
+json.dump(g.evaluate('window.HV'),open('hv.json','w'))
 if sys.argv[1]=='s':
     from PIL import Image
     ts=[float(x) for x in sys.argv[2:]];t0=time.time();im=[Image.open(io.BytesIO(fr(t))).resize((960,540)) for t in ts];print(round((time.time()-t0)/len(ts),2),'s/f')
@@ -23,7 +24,7 @@ if sys.argv[1]=='s':
     for i,x in enumerate(im):o.paste(x,(i%2*960,i//2*540))
     o.save('hoja.jpg',quality=85)
 else:
-    a,z,out,lim=int(sys.argv[2]),int(sys.argv[3]),sys.argv[4],time.time()+3000
+    a,z,out,lim=int(sys.argv[2]),int(sys.argv[3]),sys.argv[4],time.time()+9000
     for s in range(a,z,90):
         f=f'{out}/s{s:05d}.mp4'
         if os.path.exists(f):continue
