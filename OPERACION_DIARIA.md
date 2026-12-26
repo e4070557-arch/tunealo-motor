@@ -62,7 +62,8 @@ Si algo falla y no puedes arreglarlo con seguridad: **no publiques nada**. Avisa
    `e4070557-arch/tunealo-motor` y `e4070557-arch/tunealo-videos`. Clónalos en `/home/claude/`.
    En `tunealo-videos` usa `git clone --depth 1 --filter=blob:none` (guarda vídeos de días anteriores).
 2. `pip install --break-system-packages -q sherpa-onnx==2.0.4 num2words==0.5.14 soundfile moderngl` (moderngl: escenarios 3D por OpenGL software, sin GPU)
-3. Voz (desde el 23-12-2026, petición del usuario): **M5 de Supertonic 3** en español y en inglés, en todos los vídeos
+3. Voz (desde el 23-12-2026, petición del usuario): **M5 de Supertonic 3** en español y en inglés, en todos los capítulos de Tunealo hasta la subasta
+   (los demás formatos siguen `PARRILLA.md`, «Voz»)
    (antes Alex/Adam de Kokoro). La genera `engine/tts.py`, que descarga solo los modelos en `models/` la primera vez.
    - En los specs: `"voice": "M5"`. No uses ya `em_alex` ni `am_adam`.
    - Cada frase se comprueba con un transcriptor y se repite si no se entiende. Si `voice` imprime `REVISAR dicción`,

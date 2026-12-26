@@ -35,7 +35,7 @@ para no contradecirte. 18-24 planos nuevos.
 
 ## 3. Voz, revisión y render
 ```
-python3 engine/episode.py cohete/episodes/epNN es voice     # comprueba el arranque; 61,5-68 s
+python3 engine/episode.py cohete/episodes/epNN es voice     # voz JOVEN: 140-150 palabras; 61,5-68 s; tarda 8-10 min (PARRILLA.md, «Voz»)
 python3 motor3d/render.py cohete/episodes/epNN es stills    # mira las hojas y corrige hasta que esté bien
 python3 motor3d/render.py cohete/episodes/epNN es opening   # "opening_ok": true
 python3 motor3d/render.py cohete/episodes/epNN es render 540   # repite la orden hasta "ok": true (~35-40 min en total)
@@ -67,7 +67,7 @@ en lugar de la bola o el poll (`OPERACION_EXTRA.md` no hace inglés esos tres d�
 **Los capítulos 2 y 3 los hace esta tarea, después de cerrar del todo el español (§5).** Si N no es 2 ni 3, sáltate esta sección.
 Un fallo aquí no afecta al español: si no se puede arreglar, no publiques el inglés y dilo.
 1. `python3 cohete/tools.py english N` → `spec_en.json`. Escribe en `phrases` la traducción natural, **una por cada frase de
-   `phrases_es` y en el mismo orden** (los planos van por número de frase), con las palabras del voto de `options` en MAYÚSCULAS. Voz M5.
+   `phrases_es` y en el mismo orden** (los planos van por número de frase), con las palabras del voto de `options` en MAYÚSCULAS, 160-170 palabras en total. Voz JOVEN (`PARRILLA.md`, «Voz»).
    Nombres: Nico, grandma Carmen, Paco. Arranque de 8 palabras como mucho. Di que «viewers» eligieron, sin citar idiomas.
 2. `cohete/episodes/epNN/shots_en.js` con `doblar()` (`motor3d/doblar.js`; ejemplo: `ep01/shots_en.js`): mismos planos, con el mapa de
    palabras y de rótulos. Avisa de lo que falte. Cualquier texto que `shots.js` pinte sin `label()` (carteles, papeles)

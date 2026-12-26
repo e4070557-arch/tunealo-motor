@@ -6,7 +6,8 @@
 - Voces Supertonic: F1-F5 y M1-M5. Las antiguas (em_alex, am_adam…, que siguen en specs viejos) se leen con M5.
   Para usar Kokoro a propósito: voice="kokoro:em_alex".
 - «JOVEN»: voz expresiva de Qwen3-TTS (la F que eligió el usuario el 26-12-2026), es y en. Va en un proceso aparte (engine/qwen_worker.py, referencia en
-  engine/voces/f_joven.*). La primera vez instala unos 6 GB y descarga 4,3 GB de huggingface.co; tarda unas 6 veces lo que dura el audio.
+  engine/voces/f_joven.*). La primera vez instala unos 6 GB y descarga 4,3 GB de huggingface.co; tarda unas 7-8 veces lo que dura el audio:
+  si `voice` se corta por tiempo, repite la misma orden y sigue por la frase donde iba.
 - Los modelos se descargan solos en models/ la primera vez.
 - Cada frase de Supertonic se transcribe con Whisper; si no se entiende bien se repite (hasta 3 tomas) y se queda la mejor.
   Se puede desactivar con TTS_CHECK=0. Si Whisper no se puede descargar, avisa y sigue sin comprobar.
@@ -165,7 +166,12 @@ class TTS:
             a, sr = self._kokoro().create(text, voice=voice.split(":")[1], speed=speed, lang=lang)
             return _resample(a, sr, SR), SR
         if voice in QWEN_VOICES:
+            import hashlib, soundfile as sf
             lang, best = lang.split("-")[0], None
+            cd = os.path.join(QWEN_DIR, "cache"); os.makedirs(cd, exist_ok=True)   # frase hecha = guardada: si se corta, repite la orden y sigue
+            cf = os.path.join(cd, hashlib.sha1(f"{voice}|{lang}|{text}".encode()).hexdigest() + ".wav")
+            if os.path.exists(cf):
+                return sf.read(cf, dtype="float32")[0], SR
             for take in range(3):
                 a = self._qwen_take(text, voice, lang, take)
                 sc = self._score(a, text, lang)
@@ -175,7 +181,9 @@ class TTS:
                     break
             else:
                 print(f"REVISAR dicción ({best[0]:.2f}): «{text}» se oye «{best[2]}»", file=sys.stderr)
-            return np.clip(best[1], -0.98, 0.98).astype(np.float32), SR
+            a = np.clip(best[1], -0.98, 0.98).astype(np.float32)
+            sf.write(cf + ".tmp.wav", a, SR, subtype="PCM_16"); os.replace(cf + ".tmp.wav", cf)
+            return a, SR
         if voice not in SIDS:
             if voice not in self._warned:
                 print(f"AVISO: voz «{voice}» sustituida por {DEFAULT_VOICE}", file=sys.stderr)
