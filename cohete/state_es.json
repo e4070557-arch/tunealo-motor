@@ -1,6 +1,10 @@
 {
- "ep_published": 1,
- "patches": [],
+ "ep_published": 2,
+ "patches": [
+  {
+   "fins": "plastico"
+  }
+ ],
  "history": [
   {
    "ep": 1,
@@ -11,6 +15,23 @@
    ],
    "title": "Despega -- CAP 1 -- Una botella al espacio 🚀",
    "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/cohete/ep01/DESPEGA_ep01_es.mp4",
+   "winner_letter": "B",
+   "votes": {
+    "A": 0,
+    "B": 6,
+    "letter": "B",
+    "by": "votes"
+   }
+  },
+  {
+   "ep": 2,
+   "date": "2026-12-26",
+   "options": [
+    "PELOTA",
+    "CONO"
+   ],
+   "title": "Despega -- CAP 2 -- A Paco le ha llovido un cohete 🚀",
+   "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-motor/main/cohete/videos/ep02/DESPEGA_ep02_es.mp4",
    "winner_letter": null
   }
  ],

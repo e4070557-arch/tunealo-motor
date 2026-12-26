@@ -1,0 +1,19 @@
+{
+ "after_patches": [
+  {
+   "fins": "plastico"
+  }
+ ],
+ "winner_letter": "B",
+ "votes": {
+  "A": 0,
+  "B": 6,
+  "letter": "B",
+  "by": "votes"
+ },
+ "options": [
+  "PELOTA",
+  "CONO"
+ ],
+ "test": null
+}

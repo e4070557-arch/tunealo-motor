@@ -98,6 +98,8 @@ Ejemplo completo: `cohete/episodes/ep01/shots.js`. Chapas: `hud:['DESPEGA',['CAP
   `[...spec.rocket.after, spec.options.A_patch]`). `.at(x,y,z,escala,giro,inclinación)`, `.flame(0-1.3,t)` (chorro de agua o fuego
   según el motor), `.doblar(0-1)` (aletas), `.H` y `.r` (altura y radio reales en metros), `.hide()`. La botella mide 36 cm:
   junto a personajes usa escala 1,7-2,6; desde el tubo de PVC baja a 1,3 y con aluminio a 1.
+  Punta (desde el cap. 2): `.punta(dy,giro,visible)` la separa, la enrosca o la esconde; `.aplastar(true,estirón,ladeo)` = cartulina hecha un acordeón.
+  Con ex 1,35 en `plato()` las piezas blancas se queman: usa ex .9. Si mueves las aletas (`b.userData.fins`), devuélvelas a su sitio en los planos siguientes.
 - `makePad(escenario.s, cohete, escala)`: rampa según la pieza `pad`; el cohete se apoya en `pd.top`.
 - `garaje()` luz `dia` `noche` `desvan` `foco`: banco en el centro (tablero y=0,90, z -1,9…-1,1; personajes detrás en z=-2,15).
 - `patio()` `dia` `tarde` `amanecer` `noche`: lanza en (0,0,0.2); huerto de Paco en x 2,6…6,4 (hilera de lechugas libre en x=4,95),

@@ -1,0 +1,257 @@
+{
+ "ep": 2,
+ "day": 2,
+ "lang": "es",
+ "voice": "M5",
+ "kokoro_lang": "es",
+ "output_name": "DESPEGA_ep02_es.mp4",
+ "series": "Despega",
+ "rocket": {
+  "before": [],
+  "after": [
+   {
+    "fins": "plastico"
+   }
+  ]
+ },
+ "winner": {
+  "word": "PLÁSTICO",
+  "letter": "B",
+  "by": "votes",
+  "votes": {
+   "A": 0,
+   "B": 6
+  },
+  "part": "aletas",
+  "other": "MADERA",
+  "groups": [
+   "fins"
+  ],
+  "label": "VOSOTROS ELEGISTEIS"
+ },
+ "record_before": 3.8,
+ "accent": "verde",
+ "options": {
+  "part": "punta",
+  "A": "PELOTA",
+  "B": "CONO",
+  "leo": 1,
+  "A_patch": {
+   "nose": "pelota"
+  },
+  "B_patch": {
+   "nose": "plastico"
+  },
+  "groups": [
+   "nose"
+  ]
+ },
+ "brief": {
+  "premise": "Nico (19 años) le promete a su abuela Carmen, que de joven trabajó en una estación de antenas que seguía satélites y siempre soñó con el espacio, llevar su foto al espacio —100 km de altura— en 30 capítulos, con un cohete que empieza siendo una botella de manualidades. Cada capítulo la gente vota la siguiente pieza; de vez en cuando hay lanzamiento de prueba y se ve cuántos metros sube.",
+  "twist": "Paco aparece con el huerto encharcado y el cohete en la mano. La abuela se ríe; Nico promete lanzar lejos del huerto.",
+  "chars": [
+   "nico",
+   "paco"
+  ],
+  "eps_left": 28,
+  "record_text": "4 m",
+  "goal": "100 km",
+  "safety": "Nunca se explica cómo fabricar motores, combustible ni explosivos: los motores se compran o los presta el club, y desde el motor de modelismo grande se lanza solo en el campo del club. No hay heridos, fuego descontrolado ni nada que imitar en casa.",
+  "name": null,
+  "winner_word": "PLÁSTICO",
+  "options": [
+   "PELOTA",
+   "CONO"
+  ],
+  "test": null
+ },
+ "phrases": [
+  "A Paco le ha llovido un cohete.",
+  "Cayó en su huerto, y ahora llama a la puerta.",
+  "Es de Nico, que con diecinueve años ha prometido llevar la foto de su abuela Carmen al espacio.",
+  "Son cien kilómetros… y su récord son cuatro metros.",
+  "De treinta capítulos le quedan veintiocho, y cada pieza la elegís vosotros.",
+  "Paco trae barro hasta las rodillas, el cohete chorreando y una lechuga menos.",
+  "La abuela se ríe tanto que se le empañan las gafas.",
+  "Y Nico lo promete: la próxima vez, lejos del huerto.",
+  "Vosotros elegisteis PLÁSTICO: seis votos a cero.",
+  "Adiós al cartón. Estas aletas no se doblan ni mojadas.",
+  "Pero mirad la punta: la cartulina parece un acordeón.",
+  "Y una punta aplastada frena el cohete.",
+  "¿La cambiamos por una PELOTA ligera… o por un CONO de plástico?",
+  "Escribe PELOTA o CONO en los comentarios.",
+  "Aprovecha ahora que hay pocos votos: tu voto puede decidir la historia.",
+  "Mañana, la abuela abre su vieja libreta… y hay lanzamiento."
+ ],
+ "scenes": [
+  {
+   "type": "3d",
+   "at": 0,
+   "bg": "huerto-dia",
+   "cam": "a ras del barro",
+   "que": "el cohete cae de punta en el huerto y salpica de barro a Paco"
+  },
+  {
+   "type": "3d",
+   "at": 1,
+   "bg": "patio-dia",
+   "cam": "mirilla de la puerta",
+   "que": "Paco llama con el cohete en la mano, visto por la mirilla"
+  },
+  {
+   "type": "3d",
+   "at": 2,
+   "bg": "garaje-noche",
+   "cam": "travelling a Nico",
+   "que": "Nico deja de trabajar y se gira asustado hacia la puerta"
+  },
+  {
+   "type": "3d",
+   "at": 2,
+   "bg": "patio-noche",
+   "cam": "contrapicado hacia la luna",
+   "que": "Carmen levanta su foto delante de la luna"
+  },
+  {
+   "type": "3d",
+   "at": 3,
+   "bg": "plato",
+   "cam": "subida vertiginosa",
+   "que": "una torre a rayas que no se acaba: 100 km"
+  },
+  {
+   "type": "3d",
+   "at": 3,
+   "bg": "plato",
+   "cam": "macro",
+   "que": "al pie de la torre, una piedrecita con bandera: 4 m"
+  },
+  {
+   "type": "3d",
+   "at": 4,
+   "bg": "garaje-calido",
+   "cam": "de frente al calendario",
+   "que": "calendario de 30 casillas con dos tachadas"
+  },
+  {
+   "type": "3d",
+   "at": 4,
+   "bg": "plato",
+   "cam": "despiece girando",
+   "que": "las piezas flotan alrededor de la botella"
+  },
+  {
+   "type": "3d",
+   "at": 5,
+   "bg": "garaje-dia",
+   "cam": "panorámica de abajo arriba",
+   "que": "botas con barro, cohete chorreando"
+  },
+  {
+   "type": "3d",
+   "at": 5,
+   "bg": "garaje-dia",
+   "cam": "primer plano",
+   "que": "Paco enseña la lechuga aplastada"
+  },
+  {
+   "type": "3d",
+   "at": 6,
+   "bg": "garaje-dia",
+   "cam": "primer plano",
+   "que": "Carmen se ríe y se le empañan las gafas"
+  },
+  {
+   "type": "3d",
+   "at": 7,
+   "bg": "garaje-foco",
+   "cam": "plano medio",
+   "que": "Nico, mano en el pecho, promete"
+  },
+  {
+   "type": "3d",
+   "at": 7,
+   "bg": "garaje",
+   "cam": "cenital",
+   "que": "mapa del barrio: flecha lejos del huerto"
+  },
+  {
+   "type": "3d",
+   "at": 8,
+   "bg": "plato",
+   "cam": "marcador",
+   "que": "marcador 0-6 con las dos aletas"
+  },
+  {
+   "type": "3d",
+   "at": 9,
+   "bg": "garaje-foco",
+   "cam": "detalle",
+   "que": "se caen las aletas de cartón y entran las de plástico"
+  },
+  {
+   "type": "3d",
+   "at": 9,
+   "bg": "patio-dia",
+   "cam": "bajo",
+   "que": "Carmen riega el cohete: las aletas aguantan"
+  },
+  {
+   "type": "3d",
+   "at": 10,
+   "bg": "garaje-dia",
+   "cam": "detalle",
+   "que": "la punta se estira y se encoge como un acordeón"
+  },
+  {
+   "type": "3d",
+   "at": 11,
+   "bg": "cielo",
+   "cam": "lateral",
+   "que": "el aire choca con la punta aplastada"
+  },
+  {
+   "type": "3d",
+   "at": 12,
+   "bg": "plato",
+   "cam": "detalle",
+   "que": "una pelota rebota y encaja en la punta"
+  },
+  {
+   "type": "3d",
+   "at": 12,
+   "bg": "plato",
+   "cam": "detalle",
+   "que": "un cono se enrosca en la punta"
+  },
+  {
+   "type": "3d",
+   "at": 13,
+   "bg": "garaje-dia",
+   "cam": "frontal",
+   "que": "los dos cohetes en el banco; Paco y Nico discuten"
+  },
+  {
+   "type": "3d",
+   "at": 14,
+   "bg": "plato",
+   "cam": "frontal",
+   "que": "balanza con la pelota y el cono"
+  },
+  {
+   "type": "3d",
+   "at": 15,
+   "bg": "garaje-desvan",
+   "cam": "cenital suave",
+   "que": "Carmen abre la libreta"
+  },
+  {
+   "type": "3d",
+   "at": 15,
+   "bg": "patio-tarde",
+   "cam": "contrapicado",
+   "que": "el cohete en la rampa al atardecer"
+  }
+ ],
+ "title": "DESPEGA"
+}
