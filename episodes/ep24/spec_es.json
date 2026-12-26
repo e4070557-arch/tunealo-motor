@@ -1,0 +1,400 @@
+{
+ "day": 24,
+ "lang": "es",
+ "title": "CHATARRA",
+ "sign": "TALLER",
+ "voice": "M5",
+ "kokoro_lang": "es",
+ "output_name": "CHATARRA_ep24_es.mp4",
+ "hud": "EPISODIO 24  ·  DÍA 24/30  ·  124 $",
+ "badges": {
+  "day": "DÍA 24/30",
+  "money": "124 $"
+ },
+ "labels": {
+  "day1": "DÍA 1",
+  "today": "HOY",
+  "vote": "¡VOTA EN COMENTARIOS!"
+ },
+ "car": {
+  "before": {
+   "body": [
+    38,
+    40,
+    46
+   ],
+   "front_door": [
+    38,
+    40,
+    46
+   ],
+   "rear_door": [
+    38,
+    40,
+    46
+   ],
+   "finish": "gloss",
+   "rust": false,
+   "dents": false,
+   "smoke": false,
+   "hubcap_missing": false,
+   "rims": "chrome",
+   "tires": "slim",
+   "stance": "low",
+   "headlight": "round",
+   "glass": "tinted",
+   "bumper": "classic",
+   "spoiler": "big",
+   "decal": "stripes",
+   "exhaust": "double",
+   "neon": "blue",
+   "seats": "leather",
+   "scoop": true,
+   "mirrors": "black",
+   "plate": "RAMON",
+   "roof": "black",
+   "number": true,
+   "calipers": "red",
+   "fog": "yellow",
+   "rack": false,
+   "grille": "none",
+   "engine": "none",
+   "emblem": "none",
+   "louvers": false,
+   "skirts": false,
+   "scratch": false
+  },
+  "after": {
+   "body": [
+    38,
+    40,
+    46
+   ],
+   "front_door": [
+    38,
+    40,
+    46
+   ],
+   "rear_door": [
+    38,
+    40,
+    46
+   ],
+   "finish": "gloss",
+   "rust": false,
+   "dents": false,
+   "smoke": false,
+   "hubcap_missing": false,
+   "rims": "chrome",
+   "tires": "slim",
+   "stance": "low",
+   "headlight": "round",
+   "glass": "tinted",
+   "bumper": "classic",
+   "spoiler": "big",
+   "decal": "stripes",
+   "exhaust": "double",
+   "neon": "blue",
+   "seats": "leather",
+   "scoop": true,
+   "mirrors": "black",
+   "plate": "RAMON",
+   "roof": "black",
+   "number": true,
+   "calipers": "red",
+   "fog": "yellow",
+   "rack": false,
+   "grille": "bars",
+   "engine": "none",
+   "emblem": "none",
+   "louvers": false,
+   "skirts": false,
+   "scratch": false
+  }
+ },
+ "winner": {
+  "word": "BARRAS",
+  "letter": "B",
+  "by": "votes",
+  "votes": {
+   "A": 0,
+   "B": 3
+  },
+  "label": "VOSOTROS ELEGISTEIS"
+ },
+ "brief": {
+  "days_left": 7,
+  "budget": 124,
+  "money_text": "124 $",
+  "twist": "Decisión clave: montar el motor original o uno moderno.",
+  "chars": [
+   "leo"
+  ],
+  "yesterday_options": [
+   "PANAL",
+   "BARRAS"
+  ],
+  "yesterday_part": "parrilla",
+  "winner_word": "BARRAS",
+  "today_part": "motor",
+  "today_options": [
+   "ORIGINAL",
+   "V8"
+  ]
+ },
+ "phrases": [
+  "Este era el coche el primer día.",
+  "Y este es el mismo coche… hoy.",
+  "Cada día, vosotros elegís una pieza… y Leo la monta.",
+  "Hoy elegís la más importante: el motor.",
+  "Esta mañana, un camión ha dejado una caja enorme.",
+  "Dentro, un V8 nuevo… con un lazo rojo.",
+  "Lo manda Bruno, su rival: «Tira el motor viejo».",
+  "Pero nadie regala cuatrocientos caballos… si no tiene miedo.",
+  "Vosotros elegisteis BARRAS, tres votos a cero.",
+  "Cromo clásico… y el morro ya enseña los dientes.",
+  "La subasta es el uno de enero: hacen falta diez mil dólares… y hay ciento veinticuatro.",
+  "ORIGINAL: el motor del abuelo, campeón en el setenta y nueve.",
+  "Está viejo… pero sigue vivo.",
+  "O V8: arranca a la primera… pero viene de Bruno.",
+  "¿Original… o V8?",
+  "Escribe ORIGINAL o V8 en los comentarios.",
+  "Aprovecha ahora que hay pocos votos: tu voto puede decidir la historia.",
+  "Y mañana… Leo gira la llave."
+ ],
+ "scenes": [
+  {
+   "type": "3d",
+   "at": 0,
+   "bg": "taller-dia1",
+   "cam": "tres cuartos, frontal alto",
+   "que": "la chatarra del día 1 entera, rótulo DÍA 1"
+  },
+  {
+   "type": "3d",
+   "at": 1,
+   "bg": "taller-hoy",
+   "cam": "mismo encuadre",
+   "que": "corte con destello: el coche de hoy, rótulo AHORA"
+  },
+  {
+   "type": "3d",
+   "at": 2,
+   "bg": "taller-calido",
+   "cam": "mismo encuadre, giro lento",
+   "que": "cinco piezas cambian a golpes con su nombre"
+  },
+  {
+   "type": "3d",
+   "at": 3,
+   "bg": "taller-hoy",
+   "cam": "desde dentro del hueco del motor",
+   "que": "el capó se abre y Leo mira el hueco vacío"
+  },
+  {
+   "type": "3d",
+   "at": 4,
+   "bg": "calle-dia",
+   "cam": "ras de suelo, el camión pasa",
+   "que": "un camión descarga una caja de madera enorme"
+  },
+  {
+   "type": "3d",
+   "at": 5,
+   "bg": "taller",
+   "cam": "la caja se abre",
+   "que": "las tablas caen y aparece el V8 con lazo rojo"
+  },
+  {
+   "type": "3d",
+   "at": 6,
+   "bg": "taller",
+   "cam": "detalle de la tarjeta",
+   "que": "la etiqueta de Bruno: Tira el viejo"
+  },
+  {
+   "type": "3d",
+   "at": 6,
+   "bg": "taller-noche",
+   "cam": "ventana del taller",
+   "que": "Bruno espía por la ventana"
+  },
+  {
+   "type": "3d",
+   "at": 7,
+   "bg": "taller-foco",
+   "cam": "entre los dos motores",
+   "que": "los dos motores frente a frente, Leo en medio duda"
+  },
+  {
+   "type": "3d",
+   "at": 8,
+   "bg": "taller",
+   "cam": "macro del morro",
+   "que": "la parrilla vacía recibe las barras, 3 a 0"
+  },
+  {
+   "type": "3d",
+   "at": 9,
+   "bg": "taller-noche",
+   "cam": "contrapicado del morro",
+   "que": "los faros se encienden, la parrilla sonríe"
+  },
+  {
+   "type": "3d",
+   "at": 10,
+   "bg": "subasta",
+   "cam": "grúa",
+   "que": "el coche en la tarima, 10.000 $ y 124 $"
+  },
+  {
+   "type": "3d",
+   "at": 11,
+   "bg": "rally-1979",
+   "cam": "polvo",
+   "que": "La Flecha gana en 1979"
+  },
+  {
+   "type": "3d",
+   "at": 12,
+   "bg": "taller-noche",
+   "cam": "macro del motor original",
+   "que": "late con luz dorada"
+  },
+  {
+   "type": "3d",
+   "at": 13,
+   "bg": "taller-frio",
+   "cam": "macro del V8",
+   "que": "llama azul, poleas girando, lazo"
+  },
+  {
+   "type": "3d",
+   "at": 14,
+   "bg": "plató",
+   "cam": "peanas",
+   "que": "los dos motores con las tarjetas"
+  },
+  {
+   "type": "3d",
+   "at": 15,
+   "bg": "plató",
+   "cam": "dos capós",
+   "que": "cada motor en el morro del coche"
+  },
+  {
+   "type": "3d",
+   "at": 16,
+   "bg": "plató",
+   "cam": "travelling",
+   "que": "tarjetas que laten"
+  },
+  {
+   "type": "3d",
+   "at": 17,
+   "bg": "taller-oscuro",
+   "cam": "macro de la llave",
+   "que": "la mano gira la llave de contacto"
+  }
+ ],
+ "options": {
+  "A": "ORIGINAL",
+  "B": "V8",
+  "zoom": "front",
+  "leo": 0,
+  "A_state": {
+   "body": [
+    38,
+    40,
+    46
+   ],
+   "front_door": [
+    38,
+    40,
+    46
+   ],
+   "rear_door": [
+    38,
+    40,
+    46
+   ],
+   "finish": "gloss",
+   "rust": false,
+   "dents": false,
+   "smoke": false,
+   "hubcap_missing": false,
+   "rims": "chrome",
+   "tires": "slim",
+   "stance": "low",
+   "headlight": "round",
+   "glass": "tinted",
+   "bumper": "classic",
+   "spoiler": "big",
+   "decal": "stripes",
+   "exhaust": "double",
+   "neon": "blue",
+   "seats": "leather",
+   "scoop": true,
+   "mirrors": "black",
+   "plate": "RAMON",
+   "roof": "black",
+   "number": true,
+   "calipers": "red",
+   "fog": "yellow",
+   "rack": false,
+   "grille": "bars",
+   "engine": "original",
+   "emblem": "none",
+   "louvers": false,
+   "skirts": false,
+   "scratch": false
+  },
+  "B_state": {
+   "body": [
+    38,
+    40,
+    46
+   ],
+   "front_door": [
+    38,
+    40,
+    46
+   ],
+   "rear_door": [
+    38,
+    40,
+    46
+   ],
+   "finish": "gloss",
+   "rust": false,
+   "dents": false,
+   "smoke": false,
+   "hubcap_missing": false,
+   "rims": "chrome",
+   "tires": "slim",
+   "stance": "low",
+   "headlight": "round",
+   "glass": "tinted",
+   "bumper": "classic",
+   "spoiler": "big",
+   "decal": "stripes",
+   "exhaust": "double",
+   "neon": "blue",
+   "seats": "leather",
+   "scoop": true,
+   "mirrors": "black",
+   "plate": "RAMON",
+   "roof": "black",
+   "number": true,
+   "calipers": "red",
+   "fog": "yellow",
+   "rack": false,
+   "grille": "bars",
+   "engine": "v8",
+   "emblem": "none",
+   "louvers": false,
+   "skirts": false,
+   "scratch": false
+  }
+ }
+}
