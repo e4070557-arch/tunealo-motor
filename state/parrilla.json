@@ -19,7 +19,7 @@
    "21": {
     "formato": "tendencia",
     "tema": "GTA 6: los misterios del mapa",
-    "notas": "Haz también la versión inglesa (para el TikTok inglés a mano y para YouDecide el 29-12). No es violento: ovni, faro, criatura del pantano. Sin crímenes ni asesinos."
+    "notas": "Haz también la versión inglesa (para el TikTok inglés a mano y para YouDecide el 29-12). No es violento: ovni, faro, criatura del pantano. Sin crímenes ni asesinos. Ángulo y datos ya comprobados en state/tendencias.json, campo «preparado»: el Gliding Man."
    },
    "en": {
     "formato": "liftoff",

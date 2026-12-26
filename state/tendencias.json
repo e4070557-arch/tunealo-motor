@@ -27,5 +27,72 @@
   "todo ha sido un plan de Loki",
   "Doom mató a su propia familia",
   "la receta de Ant-Man era un mensaje en clave"
- ]
+ ],
+ "preparado": {
+  "para": "2026-12-27",
+  "tema": "GTA 6: los misterios del mapa",
+  "angulo": "¿Quién es «The Gliding Man» (el hombre que planea)? Sigue sin resolver; el ovni y el faro, como mucho, de apoyo",
+  "comprobado": "2026-12-26",
+  "hechos": [
+   {
+    "dato": "Torres de vigilancia contra incendios alrededor de Mount Kalaga; una, Moreau, está quemada. En los cuadernos de guardia alguien escribe que vio al Gliding Man y pregunta quién es",
+    "fuentes": [
+     "https://gamerant.com/gta-6-gliding-man-mystery/",
+     "https://grandtheftautowiki.com/articles/gta-6-secrets-mysteries",
+     "https://meowdb.com/gta6/mysteries"
+    ]
+   },
+   {
+    "dato": "La anotación del avistamiento es del 14 de junio a las 23:59",
+    "fuentes": [
+     "https://gamerant.com/gta-6-gliding-man-mystery/",
+     "https://meowdb.com/gta6/mysteries"
+    ]
+   },
+   {
+    "dato": "En la torre quemada se oye estática por la radio después de medianoche; un jugador acampó allí de noche y oyó ruidos y voces",
+    "fuentes": [
+     "https://gamerant.com/gta-6-gliding-man-mystery/",
+     "https://meowdb.com/gta6/mysteries",
+     "https://grandtheftautowiki.com/articles/gta-6-secrets-mysteries"
+    ]
+   },
+   {
+    "dato": "Hay una bici abandonada y un móvil con un vídeo en el que una luz se lleva a una persona; las fuentes no coinciden en quién es: no dar nombre ni sexo",
+    "fuentes": [
+     "https://gamerant.com/gta-6-gliding-man-mystery/",
+     "https://grandtheftautowiki.com/articles/gta-6-secrets-mysteries",
+     "https://meowdb.com/gta6/mysteries"
+    ]
+   },
+   {
+    "dato": "Sigue abierto: nadie ha contado una solución ni lo ha hecho aparecer (22-12). GameRant dice «probablemente resuelto», pero es especulación suya",
+    "fuentes": [
+     "https://gtaculture.com/guides/gta-6-unsolved-mysteries",
+     "https://grandtheftautowiki.com/articles/gta-6-secrets-mysteries",
+     "https://gamerant.com/gta-6-gliding-man-mystery/"
+    ]
+   },
+   {
+    "dato": "El ovni existe en el juego: de noche, a solas, junto a un coche vacío con las luces encendidas",
+    "fuentes": [
+     "https://www.infobae.com/tecno/2026/11/26/easter-eggs-de-gta-6-bigfoot-ovnis-y-un-misterio-al-estilo-monte-chiliad/",
+     "https://vicecitypedia.com/en/secrets/easter-eggs/",
+     "https://meowdb.com/gta6/mysteries"
+    ]
+   },
+   {
+    "dato": "Faro de Little Hardin Island: de noche, dos fareros fantasma repiten su pelea",
+    "fuentes": [
+     "https://meowdb.com/gta6/mysteries",
+     "https://vicecitypedia.com/en/secrets/easter-eggs/"
+    ]
+   }
+  ],
+  "teoria": "Que al Gliding Man o a los guardas se los llevó el ovni: es teoría de fans, decirlo así",
+  "no_usar": "En qué cuaderno está el dibujo (las fuentes se contradicen), códigos de puertas, desapariciones y crímenes de Kelly County. Ninguna fuente recoge declaraciones de Rockstar: no atribuirle nada",
+  "aviso": "SPOILERS del juego",
+  "pregunta": "¿El Gliding Man es una PERSONA o un EXTRATERRESTRE?",
+  "antes_de_publicar": "Vuelve a mirar si alguien lo ha resuelto entre el 22 y el 27-12"
+ }
 }
