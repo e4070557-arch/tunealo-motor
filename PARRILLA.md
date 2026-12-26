@@ -83,6 +83,12 @@ python3 engine/episode.py tendencias/tNN en voice ; python3 tools/align_words.py
 - El TikTok inglés (@plantillasexcel.es) no está en Buffer: lo sube el usuario a mano. En los días de tendencia dale el enlace del vídeo EN y el texto.
 - No pagues nada, no conectes ni desconectes cuentas, no borres vídeos publicados y no cambies el nombre ni el perfil de los canales: eso es del usuario.
 
+## Vídeos largos (aprobado por el usuario el 26-12-2026)
+Objetivo: las 3.000 horas de YouTube en un año (los Shorts no suman ahí). **Uno a la semana en YouTube TuDecides, 8-10 min, solo español**, además de los
+Shorts, que no cambian. Prueba de 4 vídeos: si ninguno pasa de unos cientos de visitas en un mes, se para. Se hacen en conversación con el usuario, no los hace
+ninguna tarea. El primero: «¿Murió Once?» (final de Stranger Things). El Short de tendencia del 30-12 cuenta **solo la pista de la «kriptonita»** (las máquinas
+que apagan sus poderes estaban encendidas y aun así se despide mentalmente) para no pisarlo. No digas que el largo existe hasta que esté publicado.
+
 ## Si TikTok frena los vídeos
 Lo normal en TikTok TuDecides son 700-790 visitas. Un vídeo por debajo de 100 no lo ha rechazado el público: casi no se ha enseñado (mira
 `video_impression_sources`). Uno suelto se ignora. Con dos seguidos: no borres ni resubas, no añadas vídeos y deja que el siguiente sea de un formato
@@ -98,3 +104,4 @@ en interacción dos semanas seguidas y dale su hueco al mejor o a una prueba nue
 - 2026-12-25 · Tendencia y bola se reparten las 21:00; fuera divulgación, polls largos y corto diario; Despega a las 18:00 desde el 2-1. Motivo: tabla de arriba.
 - 2026-12-25 · Tunealo empieza enseñando el coche del día 1 y el de hoy (idea del usuario). Compara los segundos vistos de los caps. 24-29 con los del 18-22 (media 5,5): si pasan de 7, usa el mismo arranque («así empezó / así va») en Despega.
 - 2026-12-26 · Se intercambian las 21:00 del 26 y del 27 (hoy bola, mañana GTA 6). Motivo: tres TikTok seguidos frenados el 25-12 (13, 5 y 1 visitas a las 8:46 del 26; «Para ti» 0-43 %). El último normal fue Despega cap. 1 (746), a las 13:00.
+- 2026-12-26 · Se añade un vídeo largo semanal en YouTube TuDecides para sumar horas (0 de 3.000).
