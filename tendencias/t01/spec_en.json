@@ -1,0 +1,213 @@
+{
+ "format": "tendencia",
+ "episode": 1,
+ "output_name": "TREND_01_en.mp4",
+ "voice": "JOVEN",
+ "kokoro_lang": "en-us",
+ "title": "THEORY",
+ "topic": "GTA 6: el hombre que planea (Gliding Man)",
+ "sources": [
+  "https://www.videogameschronicle.com/guide/gta-6-gliding-man-mystery-all-fire-tower-locations-clues-and-shed-code-explained/",
+  "https://journaldugeek.com/2026/12/18/gta-6-cest-quoi-le-mystere-de-lhomme-qui-plane-gliding-man",
+  "https://gamerant.com/gta-6-gliding-man-mystery/",
+  "https://meowdb.com/gta6/mysteries",
+  "https://grandtheftautowiki.com/articles/gta-6-secrets-mysteries",
+  "https://www.noobfeed.com/articles/gta-6-watchtower-gliding-man-easter-egg",
+  "https://www.middleeastgamer.com/gta-6-gliding-man/",
+  "https://rss.com/podcasts/leonida-case-files/3458210/"
+ ],
+ "phrases": [
+  "Nobody knows who the Gliding Man is.",
+  "He's hidden somewhere in GTA 6, and players still haven't solved it.",
+  "Up on a mountain in the game, there are four fire lookout towers.",
+  "Inside, you can still read the rangers' logbooks.",
+  "Clue number one: on June fourteenth, just before midnight, one of them writes that they saw him.",
+  "There's also a drawing: one very tall figure.",
+  "Clue number two: one of the towers has burned down. Only the skeleton is left.",
+  "And if you go there in the middle of the night, the radio makes strange noises.",
+  "But the strangest thing is just lying on the ground:",
+  "a bike, and a phone with a video on it.",
+  "In that video, a light from the sky takes somebody away.",
+  "That's why some people believe he isn't a man at all: he's an alien.",
+  "It's only a theory: so far, nobody has managed to make him appear.",
+  "So what do you think? Is he a PERSON… or an ALIEN?",
+  "Tell me in the comments, and go climb that tower… if you dare."
+ ],
+ "scenes": [
+  {
+   "type": "3d",
+   "at": 0,
+   "bg": "bosque-luna",
+   "cam": "una silueta planea hacia la cámara delante de la luna",
+   "que": "figura negra con traje aéreo sobre los pinos"
+  },
+  {
+   "type": "3d",
+   "at": 1,
+   "bg": "salón de noche",
+   "cam": "la tele en primer término",
+   "que": "Vera ve pasar la silueta en la tele"
+  },
+  {
+   "type": "3d",
+   "at": 1,
+   "bg": "salón de noche",
+   "cam": "primer plano",
+   "que": "Vera no lo entiende: SIN RESOLVER"
+  },
+  {
+   "type": "3d",
+   "at": 2,
+   "bg": "plató maqueta",
+   "cam": "travelling sobre la montaña",
+   "que": "cuatro torres brotan en la maqueta; una es negra"
+  },
+  {
+   "type": "3d",
+   "at": 2,
+   "bg": "bosque-luna",
+   "cam": "contrapicado",
+   "que": "torre de vigilancia encendida"
+  },
+  {
+   "type": "3d",
+   "at": 3,
+   "bg": "cabina de madera",
+   "cam": "bajada al escritorio",
+   "que": "los cuadernos abiertos"
+  },
+  {
+   "type": "3d",
+   "at": 4,
+   "bg": "cabina de madera",
+   "cam": "detalle calendario",
+   "que": "la hoja del 13 cae: 14 de junio"
+  },
+  {
+   "type": "3d",
+   "at": 4,
+   "bg": "cabina de madera",
+   "cam": "detalle reloj",
+   "que": "23:59"
+  },
+  {
+   "type": "3d",
+   "at": 4,
+   "bg": "cabina de madera",
+   "cam": "plano medio con ventana detrás",
+   "que": "el guarda se asusta: la silueta pasa por la ventana"
+  },
+  {
+   "type": "3d",
+   "at": 5,
+   "bg": "cabina de madera",
+   "cam": "subida por el papel",
+   "que": "dibujo a lápiz de una figura altísima"
+  },
+  {
+   "type": "3d",
+   "at": 6,
+   "bg": "torre quemada",
+   "cam": "general",
+   "que": "ascuas y humo"
+  },
+  {
+   "type": "3d",
+   "at": 6,
+   "bg": "torre quemada",
+   "cam": "desde el suelo, por dentro",
+   "que": "el esqueleto contra el cielo"
+  },
+  {
+   "type": "3d",
+   "at": 7,
+   "bg": "torre quemada",
+   "cam": "seguimiento",
+   "que": "Vera llega con un farol"
+  },
+  {
+   "type": "3d",
+   "at": 7,
+   "bg": "bosque",
+   "cam": "detalle radio",
+   "que": "la aguja se mueve sola"
+  },
+  {
+   "type": "3d",
+   "at": 8,
+   "bg": "bosque",
+   "cam": "a ras de suelo",
+   "que": "la rueda de una bici sigue girando"
+  },
+  {
+   "type": "3d",
+   "at": 9,
+   "bg": "bosque",
+   "cam": "cenital",
+   "que": "bici y móvil en la hierba"
+  },
+  {
+   "type": "3d",
+   "at": 9,
+   "bg": "bosque",
+   "cam": "detalle móvil",
+   "que": "vídeo en pausa"
+  },
+  {
+   "type": "3d",
+   "at": 10,
+   "bg": "bosque haz de luz",
+   "cam": "contrapicado",
+   "que": "una luz levanta a alguien"
+  },
+  {
+   "type": "3d",
+   "at": 10,
+   "bg": "bosque haz de luz",
+   "cam": "desde arriba",
+   "que": "sube hacia la cámara"
+  },
+  {
+   "type": "3d",
+   "at": 11,
+   "bg": "plató",
+   "cam": "acercamiento",
+   "que": "la silueta se convierte en extraterrestre"
+  },
+  {
+   "type": "3d",
+   "at": 12,
+   "bg": "bosque torre",
+   "cam": "plano medio",
+   "que": "Vera se encoge de hombros"
+  },
+  {
+   "type": "3d",
+   "at": 13,
+   "bg": "plató A/B",
+   "cam": "de general a A",
+   "que": "persona con traje aéreo casero"
+  },
+  {
+   "type": "3d",
+   "at": 13,
+   "bg": "plató A/B",
+   "cam": "primer plano B",
+   "que": "extraterrestre"
+  },
+  {
+   "type": "3d",
+   "at": 14,
+   "bg": "plató A/B",
+   "cam": "lateral",
+   "que": "las dos tarjetas"
+  },
+  {
+   "type": "3d",
+   "at": 14,
+   "bg": "bosque torre",
+   "cam": "grúa hacia la luna",
+   "que": "se apaga la torre y pasa la silueta"
+  }
+ ]
+}

@@ -5,7 +5,8 @@
   "queprefieres": 10,
   "verdadmentira": 6,
   "qc": 9,
-  "divulgacion": 3
+  "divulgacion": 3,
+  "tendencia": 1
  },
  "history": [
   {
@@ -2627,6 +2628,49 @@
     "duration": 62.87
    },
    "notes": "ARENA molino (primera vez; el anterior fue reloj, s15). Meta 400, candy. Solo español: el inglés de hoy es Liftoff cap. 2."
+  },
+  {
+   "date": "2026-12-27",
+   "slot": "21:00",
+   "format": "tendencia",
+   "folder": "tendencias/t01",
+   "nn": 1,
+   "titles": {
+    "es": "GTA 6: el misterio que nadie ha resuelto 👀 (spoilers) #shorts",
+    "en": ""
+   },
+   "urls": {
+    "es": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/tendencias/TENDENCIA_01_es.mp4",
+    "en": ""
+   },
+   "buffer_ids": [
+    "6b30cd867c55a0d32589a4c1",
+    "6b30cd8737f76de5f0d65fc8"
+   ],
+   "buffer_due": {
+    "tiktok_es": "21:00",
+    "youtube_es": "23:47"
+   },
+   "details": {
+    "topic": "GTA 6: el hombre que planea (Gliding Man)",
+    "sources": [
+     "https://www.videogameschronicle.com/guide/gta-6-gliding-man-mystery-all-fire-tower-locations-clues-and-shed-code-explained/",
+     "https://journaldugeek.com/2026/12/18/gta-6-cest-quoi-le-mystere-de-lhomme-qui-plane-gliding-man",
+     "https://gamerant.com/gta-6-gliding-man-mystery/",
+     "https://meowdb.com/gta6/mysteries",
+     "https://grandtheftautowiki.com/articles/gta-6-secrets-mysteries",
+     "https://www.noobfeed.com/articles/gta-6-watchtower-gliding-man-easter-egg",
+     "https://www.middleeastgamer.com/gta-6-gliding-man/",
+     "https://rss.com/podcasts/leonida-case-files/3458210/"
+    ],
+    "hook": "Nadie sabe quién es el hombre que planea.",
+    "question": "PERSONA / EXTRATERRESTRE",
+    "voice": "JOVEN",
+    "duration": {
+     "es": 65.09
+    }
+   },
+   "notes": "Primera tendencia dirigida en 3D. EN hecho aparte para el TikTok inglés a mano y YouDecide el 28-12."
   }
  ]
 }
