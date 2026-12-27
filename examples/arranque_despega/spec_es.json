@@ -1,0 +1,88 @@
+{
+ "ep": 4,
+ "day": 4,
+ "lang": "es",
+ "title": "DESPEGA",
+ "output_name": "ARRANQUE_DESPEGA_es.mp4",
+ "voice": "JOVEN",
+ "kokoro_lang": "es",
+ "series": "Despega",
+ "min_duration": 5,
+ "rocket": {
+  "before": [
+   {
+    "fins": "plastico"
+   },
+   {
+    "nose": "plastico"
+   }
+  ],
+  "after": [
+   {
+    "fins": "plastico"
+   },
+   {
+    "nose": "plastico"
+   },
+   {
+    "color": [
+     0.86,
+     0.18,
+     0.18
+    ]
+   }
+  ]
+ },
+ "accent": "morado",
+ "phrases": [
+  "Este cohete empezó siendo una botella.",
+  "Ahora es así… y tiene que llegar al espacio.",
+  "Vosotros elegís cada pieza.",
+  "Dentro irá la foto de la abuela de Nico: se lo prometió.",
+  "Pero hoy Nico descubre un problema: con agua y aire, no llegará nunca."
+ ],
+ "scenes": [
+  {
+   "type": "3d",
+   "at": 0,
+   "bg": "plato",
+   "cam": "frontal",
+   "que": "la botella del día 1"
+  },
+  {
+   "type": "3d",
+   "at": 1,
+   "bg": "plato",
+   "cam": "mismo encuadre",
+   "que": "el cohete de hoy"
+  },
+  {
+   "type": "3d",
+   "at": 1,
+   "bg": "cielo",
+   "cam": "sube con él",
+   "que": "la meta: 100 km"
+  },
+  {
+   "type": "3d",
+   "at": 2,
+   "bg": "plato",
+   "cam": "cerca",
+   "que": "las piezas elegidas"
+  },
+  {
+   "type": "3d",
+   "at": 3,
+   "bg": "garaje",
+   "cam": "medio",
+   "que": "Carmen y la foto"
+  },
+  {
+   "type": "3d",
+   "at": 4,
+   "bg": "garaje-noche",
+   "cam": "medio",
+   "que": "Nico ve el problema"
+  }
+ ]
+}

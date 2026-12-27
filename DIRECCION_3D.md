@@ -119,7 +119,8 @@ Ejemplo completo: `cohete/episodes/ep01/shots.js`. Chapas: `hud:['DESPEGA',['CAP
 ## Reglas de dirección
 1. **Un plano nuevo cada 2-5 s, 16-22 por episodio.** Alterna tamaños: detalle, primer plano, plano medio, general.
 2. **Se ve lo que se cuenta, en la palabra en que se cuenta.** Nada de «coche de fondo mientras habla la voz».
-3. **El primer plano ya es la acción más rara del día** y se mueve desde el fotograma 1.
+3. **El primer plano se mueve desde el fotograma 1.** En las series (Tunealo y Despega) enseña siempre qué era y qué es ahora, para que se entienda sin haber
+   visto nada (avisos de `OPERACION_DIARIA.md` y `OPERACION_COHETE.md`); en los demás vídeos es la acción más rara del día.
 4. Cada plano tiene un movimiento de cámara con intención y algo que pasa (gesto, luz, objeto).
 5. Al menos dos puntos de vista inesperados por episodio (desde dentro de un objeto, a ras de suelo, reflejo, cenital…).
 6. El cambio de pieza (`before` → `after`) es el momento estrella: primer plano, destello, `impact` y su rótulo.

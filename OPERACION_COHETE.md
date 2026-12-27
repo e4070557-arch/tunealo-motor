@@ -1,5 +1,35 @@
 # Operación diaria: «Despega» (serie del cohete, 13:00, español, solo TikTok; caps. 1-3 también en inglés, §6)
 
+> **ARRANQUE QUE SE ENTIENDE (desde el cap. 4, petición del usuario el 27-12). Manda sobre el «gancho» de `cohete/SPEC.md` y sobre la regla 3 de
+> `DIRECCION_3D.md`.** El cap. 3 empezaba con «La abuela de Nico hablaba con satélites» y quien llegaba nuevo no entendía nada: la serie no se
+> explicaba hasta el segundo 9. Desde ahora, los 13 primeros segundos de cada capítulo cuentan siempre lo mismo y en este orden:
+> 1. **0-2,5 s · qué es:** el cohete del día 1 (`makeRocket(s,[])`), entero, rótulo «DÍA 1». Una frase de 8 palabras como mucho: empezó siendo una botella.
+> 2. **2,5-6,5 s · cómo está y adónde va:** el mismo encuadre con el cohete de hoy (`spec.rocket.after`), rótulo «AHORA», destello; y en la palabra
+>    «espacio», el cohete subiendo con el altímetro y «META: 100 KM». Los dos primeros planos se entienden sin sonido.
+> 3. **6,5-9 s · quién decide:** «Vosotros elegís cada pieza», con las piezas ya elegidas cambiando a golpes y su nombre, y al final «¿Y HOY?».
+> 4. **9-13 s · por qué:** la foto de la abuela de Nico y la promesa, en una frase. Se ven la abuela, Nico y la foto.
+> 5. **Hacia el 13 · hoy:** «Hoy…» y el problema o lo que se juega. Aquí, y no antes, entra lo especial del día (la libreta, Paco, Lola…).
+>
+> Ejemplo que funciona: `examples/arranque_despega/` (guion y planos; míralo). Los planos 1-3 van sin cabecera (`hud:false`).
+> **La idea y el orden son fijos; las palabras y la imagen cambian cada día** (`tools/check_opening.py` sigue mandando): el lugar, el ángulo y la
+> manera de pasar de uno a otro. Primeras frases (si una no encaja, cámbiala, pero que diga lo mismo):
+>
+> | cap. | primera frase | dónde y cómo cambia |
+> |---|---|---|
+> | 4 | Este cohete empezó siendo una botella. | plató, corte con destello |
+> | 5 | Así era este cohete el primer día. | banco del garaje, una mano tapa la cámara y ya es otro |
+> | 6 | Una botella y cartón: con eso empezó Nico. | patio de tarde, da una vuelta sobre la rampa y vuelve cambiado |
+> | 7 | Nadie creía en este cohete de botella. | tapia de Paco, pantalla partida y la línea lo barre |
+> | 8 | De esto… a esto, en ocho capítulos. | plató, peana que gira media vuelta |
+> | 9 | Esto era una botella de refresco. | garaje a oscuras: se apaga la luz y al volver es el de hoy |
+> | 10 | ¿Puede una botella llegar al espacio? | club al amanecer, pasa una nube de humo por delante |
+> | 11 | Mirad con qué empezó Nico. | mesa vista desde arriba, el plano (blueprint) se convierte en cohete |
+> | 12 | Hace doce días, esto era basura. | patio de noche con foco, el haz lo barre |
+>
+> Desde el 13, sigue con ideas nuevas de este tipo. **Título y texto del TikTok:** también se entienden solos («Una botella tiene que llegar al espacio 🚀 …»);
+> nada de títulos misteriosos como «La abuela hablaba con satélites».
+> **Prueba antes de renderizar:** lee solo las 4 primeras frases como si no conocieras la serie. Si no sabes qué es, adónde va y qué pinta el que mira, reescríbelas.
+
 > **PARRILLA (desde el 26-12-2026): lee antes `PARRILLA.md` y `state/parrilla.json`. Deciden qué se publica y a qué hora, por encima de
 > este documento.** Desde el 2-1-2027 Despega sale a las 18:00 en TikTok y también en YouTube TuDecides por Windsor (`YOUTUBE.md`, «Windsor»). La decisión sobre Liftoff (§6.6) la toma el Director el 30-12.
 
@@ -47,7 +77,7 @@ python3 motor3d/render.py cohete/episodes/epNN es render 540   # repite la orden
    **Si la tarea no tiene acceso a `tunealo-videos`** (pasó el 23 y el 24-12): el capítulo 1 no lo necesita, su enlace ya funciona.
    Para los demás, copia el vídeo a `tunealo-motor/cohete/videos/epNN/`, súbelo con `git add -f` y usa el enlace
    `https://raw.githubusercontent.com/e4070557-arch/tunealo-motor/main/cohete/videos/epNN/DESPEGA_epNN_es.mp4`. Dilo en el resumen.
-2. Título único: «Despega -- CAP N -- <gancho corto>» (cap. 1: «Despega -- CAP 1 -- Una botella al espacio 🚀»).
+2. Título único y que se entienda sin conocer la serie: «Despega -- CAP N -- <gancho corto>» (cap. 1: «Despega -- CAP 1 -- Una botella al espacio 🚀»).
 3. Buffer (org `6b115f52f9879938bc2f334e`), `create_post`, `mode: customScheduled`, `schedulingType: automatic`,
    `dueAt` = hoy 13:00 con el desfase de Madrid (`get_account.currentTime`; si ya ha pasado, 10 minutos después de ahora),
    vídeo en `assets`, solo en TikTok TuDecides (canal `6b12a7bf8541f09ecb41cb38`): título + «Escribe X o Y 👇» + 3-4 hashtags

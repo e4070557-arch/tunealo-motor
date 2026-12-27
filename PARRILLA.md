@@ -112,6 +112,7 @@ en interacción dos semanas seguidas y dale su hueco al mejor o a una prueba nue
 - 2026-12-25 · Tendencia y bola se reparten las 21:00; fuera divulgación, polls largos y corto diario; Despega a las 18:00 desde el 2-1. Motivo: tabla de arriba.
 - 2026-12-25 · Tunealo empieza enseñando el coche del día 1 y el de hoy (idea del usuario). Compara los segundos vistos de los caps. 24-29 con los del 18-22 (media 5,5): si pasan de 7, usa el mismo arranque («así empezó / así va») en Despega.
 - 2026-12-26 · Se intercambian las 21:00 del 26 y del 27 (hoy bola, mañana GTA 6). Motivo: tres TikTok seguidos frenados el 25-12 (13, 5 y 1 visitas a las 8:46 del 26; «Para ti» 0-43 %). El último normal fue Despega cap. 1 (746), a las 13:00.
+- 2026-12-27 · Despega: arranque que se entiende desde el cap. 4 (petición del usuario; el del 3 era un misterio sin contexto). Compara segundos vistos y seguidores de los caps. 1-3 con los del 4 en adelante. Toda serie nueva nace con este arranque: qué es, adónde va, quién decide, por qué y hoy.
 - 2026-12-26 · Voz nueva JOVEN (elegida por el usuario: las de Supertonic y Kokoro le suenan monótonas). Compara los segundos vistos de Despega antes y después del cap. 3.
 - 2026-12-26 · Se añade un vídeo largo semanal en YouTube TuDecides para sumar horas (0 de 3.000).
 - 2026-12-27 · GTA 6 sale hoy: los tres TikTok del 26 pasaron de 700 visitas (756, 712 y 737), el frenazo ya pasó.

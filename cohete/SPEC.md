@@ -5,10 +5,11 @@ pieza votada), `winner` (`word`, `part`, `by` votes/nico/tie, `votes`), `options
 `test` (solo si hay lanzamiento: `alt`, `alt_text`, `mishap`, `record`, `record_after`, `chart`, `world`, `final`,
 `launch_time`), `record_before` y `brief`. Tú escribes `phrases`, `title` y `scenes`.
 
-## `phrases` (155-168 palabras, voz de 61,5-68 s; cada elemento es un tramo con pausa detrás)
-1. **Gancho** (≤ 8 palabras): lo más llamativo de hoy, nunca contexto. Distinto cada día en texto e imagen.
-2. **Contexto SIEMPRE**, entre las 5 primeras frases y reescrito cada día: quién es Nico, la promesa a la abuela Carmen (su foto
-   a 100 km, donde empieza el espacio), que son treinta capítulos y que la gente elige cada pieza. Si hay récord, dilo.
+## `phrases` (140-150 palabras con la voz JOVEN, voz de 61,5-68 s; cada elemento es un tramo con pausa detrás)
+1. **Arranque que se entiende** (13 s, 4 frases; primer aviso de `OPERACION_COHETE.md`): empezó siendo una botella → ahora es así y tiene que llegar al
+   espacio → vosotros elegís cada pieza → dentro irá la foto de la abuela de Nico, se lo prometió. Primera frase ≤ 8 palabras. Palabras e imagen, distintas cada día.
+2. **«Hoy…»** y lo que se juega en este capítulo, hacia el segundo 13. Lo especial del día entra aquí, nunca antes. Después, si cabe en una frase corta:
+   los cien kilómetros, los capítulos que quedan y el récord.
 3. Desde el cap. 2: «Vosotros elegisteis X» (si `winner.by` es `nico`: «Nadie votó, así que eligió Nico: X»; si `tie`: «Hubo
    empate y desempató Nico: X») y qué cambia en el cohete.
 4. El giro del día (`brief.twist`), sin contradecir capítulos anteriores.
