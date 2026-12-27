@@ -2637,11 +2637,11 @@
    "nn": 1,
    "titles": {
     "es": "GTA 6: el misterio que nadie ha resuelto 👀 (spoilers) #shorts",
-    "en": ""
+    "en": "GTA 6: the mystery nobody has solved 👀 (spoilers) #shorts"
    },
    "urls": {
     "es": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/tendencias/TENDENCIA_01_es.mp4",
-    "en": ""
+    "en": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/tendencias/TREND_01_en.mp4"
    },
    "buffer_ids": [
     "6b30cd867c55a0d32589a4c1",
@@ -2667,10 +2667,17 @@
     "question": "PERSONA / EXTRATERRESTRE",
     "voice": "JOVEN",
     "duration": {
-     "es": 65.09
+     "es": 65.09,
+     "en": 68.7
     }
    },
-   "notes": "Primera tendencia dirigida en 3D. EN hecho aparte para el TikTok inglés a mano y YouDecide el 28-12."
+   "notes": "Primera tendencia dirigida en 3D. EN hecho aparte para el TikTok inglés a mano y YouDecide el 28-12.",
+   "pendiente_en": {
+    "canal": "YouTube YouDecide",
+    "dia": "2026-12-28",
+    "texto": "Four fire lookout towers, a ranger's logbook and a radio that makes strange noises at night. Is the Gliding Man in GTA 6 a PERSON or an ALIEN? Tell me in the comments 👇\n\nSPOILERS. Fan theory, not confirmed.\nSources: Video Games Chronicle and Journal du Geek.\n\n#gta6 #mystery #theory #gaming #shorts",
+    "categoryId": "20"
+   }
   }
  ]
 }

@@ -36,7 +36,8 @@
    },
    "en": {
     "formato": "tendencia-guardada",
-    "notas": "El Director programa en YouDecide el vídeo EN de GTA 6 hecho el 27 (sobre las 23:52). Adelantado del 29 al 28 para que el 30 y el 31 salgan en su día."
+    "notas": "El Director programa en YouDecide el vídeo EN de GTA 6 hecho el 27 (sobre las 23:52). Adelantado del 29 al 28 para que el 30 y el 31 salgan en su día. Título y texto listos en state/extra.json, entrada tendencias/t01, «pendiente_en».",
+    "video": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/tendencias/TREND_01_en.mp4"
    }
   },
   "2026-12-29": {
