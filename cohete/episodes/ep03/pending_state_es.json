@@ -1,0 +1,41 @@
+{
+ "after_patches": [
+  {
+   "fins": "plastico"
+  },
+  {
+   "nose": "plastico"
+  }
+ ],
+ "winner_letter": "B",
+ "votes": {
+  "A": 1,
+  "B": 7,
+  "letter": "B",
+  "by": "votes"
+ },
+ "options": [
+  "ROJO",
+  "BLANCO"
+ ],
+ "test": {
+  "alt": 7.3,
+  "alt_text": "7 m",
+  "mishap": null,
+  "record": true,
+  "record_after": 7.3,
+  "chart": [
+   {
+    "ep": 1,
+    "alt": 3.8
+   },
+   {
+    "ep": 3,
+    "alt": 7.3
+   }
+  ],
+  "world": "patio",
+  "final": false,
+  "launch_time": null
+ }
+}

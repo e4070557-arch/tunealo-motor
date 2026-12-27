@@ -109,6 +109,9 @@ Ejemplo completo: `cohete/episodes/ep01/shots.js`. Chapas: `hud:['DESPEGA',['CAP
   cámara alrededor. En el espacio mira hacia abajo (cámara y≈1,4, mira y≈0,45) para que se vea la Tierra.
 - Rótulos: `altimetro(h, récordAnterior, k)` (escala 1 m → 100 km), `grafica(spec.test.chart, k)`, `fmtAlt(m)`.
 - Objetos: `dibujo(g,w)`, `foto(g,w,clásica)`, `baul(g)` (`.open`), `bomba(g)` (`.bomb(0-1)`).
+- Desde el cap. 3: `estacion()` (antena gigante de noche y cabina en x=40: `light('fuera'|'cabina',t)`, `.apunta(giro,elev)`, `.ondas(t,k)`), personaje
+  `carmenj` (Carmen joven con cascos), `gafas:0-1` en `pose` baja las gafas de Nico, `colador(paco.g)`, `cubo(g,color)`, `brocha(g)`. El parche `color` pinta la
+  botella y la punta de plástico enteras (con banda de contraste). Barrido de pintura con `clippingPlanes`: `cohete/episodes/ep03/shots.js`, plano 19.
 - El chorro sale hacia abajo desde la tobera: posado en la rampa queda bajo el suelo; se ve en cuanto despega (en el arranque usa `Puffs`).
 - Lanzamiento: cuenta atrás con un plano por número, plano a ras de suelo en el «uno», despegue con `Puffs`, subida en `cielo()`
   con el altímetro (la altura en pantalla llega a `test.alt` en la palabra que la dice) y la caída o el paracaídas.
