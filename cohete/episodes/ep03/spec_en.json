@@ -1,0 +1,306 @@
+{
+ "ep": 3,
+ "day": 3,
+ "lang": "en",
+ "voice": "JOVEN",
+ "kokoro_lang": "en-us",
+ "output_name": "LIFTOFF_ep03_en.mp4",
+ "series": "Liftoff",
+ "rocket": {
+  "before": [
+   {
+    "fins": "plastico"
+   }
+  ],
+  "after": [
+   {
+    "fins": "plastico"
+   },
+   {
+    "nose": "plastico"
+   }
+  ]
+ },
+ "winner": {
+  "word": "CONE",
+  "letter": "B",
+  "by": "votes",
+  "votes": {
+   "A": 1,
+   "B": 7
+  },
+  "part": "nose",
+  "other": "BALL",
+  "groups": [
+   "nose"
+  ],
+  "label": "YOU CHOSE"
+ },
+ "record_before": 3.8,
+ "accent": "morado",
+ "options": {
+  "part": "color",
+  "A": "RED",
+  "B": "WHITE",
+  "leo": 0,
+  "A_patch": {
+   "color": [
+    0.86,
+    0.18,
+    0.18
+   ]
+  },
+  "B_patch": {
+   "color": [
+    0.95,
+    0.95,
+    0.95
+   ]
+  },
+  "groups": [
+   "paint"
+  ]
+ },
+ "test": {
+  "alt": 7.3,
+  "alt_text": "7 m",
+  "mishap": null,
+  "record": true,
+  "record_after": 7.3,
+  "chart": [
+   {
+    "ep": 1,
+    "alt": 3.8
+   },
+   {
+    "ep": 3,
+    "alt": 7.3
+   }
+  ],
+  "world": "patio",
+  "final": false,
+  "launch_time": null
+ },
+ "brief": {
+  "premise": "Nico (19 años) le promete a su abuela Carmen, que de joven trabajó en una estación de antenas que seguía satélites y siempre soñó con el espacio, llevar su foto al espacio —100 km de altura— en 30 capítulos, con un cohete que empieza siendo una botella de manualidades. Cada capítulo la gente vota la siguiente pieza; de vez en cuando hay lanzamiento de prueba y se ve cuántos metros sube.",
+  "twist": "La abuela saca su vieja libreta de cuando trabajaba en una estación de antenas que seguía satélites: «la punta y las aletas lo son todo».",
+  "chars": [
+   "nico",
+   "carmen"
+  ],
+  "eps_left": 27,
+  "record_text": "4 m",
+  "goal": "100 km",
+  "safety": "Nunca se explica cómo fabricar motores, combustible ni explosivos: los motores se compran o los presta el club, y desde el motor de modelismo grande se lanza solo en el campo del club. No hay heridos, fuego descontrolado ni nada que imitar en casa.",
+  "name": null,
+  "winner_word": "CONO",
+  "options": [
+   "ROJO",
+   "BLANCO"
+  ],
+  "test": "7 m NUEVO RÉCORD"
+ },
+ "phrases": [
+  "Nico's grandma used to talk to satellites.",
+  "Carmen worked at an antenna station… and she wrote everything down in this notebook.",
+  "Nico promised to take her photo to space, one hundred kilometers up.",
+  "That's thirty episodes… and you choose every single part.",
+  "And on the very first page, one sentence: the nose and the fins are everything.",
+  "The fins are strong now. And for the nose, viewers picked CONE: seven votes to one.",
+  "Just in case, Paco puts a colander on his head.",
+  "Three… two… one… liftoff!",
+  "Seven meters! A new record: almost twice as high as the first time.",
+  "The problem: against the clouds, you can't even see the rocket.",
+  "It needs paint: bright RED… or WHITE, like the real ones?",
+  "Write RED or WHITE in the comments.",
+  "Do it now, while there are only a few votes: your vote can decide the story.",
+  "And tomorrow, Nico does some math… and he won't like the answer."
+ ],
+ "scenes": [
+  {
+   "type": "3d",
+   "at": 0,
+   "bg": "estacion-noche",
+   "cam": "contrapicado bajo el plato",
+   "que": "una antena parabólica gigante gira hacia las estrellas; Carmen, de joven, a sus pies"
+  },
+  {
+   "type": "3d",
+   "at": 0,
+   "bg": "orbita",
+   "cam": "pegada al satélite",
+   "que": "un satélite responde con ondas sobre la Tierra"
+  },
+  {
+   "type": "3d",
+   "at": 1,
+   "bg": "estacion-cabina",
+   "cam": "lateral a la consola",
+   "que": "Carmen joven con cascos ante la pantalla verde"
+  },
+  {
+   "type": "3d",
+   "at": 1,
+   "bg": "garaje-desvan",
+   "cam": "a ras del banco",
+   "que": "la libreta cae en el banco y levanta polvo de años"
+  },
+  {
+   "type": "3d",
+   "at": 2,
+   "bg": "garaje-dia",
+   "cam": "plano medio",
+   "que": "Nico, mano en el corazón, con la foto de Carmen"
+  },
+  {
+   "type": "3d",
+   "at": 2,
+   "bg": "garaje-foco",
+   "cam": "macro al globo terráqueo",
+   "que": "la foto sube por un hilo desde el globo hasta los 100 km"
+  },
+  {
+   "type": "3d",
+   "at": 3,
+   "bg": "plato",
+   "cam": "órbita",
+   "que": "la botella en la peana y los comentarios de la gente volando hacia ella"
+  },
+  {
+   "type": "3d",
+   "at": 4,
+   "bg": "garaje-foco",
+   "cam": "desde dentro de la libreta",
+   "que": "Carmen y Nico se asoman a la página"
+  },
+  {
+   "type": "3d",
+   "at": 4,
+   "bg": "plato",
+   "cam": "cenital a la página",
+   "que": "la frase se subraya y se rodean la punta y las aletas del dibujo"
+  },
+  {
+   "type": "3d",
+   "at": 5,
+   "bg": "garaje-foco",
+   "cam": "de las aletas a la punta",
+   "que": "toque a las aletas y cambio de punta: cartulina por cono"
+  },
+  {
+   "type": "3d",
+   "at": 5,
+   "bg": "plato",
+   "cam": "travelling lateral",
+   "que": "siete conos en fila y una pelota sola"
+  },
+  {
+   "type": "3d",
+   "at": 6,
+   "bg": "patio-dia",
+   "cam": "asomándose a la tapia",
+   "que": "Paco se cala un colador"
+  },
+  {
+   "type": "3d",
+   "at": 7,
+   "bg": "patio-dia",
+   "cam": "primer plano",
+   "que": "Nico se baja las gafas: tres"
+  },
+  {
+   "type": "3d",
+   "at": 7,
+   "bg": "patio-dia",
+   "cam": "detalle de la mano",
+   "que": "cronómetro de Carmen: dos"
+  },
+  {
+   "type": "3d",
+   "at": 7,
+   "bg": "patio-dia",
+   "cam": "macro a la boquilla",
+   "que": "burbujas en la botella: uno"
+  },
+  {
+   "type": "3d",
+   "at": 7,
+   "bg": "patio-dia",
+   "cam": "cenital, el cohete viene a cámara",
+   "que": "despegue visto desde arriba"
+  },
+  {
+   "type": "3d",
+   "at": 8,
+   "bg": "patio-dia",
+   "cam": "sube con el cohete",
+   "que": "pasa la marca de 4 y llega a la de 7"
+  },
+  {
+   "type": "3d",
+   "at": 8,
+   "bg": "plato",
+   "cam": "frontal",
+   "que": "dos columnas: capítulo 1 y capítulo 3"
+  },
+  {
+   "type": "3d",
+   "at": 9,
+   "bg": "cielo-nubes",
+   "cam": "teleobjetivo",
+   "que": "el cohete se pierde delante de una nube"
+  },
+  {
+   "type": "3d",
+   "at": 10,
+   "bg": "garaje-dia",
+   "cam": "detalle",
+   "que": "cubo de pintura roja sobre el cohete"
+  },
+  {
+   "type": "3d",
+   "at": 10,
+   "bg": "plato",
+   "cam": "contrapicado",
+   "que": "cohete blanco con vapor, como los de verdad"
+  },
+  {
+   "type": "3d",
+   "at": 11,
+   "bg": "garaje-dia",
+   "cam": "frontal",
+   "que": "Carmen y Paco, cada uno con su color"
+  },
+  {
+   "type": "3d",
+   "at": 12,
+   "bg": "plato",
+   "cam": "péndulo",
+   "que": "una brocha duda entre dos cubos"
+  },
+  {
+   "type": "3d",
+   "at": 13,
+   "bg": "garaje-noche",
+   "cam": "travelling a Nico",
+   "que": "pizarra: 7 m contra 100.000 m"
+  }
+ ],
+ "title": "LIFTOFF",
+ "phrases_es": [
+  "La abuela de Nico hablaba con satélites.",
+  "Carmen trabajaba en una estación de antenas… y lo apuntaba todo en esta libreta.",
+  "Nico le prometió llevar su foto al espacio, a cien kilómetros.",
+  "Son treinta capítulos… y vosotros elegís cada pieza.",
+  "Y en la primera página, una frase: la punta y las aletas lo son todo.",
+  "Las aletas ya aguantan. Y para la punta, vosotros elegisteis CONO: siete votos a uno.",
+  "Paco, por si acaso, se pone un colador.",
+  "Tres… dos… uno… ¡despega!",
+  "¡Siete metros! Récord: casi el doble que la primera vez.",
+  "El problema: contra las nubes, el cohete ni se ve.",
+  "Hay que pintarlo: ¿ROJO chillón… o BLANCO, como los de verdad?",
+  "Escribe ROJO o BLANCO en los comentarios.",
+  "Aprovecha ahora que hay pocos votos: tu voto puede decidir la historia.",
+  "Y mañana, Nico hace unas cuentas… que no le van a gustar."
+ ]
+}

@@ -57,7 +57,7 @@ const cQ0=()=>{off(qB,q1,q3,bA,bB,bro,gtQ,gtB);[...pe,...bocas,...cns,pel,cl1,cl
 // ---------- club de noche: el cohete blanco
 const L=club(),lB=makeRocket(L.s,[...OB,{pad:'torre_blanca'}]),lP=makePad(L.s,lB,2.6),vap=new Puffs(L.s,26,0xdfe8f4);
 // ---------- tiempos
-const tC=P(5,W1)-.02,tQ=P(5,'elegisteis')-.1,tD=P(7,'despega'),t7=P(8,'metros'),X0=[0,0,.2],SR=2.4,tR=P(10,CA)-.1;
+const tC=P(5,W1)-.02,tQ=P(5,'elegisteis')-.1,tD=P(7,'despega'),t7=P(8,'metros'),X0=[0,0,.2],SR=2.4,tR=P(10,CA)-tx(.1,.42);
 const ondas=(t,y,k)=>ondC.forEach((o,i)=>{const q=(t*.85+i/5)%1;o.visible=true;o.position.set(sat.position.x,y-q*2.6,sat.position.z);o.scale.setScalar(.12+q*1.0);o.material.opacity=k*.9*Math.sin(Math.PI*q)});
 const chapas=[tx('CAPÍTULO 3/30','EPISODE 3/30'),''],marca=s=>{const f=s.f;s.f=(t,k,d)=>{chapas[1]=t>t7?tx('RÉCORD 7 m','RECORD 7 M'):tx('RÉCORD 4 m','RECORD 4 M');return f(t,k,d)};return s};
 return{hud:['DESPEGA',chapas],hl:['satélites','antenas','libreta','Nico','Carmen','espacio','cien','kilómetros','treinta','botella','vosotros','punta','aletas','todo','siete','colador','metros','récord','doble','nubes','pintarlo','cuentas'],
@@ -86,7 +86,7 @@ shots:[
 // 7 · desde dentro de la libreta
 {a:P(4)-.2,f(t,k){cG0();G.light('foco',t,1);on(VV);const s=t>P(4,'primera')-.05;VV.position.set(0,.68,.8);VV.scale.setScalar(1.3);luzV.intensity=.1;luzV.position.set(0,.95,.35);cG.pose({arms:[[-190,-590],[-140,-640],[190,-590],[120,-660]],expr:'proud',look:[0,1],blink:blink(t)}).at(-.31,0,-.5);nG.pose({pose:'head',expr:s?'surprised':'thinking',look:[-.3,1],tilt:s?.06:0}).at(.31,0,-.62);move({p:[.05,.86,2.25],q:[0,1.13,-.45],f:46},{p:[0,1.0,1.85],q:[0,1.13,-.45],f:46},sm(0,1,k),t);post({ex:1.25,vig:.7});return G}},
 // 8 · la frase
-{a:P(4,'una')-.12,f(t,k){cG0();G.light('dia',t,.8);on(pag);const a=P(4,'frase')-.1,b=P(4,'punta')-.12,c=P(4,'aletas')-.12,z=P(4,'lo')+.05;const k1=cl((t-a)/.5),k2=cl((t-b)/.42),k3=cl((t-c)/.36),k4=cl((t-c-.38)/.36);sub.set(k1);cPu.set(k2);cAl[0].set(k3);cAl[1].set(k4);const T_=t<b?sub.f(k1):t<c?cPu.f(k2):t<c+.38?cAl[0].f(k3):cAl[1].f(k4);lapiz.position.set(T_[0],T_[1],.012+.08*sm(c+.8,c+1.2,t));const u=sm(b-.35,b+.25,t);move({p:[.06,1.75,1.98],q:[.02,1.72,.3],f:44},{p:[-.06,1.36,2.5],q:[.02,1.38,.3],f:44},u,t);post({ex:.66,vig:.55});return G}},
+{a:P(4,'una')-.12,f(t,k){cG0();G.light('dia',t,.8);on(pag);const a=P(4,'frase')-.1,b=P(4,'punta')-.12,c=P(4,'aletas')-.12,z=P(4,'lo')+.05;const k1=cl((t-a)/.5),k2=cl((t-b)/.42),k3=cl((t-c)/.36),k4=cl((t-c-.38)/.36);sub.set(k1);cPu.set(k2);cAl[0].set(k3);cAl[1].set(k4);const T_=t<b?sub.f(k1):t<c?cPu.f(k2):t<c+.38?cAl[0].f(k3):cAl[1].f(k4);lapiz.position.set(T_[0],T_[1],.012+.08*sm(c+.8,c+1.2,t));const u=sm(b-.35,b+.25,t);move({p:[.06,1.75,2.12],q:[.02,1.72,.3],f:44},{p:[-.06,1.36,2.5],q:[.02,1.38,.3],f:44},u,t);post({ex:.66,vig:.55});return G}},
 // 9 · aletas nuevas, punta nueva
 {a:P(5)-.2,f(t,k){cG0();G.light('foco',t,1);const n=t>=tQ,X=.02,Yb=.92,S=1.95,ti=[P(5,'aletas')+.02,P(5,'aguantan')+.05];if(!n)gB.at(X,Yb,-1.35,S,.35).aplastar(true,1,.16);else gA.at(X,Yb,-1.35,S,.35+(t-tQ)*.9).punta(.34*(1-sm(tQ+.1,tC,t)),-(1-sm(tQ+.1,tC,t))*13);let gol=0;const vib=ti.reduce((s,q)=>s+(t>q?.16*Math.exp(-(t-q)*9)*Math.sin((t-q)*70):0),0);for(const r of[gB,gA])r.b.userData.fins.forEach(f=>f.rotation.z=n?0:vib);
  const m=t<P(5,'punta')-.35;mazo.visible=m;const q=t<ti[0]+.18?t-ti[0]:t-ti[1];gol=q<0?cl(-q/.2):cl(q/.22);mazo.position.set(.31+.1*gol,1.0+.05*gol,-1.2);mazo.rotation.set(0,-.4,-.2-.55*gol);
