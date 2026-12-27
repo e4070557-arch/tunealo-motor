@@ -114,3 +114,5 @@ en interacción dos semanas seguidas y dale su hueco al mejor o a una prueba nue
 - 2026-12-26 · Se intercambian las 21:00 del 26 y del 27 (hoy bola, mañana GTA 6). Motivo: tres TikTok seguidos frenados el 25-12 (13, 5 y 1 visitas a las 8:46 del 26; «Para ti» 0-43 %). El último normal fue Despega cap. 1 (746), a las 13:00.
 - 2026-12-26 · Voz nueva JOVEN (elegida por el usuario: las de Supertonic y Kokoro le suenan monótonas). Compara los segundos vistos de Despega antes y después del cap. 3.
 - 2026-12-26 · Se añade un vídeo largo semanal en YouTube TuDecides para sumar horas (0 de 3.000).
+- 2026-12-27 · GTA 6 sale hoy: los tres TikTok del 26 pasaron de 700 visitas (756, 712 y 737), el frenazo ya pasó.
+- 2026-12-27 · El 29-12 no hay Short de las 21:00 en YouTube (la bola va solo a TikTok) y GTA 6 en inglés se adelanta al 28. Motivo: con +24 h 5 min diarios, el del 29 pasaría de las 23:55, iría al 30 a las 17:00 y la bola de Nochevieja saldría el 1-1. Así el 30 sale a las 21:00 y el 31 a las 21:05.
