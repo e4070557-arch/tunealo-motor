@@ -1,5 +1,5 @@
 {
- "day_published": 24,
+ "day_published": 25,
  "patches": [
   {
    "finish": "primer",
@@ -105,6 +105,9 @@
   },
   {
    "grille": "bars"
+  },
+  {
+   "engine": "original"
   }
  ],
  "history": [
@@ -554,9 +557,28 @@
    ],
    "title": "Tunealo -- CAP 24 -- El regalo de Bruno",
    "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/ep24/CHATARRA_ep24_es.mp4",
+   "winner_letter": "A",
+   "tiktok_id": "7723658789815160103",
+   "youtube_id": "9WlvIqErVlc",
+   "votes": {
+    "A": 6,
+    "B": 5,
+    "letter": "A",
+    "by": "votes"
+   }
+  },
+  {
+   "day": 25,
+   "date": "2026-12-27",
+   "options": [
+    "FLECHA",
+    "RAYO"
+   ],
+   "title": "Tunealo -- CAP 25 -- Ruge como en 1979",
+   "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/ep25/CHATARRA_ep25_es.mp4",
    "winner_letter": null,
    "tiktok_id": null,
-   "youtube_id": "9WlvIqErVlc"
+   "youtube_id": "3FNrnC_v2Y8"
   }
  ]
 }
