@@ -122,7 +122,8 @@ Un fallo aquí no afecta al español: si no se puede arreglar, no publiques el i
 Es una subida de un vídeo **ya hecho**, independiente del capítulo nuevo de TikTok. Hazla **lo primero** al empezar la tarea, una al día.
 1. `state/despega_yt.json`: si hoy (Madrid) es antes del 2-1-2027 o ya hay un `publicados` con fecha de hoy, no hagas nada. M = el último `ep` de `publicados` + 1
    (1 si está vacío). Si M > 30, ya está entero. Comprueba con `get_action_history` (`youtube`) que hoy no se subió ya.
-2. Vídeo: `video_url` del cap. M en `cohete/state_es.json` (`history`); comprueba que da 200. No lo rehagas ni cambies el orden: si falla, no saltes al siguiente, avisa.
+2. Vídeo: el de `videos` en `state/despega_yt.json` si está (caps. 2 y 3: versión solo para YouTube con el arranque nuevo, `cohete/youtube/`; nunca la de TikTok);
+   si no, `video_url` del cap. M en `cohete/state_es.json` (`history`); comprueba que da 200. No lo rehagas ni cambies el orden: si falla, no saltes al siguiente, avisa.
 3. Windsor `youtube_upload_video`: cuenta `149061`, `category_id: "24"`, `made_for_kids: false`, `privacy_status: "private"` + `publish_at` hoy 18:00 de Madrid
    (si ya pasó, `public` sin `publish_at`). Título: el de `titulos` o, si no está, «Despega CAP M: <gancho que se entienda sin conocer la serie> 🚀 #shorts».
    Descripción: la premisa en una frase + «¿Tú qué habrías elegido, X o Y? 👇 Mañana se ve qué pieza ganó.» + #cohete #espacio #serie #shorts. **No digas que ese voto decide la historia:**
