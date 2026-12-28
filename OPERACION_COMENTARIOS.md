@@ -1,7 +1,8 @@
 # Operación comentarios: responder y moderar (13:20, 18:20, 21:20 Madrid)
 
 > **PARRILLA (desde el 26-12-2026): lee antes `PARRILLA.md` y `state/parrilla.json`. Deciden qué se publica y a qué hora, por encima de
-> este documento.** Identifica las teorías de actualidad con `state/extra.json` (`format` `tendencia`) y `tendencias/tNN/spec_LANG.json`: responde sin dar por cierta la teoría y sin spoilers nuevos. Desde el 2-1 Despega sale a las 18:00 y Tunealo ha terminado.
+> este documento.** Identifica las teorías de actualidad con `state/extra.json` (`format` `tendencia`) y `tendencias/tNN/spec_LANG.json`: responde sin dar por cierta la teoría y sin spoilers nuevos. Desde el 2-1 Despega sale a las 18:00 y Tunealo ha terminado. **En YouTube, Despega empieza el 2-1 por el cap. 1 y va 8 días por detrás de TikTok** (`state/despega_yt.json`):
+> allí mira qué capítulo es cada vídeo, no cuentes lo que pasa después y no digas que ese voto decide (la pieza ya se eligió); puedes decir que mañana se ve cuál ganó.
 
 > **Desde el 25-12-2026 la serie de las 13:00 es «Despega»**; Reinicio está cancelada desde el 24-12 (último: episodio 18):
 > Nico quiere llevar la foto de su abuela Carmen al espacio (100 km) con un cohete que empieza siendo una botella, y la

@@ -31,7 +31,7 @@
 > **Prueba antes de renderizar:** lee solo las 4 primeras frases como si no conocieras la serie. Si no sabes qué es, adónde va y qué pinta el que mira, reescríbelas.
 
 > **PARRILLA (desde el 26-12-2026): lee antes `PARRILLA.md` y `state/parrilla.json`. Deciden qué se publica y a qué hora, por encima de
-> este documento.** Desde el 2-1-2027 Despega sale a las 18:00 en TikTok y también en YouTube TuDecides por Windsor (`YOUTUBE.md`, «Windsor»). La decisión sobre Liftoff (§6.6) la toma el Director el 30-12.
+> este documento.** Desde el 2-1-2027 Despega sale a las 18:00 en TikTok, y en YouTube TuDecides empieza por el cap. 1 (§7). La decisión sobre Liftoff (§6.6) la toma el Director el 30-12.
 
 Sustituye a Reinicio, que el usuario **canceló el 24-12-2026** tras su episodio 18. Despega se estrena el **25-12-2026** a las 13:00.
 Nico le prometió a su abuela Carmen llevar su foto al espacio (100 km) en 30 capítulos con un cohete que
@@ -39,7 +39,7 @@ empieza siendo una botella de manualidades; cada capítulo la gente vota la sigu
 lanzamiento de prueba (caps. 1, 3, 6, 9, 12, 15, 18, 21, 24, 27 y 30) donde se ven los metros que sube.
 Biblia: `cohete/bible.json`. Guion y reglas: `cohete/SPEC.md`. **Motor: `motor3d/`, dirigido plano a plano**: lee entero
 `DIRECCION_3D.md` (sección «Despega» incluida) y el ejemplo `cohete/episodes/ep01/shots.js`.
-Según `YOUTUBE.md`, no va a YouTube: solo TikTok TuDecides.
+En YouTube TuDecides sale aparte, desde el cap. 1 y con 8 días de retraso (§7).
 Si algo falla y no puedes arreglarlo con seguridad, **no publiques nada** y explica qué falló y en qué paso (aquí no hay
 plan B con el motor antiguo: `cohete/episode.py` ya no se usa).
 
@@ -117,3 +117,15 @@ Un fallo aquí no afecta al español: si no se puede arreglar, no publiques el i
 5. Commit + push de `spec_en.json`, `timing_en.json`, `shots_en.js` y `opening_en.*`.
 6. **Criterio acordado:** si 2 de los 3 pasan de 800 visitas, Despega se queda en YouDecide; si se quedan en decenas, vuelven
    la bola y los polls. Desde el 28-12 vuelve sola la rotación normal hasta que el usuario decida con los datos.
+
+## 7. YouTube TuDecides: los 30 capítulos desde el 1 (del 2-1 al 31-1-2027; decisión del usuario del 28-12)
+Es una subida de un vídeo **ya hecho**, independiente del capítulo nuevo de TikTok. Hazla **lo primero** al empezar la tarea, una al día.
+1. `state/despega_yt.json`: si hoy (Madrid) es antes del 2-1-2027 o ya hay un `publicados` con fecha de hoy, no hagas nada. M = el último `ep` de `publicados` + 1
+   (1 si está vacío). Si M > 30, ya está entero. Comprueba con `get_action_history` (`youtube`) que hoy no se subió ya.
+2. Vídeo: `video_url` del cap. M en `cohete/state_es.json` (`history`); comprueba que da 200. No lo rehagas ni cambies el orden: si falla, no saltes al siguiente, avisa.
+3. Windsor `youtube_upload_video`: cuenta `149061`, `category_id: "24"`, `made_for_kids: false`, `privacy_status: "private"` + `publish_at` hoy 18:00 de Madrid
+   (si ya pasó, `public` sin `publish_at`). Título: el de `titulos` o, si no está, «Despega CAP M: <gancho que se entienda sin conocer la serie> 🚀 #shorts».
+   Descripción: la premisa en una frase + «¿Tú qué habrías elegido, X o Y? 👇 Mañana se ve qué pieza ganó.» + #cohete #espacio #serie #shorts. **No digas que ese voto decide la historia:**
+   esa pieza ya se eligió en TikTok. Si da el límite diario, no reintentes: mañana sale el mismo M.
+4. Añade `{"ep":M,"date":"AAAA-MM-DD","video_id":"…"}` a `publicados`, commit y push enseguida.
+**Los votos de la historia salen solo de TikTok:** no sumes los comentarios de YouTube, que son de capítulos atrasados.

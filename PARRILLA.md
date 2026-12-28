@@ -32,7 +32,9 @@ seguidores, no visitas**. En YouTube sí mira visitas.
 
 - **Se retiran** la divulgación (la prueba acaba antes de tiempo), los polls largos (¿Qué prefieres?, ¿Verdad o mentira?) y el corto diario.
 - **15:30:** solo cuando `parrilla.json` trae el campo `corto` con un debate ligado a esa fecha (fiesta, estreno, costumbre). Sin él, no se hace.
-- **Desde el 2-1-2027**, sin Tunealo, Despega pasa a las 18:00, en TikTok y también en YouTube TuDecides por Windsor. Las 13:00 quedan libres.
+- **Desde el 2-1-2027**, sin Tunealo, Despega pasa a las 18:00 en TikTok (cap. 9 en adelante). Las 13:00 quedan libres.
+- **Despega en YouTube TuDecides, los 30 capítulos desde el 1** (decisión del usuario, 28-12): uno al día a las 18:00 por Windsor, del 2-1 (cap. 1) al 31-1 (cap. 30).
+  Va 8 días por detrás de TikTok. La hace la tarea Despega: `OPERACION_COHETE.md` §7 y `state/despega_yt.json`. No adelantes capítulos por Buffer: ese hueco es el de las 21:00.
 - **Liftoff** (Despega en inglés): caps. 1-3 del 25 al 27-12. El Director decide el 30-12 con el criterio acordado: 2 de 3 por encima de 800
   visitas. Si sale bien, sigue desde el cap. 4 en YouDecide los días de bola, en lugar de la bola en inglés
   (`"en": {"formato": "liftoff"}`); si no, se acaba y se dice.
@@ -109,6 +111,7 @@ Guárdalo en `state/metrics.json` (`weekly`). Cambia la parrilla solo con **3 v�
 en interacción dos semanas seguidas y dale su hueco al mejor o a una prueba nueva. Un cambio cada vez, apuntado aquí abajo con su motivo.
 
 ## Registro de decisiones
+- 2026-12-28 · Despega sale en YouTube desde el cap. 1 y no desde el 9 (lo pide el usuario). Un capítulo al día, porque Windsor gratis solo deja una subida diaria. Los votos de la historia salen solo de TikTok.
 - 2026-12-25 · Tendencia y bola se reparten las 21:00; fuera divulgación, polls largos y corto diario; Despega a las 18:00 desde el 2-1. Motivo: tabla de arriba.
 - 2026-12-25 · Tunealo empieza enseñando el coche del día 1 y el de hoy (idea del usuario). Compara los segundos vistos de los caps. 24-29 con los del 18-22 (media 5,5): si pasan de 7, usa el mismo arranque («así empezó / así va») en Despega.
 - 2026-12-26 · Se intercambian las 21:00 del 26 y del 27 (hoy bola, mañana GTA 6). Motivo: tres TikTok seguidos frenados el 25-12 (13, 5 y 1 visitas a las 8:46 del 26; «Para ti» 0-43 %). El último normal fue Despega cap. 1 (746), a las 13:00.

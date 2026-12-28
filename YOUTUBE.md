@@ -19,6 +19,8 @@ Reparto (3 vídeos al día en YouTube):
 
 Nadie más usa Windsor para subir a YouTube (gastaría la subida de Tunealo) ni programa otros Shorts en Buffer.
 
+> **Desde el 2-1-2027 la subida diaria de Windsor es de Despega, desde el cap. 1** (`OPERACION_COHETE.md` §7), a las 18:00.
+
 ## Windsor (Tunealo)
 `youtube_upload_video` con `account: "149061"` (TuDecides; `149069` es YouDecide), `video_url` = el mp4 público
 (raw de GitHub, < 100 MB), `title` (≤ 100 caracteres, acaba en « #shorts»), `description` (premisa en una frase +
