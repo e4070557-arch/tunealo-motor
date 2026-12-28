@@ -1,0 +1,423 @@
+{
+ "day": 26,
+ "lang": "es",
+ "title": "CHATARRA",
+ "sign": "TALLER",
+ "voice": "M5",
+ "kokoro_lang": "es",
+ "output_name": "CHATARRA_ep26_es.mp4",
+ "hud": "EPISODIO 26  ·  DÍA 26/30  ·  146 $",
+ "badges": {
+  "day": "DÍA 26/30",
+  "money": "146 $"
+ },
+ "labels": {
+  "day1": "DÍA 1",
+  "today": "HOY",
+  "vote": "¡VOTA EN COMENTARIOS!"
+ },
+ "car": {
+  "before": {
+   "body": [
+    38,
+    40,
+    46
+   ],
+   "front_door": [
+    38,
+    40,
+    46
+   ],
+   "rear_door": [
+    38,
+    40,
+    46
+   ],
+   "finish": "gloss",
+   "rust": false,
+   "dents": false,
+   "smoke": false,
+   "hubcap_missing": false,
+   "rims": "chrome",
+   "tires": "slim",
+   "stance": "low",
+   "headlight": "round",
+   "glass": "tinted",
+   "bumper": "classic",
+   "spoiler": "big",
+   "decal": "stripes",
+   "exhaust": "double",
+   "neon": "blue",
+   "seats": "leather",
+   "scoop": true,
+   "mirrors": "black",
+   "plate": "RAMON",
+   "roof": "black",
+   "number": true,
+   "calipers": "red",
+   "fog": "yellow",
+   "rack": false,
+   "grille": "bars",
+   "engine": "original",
+   "emblem": "none",
+   "louvers": false,
+   "skirts": false,
+   "scratch": false
+  },
+  "after": {
+   "body": [
+    38,
+    40,
+    46
+   ],
+   "front_door": [
+    38,
+    40,
+    46
+   ],
+   "rear_door": [
+    38,
+    40,
+    46
+   ],
+   "finish": "gloss",
+   "rust": false,
+   "dents": false,
+   "smoke": false,
+   "hubcap_missing": false,
+   "rims": "chrome",
+   "tires": "slim",
+   "stance": "low",
+   "headlight": "round",
+   "glass": "tinted",
+   "bumper": "classic",
+   "spoiler": "big",
+   "decal": "stripes",
+   "exhaust": "double",
+   "neon": "blue",
+   "seats": "leather",
+   "scoop": true,
+   "mirrors": "black",
+   "plate": "RAMON",
+   "roof": "black",
+   "number": true,
+   "calipers": "red",
+   "fog": "yellow",
+   "rack": false,
+   "grille": "bars",
+   "engine": "original",
+   "emblem": "arrow",
+   "louvers": false,
+   "skirts": false,
+   "scratch": false
+  }
+ },
+ "winner": {
+  "word": "FLECHA",
+  "letter": "A",
+  "by": "votes",
+  "votes": {
+   "A": 10,
+   "B": 5
+  },
+  "label": "VOSOTROS ELEGISTEIS"
+ },
+ "brief": {
+  "days_left": 5,
+  "budget": 146,
+  "money_text": "146 $",
+  "twist": "Un periodista pide hacer un reportaje sobre el coche.",
+  "chars": [
+   "leo"
+  ],
+  "yesterday_options": [
+   "FLECHA",
+   "RAYO"
+  ],
+  "yesterday_part": "emblema",
+  "winner_word": "FLECHA",
+  "today_part": "luna trasera",
+  "today_options": [
+   "PERSIANA",
+   "LIMPIO"
+  ]
+ },
+ "phrases": [
+  "Nadie quería subirse a esta chatarra.",
+  "Ahora todos se giran al verla.",
+  "Cada capítulo votáis… y Leo cambia una pieza.",
+  "Hoy, un periodista quiere el coche en portada.",
+  "Vosotros elegisteis FLECHA: diez votos a cinco.",
+  "Leo la pinta en la puerta, como quería el abuelo.",
+  "Entonces llaman a la puerta.",
+  "El desconocido de ayer es periodista.",
+  "Quiere saberlo todo: el siete, el motor, el rally.",
+  "Leo duda: el abuelo guardó ese secreto toda la vida.",
+  "Pero si nadie lo conoce… nadie pujará.",
+  "En cuatro días, la subasta: hacen falta diez mil dólares… y hay ciento cuarenta y seis.",
+  "Así que Leo… se lo cuenta todo.",
+  "Pero la foto será por detrás… y ahí falta algo.",
+  "PERSIANA: lamas negras, de carreras.",
+  "O LIMPIO: el cristal, como está.",
+  "¿Persiana… o limpio?",
+  "Escribe PERSIANA o LIMPIO en los comentarios.",
+  "Aprovecha ahora que hay pocos votos: tu voto puede decidir la historia.",
+  "Y mañana… una sola foto dirá cuánto vale."
+ ],
+ "scenes": [
+  {
+   "type": "3d",
+   "at": 0,
+   "bg": "plató-pasarela",
+   "cam": "de frente, dos curiosos a los lados",
+   "que": "la chatarra del día 1 entera; los curiosos ponen mala cara; rótulo DÍA 1"
+  },
+  {
+   "type": "3d",
+   "at": 1,
+   "bg": "plató-pasarela",
+   "cam": "mismo encuadre, una línea de luz lo barre",
+   "que": "media pantalla cada coche y la línea termina: es el de hoy; los curiosos alucinan"
+  },
+  {
+   "type": "3d",
+   "at": 2,
+   "bg": "plató-pasarela",
+   "cam": "tres cuartos, la línea va y viene",
+   "que": "cada barrido cambia una pieza y dice su nombre"
+  },
+  {
+   "type": "3d",
+   "at": 3,
+   "bg": "calle-noche",
+   "cam": "por el visor, flash y portada",
+   "que": "el periodista dispara y el coche queda dentro de una portada"
+  },
+  {
+   "type": "3d",
+   "at": 4,
+   "bg": "plató",
+   "cam": "dos dianas",
+   "que": "diez flechas contra cinco se clavan voto a voto"
+  },
+  {
+   "type": "3d",
+   "at": 5,
+   "bg": "taller-cálido",
+   "cam": "de lado, a la puerta",
+   "que": "la brocha pinta la flecha en la puerta"
+  },
+  {
+   "type": "3d",
+   "at": 6,
+   "bg": "mirilla",
+   "cam": "ojo de pez desde dentro",
+   "que": "el desconocido pega la cara a la mirilla y llama"
+  },
+  {
+   "type": "3d",
+   "at": 7,
+   "bg": "taller-noche",
+   "cam": "contraluz en la puerta",
+   "que": "la silueta enciende la luz: carné de PRENSA"
+  },
+  {
+   "type": "3d",
+   "at": 8,
+   "bg": "visor de cámara",
+   "cam": "macro del dorsal",
+   "que": "foto al 7"
+  },
+  {
+   "type": "3d",
+   "at": 8,
+   "bg": "visor de cámara",
+   "cam": "macro del motor",
+   "que": "foto al motor P-03"
+  },
+  {
+   "type": "3d",
+   "at": 8,
+   "bg": "visor de cámara",
+   "cam": "rally 1979",
+   "que": "foto al rally"
+  },
+  {
+   "type": "3d",
+   "at": 9,
+   "bg": "taller-noche",
+   "cam": "primer plano con recuerdo",
+   "que": "Leo duda, el abuelo pide silencio, los años corren de 1979 a 2026"
+  },
+  {
+   "type": "3d",
+   "at": 10,
+   "bg": "subasta",
+   "cam": "sala vacía desde la última fila",
+   "que": "el coche solo, Marta sin público: 0 PUJAS"
+  },
+  {
+   "type": "3d",
+   "at": 11,
+   "bg": "plató",
+   "cam": "balanza gigante",
+   "que": "diez mil dólares hunden un plato; 146 monedas apenas pesan"
+  },
+  {
+   "type": "3d",
+   "at": 12,
+   "bg": "taller-cálido",
+   "cam": "dos hombres y una grabadora",
+   "que": "las palabras de Leo vuelan hacia la libreta"
+  },
+  {
+   "type": "3d",
+   "at": 13,
+   "bg": "taller",
+   "cam": "tres cuartos trasero, marco de portada",
+   "que": "la luna trasera parpadea vacía"
+  },
+  {
+   "type": "3d",
+   "at": 14,
+   "bg": "taller-foco",
+   "cam": "trasera alta",
+   "que": "las seis lamas caen una a una"
+  },
+  {
+   "type": "3d",
+   "at": 15,
+   "bg": "calle-dia",
+   "cam": "trasera",
+   "que": "un brillo recorre el cristal limpio"
+  },
+  {
+   "type": "3d",
+   "at": 16,
+   "bg": "quiosco",
+   "cam": "dos portadas gigantes",
+   "que": "una con persiana, otra limpia"
+  },
+  {
+   "type": "3d",
+   "at": 17,
+   "bg": "calle-noche",
+   "cam": "el micrófono viene a la cámara",
+   "que": "el periodista te pregunta a ti"
+  },
+  {
+   "type": "3d",
+   "at": 18,
+   "bg": "plató",
+   "cam": "macro de la luna trasera",
+   "que": "las lamas aparecen y desaparecen: no se decide"
+  },
+  {
+   "type": "3d",
+   "at": 19,
+   "bg": "taller-oscuro",
+   "cam": "cámara de estudio y flash",
+   "que": "la foto sale con un precio en blanco"
+  }
+ ],
+ "options": {
+  "A": "PERSIANA",
+  "B": "LIMPIO",
+  "zoom": "rear",
+  "leo": 1,
+  "A_state": {
+   "body": [
+    38,
+    40,
+    46
+   ],
+   "front_door": [
+    38,
+    40,
+    46
+   ],
+   "rear_door": [
+    38,
+    40,
+    46
+   ],
+   "finish": "gloss",
+   "rust": false,
+   "dents": false,
+   "smoke": false,
+   "hubcap_missing": false,
+   "rims": "chrome",
+   "tires": "slim",
+   "stance": "low",
+   "headlight": "round",
+   "glass": "tinted",
+   "bumper": "classic",
+   "spoiler": "big",
+   "decal": "stripes",
+   "exhaust": "double",
+   "neon": "blue",
+   "seats": "leather",
+   "scoop": true,
+   "mirrors": "black",
+   "plate": "RAMON",
+   "roof": "black",
+   "number": true,
+   "calipers": "red",
+   "fog": "yellow",
+   "rack": false,
+   "grille": "bars",
+   "engine": "original",
+   "emblem": "arrow",
+   "louvers": true,
+   "skirts": false,
+   "scratch": false
+  },
+  "B_state": {
+   "body": [
+    38,
+    40,
+    46
+   ],
+   "front_door": [
+    38,
+    40,
+    46
+   ],
+   "rear_door": [
+    38,
+    40,
+    46
+   ],
+   "finish": "gloss",
+   "rust": false,
+   "dents": false,
+   "smoke": false,
+   "hubcap_missing": false,
+   "rims": "chrome",
+   "tires": "slim",
+   "stance": "low",
+   "headlight": "round",
+   "glass": "tinted",
+   "bumper": "classic",
+   "spoiler": "big",
+   "decal": "stripes",
+   "exhaust": "double",
+   "neon": "blue",
+   "seats": "leather",
+   "scoop": true,
+   "mirrors": "black",
+   "plate": "RAMON",
+   "roof": "black",
+   "number": true,
+   "calipers": "red",
+   "fog": "yellow",
+   "rack": false,
+   "grille": "bars",
+   "engine": "original",
+   "emblem": "arrow",
+   "louvers": false,
+   "skirts": false,
+   "scratch": false
+  }
+ }
+}
