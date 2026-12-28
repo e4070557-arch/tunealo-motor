@@ -32,13 +32,15 @@
    "18": "tunealo cap. 26",
    "21": {
     "formato": "tendencia",
-    "notas": "Tema libre: lo que más suba ese día. No GTA 6. La versión inglesa, solo para el TikTok inglés a mano (YouDecide lleva hoy GTA 6)."
+    "tema": "Solo en casa: el billete de Kevin en la basura",
+    "notas": "Película conocida por todos, en antena estos días. Pregunta: ¿ACCIDENTE o APOSTA? Datos en state/tendencias.json. La versión inglesa, solo para el TikTok inglés a mano (YouDecide lleva hoy GTA 6)."
    },
    "en": {
     "formato": "tendencia-guardada",
     "notas": "El Director programa en YouDecide el vídeo EN de GTA 6 hecho el 27 (sobre las 23:52). Adelantado del 29 al 28 para que el 30 y el 31 salgan en su día. Título y texto listos en state/extra.json, entrada tendencias/t01, «pendiente_en».",
     "video": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/tendencias/TREND_01_en.mp4"
-   }
+   },
+   "estado": "Comprobado el 28-12 a las 8:42 (Windsor): los TikTok del 27 van normales (702, 730 y 729 visitas). GTA 6 retuvo poco: 5,0 s, 7 likes, 0 comentarios."
   },
   "2026-12-29": {
    "13": "despega cap. 5",
@@ -82,7 +84,9 @@
    "13": "despega cap. 8",
    "18": "tunealo cap. 30: la subasta (final)",
    "21": {
-    "formato": "tendencia"
+    "formato": "tendencia",
+    "tema": "Vengadores: Doomsday (teoría con ángulo nuevo)",
+    "notas": "Las teorías de Marvel son lo que mejor retiene (9,3-14,0 s, 23-41 likes). El usuario subió la última el 25-12: el 1-1 ya cumple los 6 días. Si sube otra antes, cambia de tema. No repitas los ángulos de ya_hechos. SPOILERS."
    },
    "en": {
     "formato": "igual"
@@ -102,7 +106,18 @@
    "13": "nada",
    "18": "despega cap. 10 (TikTok + YouTube TuDecides por Windsor)",
    "21": {
-    "formato": "tendencia"
+    "formato": "tendencia",
+    "notas": "Tema libre: algo que conozca todo el mundo, con una pregunta de dos bandos. No Marvel."
+   },
+   "en": {
+    "formato": "igual"
+   }
+  },
+  "2027-01-04": {
+   "13": "nada",
+   "18": "despega cap. 11 (TikTok + YouTube TuDecides por Windsor)",
+   "21": {
+    "formato": "bola"
    },
    "en": {
     "formato": "igual"
