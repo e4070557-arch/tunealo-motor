@@ -6,7 +6,7 @@
   "verdadmentira": 6,
   "qc": 9,
   "divulgacion": 3,
-  "tendencia": 1
+  "tendencia": 2
  },
  "history": [
   {
@@ -2645,11 +2645,13 @@
    },
    "buffer_ids": [
     "6b30cd867c55a0d32589a4c1",
-    "6b30cd8737f76de5f0d65fc8"
+    "6b30cd8737f76de5f0d65fc8",
+    "6b32186ec62895d0de57940c"
    ],
    "buffer_due": {
     "tiktok_es": "21:00",
-    "youtube_es": "23:47"
+    "youtube_es": "23:47",
+    "youtube_en": "2026-12-28 23:54"
    },
    "details": {
     "topic": "GTA 6: el hombre que planea (Gliding Man)",
@@ -2672,12 +2674,55 @@
     }
    },
    "notes": "Primera tendencia dirigida en 3D. EN hecho aparte para el TikTok inglés a mano y YouDecide el 28-12.",
-   "pendiente_en": {
+   "en_youdecide": {
     "canal": "YouTube YouDecide",
     "dia": "2026-12-28",
     "texto": "Four fire lookout towers, a ranger's logbook and a radio that makes strange noises at night. Is the Gliding Man in GTA 6 a PERSON or an ALIEN? Tell me in the comments 👇\n\nSPOILERS. Fan theory, not confirmed.\nSources: Video Games Chronicle and Journal du Geek.\n\n#gta6 #mystery #theory #gaming #shorts",
-    "categoryId": "20"
+    "categoryId": "20",
+    "programado": "2026-12-28 23:54"
    }
+  },
+  {
+   "date": "2026-12-28",
+   "slot": "21:00",
+   "format": "tendencia",
+   "folder": "tendencias/t02",
+   "nn": 2,
+   "titles": {
+    "es": "Solo en casa: el detalle que casi nadie vio en la basura 👀 (spoilers) #shorts",
+    "en": "Home Alone: the detail in the trash almost nobody noticed 👀 (spoilers) #shorts"
+   },
+   "urls": {
+    "es": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/tendencias/TENDENCIA_02_es.mp4",
+    "en": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/tendencias/TREND_02_en.mp4"
+   },
+   "buffer_ids": [
+    "6b3223c771989f3988099229",
+    "6b3223c71ba997d516372330"
+   ],
+   "buffer_due": {
+    "tiktok_es": "21:00",
+    "youtube_es": "23:53"
+   },
+   "details": {
+    "topic": "Solo en casa: el billete de Kevin en la basura",
+    "sources": [
+     "https://www.snopes.com/fact-check/home-alone-ticket-thrown-away/",
+     "https://www.slashfilm.com/home-alone-easter-egg-why-didnt-the-family-notice-kevins-absence-at-the-gate",
+     "https://www.businessinsider.in/one-scene-in-home-alone-youve-probably-never-noticed-that-explains-the-entire-movie/articleshow/27802457.cms",
+     "https://www.sensacine.com.mx/noticias/noticia-1000182217/",
+     "https://www.mentalfloss.com/article/521822/20-things-look-while-watching-home-alone-over-holidays",
+     "https://time.com/5027509/home-alone-theory"
+    ],
+    "hook": "El billete de Kevin acabó en la basura.",
+    "question": "ACCIDENTE / APOSTA",
+    "voice": "JOVEN",
+    "duration": {
+     "es": 62.15,
+     "en": 66.47
+    }
+   },
+   "notes": "El inglés es solo para el TikTok inglés a mano: YouDecide lleva hoy GTA 6."
   }
  ]
 }

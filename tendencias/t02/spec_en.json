@@ -1,0 +1,189 @@
+{
+ "format": "tendencia",
+ "episode": 2,
+ "output_name": "TREND_02_en.mp4",
+ "voice": "JOVEN",
+ "kokoro_lang": "en-us",
+ "title": "THEORY",
+ "topic": "Solo en casa: el billete de Kevin en la basura",
+ "sources": [
+  "https://www.snopes.com/fact-check/home-alone-ticket-thrown-away/",
+  "https://www.slashfilm.com/home-alone-easter-egg-why-didnt-the-family-notice-kevins-absence-at-the-gate",
+  "https://www.businessinsider.in/one-scene-in-home-alone-youve-probably-never-noticed-that-explains-the-entire-movie/articleshow/27802457.cms",
+  "https://www.sensacine.com.mx/noticias/noticia-1000182217/",
+  "https://www.mentalfloss.com/article/521822/20-things-look-while-watching-home-alone-over-holidays",
+  "https://time.com/5027509/home-alone-theory"
+ ],
+ "phrases": [
+  "Kevin's plane ticket ended up in the trash.",
+  "It happens in Home Alone, the Christmas classic, and almost nobody notices.",
+  "The night before the trip, in the kitchen, somebody spills milk all over the tickets.",
+  "Dad mops it up with napkins… and throws everything away.",
+  "One ticket goes out with those napkins: Kevin's.",
+  "The camera even stays on that trash can for one extra second.",
+  "That night, the wind knocks out the power, and the alarm clocks never go off.",
+  "So they all rush out, and they count the kids: eleven. Perfect.",
+  "But one of those eleven is actually the neighbor's kid.",
+  "And at the airport there's no spare ticket left over, so nobody suspects a thing.",
+  "That's why some fans believe Dad threw it away on purpose.",
+  "It's only a theory: in the movie, it really looks like an accident.",
+  "So what do you think? Was it an ACCIDENT… or was it ON PURPOSE?",
+  "Tell me in the comments, and next time… keep an eye on that trash can."
+ ],
+ "scenes": [
+  {
+   "type": "3d",
+   "at": 0,
+   "bg": "dentro del cubo",
+   "cam": "contrapicado desde el fondo, mirando arriba",
+   "que": "el billete cae girando hacia la cámara"
+  },
+  {
+   "type": "3d",
+   "at": 1,
+   "bg": "calle nevada",
+   "cam": "grúa hacia la casa",
+   "que": "casa iluminada de noche"
+  },
+  {
+   "type": "3d",
+   "at": 1,
+   "bg": "cocina",
+   "cam": "cenital sobre el cubo",
+   "que": "asoma una esquina del billete"
+  },
+  {
+   "type": "3d",
+   "at": 2,
+   "bg": "cocina",
+   "cam": "travelling",
+   "que": "mesa de la cena, vasos y billetes"
+  },
+  {
+   "type": "3d",
+   "at": 2,
+   "bg": "cocina",
+   "cam": "detalle a ras de mesa",
+   "que": "el vaso cae y la leche avanza"
+  },
+  {
+   "type": "3d",
+   "at": 3,
+   "bg": "cocina",
+   "cam": "plano medio",
+   "que": "el padre seca"
+  },
+  {
+   "type": "3d",
+   "at": 3,
+   "bg": "cocina",
+   "cam": "lateral del cubo",
+   "que": "todo vuela al cubo"
+  },
+  {
+   "type": "3d",
+   "at": 4,
+   "bg": "cocina",
+   "cam": "detalle",
+   "que": "el billete entre las servilletas"
+  },
+  {
+   "type": "3d",
+   "at": 5,
+   "bg": "cocina",
+   "cam": "acercamiento lento",
+   "que": "el cubo solo, cronómetro"
+  },
+  {
+   "type": "3d",
+   "at": 6,
+   "bg": "calle nevada",
+   "cam": "general con ventisca",
+   "que": "se apagan las ventanas"
+  },
+  {
+   "type": "3d",
+   "at": 6,
+   "bg": "mesilla",
+   "cam": "detalle",
+   "que": "el despertador se apaga"
+  },
+  {
+   "type": "3d",
+   "at": 7,
+   "bg": "calle nevada",
+   "cam": "seguimiento",
+   "que": "carrera a la furgoneta"
+  },
+  {
+   "type": "3d",
+   "at": 7,
+   "bg": "calle nevada",
+   "cam": "travelling por la fila",
+   "que": "se cuentan once gorros"
+  },
+  {
+   "type": "3d",
+   "at": 8,
+   "bg": "calle nevada",
+   "cam": "primer plano",
+   "que": "el del gorro verde no es de la familia"
+  },
+  {
+   "type": "3d",
+   "at": 9,
+   "bg": "aeropuerto",
+   "cam": "detalle mostrador",
+   "que": "montón de billetes"
+  },
+  {
+   "type": "3d",
+   "at": 9,
+   "bg": "aeropuerto",
+   "cam": "general",
+   "que": "despega el avión"
+  },
+  {
+   "type": "3d",
+   "at": 10,
+   "bg": "plató",
+   "cam": "contraluz",
+   "que": "el padre con el billete sobre el cubo"
+  },
+  {
+   "type": "3d",
+   "at": 11,
+   "bg": "cocina",
+   "cam": "plano medio",
+   "que": "el padre se encoge de hombros"
+  },
+  {
+   "type": "3d",
+   "at": 12,
+   "bg": "plató A/B",
+   "cam": "de general a A",
+   "que": "vaso volcado"
+  },
+  {
+   "type": "3d",
+   "at": 12,
+   "bg": "plató A/B",
+   "cam": "primer plano B",
+   "que": "el padre disimula"
+  },
+  {
+   "type": "3d",
+   "at": 13,
+   "bg": "plató A/B",
+   "cam": "lateral",
+   "que": "las dos tarjetas"
+  },
+  {
+   "type": "3d",
+   "at": 13,
+   "bg": "cocina",
+   "cam": "caída al cubo",
+   "que": "la tapa se cierra"
+  }
+ ]
+}
