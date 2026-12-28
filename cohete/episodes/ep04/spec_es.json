@@ -1,0 +1,280 @@
+{
+ "ep": 4,
+ "day": 4,
+ "lang": "es",
+ "voice": "JOVEN",
+ "kokoro_lang": "es",
+ "output_name": "DESPEGA_ep04_es.mp4",
+ "series": "Despega",
+ "rocket": {
+  "before": [
+   {
+    "fins": "plastico"
+   },
+   {
+    "nose": "plastico"
+   }
+  ],
+  "after": [
+   {
+    "fins": "plastico"
+   },
+   {
+    "nose": "plastico"
+   },
+   {
+    "color": [
+     0.86,
+     0.18,
+     0.18
+    ]
+   }
+  ]
+ },
+ "winner": {
+  "word": "ROJO",
+  "letter": "A",
+  "by": "votes",
+  "votes": {
+   "A": 2,
+   "B": 0
+  },
+  "part": "color",
+  "other": "BLANCO",
+  "groups": [
+   "paint"
+  ],
+  "label": "VOSOTROS ELEGISTEIS"
+ },
+ "record_before": 7.3,
+ "accent": "rojo",
+ "options": {
+  "part": "motor",
+  "A": "DOBLE",
+  "B": "MODELISMO",
+  "leo": 1,
+  "A_patch": {
+   "engine": "agua2"
+  },
+  "B_patch": {
+   "engine": "modelismo_s"
+  },
+  "groups": [
+   "engine"
+  ]
+ },
+ "brief": {
+  "premise": "Nico (19 años) le promete a su abuela Carmen, que de joven trabajó en una estación de antenas que seguía satélites y siempre soñó con el espacio, llevar su foto al espacio —100 km de altura— en 30 capítulos, con un cohete que empieza siendo una botella de manualidades. Cada capítulo la gente vota la siguiente pieza; de vez en cuando hay lanzamiento de prueba y se ve cuántos metros sube.",
+  "twist": "Nico mira el récord y hace cuentas: con agua y aire no llegará nunca al espacio. Hace falta otro motor.",
+  "chars": [
+   "nico",
+   "carmen"
+  ],
+  "eps_left": 26,
+  "record_text": "7 m",
+  "goal": "100 km",
+  "safety": "Nunca se explica cómo fabricar motores, combustible ni explosivos: los motores se compran o los presta el club, y desde el motor de modelismo grande se lanza solo en el campo del club. No hay heridos, fuego descontrolado ni nada que imitar en casa.",
+  "name": null,
+  "winner_word": "ROJO",
+  "options": [
+   "DOBLE",
+   "MODELISMO"
+  ],
+  "test": null
+ },
+ "phrases": [
+  "Este cohete empezó siendo una botella.",
+  "Ahora va de rojo… y tiene que llegar al espacio.",
+  "Cada pieza la elegís vosotros.",
+  "Dentro viajará la foto de la abuela de Nico. Se lo prometió.",
+  "Pero hoy Nico hace cuentas… y no le salen.",
+  "Su récord son siete metros. El espacio está a cien kilómetros: catorce mil veces más.",
+  "Vosotros elegisteis ROJO: dos votos a cero.",
+  "Precioso. Pero el color no empuja.",
+  "Empuja el agua con aire… y se gasta en un segundo.",
+  "La libreta de la abuela Carmen lo dice claro: al espacio se llega con fuego.",
+  "Hay que cambiar el motor. ¿DOBLE: dos botellas, con más agua…",
+  "o MODELISMO: un motor pequeño, de tienda, con fuego de verdad?",
+  "Escribe DOBLE o MODELISMO en los comentarios.",
+  "Aprovecha ahora que hay pocos votos: tu voto puede decidir la historia.",
+  "Mañana, el motor nuevo empuja… y la botella cruje."
+ ],
+ "scenes": [
+  {
+   "type": "3d",
+   "at": 0,
+   "bg": "plato-luna",
+   "cam": "frontal, luna de cartón detrás",
+   "que": "la botella del día 1 sobre ladrillos delante de una luna de cartón"
+  },
+  {
+   "type": "3d",
+   "at": 1,
+   "bg": "plato-luna",
+   "cam": "mismo encuadre",
+   "que": "destello: el cohete rojo de hoy en el mismo sitio"
+  },
+  {
+   "type": "3d",
+   "at": 1,
+   "bg": "cielo",
+   "cam": "picado desde encima de la punta",
+   "que": "sube hacia la cámara y el suelo se aleja hasta el espacio"
+  },
+  {
+   "type": "3d",
+   "at": 2,
+   "bg": "plato",
+   "cam": "de las aletas a la punta y a la tobera",
+   "que": "cada pieza votada se enciende con sus votos; la tobera, una incógnita"
+  },
+  {
+   "type": "3d",
+   "at": 3,
+   "bg": "garaje-calido",
+   "cam": "macro a la ventanilla",
+   "que": "la foto de la abuela baja y entra en el cohete"
+  },
+  {
+   "type": "3d",
+   "at": 3,
+   "bg": "patio-tarde",
+   "cam": "medio, contra el sol",
+   "que": "Nico y Carmen miran al cielo con el cohete en la rampa"
+  },
+  {
+   "type": "3d",
+   "at": 4,
+   "bg": "garaje-noche",
+   "cam": "medio desde el banco",
+   "que": "Nico teclea y la calculadora escupe metros de papel"
+  },
+  {
+   "type": "3d",
+   "at": 4,
+   "bg": "garaje-noche",
+   "cam": "macro a la pantalla",
+   "que": "7 entre 100.000: 0,00007"
+  },
+  {
+   "type": "3d",
+   "at": 5,
+   "bg": "patio-dia",
+   "cam": "contrapicado",
+   "que": "el cohete llega a siete metros, poco más que el tejado"
+  },
+  {
+   "type": "3d",
+   "at": 5,
+   "bg": "cielo-espacio",
+   "cam": "travelling",
+   "que": "un cartel flota en el espacio: 100 km"
+  },
+  {
+   "type": "3d",
+   "at": 5,
+   "bg": "plato",
+   "cam": "a ras de suelo mirando arriba",
+   "que": "una torre interminable de cohetes, uno encima de otro"
+  },
+  {
+   "type": "3d",
+   "at": 6,
+   "bg": "garaje-dia",
+   "cam": "detalle",
+   "que": "la brocha sube y el cohete se vuelve rojo"
+  },
+  {
+   "type": "3d",
+   "at": 7,
+   "bg": "cielo-nubes",
+   "cam": "teleobjetivo",
+   "que": "el rojo se ve entre las nubes"
+  },
+  {
+   "type": "3d",
+   "at": 7,
+   "bg": "patio-dia",
+   "cam": "a ras de hierba",
+   "que": "el cohete no se mueve y un caracol lo adelanta"
+  },
+  {
+   "type": "3d",
+   "at": 8,
+   "bg": "plato",
+   "cam": "macro a la botella transparente",
+   "que": "el aire aprieta el agua y sale"
+  },
+  {
+   "type": "3d",
+   "at": 8,
+   "bg": "cielo",
+   "cam": "lateral",
+   "que": "se acaba el chorro y el cohete se queda sin fuerza"
+  },
+  {
+   "type": "3d",
+   "at": 9,
+   "bg": "garaje-desvan",
+   "cam": "medio",
+   "que": "Carmen abre la libreta y la luz le da en la cara"
+  },
+  {
+   "type": "3d",
+   "at": 9,
+   "bg": "estacion-noche",
+   "cam": "gran general",
+   "que": "Carmen de joven ve subir un cohete de fuego"
+  },
+  {
+   "type": "3d",
+   "at": 10,
+   "bg": "garaje-dia",
+   "cam": "desde debajo de la tobera",
+   "que": "Nico y Carmen miran el hueco del motor"
+  },
+  {
+   "type": "3d",
+   "at": 10,
+   "bg": "patio-dia",
+   "cam": "detalle",
+   "que": "dos botellas se enroscan"
+  },
+  {
+   "type": "3d",
+   "at": 11,
+   "bg": "garaje-foco",
+   "cam": "macro",
+   "que": "la caja de la tienda con el motor pequeño"
+  },
+  {
+   "type": "3d",
+   "at": 11,
+   "bg": "patio-tarde",
+   "cam": "bajo",
+   "que": "el motor de modelismo escupe fuego"
+  },
+  {
+   "type": "3d",
+   "at": 12,
+   "bg": "patio-dia",
+   "cam": "frontal",
+   "que": "los dos cohetes, Nico y Carmen"
+  },
+  {
+   "type": "3d",
+   "at": 13,
+   "bg": "plato",
+   "cam": "frontal",
+   "que": "una flecha gigante duda entre dos botones"
+  },
+  {
+   "type": "3d",
+   "at": 14,
+   "bg": "patio-noche",
+   "cam": "macro",
+   "que": "la botella se arruga y cruje"
+  }
+ ],
+ "title": "DESPEGA"
+}

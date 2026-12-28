@@ -116,6 +116,10 @@ Ejemplo completo: `cohete/episodes/ep01/shots.js`. Chapas: `hud:['DESPEGA',['CAP
 - Lanzamiento: cuenta atrás con un plano por número, plano a ras de suelo en el «uno», despegue con `Puffs`, subida en `cielo()`
   con el altímetro (la altura en pantalla llega a `test.alt` en la palabra que la dice) y la caída o el paracaídas.
 
+- `cielo()` con la cámara mirando hacia abajo cerca de los 100 km enseña el polo de la textura de la Tierra (líneas en abanico): gírala como en `ep04/shots.js`
+  (`radius==60` → `rotation.x=1.25; rotation.z=5.2`). Un cartel transparente (`card` con `alpha`+`glow`) delante de un personaje lo recorta: ponle `material.depthWrite=false`.
+- También en español: `python3 tools/align_words.py DIR es` después de `voice` (cap. 4: corregía hasta 0,77 s). Mira además el primer y el último fotograma de cada plano, no solo los de `stills`.
+
 ## Reglas de dirección
 1. **Un plano nuevo cada 2-5 s, 16-22 por episodio.** Alterna tamaños: detalle, primer plano, plano medio, general.
 2. **Se ve lo que se cuenta, en la palabra en que se cuenta.** Nada de «coche de fondo mientras habla la voz».

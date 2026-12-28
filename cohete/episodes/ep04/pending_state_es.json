@@ -1,0 +1,29 @@
+{
+ "after_patches": [
+  {
+   "fins": "plastico"
+  },
+  {
+   "nose": "plastico"
+  },
+  {
+   "color": [
+    0.86,
+    0.18,
+    0.18
+   ]
+  }
+ ],
+ "winner_letter": "A",
+ "votes": {
+  "A": 2,
+  "B": 0,
+  "letter": "A",
+  "by": "votes"
+ },
+ "options": [
+  "DOBLE",
+  "MODELISMO"
+ ],
+ "test": null
+}
