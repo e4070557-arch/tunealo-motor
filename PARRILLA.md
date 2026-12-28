@@ -117,3 +117,5 @@ en interacción dos semanas seguidas y dale su hueco al mejor o a una prueba nue
 - 2026-12-26 · Se añade un vídeo largo semanal en YouTube TuDecides para sumar horas (0 de 3.000).
 - 2026-12-27 · GTA 6 sale hoy: los tres TikTok del 26 pasaron de 700 visitas (756, 712 y 737), el frenazo ya pasó.
 - 2026-12-27 · El 29-12 no hay Short de las 21:00 en YouTube (la bola va solo a TikTok) y GTA 6 en inglés se adelanta al 28. Motivo: con +24 h 5 min diarios, el del 29 pasaría de las 23:55, iría al 30 a las 17:00 y la bola de Nochevieja saldría el 1-1. Así el 30 sale a las 21:00 y el 31 a las 21:05.
+- 2026-12-28 · Revisión semanal: no cambia ningún formato (la tendencia lleva 1 vídeo y hacen falta 3). Tunealo con el arranque «así empezó / así va» sube a 8,0 s de media (caps. 24-25) frente a 5,5: si se mantiene hasta el 29, se queda en Despega.
+- 2026-12-28 · Temas de tendencia: primero lo que conoce todo el mundo. GTA 6 (un secreto de un juego) retuvo 5,0 s con 0 comentarios en TikTok. Hoy, Solo en casa; el 1-1, Vengadores: Doomsday, porque las teorías de Marvel son lo que mejor retiene.

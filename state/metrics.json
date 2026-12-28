@@ -43,6 +43,241 @@
    "yt_es_views_7d": 4739,
    "yt_en_views_7d": 1219,
    "note": "Semana 14-20 dic (Windsor; YouTube con ~2 días de retraso). TikTok ES: casi todo se queda en 220-310 visitas (15-19 dic) y sube a ~700-770 el 14 y el 20; la bola que se multiplica sigue con el mejor tiempo medio (10,8-14,6 s) pero 2-6 likes; Tunealo da los comentarios y seguidores (CAP 15: 6 comentarios, +3 seguidores; CAP 13 y 16: 4 y 2); el TikTok corto de las 15:30 trae comentarios cuando la pregunta es de bando claro (pizza con piña y millón vs 1.000 €/mes: 3 cada uno; tortilla y ducha: 0) con 4,4-7 s de media; divulgación en TikTok floja (263 visitas, 5,1 s); polls largos 4-11 s; Reinicio 4-7,7 s y 0 comentarios. YouTube ES: la divulgación del cocodrilo arranca bien (1.023 visitas, 26 s de media, +2 suscriptores), a la par que la bola (pinzas 1.194/27,6 s; 1.000 bolas 1.004/37 s/+2; pentágono 1.083/41,5 s); Reinicio CAP 8 207 visitas; los ¿Qué prefieres? del 15 y 19 y casi todo Tunealo no salieron en YouTube (Buffer: límite diario; desde el 20-12 se usa Windsor para Tunealo y 24 h+5 min en Buffer). YouTube EN: la bola del hexágono 1.064 visitas, 45,6 s, +3 suscriptores; Fact or Fib 87 (55 s); la bola EN del 16-12 (mismo vídeo que ES) 1 visita, lo que confirma la regla de una simulación por idioma; Reboot/Junker EN casi nada. Objetivos: TikTok ES 35 de ~2.000 (Shop) y 10.000 (Creator Rewards); YT ES 66/500 y YT EN 12/500 para YPP; 4.739 + 1.219 visitas de Shorts en la semana medida frente a 3M/90 días. Ajuste: mantener bola y divulgación en el hueco de las 21:00 de YouTube; en el corto de las 15:30, preguntas de bando con debate (comida, dinero) mejor que hábitos."
+  },
+  {
+   "date": "2026-12-28",
+   "tiktok_es_followers": 44,
+   "tiktok_en_followers": 11,
+   "yt_es_subs": null,
+   "yt_en_subs": null,
+   "yt_es_views_7d": null,
+   "yt_en_views_7d": null,
+   "formatos": {
+    "teorias_marvel_usuario": {
+     "n": 4,
+     "tiktok_seg": [
+      14.0,
+      10.3,
+      11.6,
+      9.3
+     ],
+     "likes": [
+      41,
+      23,
+      32,
+      24
+     ],
+     "comentarios": [
+      0,
+      2,
+      0,
+      0
+     ],
+     "youtube_es": [
+      1202,
+      11,
+      1701
+     ],
+     "youtube_en": [
+      61,
+      1288,
+      1020
+     ]
+    },
+    "bola": {
+     "n": 3,
+     "tiktok_seg": [
+      8.9,
+      19.6,
+      10.1
+     ],
+     "likes": [
+      2,
+      8,
+      4
+     ],
+     "comentarios": [
+      0,
+      0,
+      0
+     ],
+     "youtube_es": [
+      1003,
+      1021,
+      1009
+     ],
+     "youtube_en": [
+      1168,
+      1039
+     ]
+    },
+    "despega": {
+     "n": 3,
+     "tiktok_seg": [
+      7.1,
+      9.5,
+      6.3
+     ],
+     "likes": [
+      20,
+      21,
+      14
+     ],
+     "comentarios": [
+      4,
+      16,
+      3
+     ],
+     "seguidores": [
+      2,
+      0,
+      0
+     ],
+     "liftoff_yt_en": [
+      420,
+      288,
+      53
+     ]
+    },
+    "tunealo": {
+     "n": 7,
+     "tiktok_seg": [
+      5.0,
+      5.8,
+      7.6,
+      4.4,
+      12.1,
+      8.8,
+      7.2
+     ],
+     "likes": [
+      16,
+      12,
+      14,
+      8,
+      1,
+      26,
+      22
+     ],
+     "comentarios": [
+      3,
+      0,
+      4,
+      0,
+      0,
+      5,
+      10
+     ],
+     "seguidores": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      2,
+      1
+     ],
+     "youtube_es": [
+      744,
+      61,
+      1222,
+      354,
+      1035,
+      1360,
+      1178
+     ],
+     "nota": "cap. 23: 12 visitas en TikTok, frenado: no cuenta"
+    },
+    "tendencia": {
+     "n": 1,
+     "tiktok_seg": [
+      5.0
+     ],
+     "likes": [
+      7
+     ],
+     "comentarios": [
+      0
+     ],
+     "youtube_es": [
+      978
+     ]
+    },
+    "poll_largo": {
+     "n": 1,
+     "tiktok_seg": [
+      7.8
+     ],
+     "likes": [
+      4
+     ],
+     "youtube_es": [
+      365
+     ],
+     "youtube_en": [
+      80
+     ]
+    },
+    "divulgacion": {
+     "n": 2,
+     "tiktok_seg": [
+      4.1,
+      10.6
+     ],
+     "likes": [
+      6,
+      2
+     ],
+     "youtube_es": [
+      533,
+      1025
+     ],
+     "youtube_en": [
+      32
+     ],
+     "nota": "el tiburón, 8 visitas en TikTok, frenado"
+    },
+    "corto_1530": {
+     "n": 5,
+     "tiktok_seg": [
+      5.8,
+      4.4,
+      4.7,
+      3.7,
+      2.5
+     ],
+     "likes": [
+      2,
+      5,
+      6,
+      3,
+      0
+     ],
+     "comentarios": [
+      12,
+      0,
+      2,
+      0,
+      0
+     ]
+    },
+    "reinicio_final": {
+     "n": 4,
+     "tiktok_seg": [
+      5.2,
+      3.2,
+      5.6,
+      6.8
+     ],
+     "likes": [
+      1,
+      0,
+      5,
+      8
+     ]
+    }
+   },
+   "note": "Semana 21-27 dic (Windsor, 28-12 a las 8:42). Visitas de YouTube: totales de cada vídeo; los del 26 y 27 aún suben. Suscriptores, visitas de 7 días y retención de YouTube sin dato: Windsor agotó su cuota diaria de YouTube. TikTok ES 44 seguidores (+9). Funciona: las teorías de Marvel (9,3-14,0 s y 23-41 likes, y hasta 1.701 visitas en YouTube) y Tunealo con el arranque nuevo (caps. 24-25: 8,8 y 7,2 s, 26 y 22 likes, 1.360 y 1.178 en YouTube). La bola retiene (8,9-19,6 s) pero no da comentarios ni seguidores. Despega: 6,3-9,5 s, 23 comentarios en 3 capítulos. Flojo: GTA 6 en TikTok (5,0 s, 0 comentarios), corto de las 15:30 y Liftoff (420, 288 y 53 visitas; decisión el 30-12). Sin cambios de formato: la tendencia lleva 1 vídeo y hacen falta 3."
   }
  ]
 }
