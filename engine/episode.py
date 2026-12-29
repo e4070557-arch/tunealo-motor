@@ -51,6 +51,8 @@ def make_voice():
     lines = SPEC["phrases"]
     for i, line in enumerate(lines):
         say = re.sub(r"\b([A-ZÁÉÍÓÚÑ]{2,})\b", lambda m: m.group(1).lower(), line)
+        if SPEC["kokoro_lang"] == "es":  # siglas del voto: se leen letra a letra
+            say = re.sub(r"\bpvc\b", "pe uve ce", say)
         a, sr = k.create(say, voice=SPEC["voice"], speed=SPEC.get("speed", 1.0), lang=SPEC["kokoro_lang"])
         idx = np.where(np.abs(a) > 0.01)[0]
         a = a[max(0, idx[0] - int(0.01 * SR)): idx[-1] + int(0.02 * SR)] if len(idx) else a

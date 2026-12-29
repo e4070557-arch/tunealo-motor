@@ -1,0 +1,32 @@
+{
+ "after_patches": [
+  {
+   "fins": "plastico"
+  },
+  {
+   "nose": "plastico"
+  },
+  {
+   "color": [
+    0.86,
+    0.18,
+    0.18
+   ]
+  },
+  {
+   "engine": "modelismo_s"
+  }
+ ],
+ "winner_letter": "B",
+ "votes": {
+  "A": 0,
+  "B": 8,
+  "letter": "B",
+  "by": "votes"
+ },
+ "options": [
+  "PVC",
+  "CARTÓN"
+ ],
+ "test": null
+}

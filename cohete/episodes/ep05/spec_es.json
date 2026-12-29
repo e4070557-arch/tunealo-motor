@@ -1,0 +1,296 @@
+{
+ "ep": 5,
+ "day": 5,
+ "lang": "es",
+ "voice": "JOVEN",
+ "kokoro_lang": "es",
+ "output_name": "DESPEGA_ep05_es.mp4",
+ "series": "Despega",
+ "rocket": {
+  "before": [
+   {
+    "fins": "plastico"
+   },
+   {
+    "nose": "plastico"
+   },
+   {
+    "color": [
+     0.86,
+     0.18,
+     0.18
+    ]
+   }
+  ],
+  "after": [
+   {
+    "fins": "plastico"
+   },
+   {
+    "nose": "plastico"
+   },
+   {
+    "color": [
+     0.86,
+     0.18,
+     0.18
+    ]
+   },
+   {
+    "engine": "modelismo_s"
+   }
+  ]
+ },
+ "winner": {
+  "word": "MODELISMO",
+  "letter": "B",
+  "by": "votes",
+  "votes": {
+   "A": 0,
+   "B": 8
+  },
+  "part": "motor",
+  "other": "DOBLE",
+  "groups": [
+   "engine"
+  ],
+  "label": "VOSOTROS ELEGISTEIS"
+ },
+ "record_before": 7.3,
+ "accent": "turquesa",
+ "options": {
+  "part": "tubo",
+  "A": "PVC",
+  "B": "CARTÓN",
+  "leo": 0,
+  "A_patch": {
+   "body": "pvc"
+  },
+  "B_patch": {
+   "body": "carton"
+  },
+  "groups": [
+   "body"
+  ]
+ },
+ "brief": {
+  "premise": "Nico (19 años) le promete a su abuela Carmen, que de joven trabajó en una estación de antenas que seguía satélites y siempre soñó con el espacio, llevar su foto al espacio —100 km de altura— en 30 capítulos, con un cohete que empieza siendo una botella de manualidades. Cada capítulo la gente vota la siguiente pieza; de vez en cuando hay lanzamiento de prueba y se ve cuántos metros sube.",
+  "twist": "El nuevo motor empuja tanto que la botella se arruga. Hace falta un tubo de verdad.",
+  "chars": [
+   "nico"
+  ],
+  "eps_left": 25,
+  "record_text": "7 m",
+  "goal": "100 km",
+  "safety": "Nunca se explica cómo fabricar motores, combustible ni explosivos: los motores se compran o los presta el club, y desde el motor de modelismo grande se lanza solo en el campo del club. No hay heridos, fuego descontrolado ni nada que imitar en casa.",
+  "name": null,
+  "winner_word": "MODELISMO",
+  "options": [
+   "PVC",
+   "CARTÓN"
+  ],
+  "test": null
+ },
+ "phrases": [
+  "Así era este cohete: una simple botella.",
+  "Ahora está así… y su meta es el espacio.",
+  "Las piezas las votáis vosotros.",
+  "¿Y dentro? La foto de la abuela de Nico. Se lo prometió.",
+  "Hoy estrena motor… y puede que la botella no lo aguante.",
+  "Vosotros elegisteis MODELISMO: ocho votos a cero.",
+  "Adiós al agua: este motor, de tienda, empuja con fuego.",
+  "Primero, una prueba: cohete atado… y todos lejos.",
+  "Tres… dos… uno… ¡fuego!",
+  "El motor empuja, la rampa tiembla… y la botella se arruga como una pasa.",
+  "Hace falta un tubo de verdad. ¿De PVC, duro como una tubería…",
+  "o de CARTÓN, ligero como una pluma?",
+  "Escribe PVC o CARTÓN en los comentarios.",
+  "Aprovecha ahora que hay pocos votos: tu voto puede decidir la historia.",
+  "Mañana, la abuela cose algo en secreto… y hay lanzamiento."
+ ],
+ "scenes": [
+  {
+   "type": "3d",
+   "at": 0,
+   "bg": "garaje-dia",
+   "cam": "frontal, a la altura del banco",
+   "que": "la botella del día 1 en el banco, Nico saluda, y una mano tapa la cámara"
+  },
+  {
+   "type": "3d",
+   "at": 1,
+   "bg": "garaje-dia",
+   "cam": "mismo encuadre, la mano se aparta",
+   "que": "el mismo sitio con el cohete rojo de hoy"
+  },
+  {
+   "type": "3d",
+   "at": 1,
+   "bg": "cielo",
+   "cam": "órbita del suelo al espacio",
+   "que": "el cohete sube con fuego hasta los 100 km"
+  },
+  {
+   "type": "3d",
+   "at": 2,
+   "bg": "plato",
+   "cam": "travelling a saltos por una fila de peanas",
+   "que": "las cuatro piezas votadas y una quinta, en sombra"
+  },
+  {
+   "type": "3d",
+   "at": 3,
+   "bg": "interior de la botella",
+   "cam": "desde dentro del tubo",
+   "que": "Nico y Carmen se asoman y la foto entra flotando"
+  },
+  {
+   "type": "3d",
+   "at": 4,
+   "bg": "garaje-foco",
+   "cam": "medio",
+   "que": "el motor sale girando de su caja de tienda"
+  },
+  {
+   "type": "3d",
+   "at": 4,
+   "bg": "garaje-dia",
+   "cam": "macro",
+   "que": "Nico toca la botella y se abolla"
+  },
+  {
+   "type": "3d",
+   "at": 5,
+   "bg": "plato",
+   "cam": "frontal",
+   "que": "dos tarros de votos: uno vacío y otro con ocho bolas"
+  },
+  {
+   "type": "3d",
+   "at": 6,
+   "bg": "garaje-dia",
+   "cam": "desde debajo de la tobera",
+   "que": "cae la última agua y el motor sube y encaja"
+  },
+  {
+   "type": "3d",
+   "at": 6,
+   "bg": "plato",
+   "cam": "a ras de suelo",
+   "que": "la tobera escupe fuego"
+  },
+  {
+   "type": "3d",
+   "at": 7,
+   "bg": "patio-dia",
+   "cam": "medio",
+   "que": "cuatro cuerdas atan el cohete al suelo"
+  },
+  {
+   "type": "3d",
+   "at": 7,
+   "bg": "patio-dia",
+   "cam": "teleobjetivo desde el cohete",
+   "que": "Nico, Carmen y Paco se asoman tras una mesa volcada"
+  },
+  {
+   "type": "3d",
+   "at": 8,
+   "bg": "patio-dia",
+   "cam": "primer plano",
+   "que": "tres: Paco con el colador se tapa los oídos"
+  },
+  {
+   "type": "3d",
+   "at": 8,
+   "bg": "patio-dia",
+   "cam": "primer plano",
+   "que": "dos: Carmen con su foto"
+  },
+  {
+   "type": "3d",
+   "at": 8,
+   "bg": "patio-dia",
+   "cam": "detalle",
+   "que": "uno: un dedo baja hacia el botón rojo"
+  },
+  {
+   "type": "3d",
+   "at": 8,
+   "bg": "patio-tarde",
+   "cam": "a ras de hierba",
+   "que": "enciende"
+  },
+  {
+   "type": "3d",
+   "at": 9,
+   "bg": "patio-tarde",
+   "cam": "tres cuartos",
+   "que": "el cohete tira de las cuerdas"
+  },
+  {
+   "type": "3d",
+   "at": 9,
+   "bg": "patio-tarde",
+   "cam": "macro a los ladrillos",
+   "que": "la rampa tiembla y un gnomo de jardín se cae"
+  },
+  {
+   "type": "3d",
+   "at": 9,
+   "bg": "patio-tarde",
+   "cam": "macro",
+   "que": "la botella se arruga"
+  },
+  {
+   "type": "3d",
+   "at": 10,
+   "bg": "garaje-noche",
+   "cam": "medio",
+   "que": "la botella arrugada y, alrededor, un tubo de luz"
+  },
+  {
+   "type": "3d",
+   "at": 10,
+   "bg": "plato",
+   "cam": "frontal",
+   "que": "un martillo rebota en el tubo de PVC"
+  },
+  {
+   "type": "3d",
+   "at": 11,
+   "bg": "cielo",
+   "cam": "lateral",
+   "que": "el tubo de cartón cae despacio junto a una pluma"
+  },
+  {
+   "type": "3d",
+   "at": 12,
+   "bg": "patio-dia",
+   "cam": "frontal",
+   "que": "los dos tubos y Nico en medio"
+  },
+  {
+   "type": "3d",
+   "at": 13,
+   "bg": "plato",
+   "cam": "frontal",
+   "que": "una moneda gigante con las dos opciones gira"
+  },
+  {
+   "type": "3d",
+   "at": 14,
+   "bg": "garaje-noche",
+   "cam": "medio",
+   "que": "la abuela cose una tela naranja y disimula"
+  },
+  {
+   "type": "3d",
+   "at": 14,
+   "bg": "patio-amanecer",
+   "cam": "contrapicado",
+   "que": "el cohete de mañana espera bajo una lona, con Nico y Carmen"
+  }
+ ],
+ "title": "DESPEGA"
+}

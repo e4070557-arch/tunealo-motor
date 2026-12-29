@@ -120,6 +120,11 @@ Ejemplo completo: `cohete/episodes/ep01/shots.js`. Chapas: `hud:['DESPEGA',['CAP
   (`radius==60` → `rotation.x=1.25; rotation.z=5.2`). Un cartel transparente (`card` con `alpha`+`glow`) delante de un personaje lo recorta: ponle `material.depthWrite=false`.
 - También en español: `python3 tools/align_words.py DIR es` después de `voice` (cap. 4: corregía hasta 0,77 s). Mira además el primer y el último fotograma de cada plano, no solo los de `stills`.
 
+- Desde el cap. 5 (`cohete/episodes/ep05/shots.js`): `arruga(par)` (botella de hoy que se abolla, `.k(0-1)`), `cuerda()`/`ata()` (cohete atado a cuatro estacas), `motor()`,
+  tarros de votos, interior de la botella con gente asomada, mano que tapa la cámara y lona. `flame()` se queda encendido al cambiar de plano: apágalo en la función que limpia el escenario.
+- Para enseñar PVC, cartón o cualquier material hay que quitar la pintura: `[...spec.rocket.after,{color:null},spec.options.A_patch]`; con `color` los dos tubos salen rojos iguales.
+- No lances `stills` mientras se genera la voz JOVEN: juntos agotan la memoria (8 GB) y la voz se queda parada. Si pasa, corta `voice` y repite la orden: sigue donde estaba.
+
 ## Reglas de dirección
 1. **Un plano nuevo cada 2-5 s, 16-22 por episodio.** Alterna tamaños: detalle, primer plano, plano medio, general.
 2. **Se ve lo que se cuenta, en la palabra en que se cuenta.** Nada de «coche de fondo mientras habla la voz».
