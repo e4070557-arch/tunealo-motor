@@ -1,5 +1,5 @@
 {
- "day_published": 26,
+ "day_published": 27,
  "patches": [
   {
    "finish": "primer",
@@ -111,6 +111,9 @@
   },
   {
    "emblem": "arrow"
+  },
+  {
+   "louvers": true
   }
  ],
  "history": [
@@ -598,9 +601,28 @@
    ],
    "title": "Tunealo -- CAP 26 -- El coche, en portada",
    "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/ep26/CHATARRA_ep26_es.mp4",
+   "winner_letter": "A",
+   "tiktok_id": "7724400969949154593",
+   "youtube_id": "1lx1ypJ4gBo",
+   "votes": {
+    "A": 9,
+    "B": 0,
+    "letter": "A",
+    "by": "votes"
+   }
+  },
+  {
+   "day": 27,
+   "date": "2026-12-29",
+   "options": [
+    "FALDONES",
+    "NADA"
+   ],
+   "title": "Tunealo -- CAP 27 -- La foto que parece volar",
+   "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/ep27/CHATARRA_ep27_es.mp4",
    "winner_letter": null,
    "tiktok_id": null,
-   "youtube_id": "1lx1ypJ4gBo"
+   "youtube_id": "cxNmu4gt8ZQ"
   }
  ]
 }
