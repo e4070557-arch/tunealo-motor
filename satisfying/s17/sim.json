@@ -1,0 +1,21 @@
+{
+ "seed": 5279,
+ "params": {
+  "ARENA": "pegs",
+  "CAP": 500,
+  "BR": 16.2,
+  "HUE0": 0.766,
+  "NPEG": 2,
+  "PEGR": 48.1,
+  "PRING": 0.814,
+  "SEED": 5279,
+  "OMEGA": 0.44,
+  "KICK": 610,
+  "G": 446
+ },
+ "theme": "sunset",
+ "t1": 1.633,
+ "t_cap": 59.75,
+ "dur": 66.2,
+ "nframes": 1986
+}

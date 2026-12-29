@@ -1,7 +1,7 @@
 {
  "counters": {
   "race": 2,
-  "multiball": 16,
+  "multiball": 17,
   "queprefieres": 10,
   "verdadmentira": 6,
   "qc": 9,
@@ -2723,6 +2723,59 @@
     }
    },
    "notes": "El inglés es solo para el TikTok inglés a mano: YouDecide lleva hoy GTA 6. YouTube ES falló el 28-12 a las 23:53 (pausa de Shorts de Buffer); reprogramado el 29-12 a las 12:00, mismo post."
+  },
+  {
+   "date": "2026-12-29",
+   "slot": "21:00",
+   "format": "multiball",
+   "folder": "satisfying/s17",
+   "nn": 17,
+   "theme": "sunset",
+   "theme_en": "",
+   "ARENA": "pegs",
+   "titles": {
+    "es": "¿500 bolas antes del minuto? 🟣 Cada toque son dos #satisfying",
+    "en": ""
+   },
+   "hooks": {
+    "es": {
+     "title": "¿500 BOLAS ANTES DEL MINUTO?",
+     "sub": "TOCA UN PIVOTE, EXPLOTA Y SALEN DOS ENFRENTE",
+     "end1": "¿DIJISTE SÍ O NO?"
+    }
+   },
+   "urls": {
+    "es": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/satisfying/MULTIPLICA_17_es.mp4",
+    "en": ""
+   },
+   "buffer_ids": [
+    "6b337819f01cea63a0eb00c4"
+   ],
+   "buffer_due": {
+    "tiktok_es": "21:00"
+   },
+   "details": {
+    "engine": "burbujas",
+    "seed": 5279,
+    "day_seed": 69246,
+    "params": {
+     "ARENA": "pegs",
+     "CAP": 500,
+     "BR": 16.2,
+     "HUE0": 0.766,
+     "NPEG": 2,
+     "PEGR": 48.1,
+     "PRING": 0.814,
+     "SEED": 5279,
+     "OMEGA": 0.44,
+     "KICK": 610,
+     "G": 446
+    },
+    "params_en": {},
+    "t_cap": 59.75,
+    "duration": 66.2
+   },
+   "notes": "ARENA pegs (la que más llevaba sin usarse en ES; reloj se reserva para el 31-12). Meta 500, sunset. Solo TikTok TuDecides por la parrilla: sin YouTube ni inglés."
   }
  ]
 }
