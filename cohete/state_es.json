@@ -1,5 +1,5 @@
 {
- "ep_published": 4,
+ "ep_published": 5,
  "patches": [
   {
    "fins": "plastico"
@@ -13,6 +13,9 @@
     0.18,
     0.18
    ]
+  },
+  {
+   "engine": "modelismo_s"
   }
  ],
  "history": [
@@ -76,6 +79,23 @@
    ],
    "title": "Despega -- CAP 4 -- Una botella tiene que llegar al espacio 🚀",
    "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-motor/main/cohete/videos/ep04/DESPEGA_ep04_es.mp4",
+   "winner_letter": "B",
+   "votes": {
+    "A": 0,
+    "B": 8,
+    "letter": "B",
+    "by": "votes"
+   }
+  },
+  {
+   "ep": 5,
+   "date": "2026-12-29",
+   "options": [
+    "PVC",
+    "CARTÓN"
+   ],
+   "title": "Despega -- CAP 5 -- Un cohete de botella estrena motor de fuego 🚀",
+   "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-motor/main/cohete/videos/ep05/DESPEGA_ep05_es.mp4",
    "winner_letter": null
   }
  ],
