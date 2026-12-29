@@ -82,6 +82,10 @@ python3 engine/episode.py tendencias/tNN en voice ; python3 tools/align_words.py
 - TikTok TuDecides: Buffer a la hora de la parrilla. `isAiGenerated: true` siempre.
 - YouTube (los dos): Buffer, 1 Short cada 24 h por canal. `dueAt` = el más tarde entre la hora de la parrilla y el último Short de ese canal
   **enviado o programado** + 24 h 5 min. **Si sale más tarde de las 23:55, prográmalo al día siguiente a las 17:00** (o a esas 24 h 5 min, si es más tarde).
+- **Incidencia de Buffer (desde el 28-12): YouTube a las 14:00.** Buffer llega a su tope diario de subidas y pausa los Shorts del plan gratis hasta las 9:00 del
+  día siguiente; lo programado en la pausa falla con «daily posting limit». El 28 la pausa empezó a las 15:20. Mientras siga abierta
+  (https://status.buffer.com/incidents/01MAXG6MM1ZKYW6FGK1T90CEA1), en la cuenta de arriba usa las 14:00 en vez de la hora de la parrilla y 24 h 10 min;
+  si te pasas de las 15:00, prográmalo al día siguiente a las 14:00. TikTok no cambia. Un Short fallido se reprograma en Buffer (`edit_post`) desde las 9:00: no lo subas por Windsor. El Director quita este punto cuando se cierre.
 - El TikTok inglés (@plantillasexcel.es) no está en Buffer: lo sube el usuario a mano. En los días de tendencia dale el enlace del vídeo EN y el texto.
 - No pagues nada, no conectes ni desconectes cuentas, no borres vídeos publicados y no cambies el nombre ni el perfil de los canales: eso es del usuario.
 
@@ -122,3 +126,5 @@ en interacción dos semanas seguidas y dale su hueco al mejor o a una prueba nue
 - 2026-12-27 · El 29-12 no hay Short de las 21:00 en YouTube (la bola va solo a TikTok) y GTA 6 en inglés se adelanta al 28. Motivo: con +24 h 5 min diarios, el del 29 pasaría de las 23:55, iría al 30 a las 17:00 y la bola de Nochevieja saldría el 1-1. Así el 30 sale a las 21:00 y el 31 a las 21:05.
 - 2026-12-28 · Revisión semanal: no cambia ningún formato (la tendencia lleva 1 vídeo y hacen falta 3). Tunealo con el arranque «así empezó / así va» sube a 8,0 s de media (caps. 24-25) frente a 5,5: si se mantiene hasta el 29, se queda en Despega.
 - 2026-12-28 · Temas de tendencia: primero lo que conoce todo el mundo. GTA 6 (un secreto de un juego) retuvo 5,0 s con 0 comentarios en TikTok. Hoy, Solo en casa; el 1-1, Vengadores: Doomsday, porque las teorías de Marvel son lo que mejor retiene.
+- 2026-12-29 · Los Shorts de Buffer pasan a las 14:00 mientras dure su incidencia. Motivo: anoche no salieron Solo en casa (TuDecides) ni GTA 6 (YouDecide); la cuota se renueva a las 9:00 y por la noche ya está gastada. Los dos se recuperan hoy, en los huecos libres del 29.
+- 2026-12-29 · Tunealo con «así empezó / así va»: caps. 24-26 a 8,0 s de media frente a 5,5. El arranque se queda en Despega, que ya lo usa desde el cap. 4 (8,1 s y 19 comentarios).

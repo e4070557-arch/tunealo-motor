@@ -47,12 +47,13 @@
    "18": "tunealo cap. 27",
    "21": {
     "formato": "bola",
-    "notas": "SOLO TikTok TuDecides: no la programes en YouTube. Si va a YouTube cae el 30 a las 17:00 y retrasa un día Stranger Things y la bola de Nochevieja."
+    "notas": "SOLO TikTok TuDecides, a las 21:00: no la programes en YouTube. Los huecos de YouTube de hoy son para los dos vídeos que Buffer no publicó anoche."
    },
    "en": {
-    "formato": "nada",
-    "notas": "Hueco libre a propósito (misma razón: la hora iría al 30 a las 17:00)."
-   }
+    "formato": "tendencia-guardada",
+    "notas": "Lo hace el Director: GTA 6 en YouDecide y Solo en casa en YouTube TuDecides, los dos que fallaron el 28-12 por la pausa de Shorts de Buffer. La tarea Bola no hace versión inglesa."
+   },
+   "estado": "Comprobado el 29-12 a las 8:41 (Windsor): los TikTok del 28 van normales (738, 711 y 723). Solo en casa 7,4 s y 11 likes (GTA 6: 5,0 y 7); Tunealo cap. 26 8,1 s y 30 likes; Despega cap. 4 8,1 s y 19 comentarios. Los dos YouTube de anoche fallaron: Buffer tiene en pausa los Shorts del plan gratis hasta las 9:00."
   },
   "2026-12-30": {
    "13": "despega cap. 6",
@@ -60,7 +61,7 @@
    "21": {
     "formato": "tendencia",
     "tema": "Stranger Things: ¿murió Once?",
-    "notas": "Víspera del primer aniversario del final (31-12-2025). SPOILERS. Los creadores lo dejaron abierto a propósito. Cuenta solo la pista de la «kriptonita» (PARRILLA.md, «Vídeos largos»)."
+    "notas": "Víspera del primer aniversario del final (31-12-2025). SPOILERS. Los creadores lo dejaron abierto a propósito. Cuenta solo la pista de la «kriptonita» (PARRILLA.md, «Vídeos largos»). YouTube a las 14:00 en los dos canales, no a las 21:00 (PARRILLA.md, «Publicar», incidencia de Buffer). Datos comprobados en state/tendencias.json, campo «preparado»."
    },
    "en": {
     "formato": "igual"
@@ -73,7 +74,7 @@
    "21": {
     "formato": "bola",
     "hora": "20:00",
-    "notas": "Especial Nochevieja: ARENA=reloj, título de campanadas o cuenta atrás. YouTube el mismo día 31, sobre las 21:05 en los dos canales (cabe porque el 29 no hay Short)."
+    "notas": "Especial Nochevieja: ARENA=reloj, título de campanadas o cuenta atrás. TikTok a las 20:00. YouTube el mismo día 31 a las 14:30 en los dos canales (PARRILLA.md, «Publicar», incidencia de Buffer)."
    },
    "en": {
     "formato": "igual"
@@ -122,6 +123,18 @@
    "en": {
     "formato": "igual"
    }
+  },
+  "2027-01-05": {
+   "13": "nada",
+   "18": "despega: cap. 12 en TikTok y cap. 4 en YouTube TuDecides (Windsor, OPERACION_COHETE.md §7)",
+   "21": {
+    "formato": "tendencia",
+    "notas": "Tema libre: algo que conozca todo el mundo, con una pregunta de dos bandos. Distinta franquicia que el 1-1 y el 3-1."
+   },
+   "en": {
+    "formato": "igual"
+   },
+   "corto": "Víspera de Reyes: ¿el roscón, con nata o sin relleno?"
   }
  }
 }
