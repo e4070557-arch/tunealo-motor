@@ -79,7 +79,7 @@ python3 engine/episode.py tendencias/tNN en voice ; python3 tools/align_words.py
   sube `counters.tendencia`. Y `state/tendencias.json` → `history`.
 
 ## Publicar
-- TikTok TuDecides: Buffer a la hora de la parrilla. `isAiGenerated: true` en todo TikTok con voz (Despega, Tunealo, tendencias, corto): la voz sintética suena real y TikTok obliga a etiquetarla. **En la bola, que es una simulación sin voz, `isAiGenerated: false` en TikTok** (lo pidió el usuario el 29-12).
+- TikTok TuDecides: Buffer a la hora de la parrilla. **`isAiGenerated: false` en todos los TikTok** (decisión del usuario, 29-12): las normas de TikTok eximen los estilos artísticos (dibujos) y la voz TTS genérica. Vuelve a `true` solo si un vídeo muestra personas o escenas que parezcan reales o imita la voz de alguien conocido. YouTube no cambia.
 - YouTube (los dos): Buffer, 1 Short cada 24 h por canal. `dueAt` = el más tarde entre la hora de la parrilla y el último Short de ese canal
   **enviado o programado** + 24 h 5 min. **Si sale más tarde de las 23:55, prográmalo al día siguiente a las 17:00** (o a esas 24 h 5 min, si es más tarde).
 - **Incidencia de Buffer (desde el 28-12): YouTube a las 14:00.** Buffer llega a su tope diario de subidas y pausa los Shorts del plan gratis hasta las 9:00 del

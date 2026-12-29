@@ -81,7 +81,7 @@ python3 motor3d/render.py cohete/episodes/epNN es render 540   # repite la orden
 3. Buffer (org `6b115f52f9879938bc2f334e`), `create_post`, `mode: customScheduled`, `schedulingType: automatic`,
    `dueAt` = hoy 13:00 con el desfase de Madrid (`get_account.currentTime`; si ya ha pasado, 10 minutos después de ahora),
    vídeo en `assets`, solo en TikTok TuDecides (canal `6b12a7bf8541f09ecb41cb38`): título + «Escribe X o Y 👇» + 3-4 hashtags
-   (#cohete #espacio #serie #tudecides; nunca #fyp, #parati ni #viral). `metadata.tiktok = {title, isAiGenerated: true}`.
+   (#cohete #espacio #serie #tudecides; nunca #fyp, #parati ni #viral). `metadata.tiktok = {title, isAiGenerated: false}`.
    Si Buffer devuelve error, no reintentes en bucle: avisa.
 4. Si TikTok TuDecides no está conectado en Buffer: en el mensaje final, el enlace del vídeo y el texto listo para pegar.
 

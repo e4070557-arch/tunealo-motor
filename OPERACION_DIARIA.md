@@ -175,7 +175,7 @@ python3 engine/episode.py episodes/epNN LANG render    # escenas + mp4 final + c
      TikTok TuDecides (@tudecides01011, canal `6b12a7bf8541f09ecb41cb38`) → vídeo ES, texto = título + «Escribe X o Y 👇» + 3-4 hashtags del nicho
      (#tuning #coches #serie #tudecides; nunca #fyp, #parati ni #viral);
      TikTok YouDecide (@plantillasexcel.es, antes canal `6b1162c58541f09ecb2f251c`) → vídeo EN, texto = título +
-     «Comment X or Y 👇» + 3-4 hashtags. En ambos `metadata.tiktok = {title, isAiGenerated: true}`.
+     «Comment X or Y 👇» + 3-4 hashtags. En ambos `metadata.tiktok = {title, isAiGenerated: false}`.
    - YouTube TuDecides (ES), canal `6b1162e68541f09ecb2f266b`: vídeo ES;
      `metadata.youtube = {type: short, title, categoryId: "24", madeForKids: false, privacy: public, isAiGenerated: true}`.
    - YouTube YouDecide (EN), canal `6b1163008541f09ecb2f2750`: vídeo EN, igual que el anterior.

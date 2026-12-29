@@ -195,7 +195,7 @@ cada vídeo cambia **aspecto, gancho y sonido**:
   personalidad», «física satisfactoria») + la pregunta para comentar.
 - 3-5 hashtags del nicho (#carreradecanicas #quiz #curiosidades #satisfying…). **No uses #fyp, #parati ni #viral**:
   no ayudan y diluyen el tema del vídeo.
-- `isAiGenerated: true` en todo TikTok con voz (Despega, Tunealo, tendencias, corto): la voz sintética suena real y TikTok obliga a etiquetarla. **En la bola, que es una simulación sin voz, `isAiGenerated: false` en TikTok** (lo pidió el usuario el 29-12).
+- **`isAiGenerated: false` en todos los TikTok** (decisión del usuario, 29-12): las normas de TikTok eximen los estilos artísticos (dibujos) y la voz TTS genérica. Vuelve a `true` solo si un vídeo muestra personas o escenas que parezcan reales o imita la voz de alguien conocido. YouTube no cambia.
 
 ## 2. Subir y programar
 1. Copia los mp4 a `tunealo-videos/<race|satisfying|polls>/`, commit y push. Comprueba con `curl -sIL` que la URL
@@ -207,7 +207,7 @@ cada vídeo cambia **aspecto, gancho y sonido**:
    `dueAt` = hoy a las 13:00 o 21:00 con el desfase de Madrid (`get_account.currentTime`):
    - TikTok: con `list_channels` mira qué cuentas de TikTok hay en Buffer y programa en las que estén: TikTok TuDecides
      (@tudecides01011, canal `6b12a7bf8541f09ecb41cb38`, conectado el 4-dic) → vídeo ES; TikTok YouDecide (@plantillasexcel.es, antes `6b1162c58541f09ecb2f251c`) → vídeo EN.
-     Texto = gancho + petición de comentario + 3-4 hashtags; `metadata.tiktok = {title, isAiGenerated: true}` (en la bola, `false`).
+     Texto = gancho + petición de comentario + 3-4 hashtags; `metadata.tiktok = {title, isAiGenerated: false}`.
    - YouTube TuDecides (ES) `6b1162e68541f09ecb2f266b`: vídeo ES; `metadata.youtube = {type: short, title,
      categoryId: "24", madeForKids: false, privacy: public, isAiGenerated: true}`.
    - YouTube YouDecide (EN) `6b1163008541f09ecb2f2750`: vídeo EN, igual.
