@@ -35,9 +35,7 @@ seguidores, no visitas**. En YouTube sí mira visitas.
 - **Desde el 2-1-2027**, sin Tunealo, Despega pasa a las 18:00 en TikTok (cap. 9 en adelante). Las 13:00 quedan libres.
 - **Despega en YouTube TuDecides, los 30 capítulos desde el 1** (decisión del usuario, 28-12): uno al día a las 18:00 por Windsor, del 2-1 (cap. 1) al 31-1 (cap. 30).
   Va 8 días por detrás de TikTok. La hace la tarea Despega: `OPERACION_COHETE.md` §7 y `state/despega_yt.json`. No adelantes capítulos por Buffer: ese hueco es el de las 21:00.
-- **Liftoff** (Despega en inglés): caps. 1-3 del 25 al 27-12. El Director decide el 30-12 con el criterio acordado: 2 de 3 por encima de 800
-  visitas. Si sale bien, sigue desde el cap. 4 en YouDecide los días de bola, en lugar de la bola en inglés
-  (`"en": {"formato": "liftoff"}`); si no, se acaba y se dice.
+- **Liftoff** (Despega en inglés): se acabó el 30-12. Caps. 1-3: 420, 289 y 56 visitas; hacían falta 2 de 3 por encima de 800.
 
 ## `state/parrilla.json`
 `dias["AAAA-MM-DD"]` = `{ "21": {"formato": "tendencia"|"bola"|"nada", "tema"?, "notas"?, "hora"?}, "en": {"formato": "igual"|"liftoff"|"tendencia-guardada"|"nada", ...},
@@ -82,10 +80,10 @@ python3 engine/episode.py tendencias/tNN en voice ; python3 tools/align_words.py
 - TikTok TuDecides: Buffer a la hora de la parrilla. **`isAiGenerated: false` en todos los TikTok** (decisión del usuario, 29-12): las normas de TikTok eximen los estilos artísticos (dibujos) y la voz TTS genérica. Vuelve a `true` solo si un vídeo muestra personas o escenas que parezcan reales o imita la voz de alguien conocido. YouTube no cambia.
 - YouTube (los dos): Buffer, 1 Short cada 24 h por canal. `dueAt` = el más tarde entre la hora de la parrilla y el último Short de ese canal
   **enviado o programado** + 24 h 5 min. **Si sale más tarde de las 23:55, prográmalo al día siguiente a las 17:00** (o a esas 24 h 5 min, si es más tarde).
-- **Incidencia de Buffer (desde el 28-12): YouTube a las 14:00.** Buffer llega a su tope diario de subidas y pausa los Shorts del plan gratis hasta las 9:00 del
-  día siguiente; lo programado en la pausa falla con «daily posting limit». El 28 la pausa empezó a las 15:20. Mientras siga abierta
-  (https://status.buffer.com/incidents/01MAXG6MM1ZKYW6FGK1T90CEA1), en la cuenta de arriba usa las 14:00 en vez de la hora de la parrilla y 24 h 10 min;
-  si te pasas de las 15:00, prográmalo al día siguiente a las 14:00. TikTok no cambia. Un Short fallido se reprograma en Buffer (`edit_post`) desde las 9:00: no lo subas por Windsor. El Director quita este punto cuando se cierre.
+- **Buffer no publica Shorts en el plan gratis (desde el 29-12, «temporalmente»).** Lo dice su ayuda (https://support.buffer.com/article/562-using-youtube-shorts-with-buffer):
+  solo queda «Notify Me», que avisa para subirlo a mano. Lo automático se acepta y luego falla con «daily posting limit». Mientras siga así, **ninguna tarea programa Shorts en Buffer**:
+  la bola va solo a TikTok y sin versión inglesa; en los días de tendencia, el Director da al usuario los enlaces y textos para YouTube (ES y EN) en su mensaje final. TikTok no cambia.
+  No lo rodees con Windsor (su subida diaria es de la serie de las 18:00). El Director mira esa página cada día y quita este punto cuando vuelva.
 - El TikTok inglés (@plantillasexcel.es) no está en Buffer: lo sube el usuario a mano. En los días de tendencia dale el enlace del vídeo EN y el texto.
 - No pagues nada, no conectes ni desconectes cuentas, no borres vídeos publicados y no cambies el nombre ni el perfil de los canales: eso es del usuario.
 
@@ -128,3 +126,6 @@ en interacción dos semanas seguidas y dale su hueco al mejor o a una prueba nue
 - 2026-12-28 · Temas de tendencia: primero lo que conoce todo el mundo. GTA 6 (un secreto de un juego) retuvo 5,0 s con 0 comentarios en TikTok. Hoy, Solo en casa; el 1-1, Vengadores: Doomsday, porque las teorías de Marvel son lo que mejor retiene.
 - 2026-12-29 · Los Shorts de Buffer pasan a las 14:00 mientras dure su incidencia. Motivo: anoche no salieron Solo en casa (TuDecides) ni GTA 6 (YouDecide); la cuota se renueva a las 9:00 y por la noche ya está gastada. Los dos se recuperan hoy, en los huecos libres del 29.
 - 2026-12-29 · Tunealo con «así empezó / así va»: caps. 24-26 a 8,0 s de media frente a 5,5. El arranque se queda en Despega, que ya lo usa desde el cap. 4 (8,1 s y 19 comentarios).
+- 2026-12-30 · Liftoff se acaba: 420, 289 y 56 visitas (criterio: 2 de 3 por encima de 800).
+- 2026-12-30 · Ningún Short por Buffer hasta que vuelva a publicarlos en el plan gratis: el 29 fallaron también a las 12:00 y a las 13:30, así que no era la hora. La bola se queda en TikTok español.
+- 2026-12-30 · Despega cap. 4 llega a 7.421 visitas y 1.047 likes en TikTok (lo normal, 750). No cambia nada con un solo vídeo; el lunes 4-1 se mira si los caps. 5-9 lo repiten.

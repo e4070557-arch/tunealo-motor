@@ -61,12 +61,14 @@
    "21": {
     "formato": "tendencia",
     "tema": "Stranger Things: ¿murió Once?",
-    "notas": "Víspera del primer aniversario del final (31-12-2025). SPOILERS. Los creadores lo dejaron abierto a propósito. Cuenta solo la pista de la «kriptonita» (PARRILLA.md, «Vídeos largos»). YouTube a las 14:00 en los dos canales, no a las 21:00 (PARRILLA.md, «Publicar», incidencia de Buffer). Datos comprobados en state/tendencias.json, campo «preparado»."
+    "notas": "Víspera del primer aniversario del final (31-12-2025). SPOILERS. Los creadores lo dejaron abierto a propósito. Cuenta solo la pista de la «kriptonita» (PARRILLA.md, «Vídeos largos»). TikTok a las 21:00. YouTube, a mano: Buffer no publica Shorts en el plan gratis (PARRILLA.md, «Publicar»)."
    },
    "en": {
-    "formato": "igual"
+    "formato": "igual",
+    "notas": "Se hace para el TikTok inglés y para YouTube YouDecide, los dos a mano."
    },
-   "decidir": "Liftoff: 2 de 3 por encima de 800 visitas"
+   "decidir": "HECHO: Liftoff se acaba (420, 289 y 56 visitas; hacían falta 2 de 3 por encima de 800).",
+   "estado": "Comprobado el 30-12 a las 8:46 (Windsor y Buffer): Despega cap. 4 se dispara (7.421 visitas, 1.047 likes, 34 comentarios); el resto, normal (710-750). Solo en casa (TuDecides) y GTA 6 (YouDecide) volvieron a fallar en YouTube el 29: Buffer ya no publica Shorts solo en el plan gratis."
   },
   "2026-12-31": {
    "13": "despega cap. 7",
@@ -74,10 +76,11 @@
    "21": {
     "formato": "bola",
     "hora": "20:00",
-    "notas": "Especial Nochevieja: ARENA=reloj, título de campanadas o cuenta atrás. TikTok a las 20:00. YouTube el mismo día 31 a las 14:30 en los dos canales (PARRILLA.md, «Publicar», incidencia de Buffer)."
+    "notas": "Especial Nochevieja: ARENA=reloj, título de campanadas o cuenta atrás. SOLO TikTok TuDecides, a las 20:00. No programes YouTube: Buffer no publica Shorts en el plan gratis (PARRILLA.md, «Publicar»)."
    },
    "en": {
-    "formato": "igual"
+    "formato": "nada",
+    "notas": "La bola inglesa solo va a YouTube y Buffer no la publicaría."
    },
    "corto": "Nochevieja: ¿las 12 uvas enteras o peladas y sin pepitas?"
   },
@@ -97,10 +100,12 @@
    "13": "nada",
    "18": "despega: cap. 9 en TikTok y cap. 1 en YouTube TuDecides (Windsor, OPERACION_COHETE.md §7)",
    "21": {
-    "formato": "bola"
+    "formato": "bola",
+    "notas": "SOLO TikTok TuDecides mientras Buffer no publique Shorts en el plan gratis (PARRILLA.md, «Publicar»)."
    },
    "en": {
-    "formato": "igual"
+    "formato": "nada",
+    "notas": "La bola inglesa solo va a YouTube. El Director lo cambia a «igual» si Buffer vuelve."
    }
   },
   "2027-01-03": {
@@ -118,10 +123,12 @@
    "13": "nada",
    "18": "despega: cap. 11 en TikTok y cap. 3 en YouTube TuDecides (Windsor, OPERACION_COHETE.md §7)",
    "21": {
-    "formato": "bola"
+    "formato": "bola",
+    "notas": "SOLO TikTok TuDecides mientras Buffer no publique Shorts en el plan gratis (PARRILLA.md, «Publicar»)."
    },
    "en": {
-    "formato": "igual"
+    "formato": "nada",
+    "notas": "La bola inglesa solo va a YouTube. El Director lo cambia a «igual» si Buffer vuelve."
    }
   },
   "2027-01-05": {
@@ -135,6 +142,18 @@
     "formato": "igual"
    },
    "corto": "Víspera de Reyes: ¿el roscón, con nata o sin relleno?"
+  },
+  "2027-01-06": {
+   "13": "nada",
+   "18": "despega: cap. 13 en TikTok y cap. 5 en YouTube TuDecides (Windsor, OPERACION_COHETE.md §7)",
+   "21": {
+    "formato": "bola",
+    "notas": "SOLO TikTok TuDecides mientras Buffer no publique Shorts en el plan gratis (PARRILLA.md, «Publicar»)."
+   },
+   "en": {
+    "formato": "nada",
+    "notas": "La bola inglesa solo va a YouTube. El Director lo cambia a «igual» si Buffer vuelve."
+   }
   }
  }
 }
