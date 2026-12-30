@@ -6,7 +6,7 @@
   "verdadmentira": 6,
   "qc": 9,
   "divulgacion": 3,
-  "tendencia": 2
+  "tendencia": 3
  },
  "history": [
   {
@@ -2776,6 +2776,51 @@
     "duration": 66.2
    },
    "notes": "ARENA pegs (la que más llevaba sin usarse en ES; reloj se reserva para el 31-12). Meta 500, sunset. Solo TikTok TuDecides por la parrilla: sin YouTube ni inglés."
+  },
+  {
+   "date": "2026-12-30",
+   "slot": "21:00",
+   "format": "tendencia",
+   "folder": "tendencias/t03",
+   "nn": 3,
+   "titles": {
+    "es": "Stranger Things: la pista de los altavoces que casi nadie vio 👀 (spoilers) #shorts",
+    "en": "Stranger Things: the speaker clue almost everyone missed 👀 (spoilers) #shorts"
+   },
+   "urls": {
+    "es": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/tendencias/TENDENCIA_03_es.mp4",
+    "en": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/tendencias/TREND_03_en.mp4"
+   },
+   "buffer_ids": [
+    "6b34c13dee76f8b08e615db7"
+   ],
+   "buffer_due": {
+    "tiktok_es": "21:00"
+   },
+   "details": {
+    "topic": "Stranger Things: ¿sigue viva Once? La pista de los altavoces",
+    "sources": [
+     "https://screencrush.com/stranger-things-finale-eleven-fate-explained/",
+     "https://elle.in/life-culture/after-the-stranger-things-season-5-finale-10965229",
+     "https://www.nbcnewyork.com/entertainment/entertainment-news/is-eleven-dead-stranger-things-finale/6437810/",
+     "https://comicbook.com/tv-shows/feature/stranger-things-series-finale-and-elevens-fate-explained/",
+     "https://www.slashfilm.com/2065657/stranger-things-series-finale-eleven-ending-explained-showrunners/",
+     "https://www.sensacine.com/noticias/series/noticia-1000183308/"
+    ],
+    "hook": "Once usó sus poderes… con los poderes apagados.",
+    "question": "VIVA / NO",
+    "voice": "JOVEN",
+    "duration": {
+     "es": 66.34,
+     "en": 65.77
+    }
+   },
+   "a_mano": {
+    "youtube_es": "Dicen que Once pudo sobrevivir al final de Stranger Things, y la pista son los altavoces: le apagaban los poderes y estaban sonando cuando se despidió de Mike dentro de su mente. ¿Sigue VIVA o NO? Escríbelo en comentarios 👇\n\nSPOILERS del final. Teoría de fans, no confirmada.\nFuentes: ScreenCrush, ELLE, NBC y ComicBook.\n\n#strangerthings #teorias #series #misterio #shorts",
+    "youtube_en": "Some fans think Eleven made it out of the Stranger Things finale, and the clue is the speakers: they shut her powers down, and they were blasting when she said goodbye inside Mike's mind. Is she ALIVE or NOT? Tell me in the comments 👇\n\nSPOILERS for the finale. Fan theory, not confirmed.\nSources: ScreenCrush, ELLE, NBC and ComicBook.\n\n#strangerthings #theory #series #mystery #shorts",
+    "tiktok_en": "The speakers that shut her powers down were blasting… and she still said goodbye 👀 Is she ALIVE or NOT? Tell me 👇 SPOILERS for the Stranger Things finale. Fan theory, not confirmed. Sources: ScreenCrush, ELLE and NBC. #strangerthings #theory #series #mystery"
+   },
+   "notes": "YouTube ES y EN, y TikTok inglés, a mano: Buffer no publica Shorts en el plan gratis (PARRILLA.md, «Publicar»). Siguen sin salir en YouTube Solo en casa (TuDecides) y GTA 6 (YouDecide)."
   }
  ]
 }

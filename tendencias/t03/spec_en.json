@@ -1,0 +1,203 @@
+{
+ "format": "tendencia",
+ "episode": 3,
+ "output_name": "TREND_03_en.mp4",
+ "voice": "JOVEN",
+ "kokoro_lang": "en-us",
+ "title": "THEORY",
+ "topic": "Stranger Things: ¿sigue viva Once? La pista de los altavoces",
+ "sources": [
+  "https://screencrush.com/stranger-things-finale-eleven-fate-explained/",
+  "https://elle.in/life-culture/after-the-stranger-things-season-5-finale-10965229",
+  "https://www.nbcnewyork.com/entertainment/entertainment-news/is-eleven-dead-stranger-things-finale/6437810/",
+  "https://comicbook.com/tv-shows/feature/stranger-things-series-finale-and-elevens-fate-explained/",
+  "https://www.slashfilm.com/2065657/stranger-things-series-finale-eleven-ending-explained-showrunners/",
+  "https://www.sensacine.com/noticias/series/noticia-1000183308/"
+ ],
+ "phrases": [
+  "Eleven used powers that were switched off.",
+  "It's the big mystery in the Stranger Things finale, which just turned one.",
+  "A girl with mind powers vanishes along with the gate, and everybody thinks she's gone for good.",
+  "But the army had speakers whose sound shut her powers down.",
+  "And at that very moment, those speakers were blasting.",
+  "Even so, she gets inside Mike's mind… and says goodbye to him.",
+  "With no powers, how could she do that?",
+  "A year and a half later, Mike tells his own version, during a tabletop game.",
+  "In his story, another girl, Kali, cast an illusion: the one who vanished was fake, and the real one escaped.",
+  "So how does he know? He doesn't. But he chooses to believe it.",
+  "The theory has one big hole: Kali was badly hurt.",
+  "And the creators won't clear it up: it's up to you.",
+  "So what do you think? Is she ALIVE… or NOT?",
+  "Tell me in the comments, and watch that goodbye again: mind the speakers."
+ ],
+ "scenes": [
+  {
+   "type": "3d",
+   "at": 0,
+   "bg": "explanada de noche con portal dorado",
+   "cam": "ras de suelo entre rocas que flotan",
+   "que": "la chica levanta rocas con la batería a 0 %"
+  },
+  {
+   "type": "3d",
+   "at": 1,
+   "bg": "plató",
+   "cam": "travelling hacia la tarta",
+   "que": "tarta con una vela y un interrogante"
+  },
+  {
+   "type": "3d",
+   "at": 2,
+   "bg": "explanada de noche con portal dorado",
+   "cam": "general",
+   "que": "la chica ante el portal"
+  },
+  {
+   "type": "3d",
+   "at": 2,
+   "bg": "explanada de noche con portal dorado",
+   "cam": "acercamiento",
+   "que": "el portal se cierra y ella se deshace en chispas"
+  },
+  {
+   "type": "3d",
+   "at": 2,
+   "bg": "explanada de noche",
+   "cam": "plano medio",
+   "que": "los amigos se quedan mirando"
+  },
+  {
+   "type": "3d",
+   "at": 3,
+   "bg": "explanada de noche",
+   "cam": "contrapicado",
+   "que": "torre de altavoces"
+  },
+  {
+   "type": "3d",
+   "at": 3,
+   "bg": "plató",
+   "cam": "lateral",
+   "que": "la batería baja de 100 a 0 y su brillo se apaga"
+  },
+  {
+   "type": "3d",
+   "at": 4,
+   "bg": "explanada de noche",
+   "cam": "detalle del cono",
+   "que": "el altavoz golpea"
+  },
+  {
+   "type": "3d",
+   "at": 5,
+   "bg": "mar de nubes con puertas",
+   "cam": "general",
+   "que": "una puerta se abre"
+  },
+  {
+   "type": "3d",
+   "at": 5,
+   "bg": "mar de nubes con puertas",
+   "cam": "plano medio",
+   "que": "se despide con la mano"
+  },
+  {
+   "type": "3d",
+   "at": 6,
+   "bg": "plató",
+   "cam": "acercamiento",
+   "que": "batería a cero e interrogante"
+  },
+  {
+   "type": "3d",
+   "at": 7,
+   "bg": "mesa de juego",
+   "cam": "cenital",
+   "que": "ruedan los dados"
+  },
+  {
+   "type": "3d",
+   "at": 7,
+   "bg": "mesa de juego",
+   "cam": "plano medio",
+   "que": "el chico cuenta su versión"
+  },
+  {
+   "type": "3d",
+   "at": 8,
+   "bg": "mesa de juego",
+   "cam": "detalle de fichas",
+   "que": "una ficha proyecta un doble de luz"
+  },
+  {
+   "type": "3d",
+   "at": 8,
+   "bg": "mesa de juego",
+   "cam": "detalle",
+   "que": "el doble parpadea y estalla"
+  },
+  {
+   "type": "3d",
+   "at": 8,
+   "bg": "colinas al amanecer",
+   "cam": "seguimiento",
+   "que": "la de verdad se marcha"
+  },
+  {
+   "type": "3d",
+   "at": 9,
+   "bg": "mesa de juego",
+   "cam": "plano medio",
+   "que": "los amigos dudan"
+  },
+  {
+   "type": "3d",
+   "at": 9,
+   "bg": "mesa de juego",
+   "cam": "primer plano",
+   "que": "él elige creer"
+  },
+  {
+   "type": "3d",
+   "at": 10,
+   "bg": "mesa de juego",
+   "cam": "ras de mesa",
+   "que": "la ficha con tirita se tambalea"
+  },
+  {
+   "type": "3d",
+   "at": 11,
+   "bg": "plató",
+   "cam": "cenital",
+   "que": "guion con la última página en blanco"
+  },
+  {
+   "type": "3d",
+   "at": 12,
+   "bg": "plató A/B",
+   "cam": "general a A",
+   "que": "la chica con mochila"
+  },
+  {
+   "type": "3d",
+   "at": 12,
+   "bg": "plató A/B",
+   "cam": "primer plano B",
+   "que": "peana vacía con chispas"
+  },
+  {
+   "type": "3d",
+   "at": 13,
+   "bg": "plató A/B",
+   "cam": "lateral",
+   "que": "las dos tarjetas"
+  },
+  {
+   "type": "3d",
+   "at": 13,
+   "bg": "explanada de noche",
+   "cam": "caída hacia el altavoz",
+   "que": "el piloto se enciende"
+  }
+ ]
+}
