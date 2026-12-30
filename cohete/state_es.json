@@ -1,5 +1,5 @@
 {
- "ep_published": 5,
+ "ep_published": 6,
  "patches": [
   {
    "fins": "plastico"
@@ -16,6 +16,9 @@
   },
   {
    "engine": "modelismo_s"
+  },
+  {
+   "body": "pvc"
   }
  ],
  "history": [
@@ -96,6 +99,23 @@
    ],
    "title": "Despega -- CAP 5 -- Un cohete de botella estrena motor de fuego 🚀",
    "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-motor/main/cohete/videos/ep05/DESPEGA_ep05_es.mp4",
+   "winner_letter": "A",
+   "votes": {
+    "A": 12,
+    "B": 1,
+    "letter": "A",
+    "by": "votes"
+   }
+  },
+  {
+   "ep": 6,
+   "date": "2026-12-30",
+   "options": [
+    "PARACAÍDAS",
+    "CÁMARA"
+   ],
+   "title": "Despega -- CAP 6 -- Su cohete de botella vuela por primera vez con fuego 🚀",
+   "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-motor/main/cohete/videos/ep06/DESPEGA_ep06_es.mp4",
    "winner_letter": null
   }
  ],
@@ -108,6 +128,11 @@
   {
    "ep": 3,
    "alt": 7.3,
+   "mishap": null
+  },
+  {
+   "ep": 6,
+   "alt": 50.5,
    "mishap": null
   }
  ]
