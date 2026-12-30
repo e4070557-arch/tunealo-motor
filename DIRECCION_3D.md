@@ -130,6 +130,11 @@ Ejemplo completo: `cohete/episodes/ep01/shots.js`. Chapas: `hud:['DESPEGA',['CAP
   redondea 50,5 a 51) y `conRecord()` (la chapa del récord cambia en el momento en que se bate).
 - Si la descarga del modelo de voz da error 429 de Hugging Face, espera 4-5 minutos y repite `hf download`: solo baja lo que falta.
 
+- Desde el cap. 28 (`episodes/ep28/shots.js`): `RAYA` (`car.js`) son los puntos de la raya del sabotaje, por si hay que seguirla con una luz o una herramienta; se pinta sola con `scratch:true`
+  (así está el coche si gana DEJAR). También: `corte(coche,x,lado)` (raya que se abre o se borra a lo largo del coche), `puerta()` (una puerta suelta recortada del coche), escenario
+  giratorio, cinta transportadora, `gemelo()`, corcho de detective, calendario, torre de billetes, paletas de puja, `pistola()` de pintura y dormitorio visto desde arriba.
+- `fl` por encima de .15 deja la imagen entera en blanco un instante; los carteles (`card`) bajo un foco se queman: ponles `em:0` y baja la luz del escenario.
+
 ## Reglas de dirección
 1. **Un plano nuevo cada 2-5 s, 16-22 por episodio.** Alterna tamaños: detalle, primer plano, plano medio, general.
 2. **Se ve lo que se cuenta, en la palabra en que se cuenta.** Nada de «coche de fondo mientras habla la voz».

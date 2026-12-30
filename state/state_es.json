@@ -1,5 +1,5 @@
 {
- "day_published": 27,
+ "day_published": 28,
  "patches": [
   {
    "finish": "primer",
@@ -114,6 +114,12 @@
   },
   {
    "louvers": true
+  },
+  {
+   "skirts": true
+  },
+  {
+   "scratch": true
   }
  ],
  "history": [
@@ -620,9 +626,28 @@
    ],
    "title": "Tunealo -- CAP 27 -- La foto que parece volar",
    "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/ep27/CHATARRA_ep27_es.mp4",
+   "winner_letter": "A",
+   "tiktok_id": "7724772123104808231",
+   "youtube_id": "cxNmu4gt8ZQ",
+   "votes": {
+    "A": 2,
+    "B": 0,
+    "letter": "A",
+    "by": "votes"
+   }
+  },
+  {
+   "day": 28,
+   "date": "2026-12-30",
+   "options": [
+    "ARREGLAR",
+    "DEJAR"
+   ],
+   "title": "Tunealo -- CAP 28 -- Alguien ha rayado el coche",
+   "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/ep28/CHATARRA_ep28_es.mp4",
    "winner_letter": null,
    "tiktok_id": null,
-   "youtube_id": "cxNmu4gt8ZQ"
+   "youtube_id": "JrCi5KC6cDY"
   }
  ]
 }
