@@ -1,0 +1,58 @@
+{
+ "after_patches": [
+  {
+   "fins": "plastico"
+  },
+  {
+   "nose": "plastico"
+  },
+  {
+   "color": [
+    0.86,
+    0.18,
+    0.18
+   ]
+  },
+  {
+   "engine": "modelismo_s"
+  },
+  {
+   "body": "pvc"
+  }
+ ],
+ "winner_letter": "A",
+ "votes": {
+  "A": 12,
+  "B": 1,
+  "letter": "A",
+  "by": "votes"
+ },
+ "options": [
+  "PARACAÍDAS",
+  "CÁMARA"
+ ],
+ "test": {
+  "alt": 50.5,
+  "alt_text": "50 m",
+  "mishap": null,
+  "record": true,
+  "record_after": 50.5,
+  "chart": [
+   {
+    "ep": 1,
+    "alt": 3.8
+   },
+   {
+    "ep": 3,
+    "alt": 7.3
+   },
+   {
+    "ep": 6,
+    "alt": 50.5
+   }
+  ],
+  "world": "patio",
+  "final": false,
+  "launch_time": null
+ }
+}

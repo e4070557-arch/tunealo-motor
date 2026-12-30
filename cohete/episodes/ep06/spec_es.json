@@ -1,0 +1,322 @@
+{
+ "ep": 6,
+ "day": 6,
+ "lang": "es",
+ "voice": "JOVEN",
+ "kokoro_lang": "es",
+ "output_name": "DESPEGA_ep06_es.mp4",
+ "series": "Despega",
+ "rocket": {
+  "before": [
+   {
+    "fins": "plastico"
+   },
+   {
+    "nose": "plastico"
+   },
+   {
+    "color": [
+     0.86,
+     0.18,
+     0.18
+    ]
+   },
+   {
+    "engine": "modelismo_s"
+   }
+  ],
+  "after": [
+   {
+    "fins": "plastico"
+   },
+   {
+    "nose": "plastico"
+   },
+   {
+    "color": [
+     0.86,
+     0.18,
+     0.18
+    ]
+   },
+   {
+    "engine": "modelismo_s"
+   },
+   {
+    "body": "pvc"
+   }
+  ]
+ },
+ "winner": {
+  "word": "PVC",
+  "letter": "A",
+  "by": "votes",
+  "votes": {
+   "A": 12,
+   "B": 1
+  },
+  "part": "tubo",
+  "other": "CARTÓN",
+  "groups": [
+   "body"
+  ],
+  "label": "VOSOTROS ELEGISTEIS"
+ },
+ "record_before": 7.3,
+ "accent": "naranja",
+ "options": {
+  "part": "extra",
+  "A": "PARACAÍDAS",
+  "B": "CÁMARA",
+  "leo": 0,
+  "A_patch": {
+   "chute": true
+  },
+  "B_patch": {
+   "camera": true
+  },
+  "groups": [
+   "camera",
+   "chute"
+  ]
+ },
+ "test": {
+  "alt": 50.5,
+  "alt_text": "50 m",
+  "mishap": null,
+  "record": true,
+  "record_after": 50.5,
+  "chart": [
+   {
+    "ep": 1,
+    "alt": 3.8
+   },
+   {
+    "ep": 3,
+    "alt": 7.3
+   },
+   {
+    "ep": 6,
+    "alt": 50.5
+   }
+  ],
+  "world": "patio",
+  "final": false,
+  "launch_time": null
+ },
+ "brief": {
+  "premise": "Nico (19 años) le promete a su abuela Carmen, que de joven trabajó en una estación de antenas que seguía satélites y siempre soñó con el espacio, llevar su foto al espacio —100 km de altura— en 30 capítulos, con un cohete que empieza siendo una botella de manualidades. Cada capítulo la gente vota la siguiente pieza; de vez en cuando hay lanzamiento de prueba y se ve cuántos metros sube.",
+  "twist": "La abuela cose una bolsita con una tela vieja «por si acaso». Nico prepara la segunda prueba seria.",
+  "chars": [
+   "nico",
+   "carmen"
+  ],
+  "eps_left": 24,
+  "record_text": "7 m",
+  "goal": "100 km",
+  "safety": "Nunca se explica cómo fabricar motores, combustible ni explosivos: los motores se compran o los presta el club, y desde el motor de modelismo grande se lanza solo en el campo del club. No hay heridos, fuego descontrolado ni nada que imitar en casa.",
+  "name": null,
+  "winner_word": "PVC",
+  "options": [
+   "PARACAÍDAS",
+   "CÁMARA"
+  ],
+  "test": "50 m NUEVO RÉCORD"
+ },
+ "phrases": [
+  "Nico empezó este cohete con una botella.",
+  "Ahora mide el triple… y tiene que llegar al espacio.",
+  "¿Quién decide las piezas? Vosotros.",
+  "Dentro irá la foto de su abuela: se lo prometió.",
+  "Hoy, su primer vuelo con fuego… y puede acabar hecho trizas.",
+  "Vosotros elegisteis PVC: doce votos a uno.",
+  "Este tubo mide un metro… y no se arruga.",
+  "Y la abuela le cose una bolsita… por si acaso.",
+  "Tres… dos… uno… ¡despega!",
+  "Diez metros… treinta… ¡cincuenta! El récord eran siete.",
+  "Pero nadie pensó en la bajada… ¡a las sábanas de la abuela!",
+  "En la bolsita solo cabe una cosa. ¿Un PARACAÍDAS, para que baje suave…",
+  "o una CÁMARA, para grabar el viaje?",
+  "Escribe PARACAÍDAS o CÁMARA en los comentarios.",
+  "Aprovecha ahora que hay pocos votos: tu voto puede decidir la historia.",
+  "Mañana, el vecino gruñón quiere ayudar… a su manera."
+ ],
+ "scenes": [
+  {
+   "type": "3d",
+   "at": 0,
+   "bg": "patio-tarde",
+   "cam": "a baja altura, frontal a la rampa",
+   "que": "la botella del día 1 sobre ladrillos con Nico al lado; empieza a girar como una peonza"
+  },
+  {
+   "type": "3d",
+   "at": 1,
+   "bg": "patio-tarde",
+   "cam": "mismo encuadre",
+   "que": "destello: al frenar es el cohete de hoy, el triple de alto"
+  },
+  {
+   "type": "3d",
+   "at": 1,
+   "bg": "cielo",
+   "cam": "de contrapicado a picado",
+   "que": "sube y atraviesa un aro dorado a cien kilómetros"
+  },
+  {
+   "type": "3d",
+   "at": 2,
+   "bg": "plato",
+   "cam": "frontal con giro",
+   "que": "los comentarios de la gente cambian el cohete pieza a pieza"
+  },
+  {
+   "type": "3d",
+   "at": 3,
+   "bg": "garaje-dia",
+   "cam": "frontal",
+   "que": "la foto de la abuela encoge y entra en el tubo; Carmen y Nico detrás"
+  },
+  {
+   "type": "3d",
+   "at": 4,
+   "bg": "patio-dia",
+   "cam": "a ras de suelo",
+   "que": "el cohete de hoy en la rampa y Nico, pequeño, detrás"
+  },
+  {
+   "type": "3d",
+   "at": 4,
+   "bg": "plato",
+   "cam": "frontal",
+   "que": "el cohete imaginado, hecho trizas a cámara lenta"
+  },
+  {
+   "type": "3d",
+   "at": 5,
+   "bg": "plato",
+   "cam": "frontal",
+   "que": "una balanza: doce bolas contra una"
+  },
+  {
+   "type": "3d",
+   "at": 6,
+   "bg": "plato",
+   "cam": "grúa",
+   "que": "la botella se convierte en un tubo de un metro junto a una cinta métrica"
+  },
+  {
+   "type": "3d",
+   "at": 6,
+   "bg": "patio-dia",
+   "cam": "frontal",
+   "que": "Nico salta encima del tubo y no se arruga"
+  },
+  {
+   "type": "3d",
+   "at": 7,
+   "bg": "patio-dia",
+   "cam": "medio",
+   "que": "la abuela cose la bolsita al cohete y mira de reojo"
+  },
+  {
+   "type": "3d",
+   "at": 8,
+   "bg": "patio-dia",
+   "cam": "frontal a la barricada",
+   "que": "tres y dos: todos lejos y gafas abajo"
+  },
+  {
+   "type": "3d",
+   "at": 8,
+   "bg": "patio-dia",
+   "cam": "desde el suelo, pegada a las aletas",
+   "que": "uno"
+  },
+  {
+   "type": "3d",
+   "at": 8,
+   "bg": "patio-dia",
+   "cam": "contrapicado",
+   "que": "despega"
+  },
+  {
+   "type": "3d",
+   "at": 9,
+   "bg": "cielo",
+   "cam": "lateral",
+   "que": "pasa un árbol y un campanario mientras sube"
+  },
+  {
+   "type": "3d",
+   "at": 9,
+   "bg": "cielo",
+   "cam": "desde encima de la punta",
+   "que": "cincuenta metros"
+  },
+  {
+   "type": "3d",
+   "at": 9,
+   "bg": "patio-dia",
+   "cam": "frontal",
+   "que": "la abuela y Nico celebran el récord con la gráfica"
+  },
+  {
+   "type": "3d",
+   "at": 10,
+   "bg": "cielo",
+   "cam": "picado",
+   "que": "se para, se da la vuelta y cae"
+  },
+  {
+   "type": "3d",
+   "at": 10,
+   "bg": "patio-dia",
+   "cam": "frontal al tendedero",
+   "que": "se clava en las sábanas de flores"
+  },
+  {
+   "type": "3d",
+   "at": 11,
+   "bg": "garaje-foco",
+   "cam": "frontal",
+   "que": "la bolsita se abre y sale una interrogación"
+  },
+  {
+   "type": "3d",
+   "at": 11,
+   "bg": "cielo",
+   "cam": "lateral",
+   "que": "A: baja suave con paracaídas"
+  },
+  {
+   "type": "3d",
+   "at": 12,
+   "bg": "cielo y patio",
+   "cam": "primer plano y vista de la cámara",
+   "que": "B: la cámara y lo que graba desde arriba"
+  },
+  {
+   "type": "3d",
+   "at": 13,
+   "bg": "plato",
+   "cam": "frontal",
+   "que": "los dos cohetes, uno en cada peana"
+  },
+  {
+   "type": "3d",
+   "at": 14,
+   "bg": "garaje-dia",
+   "cam": "medio",
+   "que": "la bolsita salta del paracaídas a la cámara"
+  },
+  {
+   "type": "3d",
+   "at": 15,
+   "bg": "patio-dia",
+   "cam": "junto a la tapia",
+   "que": "Paco asoma con un martillo y le caen tablones a la tapia"
+  }
+ ],
+ "title": "DESPEGA"
+}

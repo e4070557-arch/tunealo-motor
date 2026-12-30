@@ -125,6 +125,11 @@ Ejemplo completo: `cohete/episodes/ep01/shots.js`. Chapas: `hud:['DESPEGA',['CAP
 - Para enseñar PVC, cartón o cualquier material hay que quitar la pintura: `[...spec.rocket.after,{color:null},spec.options.A_patch]`; con `color` los dos tubos salen rojos iguales.
 - No lances `stills` mientras se genera la voz JOVEN: juntos agotan la memoria (8 GB) y la voz se queda parada. Si pasa, corta `voice` y repite la orden: sigue donde estaba.
 
+- Desde el cap. 6 (`cohete/episodes/ep06/shots.js`): `bolsa()`/`conBolsa(cohete)` (la bolsita naranja de la abuela, `.abre(0-1)`), `para()` (paracaídas), `camara()` (`.led`), `tiende(t,golpe)`
+  (tendedero con sábanas que se deforman), balanza de votos, cinta métrica, `trizas`, campanario y árbol para comparar alturas, `barras()` (gráfica a escala real: `grafica()` es logarítmica y
+  redondea 50,5 a 51) y `conRecord()` (la chapa del récord cambia en el momento en que se bate).
+- Si la descarga del modelo de voz da error 429 de Hugging Face, espera 4-5 minutos y repite `hf download`: solo baja lo que falta.
+
 ## Reglas de dirección
 1. **Un plano nuevo cada 2-5 s, 16-22 por episodio.** Alterna tamaños: detalle, primer plano, plano medio, general.
 2. **Se ve lo que se cuenta, en la palabra en que se cuenta.** Nada de «coche de fondo mientras habla la voz».
