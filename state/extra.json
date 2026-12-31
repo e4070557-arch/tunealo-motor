@@ -2923,6 +2923,27 @@
     "duration": 63.33
    },
    "notes": "Especial Nochevieja, a las 20:00 por la parrilla (hueco de las 21:00). ARENA reloj, 2 agujas, meta 400, neon. Solo TikTok TuDecides: sin YouTube ni inglés."
+  },
+  {
+   "date": "2027-01-02",
+   "slot": "13:00",
+   "format": "pueblo",
+   "folder": "pueblo/p02",
+   "nn": 2,
+   "titles": {
+    "es": "En este pueblo, solo existimos mientras tú nos miras",
+    "en": "In this town, we only exist while you're watching"
+   },
+   "urls": {
+    "es": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/pueblo/PUEBLO_02_es.mp4",
+    "en": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/pueblo/PUEBLO_02_en.mp4"
+   },
+   "buffer_ids": [
+    "6b364d86bb0f54f22ddbb775"
+   ],
+   "buffer_due": {
+    "tiktok_es": "13:00"
+   }
   }
  ]
 }

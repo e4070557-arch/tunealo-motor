@@ -2,7 +2,7 @@
 
 Petición del usuario (31-12-2026): los huecos que queden libres se llenan con vídeos de este tipo. **Son vídeos sueltos**: cada uno tiene su regla,
 se entiende solo y no hay capítulos ni «parte 2». Muñecos y pueblo de bloques de diseño propio (nada de la marca Roblox ni de otros).
-Sale en español en TikTok TuDecides a las 13:00. La versión inglesa la sube el usuario a mano al TikTok inglés.
+Sale en español en TikTok TuDecides a las 13:00.  Cada tarde se hace el del próximo hueco sin hacer (mira `state/pueblo.json`), saltando los días que la parrilla da a otra cosa. La versión inglesa la sube el usuario a mano al TikTok inglés.
 
 ## 1. La regla
 - Una frase que se entienda en 3 segundos: «En este pueblo, <regla>». Absurda, visual y con consecuencias.
