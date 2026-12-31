@@ -1,0 +1,20 @@
+{
+ "seed": 6719,
+ "params": {
+  "ARENA": "reloj",
+  "CAP": 400,
+  "BR": 16.2,
+  "HUE0": 0.535,
+  "NHAND": 2,
+  "GATE": 1.174,
+  "HOOKR": 0.5,
+  "SEED": 6719,
+  "OMEGA": 1.026,
+  "KICK": 656
+ },
+ "theme": "neon",
+ "t1": 1.32,
+ "t_cap": 56.877,
+ "dur": 63.333,
+ "nframes": 1900
+}

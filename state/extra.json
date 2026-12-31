@@ -1,7 +1,7 @@
 {
  "counters": {
   "race": 2,
-  "multiball": 17,
+  "multiball": 18,
   "queprefieres": 10,
   "verdadmentira": 6,
   "qc": 10,
@@ -2871,6 +2871,58 @@
     "voice": "M5"
    },
    "notes": "Corto pedido por la parrilla. No pasaban la comprobación visual: stack, split, spotlight, rings ni cards; space/bands: mín. 0,118 vs qp10. En 'bands' el subtítulo de la intro tiene que caber en una línea (≤ 900 px) o pisa la franja B."
+  },
+  {
+   "date": "2026-12-31",
+   "slot": "21:00",
+   "format": "multiball",
+   "folder": "satisfying/s18",
+   "nn": 18,
+   "theme": "neon",
+   "theme_en": "",
+   "ARENA": "reloj",
+   "titles": {
+    "es": "El reloj de las campanadas 🕛 De 1 a 400 bolas antes de las uvas #satisfying",
+    "en": ""
+   },
+   "hooks": {
+    "es": {
+     "title": "EL RELOJ DE LAS CAMPANADAS",
+     "sub": "AL SALIR DEL TUBO SON DOS… ¿LLEGA A 400?",
+     "end1": "¿LISTOS PARA LAS UVAS?"
+    }
+   },
+   "urls": {
+    "es": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/satisfying/MULTIPLICA_18_es.mp4",
+    "en": ""
+   },
+   "buffer_ids": [
+    "6b361a8a5871fb99d5c4753f"
+   ],
+   "buffer_due": {
+    "tiktok_es": "20:00"
+   },
+   "details": {
+    "engine": "burbujas",
+    "seed": 6719,
+    "day_seed": 61249,
+    "params": {
+     "ARENA": "reloj",
+     "CAP": 400,
+     "BR": 16.2,
+     "HUE0": 0.535,
+     "NHAND": 2,
+     "GATE": 1.174,
+     "HOOKR": 0.5,
+     "SEED": 6719,
+     "OMEGA": 1.026,
+     "KICK": 656
+    },
+    "params_en": {},
+    "t_cap": 56.877,
+    "duration": 63.33
+   },
+   "notes": "Especial Nochevieja, a las 20:00 por la parrilla (hueco de las 21:00). ARENA reloj, 2 agujas, meta 400, neon. Solo TikTok TuDecides: sin YouTube ni inglés."
   }
  ]
 }
