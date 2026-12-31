@@ -1,0 +1,38 @@
+{
+ "after_patches": [
+  {
+   "fins": "plastico"
+  },
+  {
+   "nose": "plastico"
+  },
+  {
+   "color": [
+    0.86,
+    0.18,
+    0.18
+   ]
+  },
+  {
+   "engine": "modelismo_s"
+  },
+  {
+   "body": "pvc"
+  },
+  {
+   "chute": true
+  }
+ ],
+ "winner_letter": "A",
+ "votes": {
+  "A": 5,
+  "B": 0,
+  "letter": "A",
+  "by": "votes"
+ },
+ "options": [
+  "MADERA",
+  "METAL"
+ ],
+ "test": null
+}

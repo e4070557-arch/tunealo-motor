@@ -1,0 +1,311 @@
+{
+ "ep": 7,
+ "day": 7,
+ "lang": "es",
+ "voice": "JOVEN",
+ "kokoro_lang": "es",
+ "output_name": "DESPEGA_ep07_es.mp4",
+ "series": "Despega",
+ "rocket": {
+  "before": [
+   {
+    "fins": "plastico"
+   },
+   {
+    "nose": "plastico"
+   },
+   {
+    "color": [
+     0.86,
+     0.18,
+     0.18
+    ]
+   },
+   {
+    "engine": "modelismo_s"
+   },
+   {
+    "body": "pvc"
+   }
+  ],
+  "after": [
+   {
+    "fins": "plastico"
+   },
+   {
+    "nose": "plastico"
+   },
+   {
+    "color": [
+     0.86,
+     0.18,
+     0.18
+    ]
+   },
+   {
+    "engine": "modelismo_s"
+   },
+   {
+    "body": "pvc"
+   },
+   {
+    "chute": true
+   }
+  ]
+ },
+ "winner": {
+  "word": "PARACAÍDAS",
+  "letter": "A",
+  "by": "votes",
+  "votes": {
+   "A": 5,
+   "B": 0
+  },
+  "part": "extra",
+  "other": "CÁMARA",
+  "groups": [
+   "chute"
+  ],
+  "label": "VOSOTROS ELEGISTEIS"
+ },
+ "record_before": 50.5,
+ "accent": "azul",
+ "options": {
+  "part": "rampa",
+  "A": "MADERA",
+  "B": "METAL",
+  "leo": 0,
+  "A_patch": {
+   "pad": "madera"
+  },
+  "B_patch": {
+   "pad": "metal"
+  },
+  "groups": [
+   "pad"
+  ]
+ },
+ "brief": {
+  "premise": "Nico (19 años) le promete a su abuela Carmen, que de joven trabajó en una estación de antenas que seguía satélites y siempre soñó con el espacio, llevar su foto al espacio —100 km de altura— en 30 capítulos, con un cohete que empieza siendo una botella de manualidades. Cada capítulo la gente vota la siguiente pieza; de vez en cuando hay lanzamiento de prueba y se ve cuántos metros sube.",
+  "twist": "Sorpresa: Paco, el vecino gruñón, era carpintero y se ofrece a ayudar… a su manera.",
+  "chars": [
+   "nico",
+   "paco"
+  ],
+  "eps_left": 23,
+  "record_text": "50 m",
+  "goal": "100 km",
+  "safety": "Nunca se explica cómo fabricar motores, combustible ni explosivos: los motores se compran o los presta el club, y desde el motor de modelismo grande se lanza solo en el campo del club. No hay heridos, fuego descontrolado ni nada que imitar en casa.",
+  "name": null,
+  "winner_word": "PARACAÍDAS",
+  "options": [
+   "MADERA",
+   "METAL"
+  ],
+  "test": null
+ },
+ "phrases": [
+  "Nadie creía en este cohete de botella.",
+  "Ahora es así… y tiene que llegar al espacio.",
+  "Pieza a pieza, lo elegís vosotros.",
+  "Dentro irá la foto de la abuela de Nico. Se lo prometió.",
+  "Hoy hay un problema: el cohete no se tiene de pie.",
+  "Vosotros elegisteis PARACAÍDAS: cinco votos a cero.",
+  "Ya no caerá a plomo: bajará flotando.",
+  "Pero mide un metro… y se apoya en dos ladrillos.",
+  "Un poco de viento… ¡y al suelo!",
+  "Entonces asoma Paco, el vecino que se reía de todo.",
+  "Sorpresa: ¡era carpintero!",
+  "Quiere ayudar… a su manera: gruñe, manda y no deja tocar nada.",
+  "Hace falta una rampa de verdad. ¿De MADERA, hecha por Paco…",
+  "o de METAL, firme como una torre?",
+  "Escribe MADERA o METAL en los comentarios.",
+  "Aprovecha ahora que hay pocos votos: tu voto puede decidir la historia.",
+  "Mañana, un vídeo de Nico revoluciona el barrio."
+ ],
+ "scenes": [
+  {
+   "type": "3d",
+   "at": 0,
+   "bg": "patio-tapia-dia",
+   "cam": "desde el césped hacia la tapia, pantalla partida",
+   "que": "la botella del día 1 y Paco riéndose asomado"
+  },
+  {
+   "type": "3d",
+   "at": 1,
+   "bg": "patio-tapia-dia",
+   "cam": "mismo encuadre",
+   "que": "una línea de luz barre la pantalla y es el cohete de hoy; a Paco se le corta la risa"
+  },
+  {
+   "type": "3d",
+   "at": 1,
+   "bg": "cielo",
+   "cam": "de contrapicado a picado",
+   "que": "pasa señales de carretera: 10 km, 50 km, espacio"
+  },
+  {
+   "type": "3d",
+   "at": 2,
+   "bg": "plato",
+   "cam": "frontal",
+   "que": "cinta transportadora: en cada paso el cohete lleva una pieza más"
+  },
+  {
+   "type": "3d",
+   "at": 3,
+   "bg": "patio-noche",
+   "cam": "baja, con la luna detrás",
+   "que": "Carmen y Nico; la foto sube hacia la luna"
+  },
+  {
+   "type": "3d",
+   "at": 4,
+   "bg": "patio-dia",
+   "cam": "general",
+   "que": "el cohete se tambalea y Nico corre de un lado a otro"
+  },
+  {
+   "type": "3d",
+   "at": 4,
+   "bg": "patio-dia",
+   "cam": "desde lo alto de la punta",
+   "que": "se inclina y Nico mira desde abajo"
+  },
+  {
+   "type": "3d",
+   "at": 5,
+   "bg": "plato",
+   "cam": "frontal",
+   "que": "cinco sobres bajan en paracaídas; la cámara, con telarañas"
+  },
+  {
+   "type": "3d",
+   "at": 6,
+   "bg": "cielo",
+   "cam": "lateral",
+   "que": "antes: caía a plomo"
+  },
+  {
+   "type": "3d",
+   "at": 6,
+   "bg": "patio-dia",
+   "cam": "picado",
+   "que": "ahora baja flotando junto a las sábanas y la abuela lo celebra"
+  },
+  {
+   "type": "3d",
+   "at": 7,
+   "bg": "garaje-dia",
+   "cam": "frontal",
+   "que": "la abuela marca su altura en la jamba, como a los niños"
+  },
+  {
+   "type": "3d",
+   "at": 7,
+   "bg": "patio-dia",
+   "cam": "a ras de suelo",
+   "que": "todo el cohete sobre dos ladrillos"
+  },
+  {
+   "type": "3d",
+   "at": 8,
+   "bg": "patio-dia",
+   "cam": "general",
+   "que": "viento y hojas; Nico, distraído con una taza"
+  },
+  {
+   "type": "3d",
+   "at": 8,
+   "bg": "patio-dia",
+   "cam": "frontal",
+   "que": "el cohete cae al suelo"
+  },
+  {
+   "type": "3d",
+   "at": 9,
+   "bg": "patio-tapia-dia",
+   "cam": "desde la hierba",
+   "que": "Paco asoma por la tapia"
+  },
+  {
+   "type": "3d",
+   "at": 9,
+   "bg": "patio-tapia-dia",
+   "cam": "primer plano sepia",
+   "que": "recuerdo: se reía de todo"
+  },
+  {
+   "type": "3d",
+   "at": 10,
+   "bg": "plato-foco",
+   "cam": "frontal",
+   "que": "Paco con sus herramientas de carpintero"
+  },
+  {
+   "type": "3d",
+   "at": 11,
+   "bg": "garaje-dia",
+   "cam": "frontal al banco",
+   "que": "sierra y el serrín le cae a Nico"
+  },
+  {
+   "type": "3d",
+   "at": 11,
+   "bg": "garaje-dia",
+   "cam": "medio",
+   "que": "gruñe y manda; Nico carga tablas"
+  },
+  {
+   "type": "3d",
+   "at": 11,
+   "bg": "garaje-dia",
+   "cam": "picado al banco",
+   "que": "Nico va a coger el martillo y cae un cartel: NO TOCAR"
+  },
+  {
+   "type": "3d",
+   "at": 12,
+   "bg": "plato",
+   "cam": "órbita",
+   "que": "la rampa se dibuja con luz"
+  },
+  {
+   "type": "3d",
+   "at": 12,
+   "bg": "patio-dia",
+   "cam": "frontal",
+   "que": "A: rampa de madera, Paco martillea"
+  },
+  {
+   "type": "3d",
+   "at": 13,
+   "bg": "patio-tarde",
+   "cam": "contrapicado",
+   "que": "B: rampa de metal; Nico empuja y ni se mueve"
+  },
+  {
+   "type": "3d",
+   "at": 14,
+   "bg": "patio-dia",
+   "cam": "frontal",
+   "que": "las dos rampas"
+  },
+  {
+   "type": "3d",
+   "at": 15,
+   "bg": "plato",
+   "cam": "frontal",
+   "que": "una ruleta A/B que no se decide"
+  },
+  {
+   "type": "3d",
+   "at": 16,
+   "bg": "garaje-noche",
+   "cam": "al móvil",
+   "que": "el vídeo del cohete suma visitas y corazones"
+  }
+ ],
+ "title": "DESPEGA"
+}

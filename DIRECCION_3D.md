@@ -130,6 +130,10 @@ Ejemplo completo: `cohete/episodes/ep01/shots.js`. Chapas: `hud:['DESPEGA',['CAP
   redondea 50,5 a 51) y `conRecord()` (la chapa del récord cambia en el momento en que se bate).
 - Si la descarga del modelo de voz da error 429 de Hugging Face, espera 4-5 minutos y repite `hf download`: solo baja lo que falta.
 
+- Desde el cap. 7 (`cohete/episodes/ep07/shots.js`): `corta(u)` + `recorta()` (línea vertical que barre la pantalla: a cada lado, un cohete distinto con el mismo encuadre), señales de carretera del cielo,
+  cinta transportadora de piezas, votos en paracaídas, jamba con las marcas de altura, `viento()`/`rayas()`, herramientas de Paco (`sierra`, `martillo`, `escuadra`, `cepillo`), rampa dibujada con luz, ruleta A/B
+  y móvil con vídeo animado (`video(t,d)`). Paco en la tapia sale a contraluz: créalo con `em` .36. Las tarjetas con `alpha` delante de personajes, siempre con `depthWrite=false`. Un `capY:1600` deja libre la base del cohete.
+
 - Desde el cap. 28 (`episodes/ep28/shots.js`): `RAYA` (`car.js`) son los puntos de la raya del sabotaje, por si hay que seguirla con una luz o una herramienta; se pinta sola con `scratch:true`
   (así está el coche si gana DEJAR). También: `corte(coche,x,lado)` (raya que se abre o se borra a lo largo del coche), `puerta()` (una puerta suelta recortada del coche), escenario
   giratorio, cinta transportadora, `gemelo()`, corcho de detective, calendario, torre de billetes, paletas de puja, `pistola()` de pintura y dormitorio visto desde arriba.
