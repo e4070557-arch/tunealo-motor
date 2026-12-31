@@ -139,6 +139,10 @@ Ejemplo completo: `cohete/episodes/ep01/shots.js`. Chapas: `hud:['DESPEGA',['CAP
   giratorio, cinta transportadora, `gemelo()`, corcho de detective, calendario, torre de billetes, paletas de puja, `pistola()` de pintura y dormitorio visto desde arriba.
 - `fl` por encima de .15 deja la imagen entera en blanco un instante; los carteles (`card`) bajo un foco se queman: ponles `em:0` y baja la luz del escenario.
 
+- Desde el cap. 29 (`episodes/ep29/shots.js`): `lona(par)` (seda dorada con la forma del coche: `.en(x,y,z,giro,escala)`, `.tira(0-1,t)` la arranca de un tirón), `focos()`/`foU` (focos de escenario, `.k(0-1)`),
+  `telon()` (cortinas), butacas y paleta «TU VOTO», mazo que cae sobre la cámara, urna de cristal, reloj gigante, `mano` que se abre (`mano.d`, `mano.p`), etiquetas de precio y aros de luz que transforman el coche.
+  El rótulo SUBASTA choca con las tarjetas a y≈450: `rot.visible=false`. Con `fl` mayor de .045 la imagen se vela.
+
 ## Reglas de dirección
 1. **Un plano nuevo cada 2-5 s, 16-22 por episodio.** Alterna tamaños: detalle, primer plano, plano medio, general.
 2. **Se ve lo que se cuenta, en la palabra en que se cuenta.** Nada de «coche de fondo mientras habla la voz».

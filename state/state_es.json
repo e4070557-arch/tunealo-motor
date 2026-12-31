@@ -1,5 +1,5 @@
 {
- "day_published": 28,
+ "day_published": 29,
  "patches": [
   {
    "finish": "primer",
@@ -120,6 +120,9 @@
   },
   {
    "scratch": true
+  },
+  {
+   "scratch": false
   }
  ],
  "history": [
@@ -645,9 +648,28 @@
    ],
    "title": "Tunealo -- CAP 28 -- Alguien ha rayado el coche",
    "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/ep28/CHATARRA_ep28_es.mp4",
+   "winner_letter": "A",
+   "tiktok_id": "7725143180743593255",
+   "youtube_id": "JrCi5KC6cDY",
+   "votes": {
+    "A": 7,
+    "B": 0,
+    "letter": "A",
+    "by": "votes"
+   }
+  },
+  {
+   "day": 29,
+   "date": "2026-12-31",
+   "options": [
+    "LONA",
+    "FOCOS"
+   ],
+   "title": "Tunealo -- CAP 29 -- La última votación antes de la subasta",
+   "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/ep29/CHATARRA_ep29_es.mp4",
    "winner_letter": null,
    "tiktok_id": null,
-   "youtube_id": "JrCi5KC6cDY"
+   "youtube_id": "fgVpCBIsITc"
   }
  ]
 }

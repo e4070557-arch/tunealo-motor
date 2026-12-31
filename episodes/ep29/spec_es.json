@@ -1,0 +1,441 @@
+{
+ "day": 29,
+ "lang": "es",
+ "title": "CHATARRA",
+ "sign": "TALLER",
+ "voice": "M5",
+ "kokoro_lang": "es",
+ "output_name": "CHATARRA_ep29_es.mp4",
+ "hud": "EPISODIO 29  ·  DÍA 29/30  ·  169 $",
+ "badges": {
+  "day": "DÍA 29/30",
+  "money": "169 $"
+ },
+ "labels": {
+  "day1": "DÍA 1",
+  "today": "HOY",
+  "vote": "¡VOTA EN COMENTARIOS!"
+ },
+ "car": {
+  "before": {
+   "body": [
+    38,
+    40,
+    46
+   ],
+   "front_door": [
+    38,
+    40,
+    46
+   ],
+   "rear_door": [
+    38,
+    40,
+    46
+   ],
+   "finish": "gloss",
+   "rust": false,
+   "dents": false,
+   "smoke": false,
+   "hubcap_missing": false,
+   "rims": "chrome",
+   "tires": "slim",
+   "stance": "low",
+   "headlight": "round",
+   "glass": "tinted",
+   "bumper": "classic",
+   "spoiler": "big",
+   "decal": "stripes",
+   "exhaust": "double",
+   "neon": "blue",
+   "seats": "leather",
+   "scoop": true,
+   "mirrors": "black",
+   "plate": "RAMON",
+   "roof": "black",
+   "number": true,
+   "calipers": "red",
+   "fog": "yellow",
+   "rack": false,
+   "grille": "bars",
+   "engine": "original",
+   "emblem": "arrow",
+   "louvers": true,
+   "skirts": true,
+   "scratch": true
+  },
+  "after": {
+   "body": [
+    38,
+    40,
+    46
+   ],
+   "front_door": [
+    38,
+    40,
+    46
+   ],
+   "rear_door": [
+    38,
+    40,
+    46
+   ],
+   "finish": "gloss",
+   "rust": false,
+   "dents": false,
+   "smoke": false,
+   "hubcap_missing": false,
+   "rims": "chrome",
+   "tires": "slim",
+   "stance": "low",
+   "headlight": "round",
+   "glass": "tinted",
+   "bumper": "classic",
+   "spoiler": "big",
+   "decal": "stripes",
+   "exhaust": "double",
+   "neon": "blue",
+   "seats": "leather",
+   "scoop": true,
+   "mirrors": "black",
+   "plate": "RAMON",
+   "roof": "black",
+   "number": true,
+   "calipers": "red",
+   "fog": "yellow",
+   "rack": false,
+   "grille": "bars",
+   "engine": "original",
+   "emblem": "arrow",
+   "louvers": true,
+   "skirts": true,
+   "scratch": false
+  }
+ },
+ "winner": {
+  "word": "ARREGLAR",
+  "letter": "A",
+  "by": "votes",
+  "votes": {
+   "A": 7,
+   "B": 0
+  },
+  "label": "VOSOTROS ELEGISTEIS"
+ },
+ "brief": {
+  "days_left": 2,
+  "budget": 169,
+  "money_text": "169 $",
+  "twist": "La víspera de la subasta, Bruno presume de su deportivo.",
+  "chars": [
+   "leo",
+   "bruno"
+  ],
+  "yesterday_options": [
+   "ARREGLAR",
+   "DEJAR"
+  ],
+  "yesterday_part": "arañazo",
+  "winner_word": "ARREGLAR",
+  "today_part": "presentación",
+  "today_options": [
+   "LONA",
+   "FOCOS"
+  ]
+ },
+ "phrases": [
+  "Hace un mes, este coche daba pena.",
+  "Y así está esta noche.",
+  "Pieza a pieza, lo habéis cambiado con vuestros votos.",
+  "Hoy votáis por última vez: mañana se subasta.",
+  "Vosotros elegisteis ARREGLAR: siete votos a cero.",
+  "Leo lija, pinta, pule… y la raya desaparece.",
+  "Entonces, la calle tiembla.",
+  "Es Bruno, con su deportivo nuevo.",
+  "Aparca enfrente… y acelera, para presumir.",
+  "Leo cruza la calle, despacio.",
+  "Abre la mano… y le devuelve el gemelo que perdió anoche.",
+  "A Bruno se le borra la sonrisa.",
+  "Y los vecinos ya solo miran el coche del abuelo.",
+  "La subasta pide diez mil dólares… y hay ciento sesenta y nueve.",
+  "Solo falta elegir cómo sale a escena.",
+  "LONA: tapado… y de un tirón, la sorpresa.",
+  "O FOCOS: todo a oscuras… y de golpe, la luz.",
+  "¿Lona… o focos?",
+  "Escribe LONA o FOCOS en los comentarios.",
+  "Aprovecha ahora que hay pocos votos: tu voto puede decidir la historia.",
+  "Y mañana… el martillo decide."
+ ],
+ "scenes": [
+  {
+   "type": "3d",
+   "at": 0,
+   "bg": "calle de noche, túnel de luz",
+   "cam": "travelling lateral, el coche de perfil",
+   "que": "la chatarra del día 1 rueda de lado echando humo; rótulo DÍA 1"
+  },
+  {
+   "type": "3d",
+   "at": 1,
+   "bg": "calle de noche, túnel de luz",
+   "cam": "mismo travelling, un aro de luz barre el coche",
+   "que": "por donde pasa el aro, el coche es el de hoy; rótulo AHORA"
+  },
+  {
+   "type": "3d",
+   "at": 2,
+   "bg": "plató, reloj gigante en el suelo",
+   "cam": "grúa alta",
+   "que": "el coche en medio de un reloj: cinco campanadas, cinco piezas con su nombre"
+  },
+  {
+   "type": "3d",
+   "at": 3,
+   "bg": "subasta, urna de cristal",
+   "cam": "acercamiento a la urna",
+   "que": "cae la última papeleta y se encienden las luces"
+  },
+  {
+   "type": "3d",
+   "at": 4,
+   "bg": "plató, botes de pintura",
+   "cam": "de frente",
+   "que": "siete botes caen en pirámide sobre ARREGLAR; la peana de DEJAR, vacía"
+  },
+  {
+   "type": "3d",
+   "at": 5,
+   "bg": "taller de día",
+   "cam": "macro de la puerta a tres golpes",
+   "que": "lija, pistola y trapo"
+  },
+  {
+   "type": "3d",
+   "at": 5,
+   "bg": "taller cálido",
+   "cam": "de lado",
+   "que": "la puerta brilla sin raya y Leo orgulloso"
+  },
+  {
+   "type": "3d",
+   "at": 6,
+   "bg": "banco del taller",
+   "cam": "macro casi cenital",
+   "que": "ondas en el café y tuercas que saltan"
+  },
+  {
+   "type": "3d",
+   "at": 7,
+   "bg": "calle de noche",
+   "cam": "a ras de suelo",
+   "que": "el deportivo rojo derrapa y se planta"
+  },
+  {
+   "type": "3d",
+   "at": 8,
+   "bg": "calle de noche",
+   "cam": "detrás del escape",
+   "que": "llamaradas y los vecinos miran"
+  },
+  {
+   "type": "3d",
+   "at": 9,
+   "bg": "calle de noche",
+   "cam": "entre las piernas de Bruno",
+   "que": "Leo camina hacia él como en un duelo"
+  },
+  {
+   "type": "3d",
+   "at": 10,
+   "bg": "calle de noche",
+   "cam": "desde los ojos de Leo",
+   "que": "la mano se abre: el gemelo de oro"
+  },
+  {
+   "type": "3d",
+   "at": 11,
+   "bg": "calle de noche",
+   "cam": "primer plano",
+   "que": "a Bruno se le cae la sonrisa"
+  },
+  {
+   "type": "3d",
+   "at": 12,
+   "bg": "calle de noche",
+   "cam": "general",
+   "que": "los vecinos dejan solo el deportivo"
+  },
+  {
+   "type": "3d",
+   "at": 12,
+   "bg": "calle de noche",
+   "cam": "tres cuartos",
+   "que": "todos hacen fotos al coche de Leo"
+  },
+  {
+   "type": "3d",
+   "at": 13,
+   "bg": "plató, etiquetas de precio",
+   "cam": "de frente",
+   "que": "una etiqueta gigante de 10.000 $ y una enana de 169 $"
+  },
+  {
+   "type": "3d",
+   "at": 14,
+   "bg": "subasta, telón cerrado",
+   "cam": "desde el público",
+   "que": "el telón se abre un poco y sale luz"
+  },
+  {
+   "type": "3d",
+   "at": 15,
+   "bg": "subasta",
+   "cam": "tres cuartos desde el público",
+   "que": "la lona dorada vuela de un tirón"
+  },
+  {
+   "type": "3d",
+   "at": 16,
+   "bg": "subasta a oscuras",
+   "cam": "contrapicado de frente",
+   "que": "los focos se encienden de golpe"
+  },
+  {
+   "type": "3d",
+   "at": 17,
+   "bg": "plató",
+   "cam": "los dos coches de frente",
+   "que": "uno tapado y otro iluminado"
+  },
+  {
+   "type": "3d",
+   "at": 18,
+   "bg": "plató, cuerda y palanca",
+   "cam": "plano medio",
+   "que": "Leo tira de la cuerda y baja la palanca"
+  },
+  {
+   "type": "3d",
+   "at": 19,
+   "bg": "subasta",
+   "cam": "cinco golpes",
+   "que": "tapado, iluminado, tapado…"
+  },
+  {
+   "type": "3d",
+   "at": 19,
+   "bg": "subasta, patio de butacas",
+   "cam": "detrás de las butacas",
+   "que": "se levanta la paleta TU VOTO"
+  },
+  {
+   "type": "3d",
+   "at": 20,
+   "bg": "subasta",
+   "cam": "desde debajo del martillo",
+   "que": "Marta levanta el mazo y cae sobre la cámara: negro"
+  }
+ ],
+ "options": {
+  "A": "LONA",
+  "B": "FOCOS",
+  "zoom": "whole",
+  "leo": 1,
+  "A_state": {
+   "body": [
+    38,
+    40,
+    46
+   ],
+   "front_door": [
+    38,
+    40,
+    46
+   ],
+   "rear_door": [
+    38,
+    40,
+    46
+   ],
+   "finish": "gloss",
+   "rust": false,
+   "dents": false,
+   "smoke": false,
+   "hubcap_missing": false,
+   "rims": "chrome",
+   "tires": "slim",
+   "stance": "low",
+   "headlight": "round",
+   "glass": "tinted",
+   "bumper": "classic",
+   "spoiler": "big",
+   "decal": "stripes",
+   "exhaust": "double",
+   "neon": "blue",
+   "seats": "leather",
+   "scoop": true,
+   "mirrors": "black",
+   "plate": "RAMON",
+   "roof": "black",
+   "number": true,
+   "calipers": "red",
+   "fog": "yellow",
+   "rack": false,
+   "grille": "bars",
+   "engine": "original",
+   "emblem": "arrow",
+   "louvers": true,
+   "skirts": true,
+   "scratch": false,
+   "reveal": "cover"
+  },
+  "B_state": {
+   "body": [
+    38,
+    40,
+    46
+   ],
+   "front_door": [
+    38,
+    40,
+    46
+   ],
+   "rear_door": [
+    38,
+    40,
+    46
+   ],
+   "finish": "gloss",
+   "rust": false,
+   "dents": false,
+   "smoke": false,
+   "hubcap_missing": false,
+   "rims": "chrome",
+   "tires": "slim",
+   "stance": "low",
+   "headlight": "round",
+   "glass": "tinted",
+   "bumper": "classic",
+   "spoiler": "big",
+   "decal": "stripes",
+   "exhaust": "double",
+   "neon": "blue",
+   "seats": "leather",
+   "scoop": true,
+   "mirrors": "black",
+   "plate": "RAMON",
+   "roof": "black",
+   "number": true,
+   "calipers": "red",
+   "fog": "yellow",
+   "rack": false,
+   "grille": "bars",
+   "engine": "original",
+   "emblem": "arrow",
+   "louvers": true,
+   "skirts": true,
+   "scratch": false,
+   "reveal": "lights"
+  }
+ }
+}
