@@ -1,0 +1,21 @@
+[
+["a1", "En este pueblo, si la cámara se te acerca, creces.", 0.35],
+["a2", "Y si se aleja, encoges.", 0.8],
+["b1", "Mi madre compra una aceituna, le hace zoom, y cenamos toda la semana.", 0.5],
+["b2", "El alcalde exige primeros planos. Ya no cabe en el ayuntamiento.", 0.6],
+["b3", "Mi vecina grabó a su caniche. Ahora el caniche la pasea a ella.", 0.7],
+["b4", "Y cuando hay examen, alejamos al profesor.", 0.9],
+["c1", "Pero un día, alguien enfocó a una paloma.", 0.35],
+["c2", "Solo dos segundos.", 1.1],
+["c3", "Antes le echábamos pan nosotros. Ahora nos lo echa ella.", 0.7],
+["c4", "Y de la estatua del parque, mejor no hablamos.", 0.8],
+["d1", "Así que hoy tengo un plan: empujar la cámara hacia atrás.", 0.3],
+["d2", "Corro, la agarro y empujo.", 0.7],
+["d3", "¡Y la paloma encoge!", 0.7],
+["d4", "Pero en el plano salíamos todos.", 0.8],
+["d5", "Y la cámara no frena.", 1.1],
+["e1", "Ahora medimos dos centímetros.", 0.5],
+["e2", "Nos da de comer una hormiga.", 0.8],
+["e3", "¿Por qué te crees que cabemos en tu móvil?", 0.6],
+["e4", "Así que, por favor, haz zoom.", 0.6]
+]

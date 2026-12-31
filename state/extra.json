@@ -2944,6 +2944,27 @@
    "buffer_due": {
     "tiktok_es": "13:00"
    }
+  },
+  {
+   "date": "2027-01-03",
+   "slot": "13:00",
+   "format": "pueblo",
+   "folder": "pueblo/p03",
+   "nn": 3,
+   "titles": {
+    "es": "En este pueblo, si la cámara se te acerca, creces",
+    "en": "In this town, if the camera zooms in, you grow"
+   },
+   "urls": {
+    "es": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/pueblo/PUEBLO_03_es.mp4",
+    "en": ""
+   },
+   "buffer_ids": [
+    "6b367993bb0f54f22df1d5f9"
+   ],
+   "buffer_due": {
+    "tiktok_es": "13:00"
+   }
   }
  ]
 }

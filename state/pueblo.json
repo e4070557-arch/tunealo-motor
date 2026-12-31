@@ -37,6 +37,31 @@
     "es": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/pueblo/PUEBLO_02_es.mp4",
     "en": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/pueblo/PUEBLO_02_en.mp4"
    }
+  },
+  {
+   "nn": "03",
+   "date": "2027-01-03",
+   "regla": "El zoom es de verdad: si la cámara se te acerca, creces; si se aleja, encoges",
+   "gags": [
+    "aceituna para toda la semana",
+    "alcalde que lleva puesto el ayuntamiento",
+    "caniche que pasea a la vecina",
+    "profesor encogido el día del examen",
+    "paloma gigante que nos echa pan",
+    "estatua del parque",
+    "plan: 1. empujar 2. ya está",
+    "todos salíamos en el plano",
+    "pueblo encima de una mesa",
+    "dos centímetros",
+    "hormiga que nos da de comer",
+    "cabemos en tu móvil: haz zoom"
+   ],
+   "comprobada": "vidIQ (1 búsqueda) y 2 WebSearch el 31-12: ninguna con zoom o cámara. Lo más cerca: rotorstudios0 (el tamaño da estatus) y mildly.elsewhere (lo enterrado crece).",
+   "buffer_id": "6b367993bb0f54f22df1d5f9",
+   "urls": {
+    "es": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/pueblo/PUEBLO_03_es.mp4",
+    "en": ""
+   }
   }
  ],
  "ideas": [
@@ -46,10 +71,6 @@
   },
   {
    "regla": "Cada vez que hay un corte, algo ha cambiado de sitio y solo yo me doy cuenta",
-   "comprobada": false
-  },
-  {
-   "regla": "El zoom es de verdad: si la cámara se acerca, creces",
    "comprobada": false
   },
   {
