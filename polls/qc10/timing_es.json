@@ -1,0 +1,41 @@
+{
+ "segments": [
+  {
+   "kind": "intro",
+   "say": "El año se va en doce uvas. ¿Tú cómo las tomas?",
+   "cap": "EL AÑO SE VA EN DOCE UVAS. ¿TÚ CÓMO LAS TOMAS?",
+   "gap": 0.6,
+   "start": 0.0,
+   "end": 2.767
+  },
+  {
+   "kind": "q",
+   "n": 0,
+   "say": "Con las campanadas: ¿uvas enteras… o peladas y sin pepitas?",
+   "cap": "CON LAS CAMPANADAS: ¿UVAS ENTERAS… O PELADAS Y SIN PEPITAS?",
+   "gap": 2.8,
+   "start": 3.367,
+   "end": 7.598
+  },
+  {
+   "kind": "r",
+   "n": 0,
+   "say": "Cincuenta y cuatro por ciento: enteras. Pelar doce uvas da mucha pereza.",
+   "cap": "54%: ENTERAS.",
+   "gap": 0.75,
+   "start": 10.398,
+   "end": 15.35
+  },
+  {
+   "kind": "outro",
+   "n": 0,
+   "say": "¿Y en tu casa? Escribe A o B.",
+   "cap": "¿Y EN TU CASA? ESCRIBE A O B.",
+   "gap": 0.45,
+   "start": 16.1,
+   "end": 17.6
+  }
+ ],
+ "duration": 18.2,
+ "boundaries_without_pause": []
+}

@@ -4,7 +4,7 @@
   "multiball": 17,
   "queprefieres": 10,
   "verdadmentira": 6,
-  "qc": 9,
+  "qc": 10,
   "divulgacion": 3,
   "tendencia": 3
  },
@@ -2821,6 +2821,56 @@
     "tiktok_en": "The speakers that shut her powers down were blasting… and she still said goodbye 👀 Is she ALIVE or NOT? Tell me 👇 SPOILERS for the Stranger Things finale. Fan theory, not confirmed. Sources: ScreenCrush, ELLE and NBC. #strangerthings #theory #series #mystery"
    },
    "notes": "YouTube ES y EN, y TikTok inglés, a mano: Buffer no publica Shorts en el plan gratis (PARRILLA.md, «Publicar»). Siguen sin salir en YouTube Solo en casa (TuDecides) y GTA 6 (YouDecide)."
+  },
+  {
+   "date": "2026-12-31",
+   "slot": "15:30",
+   "format": "qc",
+   "folder": "polls/qc10",
+   "nn": 10,
+   "theme": "space",
+   "layout": "bands",
+   "titles": {
+    "es": "¿Uvas enteras o peladas y sin pepitas? 🍇"
+   },
+   "hooks": {
+    "es": {
+     "title": "LAS UVAS DE NOCHEVIEJA",
+     "big": "¿CÓMO LAS TOMAS?",
+     "small": "HAY DOS BANDOS",
+     "emoji": "🍇"
+    }
+   },
+   "urls": {
+    "es": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/polls/QPCORTO_10_es.mp4"
+   },
+   "buffer_ids": [
+    "6b3616b7897ea29066f6e083"
+   ],
+   "buffer_due": {
+    "tiktok_es": "15:30"
+   },
+   "details": {
+    "theme": "space",
+    "layout": "bands",
+    "intro": {
+     "say": "El año se va en doce uvas. ¿Tú cómo las tomas?"
+    },
+    "questions": [
+     "las 12 uvas de Nochevieja: enteras o peladas y sin pepitas"
+    ],
+    "questions_full_es": [
+     "Con las campanadas: ¿uvas enteras… o peladas y sin pepitas?"
+    ],
+    "pa": [
+     54
+    ],
+    "duration": {
+     "es": 18.2
+    },
+    "voice": "M5"
+   },
+   "notes": "Corto pedido por la parrilla. No pasaban la comprobación visual: stack, split, spotlight, rings ni cards; space/bands: mín. 0,118 vs qp10. En 'bands' el subtítulo de la intro tiene que caber en una línea (≤ 900 px) o pisa la franja B."
   }
  ]
 }

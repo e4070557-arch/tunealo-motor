@@ -1,0 +1,47 @@
+{
+ "lang": "es",
+ "voice": "M5",
+ "kokoro_lang": "es",
+ "speed": 1.0,
+ "theme": "space",
+ "output_name": "QPCORTO_10_es.mp4",
+ "title": "LAS UVAS DE NOCHEVIEJA",
+ "q_label": "SOLO UNA",
+ "or": "O",
+ "fake_note": "*encuesta ficticia",
+ "intro": {
+  "say": "El año se va en doce uvas. ¿Tú cómo las tomas?",
+  "cap": "EL AÑO SE VA EN DOCE UVAS. ¿TÚ CÓMO LAS TOMAS?",
+  "big": "¿CÓMO LAS TOMAS?",
+  "small": "HAY DOS BANDOS",
+  "emoji": "🍇",
+  "layout": "bands"
+ },
+ "questions": [
+  {
+   "q": "Con las campanadas: ¿uvas enteras… o peladas y sin pepitas?",
+   "A": {
+    "emoji": "🍇",
+    "label": "ENTERAS",
+    "sub": "CON PIEL Y PEPITAS"
+   },
+   "B": {
+    "emoji": "😌",
+    "label": "PELADAS",
+    "sub": "Y SIN PEPITAS"
+   },
+   "pa": 54,
+   "r_say": "Cincuenta y cuatro por ciento: enteras. Pelar doce uvas da mucha pereza.",
+   "r_cap": "54%: ENTERAS."
+  }
+ ],
+ "outro": [
+  {
+   "say": "¿Y en tu casa? Escribe A o B.",
+   "cap": "¿Y EN TU CASA? ESCRIBE A O B."
+  }
+ ],
+ "end_big": "¿A O B?",
+ "end_cta": "¡DEFIENDE TUS UVAS!",
+ "end_follow": "TÚ DECIDES"
+}
