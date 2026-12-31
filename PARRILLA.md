@@ -25,14 +25,14 @@ seguidores, no visitas**. En YouTube sí mira visitas.
 ## Parrilla
 | hora | qué | canales | lo hace |
 |---|---|---|---|
-| 13:00 | Despega (cohete) | TikTok TuDecides | tarea Despega |
+| 13:00 | Despega (cohete) hasta el 1-1; **desde el 2-1, «En este pueblo…»** (historia absurda suelta, `OPERACION_PUEBLO.md`) | TikTok TuDecides | tarea Despega / tarea Pueblo |
 | 15:30 | solo si hay un debate del día | TikTok TuDecides | tarea Bola |
 | 18:00 | Tunealo, hasta la subasta del 1-1-2027 | TikTok y YouTube TuDecides | tarea Tunealo |
 | 21:00 | **tendencia ↔ bola**, un día cada una | TikTok y YouTube TuDecides, YouTube YouDecide | tareas Director y Bola |
 
 - **Se retiran** la divulgación (la prueba acaba antes de tiempo), los polls largos (¿Qué prefieres?, ¿Verdad o mentira?) y el corto diario.
 - **15:30:** solo cuando `parrilla.json` trae el campo `corto` con un debate ligado a esa fecha (fiesta, estreno, costumbre). Sin él, no se hace.
-- **Desde el 2-1-2027**, sin Tunealo, Despega pasa a las 18:00 en TikTok (cap. 9 en adelante). Las 13:00 quedan libres.
+- **Desde el 2-1-2027**, sin Tunealo, Despega pasa a las 18:00 en TikTok (cap. 9 en adelante). Las 13:00 son para «En este pueblo…» (decisión del usuario, 31-12): el Director escribe `"13": "pueblo"` cada día. Todo hueco que quede libre más adelante se llena también con este formato, sin pasar de 3 TikTok al día.
 - **Despega en YouTube TuDecides, los 30 capítulos desde el 1** (decisión del usuario, 28-12): uno al día a las 18:00 por Windsor, del 2-1 (cap. 1) al 31-1 (cap. 30).
   Va 8 días por detrás de TikTok. La hace la tarea Despega: `OPERACION_COHETE.md` §7 y `state/despega_yt.json`. No adelantes capítulos por Buffer: ese hueco es el de las 21:00.
 - **Liftoff** (Despega en inglés): se acabó el 30-12. Caps. 1-3: 420, 289 y 56 visitas; hacían falta 2 de 3 por encima de 800.
@@ -133,3 +133,4 @@ en interacción dos semanas seguidas y dale su hueco al mejor o a una prueba nue
 - 2026-12-31 · La tendencia del 1-1 (Doomsday) será «el país de Doom sin un solo vecino»: detalle visible, con fecha (la película sigue en cines) y dos bandos claros. Sin cambios de parrilla; los tres TikTok del 30 van a 233-258 visitas por la mañana, se vigilan.
 - 2026-12-31 · El usuario cree que funcionan mejor los vídeos sueltos que las series seguidas. Datos de diciembre: en TikTok, sin contar Despega cap. 4 (7.430, ¿promocionado?), los cuatro vídeos por encima de 1.000 son sueltos (bolas y Marvel); las series dan seguidores (Tunealo +31 en TikTok y +61 en YouTube). Decisión: **no se abre ninguna serie nueva tras Tunealo**; Despega queda como única serie. Un suelto que funcione se repite como formato (misma regla, historia nueva que se entiende sola), nunca como capítulos.
 - 2026-12-31 · Subidos hoy a mano por el usuario: «the captions cant hear» (TikTok YouDecide) y «Que prefieres??» con Stickman (TikTok TuDecides). El Director los mira a las 24-48 h: segundos vistos, likes y visitas.
+- 2026-12-31 · El usuario decide que los huecos libres sean historias absurdas con una regla rara. Desde el 2-1, a las 13:00, en español; el inglés lo sube él a mano. Son sueltas, nunca capítulos. Se revisa con 5 publicadas (`OPERACION_PUEBLO.md` §6).

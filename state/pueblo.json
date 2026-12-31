@@ -1,0 +1,60 @@
+{
+ "history": [
+  {
+   "nn": "01",
+   "date": "2026-12-31",
+   "regla": "Se cumple lo que ponen los subtítulos, pero oyen mal",
+   "titulo_en": "In this town, whatever the captions say comes true",
+   "donde": "TikTok inglés, subido a mano por el usuario",
+   "gags": [
+    "hear/hair",
+    "flour/flower",
+    "pair/pear",
+    "cold/gold",
+    "mayor/mare",
+    "huss/horse",
+    "peace/peas",
+    "son/sun"
+   ]
+  },
+  {
+   "nn": "02",
+   "date": "2027-01-02",
+   "regla": "Solo existimos mientras nos miras: la barra del vídeo es real",
+   "gags": [
+    "dedo gigante que desliza",
+    "alcalde haciendo el pino",
+    "madre con gallinas",
+    "abuela breakdance",
+    "panadero que grita",
+    "Paco y los impuestos",
+    "media calle borrada",
+    "agarrar la barra",
+    "hermana con palomitas"
+   ]
+  }
+ ],
+ "ideas": [
+  {
+   "regla": "La cámara es un vecino más y todos se pelean por salir en plano",
+   "comprobada": false
+  },
+  {
+   "regla": "Cada vez que hay un corte, algo ha cambiado de sitio y solo yo me doy cuenta",
+   "comprobada": false
+  },
+  {
+   "regla": "El zoom es de verdad: si la cámara se acerca, creces",
+   "comprobada": false
+  },
+  {
+   "regla": "El autocorrector manda: el mensaje mal corregido se cumple",
+   "comprobada": false,
+   "nota": "cerca de «todo lo que escribes ocurre» (goopie.yt); solo si el giro es distinto"
+  },
+  {
+   "regla": "Todos se quedan congelados cuando alguien dice «espera»",
+   "comprobada": false
+  }
+ ]
+}

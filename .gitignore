@@ -51,3 +51,8 @@ tendencias/*/*.mp4
 tendencias/*/*.mp3
 tendencias/*/*.wav
 tendencias/*/out_*/
+pueblo/*/voz_*/*.wav
+pueblo/*/*.wav
+pueblo/*/*.mp4
+pueblo/*/seg_*/
+pueblo/*/hoja_*.jpg
