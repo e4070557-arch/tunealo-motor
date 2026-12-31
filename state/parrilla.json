@@ -82,7 +82,8 @@
     "formato": "nada",
     "notas": "La bola inglesa solo va a YouTube y Buffer no la publicaría."
    },
-   "corto": "Nochevieja: ¿las 12 uvas enteras o peladas y sin pepitas?"
+   "corto": "Nochevieja: ¿las 12 uvas enteras o peladas y sin pepitas?",
+   "estado": "Comprobado el 31-12 a las 8:55 (Windsor, Buffer y su página de estado): Buffer sigue sin publicar Shorts solos en el plan gratis (última nota, 30-12). TikTok: los del 29, normales (721-755); los tres del 30 se quedan de momento en 233-258, menos que un día normal a esta hora (700-750) pero por encima de 100: no se aplica la regla del frenazo. No cambia nada hoy; se vuelve a mirar el 1-1 por la mañana."
   },
   "2027-01-01": {
    "13": "despega cap. 8",
@@ -153,6 +154,17 @@
    "en": {
     "formato": "nada",
     "notas": "La bola inglesa solo va a YouTube. El Director lo cambia a «igual» si Buffer vuelve."
+   }
+  },
+  "2027-01-07": {
+   "13": "nada",
+   "18": "despega: cap. 14 en TikTok y cap. 6 en YouTube TuDecides (Windsor, OPERACION_COHETE.md §7)",
+   "21": {
+    "formato": "tendencia",
+    "notas": "Tema libre: algo que conozca todo el mundo, con una pregunta de dos bandos. Distinta franquicia que el 3-1 y el 5-1."
+   },
+   "en": {
+    "formato": "igual"
    }
   }
  }
