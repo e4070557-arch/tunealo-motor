@@ -1,5 +1,5 @@
 {
- "ep_published": 6,
+ "ep_published": 7,
  "patches": [
   {
    "fins": "plastico"
@@ -19,6 +19,9 @@
   },
   {
    "body": "pvc"
+  },
+  {
+   "chute": true
   }
  ],
  "history": [
@@ -116,6 +119,23 @@
    ],
    "title": "Despega -- CAP 6 -- Su cohete de botella vuela por primera vez con fuego 🚀",
    "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-motor/main/cohete/videos/ep06/DESPEGA_ep06_es.mp4",
+   "winner_letter": "A",
+   "votes": {
+    "A": 5,
+    "B": 0,
+    "letter": "A",
+    "by": "votes"
+   }
+  },
+  {
+   "ep": 7,
+   "date": "2026-12-31",
+   "options": [
+    "MADERA",
+    "METAL"
+   ],
+   "title": "Despega -- CAP 7 -- Su cohete de botella no se tiene de pie 🚀",
+   "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-motor/main/cohete/videos/ep07/DESPEGA_ep07_es.mp4",
    "winner_letter": null
   }
  ],
