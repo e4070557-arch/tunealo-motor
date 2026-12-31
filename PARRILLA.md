@@ -84,6 +84,7 @@ python3 engine/episode.py tendencias/tNN en voice ; python3 tools/align_words.py
   solo queda «Notify Me», que avisa para subirlo a mano. Lo automático se acepta y luego falla con «daily posting limit». Mientras siga así, **ninguna tarea programa Shorts en Buffer**:
   la bola va solo a TikTok y sin versión inglesa; en los días de tendencia, el Director da al usuario los enlaces y textos para YouTube (ES y EN) en su mensaje final. TikTok no cambia.
   No lo rodees con Windsor (su subida diaria es de la serie de las 18:00). El Director mira esa página cada día y quita este punto cuando vuelva.
+  Si no se abre, mira el aviso oficial: https://status.buffer.com/incidents/01MAXG6MM1ZKYW6FGK1T90CEA1 (abierto el 31-12; última nota, 30-12: «nothing has changed for now»).
 - El TikTok inglés (@plantillasexcel.es) no está en Buffer: lo sube el usuario a mano. En los días de tendencia dale el enlace del vídeo EN y el texto.
 - No pagues nada, no conectes ni desconectes cuentas, no borres vídeos publicados y no cambies el nombre ni el perfil de los canales: eso es del usuario.
 
@@ -129,3 +130,4 @@ en interacción dos semanas seguidas y dale su hueco al mejor o a una prueba nue
 - 2026-12-30 · Liftoff se acaba: 420, 289 y 56 visitas (criterio: 2 de 3 por encima de 800).
 - 2026-12-30 · Ningún Short por Buffer hasta que vuelva a publicarlos en el plan gratis: el 29 fallaron también a las 12:00 y a las 13:30, así que no era la hora. La bola se queda en TikTok español.
 - 2026-12-30 · Despega cap. 4 llega a 7.421 visitas y 1.047 likes en TikTok (lo normal, 750). No cambia nada con un solo vídeo; el lunes 4-1 se mira si los caps. 5-9 lo repiten.
+- 2026-12-31 · La tendencia del 1-1 (Doomsday) será «el país de Doom sin un solo vecino»: detalle visible, con fecha (la película sigue en cines) y dos bandos claros. Sin cambios de parrilla; los tres TikTok del 30 van a 233-258 visitas por la mañana, se vigilan.

@@ -81,5 +81,21 @@
   "GTA 6: quién es el hombre que planea (Gliding Man)",
   "Solo en casa: el billete de Kevin en la basura (accidente o aposta)",
   "Stranger Things: la pista de los altavoces (¿sigue viva Once?)"
- ]
+ ],
+ "preparado": {
+  "para": "2027-01-01",
+  "tema": "Vengadores: Doomsday, el país sin habitantes",
+  "angulo": "Doom es el rey de Latveria, pero en la película no se ve ni un solo vecino: solo él y su ejército. ¿FALLO o APOSTA?",
+  "comprobado": "2026-12-31, páginas abiertas. HECHO en 2 o más fuentes (Yahoo/Total Film, GeekTyrant, 3DM): en Latveria solo salen Doom y su ejército; los mundos destruidos de los X-Men y del otro Spider-Man, sin civiles. EXCEPCIONES que hay que decir: sí sale gente en el pueblo submarino de Namor y en el universo de los 4 Fantásticos. Bam Smack Pow: en un piso se habla de evacuar a la gente, pero no se la ve. Defensa de algunos fans: la gente estaría huyendo o escondida.",
+  "cuidado": "No digas «nadie en toda la película» (hay excepciones, y Vandal cita público en la arena del mundo final) ni «primera vez en Marvel» (discutido). Ni los directores ni Marvel lo han explicado en lo que se ha leído. Ninguna fuente dice que sea una pista: plantéalo como pregunta, no como «teoría de fans» con autor. SPOILERS.",
+  "descartado": "Mística es una bruja disfrazada: hay titulares que dicen que Marvel ya ha confirmado su destino.",
+  "antes_de_guion": "Comprueba que el usuario no haya subido otra de Marvel desde el 25-12 y si los directores han dicho algo nuevo.",
+  "fuentes": [
+   "https://www.yahoo.com/entertainment/movies/articles/marvel-fans-noticed-really-weird-184511764.html",
+   "https://geektyrant.com/news/marvel-fans-have-spotted-a-bizarre-problem-with-avengers-doomsday-thats-hard-to-unsee",
+   "https://bamsmackpow.com/where-all-civilians-avengers-doomsday-why-cant-we-see-them",
+   "https://en.3dmgame.com/news/14072",
+   "https://vandal.elespanol.com/random/todos-los-secretos-referencias-guinos-y-teorias-de-vengadores-doomsday-el-principio-del-fin-del-ucm-y-una-nueva-era-marvel/45379.amp.html"
+  ]
+ }
 }
