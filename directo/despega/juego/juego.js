@@ -243,7 +243,7 @@ let fr=0,boc=null,bocT=6;const habla=()=>{let f=FR[fr++%FR.length];if(f[1].inclu
 
 // ---------- bucle ----------
 const c1=new T.Color(),c2=new T.Color();let camD=15,camX=0,ult=performance.now();
-const talla=()=>{const r=$('escena').getBoundingClientRect(),q=Math.min(devicePixelRatio||1,1080/Math.max(1,r.width),2);R.setPixelRatio(Math.max(q,1));R.setSize(r.width,r.height,false);cam.aspect=r.width/r.height;cam.updateProjectionMatrix()};new ResizeObserver(talla).observe($('escena'));
+const talla=()=>{const r=$('escena').getBoundingClientRect(),raiz=document.documentElement.style;raiz.setProperty('--cw',r.width/100+'px');raiz.setProperty('--ch',r.height/100+'px');const q=Math.min(devicePixelRatio||1,1080/Math.max(1,r.width),2);R.setPixelRatio(Math.max(q,1));R.setSize(r.width,r.height,false);cam.aspect=r.width/r.height;cam.updateProjectionMatrix()};new ResizeObserver(talla).observe($('escena'));
 function tic(dt){if(lento>0){lento-=dt;dt*=.35}ahora+=dt;
  // tiempo
  if(!vuelo){G.t-=dt;if(G.t<=0&&!act)despega();else if(G.t<15&&cola.length&&!act&&G.t<1)despega()}
