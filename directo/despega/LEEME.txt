@@ -3,21 +3,21 @@ DESPEGA EN DIRECTO
 1. Descomprime la carpeta entera en el escritorio.
 2. Abre EMPEZAR.bat. La primera vez instala lo que falta y te pide tu usuario de TikTok.
    Si Windows avisa de que no conoce el archivo: Más información > Ejecutar de todas formas.
-3. Se abre el juego. Con «Probar regalos» salen los mandos; la tecla H los esconde del todo.
+3. Se abre el juego. Con «Mandos» salen los mandos; la tecla H los esconde del todo.
 4. En TikTok LIVE Studio, en vertical, añade la ventana «Despega en directo» como fuente
    y recorta el borde de arriba. Añade también tu micrófono.
 5. Empieza el directo. En unos segundos el juego dirá «Conectado».
 
 CÓMO SE JUEGA
-- Quien comenta ROJO o AZUL elige equipo. Si no dice nada, el juego lo pone en el que tenga menos gente.
-- Likes, rosas y regalos ayudan al cohete de su equipo. Otros colores (verde, rosa...) lo pintan.
-- El que más ayuda de cada equipo pilota la ronda siguiente.
+- Quien comenta ROJO o AZUL elige equipo. El primer comentario de cada persona pone una pieza con su nombre.
+- Tres veces por carrera sale una pregunta: A o B. Cada equipo se queda con lo que más vote. Si no vota nadie, eligen la abuela y Nico.
+- Hay una carrera cada 3 minutos y una voz la va comentando.
+- Los regalos y los me gusta no cambian nada en la partida, para cumplir las normas de TikTok.
+- Esas normas piden también que el creador esté y participe. La voz no te sustituye: quédate hablando con la gente.
 
 Teclas:  H mandos  ·  L lanzar ya  ·  P pausa
-Cada cuánto despega: 10 minutos. Para cambiarlo, abre http://localhost:8777/?min=5
+Cada cuánto despega: 3 minutos. Para cambiarlo, abre http://localhost:8777/?min=5
 Para probar sin directo: http://localhost:8777/?prueba=1
 
-- Al conectar, el juego coge de tu directo la imagen y el nombre de cada regalo. Si no puede, usa sus dibujos.
 - No minimices la ventana del juego: se pararía.
 - Solo lee tu directo con una librería no oficial (TikTokLive). No pide tu contraseña.
-- Quédate comentando: TikTok puede quitar los regalos a los directos sin nadie.

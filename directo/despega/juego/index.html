@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><title>Despega en directo</title>
-<meta name="claude:search" content="Juego en 3D para directos de TikTok: dos equipos, rojo y azul, construyen su cohete y despegan a la vez cada diez minutos. Los likes llenan el depósito, las rosas añaden piezas y los regalos mayores esconden efectos misteriosos. Incluye botones para simular likes, comentarios y regalos.">
+<meta name="claude:search" content="Juego en 3D para directos: dos equipos, rojo y azul, construyen su cohete y despegan a la vez cada tres minutos. El público elige equipo y decide con sus comentarios, A o B, qué pasa antes de cada despegue. Una voz comenta la partida.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lilita+One&display=swap">
 <style>
@@ -24,22 +24,24 @@ body{display:flex;justify-content:center;gap:20px}
 #rt{background:#fff;color:var(--tinta);display:grid;place-content:center;min-width:calc(29*var(--cw));padding:0 calc(3*var(--cw));font-size:calc(8.4*var(--cw));line-height:1;font-variant-numeric:tabular-nums;white-space:nowrap}
 #barra{position:relative;height:calc(7.4*var(--cw));background:#5c98ff;font-size:calc(4.3*var(--cw));line-height:calc(7.4*var(--cw))}#tira{position:absolute;inset:0 auto 0 0;width:50%;background:#ff6470;border-right:calc(.8*var(--cw)) solid #fff;transition:width .5s}#tq0,#tq1{position:absolute;top:0}#tq0{left:calc(4*var(--cw))}#tq1{right:calc(4*var(--cw))}
 </style>
-<div class="h" id="arriba"><div id="marca"><div class="eq t0"><span>Rojo</span><b id="g0">0</b></div><div id="rt">10:00</div><div class="eq t1"><b id="g1">0</b><span>Azul</span></div></div><div id="barra"><div id="tira"></div><span id="tq0">0 m</span><span id="tq1">0 m</span></div></div>
+<div class="h" id="arriba"><div id="marca"><div class="eq t0"><span>Rojo</span><b id="g0">0</b></div><div id="rt">3:00</div><div class="eq t1"><b id="g1">0</b><span>Azul</span></div></div><div id="barra"><div id="tira"></div><span id="tq0">0 m</span><span id="tq1">0 m</span></div></div>
 <style>
-#misterios{left:0;right:0;top:calc(24*var(--ch));display:flex;justify-content:center;gap:calc(2.6*var(--cw));transition:opacity .4s}
-.m{position:relative;width:calc(11.4*var(--cw));height:calc(11.4*var(--cw));border-radius:50%;background:#fff;display:grid;place-content:center;box-shadow:0 calc(.7*var(--cw)) 0 rgba(27,20,48,.25);transition:transform .3s,background .3s}.m img{width:calc(8*var(--cw));height:calc(8*var(--cw));object-fit:contain;display:block}
-.m i{position:absolute;right:calc(-1*var(--cw));top:calc(-1*var(--cw));width:calc(5*var(--cw));height:calc(5*var(--cw));border-radius:50%;background:var(--sol);color:var(--tinta);font-style:normal;font-size:calc(4*var(--cw));line-height:calc(5*var(--cw));text-align:center;text-shadow:none}
-.bajo{opacity:0!important}.m.on{background:var(--sol);transform:scale(1.18)}
+#pre{left:calc(5*var(--cw));right:calc(5*var(--cw));top:calc(23.6*var(--ch));opacity:0;transform:translateY(-calc(3*var(--cw)));transition:opacity .25s,transform .3s cubic-bezier(.2,1.6,.4,1);text-shadow:none}#pre.v{opacity:1;transform:none}
+#pre h2{margin:0 0 calc(2*var(--cw));font-weight:400;font-size:calc(7*var(--cw));line-height:1;text-align:center;text-shadow:0 calc(0.4*var(--cw)) 0 var(--tinta)}
+#ops{display:grid;grid-template-columns:1fr 1fr;gap:calc(3*var(--cw))}.op{background:#fff;color:var(--tinta);border-radius:calc(4.5*var(--cw));padding:calc(2.4*var(--cw)) calc(2.6*var(--cw));box-shadow:0 calc(0.9*var(--cw)) 0 rgba(27,20,48,.3);display:grid;grid-template-columns:calc(13*var(--cw)) 1fr;align-items:center;column-gap:calc(2*var(--cw))}
+.op>i{font-style:normal;grid-row:1/3;height:calc(13*var(--cw));border-radius:calc(3.4*var(--cw));display:grid;place-content:center;font-size:calc(10*var(--cw));line-height:1;background:var(--sol)}.op:last-child>i{background:#a06bff;color:#fff}.op span{font-size:calc(4.2*var(--cw));line-height:1.05}
+.op div{display:flex;gap:calc(1.4*var(--cw));margin-top:calc(1*var(--cw))}.op b{font-weight:400;color:#fff;border-radius:calc(1.6*var(--cw));padding:0 calc(2*var(--cw));font-size:calc(4*var(--cw));line-height:1.35}
+#rj{height:calc(1.6*var(--cw));border-radius:calc(1*var(--cw));background:rgba(27,20,48,.25);margin-top:calc(2.4*var(--cw));overflow:hidden}#reloj{height:100%;background:#fff;transform-origin:left}
 </style>
-<div class="h" id="misterios"></div>
+<div class="h" id="pre"><h2>¿A o B? Comenta</h2><div id="ops"><div class="op"><i>A</i><span id="o0"></span><div id="v0"></div></div><div class="op"><i>B</i><span id="o1"></span><div id="v1"></div></div></div><div id="rj"><div id="reloj"></div></div></div>
 <style>
 #aviso{left:calc(4*var(--cw));right:calc(4*var(--cw));top:calc(36*var(--ch));text-align:center;opacity:0;transform:scale(.6);transition:opacity .2s,transform .25s cubic-bezier(.2,1.8,.4,1);pointer-events:none}
 #aviso.v{opacity:1;transform:none}#av1{font-size:calc(6.4*var(--cw));color:var(--sol);line-height:1.1;overflow-wrap:anywhere}#av2{font-size:calc(11*var(--cw));line-height:1}
 #gran{inset:0;display:grid;place-content:center;text-align:center;font-size:calc(40*var(--cw));line-height:1;padding-bottom:calc(20*var(--ch));pointer-events:none}
 #fin{left:calc(6*var(--cw));right:calc(6*var(--cw));top:calc(24*var(--ch));background:var(--papel);color:var(--tinta);text-shadow:none;border-radius:calc(5*var(--cw));padding:calc(4*var(--cw));text-align:center;box-shadow:0 calc(1.6*var(--cw)) 0 var(--tinta);display:none}
 #fin h1{font-weight:400;font-size:calc(6.5*var(--cw));margin:0;line-height:1.1}#fin p{margin:0;font-size:calc(13*var(--cw));line-height:1.1;color:var(--rojo)}#f3{font-size:calc(5*var(--cw));line-height:1.35;overflow-wrap:anywhere}
-#pieza{left:calc(3*var(--cw));right:calc(3*var(--cw));top:calc(31.6*var(--ch));text-align:center;font-size:calc(5.4*var(--cw));line-height:1.35;opacity:0;transition:opacity .25s;overflow-wrap:anywhere}#pieza div{font-size:calc(4.4*var(--cw))}#pieza b,#av1 b{font-weight:400;border-radius:calc(2*var(--cw));padding:0 calc(2*var(--cw));text-shadow:none;color:#fff}#pieza.v{opacity:1}
-#gratis{left:0;right:0;top:calc(31.6*var(--ch));text-align:center;font-size:calc(6.2*var(--cw));line-height:1.15;opacity:0;transition:opacity .3s}#gratis.v{opacity:1}#gratis b{font-weight:400;border-radius:calc(2*var(--cw));padding:0 calc(2*var(--cw));text-shadow:none}.ro{background:#f0283c}.az{background:#1f6dff}
+#pieza{left:calc(3*var(--cw));right:calc(3*var(--cw));top:calc(25.5*var(--ch));text-align:center;font-size:calc(5.4*var(--cw));line-height:1.35;opacity:0;transition:opacity .25s;overflow-wrap:anywhere}#pieza div{font-size:calc(4.4*var(--cw))}#pieza b,#av1 b{font-weight:400;border-radius:calc(2*var(--cw));padding:0 calc(2*var(--cw));text-shadow:none;color:#fff}#pieza.v{opacity:1}
+#gratis{left:0;right:0;top:calc(25.5*var(--ch));text-align:center;font-size:calc(6.2*var(--cw));line-height:1.15;opacity:0;transition:opacity .3s}#gratis.v{opacity:1}#gratis b{font-weight:400;border-radius:calc(2*var(--cw));padding:0 calc(2*var(--cw));text-shadow:none}.ro{background:#f0283c}.az{background:#1f6dff}
 #fin.w0{background:#f0283c;color:#fff}#fin.w1{background:#1f6dff;color:#fff}#fin.h p{color:inherit}#f4{font-size:calc(3.8*var(--cw));margin-top:calc(2*var(--cw));overflow-wrap:anywhere}
 #repe{position:relative;margin:calc(2.5*var(--cw)) auto 0;width:calc(52*var(--cw))}#repe #rc{position:static;width:100%;height:auto;aspect-ratio:1;border-radius:calc(3*var(--cw));border:calc(1*var(--cw)) solid #fff;display:block}#repe span{position:absolute;left:calc(2*var(--cw));top:calc(2*var(--cw));background:var(--rojo);color:#fff;border-radius:calc(1.5*var(--cw));padding:calc(.3*var(--cw)) calc(1.8*var(--cw));font-size:calc(3*var(--cw))}
 </style>
@@ -61,7 +63,7 @@ button:focus-visible{outline:3px solid #fff;outline-offset:2px}
 </style>
 <button id="inicio">Toca para empezar<small>Con sonido</small></button>
 </div>
-<button id="abre">Probar regalos</button>
+<button id="abre">Mandos</button>
 <div id="panel"></div>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/"}}</script>
 <script type="module" src="juego.js"></script>

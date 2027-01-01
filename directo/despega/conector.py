@@ -2,9 +2,6 @@
 import asyncio, json, os, queue, socket, subprocess, sys, threading, time, webbrowser
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 AQUI = os.path.dirname(os.path.abspath(__file__)); PUERTO = 8777
-# Regalo de referencia de cada misterio: se busca en la lista de tu directo por precio y, si se puede, por nombre.
-NIVELES = {1: ("rose", "rosa"), 5: ("finger heart",), 30: ("doughnut", "dónut", "donut"), 99: ("paper crane",), 299: ("corgi",), 1000: ("galaxy", "galaxia")}
-fotos = {}
 clientes, cierre, ultimo = set(), threading.Lock(), {"tipo": "estado", "texto": "Arrancando…"}
 
 def manda(e):
@@ -24,7 +21,7 @@ class Web(SimpleHTTPRequestHandler):
         if s.path.rstrip("/") == "/m":
             s.send_response(302); s.send_header("Location", "/?movil=1"); return s.end_headers()
         if s.path != "/eventos": return super().do_GET()
-        q = queue.Queue(2000); q.put(ultimo); q.put(lista())
+        q = queue.Queue(2000); q.put(ultimo)
         with cierre: clientes.add(q)
         try:
             s.send_response(200); s.send_header("Content-Type", "text/event-stream"); s.end_headers()
@@ -40,27 +37,6 @@ def quien(u):
     if u is None: return {"nombre": "Alguien", "id": "?"}
     n = getattr(u, "nick_name", "") or getattr(u, "nickname", "") or getattr(u, "unique_id", "") or "Alguien"
     return {"nombre": n, "id": str(getattr(u, "unique_id", "") or n)}
-
-def lista(): return {"tipo": "regalos", "lista": [{"de": k, **v} for k, v in fotos.items()]}
-
-def elige(regalos):
-    """De todos los regalos del directo, el que cuesta justo lo que pide cada nivel (mejor si es el conocido)."""
-    for de, alias in NIVELES.items():
-        c = [g for g in regalos if int(g.get("diamond_count") or 0) == de and ((g.get("image") or {}).get("url_list") or [None])[0]]
-        if not c: continue
-        g = next((g for a in alias for g in c if str(g.get("name", "")).strip().lower() == a), None) or next((g for g in c if g.get("is_displayed_on_panel")), c[0])
-        fotos[de] = {"nombre": g.get("name", ""), "img": g["image"]["url_list"][0]}
-    return len(fotos)
-
-async def busca_fotos(c):
-    for _ in range(3):
-        try:
-            d = await c.web.fetch_gift_list()
-            n = elige(d.get("gifts") or [g for p in d.get("pages", []) for g in p.get("gifts", [])])
-            if n: manda(lista()); print(f"Imágenes de regalos: {n} de {len(NIVELES)}", flush=True); return
-        except Exception as x: print("No he podido leer la lista de regalos:", type(x).__name__, flush=True)
-        await asyncio.sleep(8)
-    print("Uso los dibujos del juego.", flush=True)
 
 rachas = {}
 def regalo(e):
@@ -78,11 +54,10 @@ def regalo(e):
 async def tiktok(usuario):
     from TikTokLive import TikTokLiveClient
     from TikTokLive.events import CommentEvent, ConnectEvent, DisconnectEvent, FollowEvent, GiftEvent, LikeEvent, LiveEndEvent
-    tareas = []
     while True:
         c = TikTokLiveClient(unique_id="@" + usuario)
         @c.on(ConnectEvent)
-        async def _(e): manda({"tipo": "estado", "texto": f"Conectado al directo de @{usuario}"}); tareas.append(asyncio.create_task(busca_fotos(c)))
+        async def _(e): manda({"tipo": "estado", "texto": f"Conectado al directo de @{usuario}"})
         @c.on(LiveEndEvent)
         async def _(e): manda({"tipo": "estado", "texto": "El directo ha terminado"})
         @c.on(CommentEvent)
@@ -94,10 +69,7 @@ async def tiktok(usuario):
         @c.on(GiftEvent)
         async def _(e):
             r = regalo(e)
-            u = getattr(getattr(e.gift, "image", None), "url_list", None) if e.gift else None
-            if r and u and r["monedas"] in NIVELES and r["monedas"] not in fotos:
-                fotos[r["monedas"]] = {"nombre": getattr(e.gift, "name", ""), "img": u[0]}; manda(lista())
-            if r: manda(r); print(f"  {r['nombre']}: {r['n']} x {r['monedas']} monedas", flush=True)
+            if r: print(f"  Da las gracias a {r['nombre']}: {r['n']} x {r['monedas']} monedas", flush=True)  # no cambia nada en el juego
         try: await c.connect()
         except Exception as x:
             n = type(x).__name__
