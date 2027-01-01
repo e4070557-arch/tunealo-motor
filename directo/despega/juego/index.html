@@ -55,6 +55,7 @@ body{display:flex;justify-content:center;gap:20px}
 .bt{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.bt button{min-height:46px;border:0;border-radius:12px;background:#3a2f66;color:#fff;font:inherit;font-size:15px;line-height:1.1;cursor:pointer;padding:4px 8px}.bt button.g{background:var(--sol);color:var(--tinta)}.bt button.r{background:var(--rojo)}
 button:focus-visible{outline:3px solid #fff;outline-offset:2px}
 @media(max-width:900px){#panel{position:fixed;left:0;right:0;bottom:0;width:auto;max-height:52dvh;background:#1f1838;border-radius:20px 20px 0 0;transform:translateY(105%);transition:transform .25s;z-index:3}#panel.v{transform:none}.bt{grid-template-columns:repeat(3,minmax(0,1fr))}}
+#cierra{position:sticky;top:0;justify-self:end;width:44px;height:44px;margin-bottom:-54px;border:0;border-radius:50%;background:var(--rojo);color:#fff;font:28px/1 system-ui,sans-serif;cursor:pointer;z-index:2}
 @media(min-width:901px){#abre{display:none}#panel.x{display:none}}
 </style>
 <button id="abre">Probar regalos</button>
