@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>Despega en directo</title>
+<meta name="claude:search" content="Juego en 3D para directos de TikTok: entre todos construyen un cohete que despega cada diez minutos. Los likes llenan el depósito, las rosas añaden piezas y los regalos mayores esconden efectos misteriosos. Incluye botones para simular likes, comentarios y regalos.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lilita+One&display=swap">
+<style>
+:root{color-scheme:dark;--tinta:#1b1430;--rojo:#ff3b4e;--sol:#ffd23f;--papel:#fff6e2}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%;background:#151026;color:#fff;font:16px/1.4 'Lilita One',system-ui,sans-serif;overflow:hidden}
+body{display:flex;justify-content:center;gap:20px}
+#escena{position:relative;height:100dvh;aspect-ratio:9/16;max-width:100vw;container-type:size;overflow:hidden;flex:none;background:#58b4ff}
+@media(max-aspect-ratio:9/16){#escena{width:100vw;height:auto}}
+#escena canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.h{position:absolute;text-shadow:0 .35cqw 0 var(--tinta),0 0 1cqw rgba(27,20,48,.6)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<div id="escena"><canvas id="c"></canvas>
+<style>
+#arriba{top:9.5cqh;left:4cqw;right:4cqw;display:flex;justify-content:space-between;align-items:flex-start;gap:2cqw}
+#reloj{font-size:11cqw;line-height:1;font-variant-numeric:tabular-nums}#reloj small{display:block;font-size:3.1cqw;color:var(--sol)}
+#altura{text-align:right;font-size:8cqw;line-height:1}#altura small{display:block;font-size:3.1cqw;color:var(--sol)}#record{font-size:3.5cqw;margin-top:.8cqw}
+</style>
+<div class="h" id="arriba"><div id="reloj"><small id="rl">Despegue en</small><span id="rt">10:00</span></div><div id="altura"><small id="alt0">Ahora llegaría a</small><span id="alt">0 m</span><div id="record">Récord: —</div></div></div>
+<style>
+#tanque{left:4cqw;top:24cqh;width:9.5cqw;height:30cqh;border:1cqw solid var(--papel);border-radius:5.5cqw;background:rgba(27,20,48,.55);overflow:hidden;box-shadow:0 .6cqw 0 var(--tinta)}
+#nivel{position:absolute;left:0;right:0;bottom:0;height:0;background:linear-gradient(#ffb02a,#ff3b4e);transition:height .25s}
+#nivel::before{content:"";position:absolute;left:-20%;right:-20%;top:-1.6cqw;height:3.2cqw;border-radius:50%;background:#ffd98a}
+#tq{left:1cqw;top:55cqh;width:16cqw;text-align:center;font-size:3cqw;line-height:1.1}
+#misterios{right:3cqw;top:24cqh;width:30cqw;display:grid;gap:.9cqw}
+.m{display:grid;grid-template-columns:9.4cqw 1fr;align-items:center;background:rgba(27,20,48,.72);border-radius:2.4cqw;font-size:2.75cqw;line-height:1.1;text-shadow:none;min-height:7.2cqw;overflow:hidden;transition:background .3s,transform .3s}
+.m b{align-self:stretch;display:grid;place-content:center;text-align:center;background:var(--sol);color:var(--tinta);font-weight:400;font-size:3.8cqw;line-height:.92}.m b small{font-size:2cqw}
+.m span{padding:.6cqw 1.6cqw}.m i{font-style:normal;color:var(--sol);font-size:4.4cqw;letter-spacing:.6cqw}.bajo{opacity:.1!important}#misterios{transition:opacity .4s}.m.on{background:var(--rojo);transform:scale(1.06)}
+</style>
+<div class="h" id="tanque"><div id="nivel"></div></div><div class="h" id="tq">Depósito 1<br><span id="pc">0 %</span></div>
+<div class="h" id="misterios"></div>
+<style>
+#aviso{left:4cqw;right:4cqw;top:36cqh;text-align:center;opacity:0;transform:scale(.6);transition:opacity .2s,transform .25s cubic-bezier(.2,1.8,.4,1);pointer-events:none}
+#aviso.v{opacity:1;transform:none}#av1{font-size:6.4cqw;color:var(--sol);line-height:1.1;overflow-wrap:anywhere}#av2{font-size:11cqw;line-height:1}
+#gran{inset:0;display:grid;place-content:center;text-align:center;font-size:40cqw;line-height:1;padding-bottom:20cqh;pointer-events:none}
+#fin{left:6cqw;right:6cqw;top:21cqh;background:var(--papel);color:var(--tinta);text-shadow:none;border-radius:5cqw;padding:5cqw;text-align:center;box-shadow:0 1.6cqw 0 var(--tinta);display:none}
+#fin h1{font-weight:400;font-size:6.5cqw;margin:0;line-height:1.1}#fin p{margin:0;font-size:16cqw;line-height:1.1;color:var(--rojo)}#fin div{font-size:3.9cqw;line-height:1.35;overflow-wrap:anywhere}
+#pieza{left:0;right:0;top:69cqh;text-align:center;font-size:3.9cqw;opacity:0;transition:opacity .3s}#pieza.v{opacity:1}
+#gratis{left:4cqw;right:4cqw;top:18.6cqh;text-align:center;font-size:3.2cqw;line-height:1.2}
+</style>
+<div class="h" id="gratis">Gratis: toca la pantalla para llenar · comenta y entras en la grada<br>escribe un color y pintas el cohete</div>
+<div class="h" id="pieza"></div><div class="h" id="gran"></div>
+<div class="h" id="aviso"><div id="av1"></div><div id="av2"></div></div>
+<div class="h" id="fin"><h1 id="f1"></h1><p id="f2"></p><div id="f3"></div></div>
+<style>
+#inicio{position:absolute;inset:0;border:0;background:rgba(21,16,38,.55);color:#fff;font:inherit;font-size:9cqw;line-height:1.1;cursor:pointer}#inicio small{display:block;font-size:4cqw;color:var(--sol);margin-top:2cqw}
+#abre{position:absolute;right:3cqw;bottom:2.5cqh;height:44px;padding:0 16px;border:0;border-radius:22px;background:var(--sol);color:var(--tinta);font:inherit}
+#panel{width:330px;padding:20px 16px;overflow-y:auto;font-size:16px;align-content:start;display:grid;gap:10px}
+#panel h2{font-weight:400;font-size:22px;margin:0}#panel p{margin:0;font-family:system-ui,sans-serif;font-size:14px;color:#cfc6ea}
+.bt{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.bt button{min-height:46px;border:0;border-radius:12px;background:#3a2f66;color:#fff;font:inherit;font-size:15px;line-height:1.1;cursor:pointer;padding:4px 8px}.bt button.g{background:var(--sol);color:var(--tinta)}.bt button.r{background:var(--rojo)}
+button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+@media(max-width:900px){#panel{position:fixed;left:0;right:0;bottom:0;width:auto;max-height:52dvh;background:#1f1838;border-radius:20px 20px 0 0;transform:translateY(105%);transition:transform .25s;z-index:3}#panel.v{transform:none}.bt{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:901px){#abre{display:none}#panel.x{display:none}}
+</style>
+<button id="abre">Probar regalos</button>
+<button id="inicio">Toca para empezar<small>Con sonido</small></button>
+</div>
+<div id="panel"></div>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/"}}</script>
+<script type="module" src="juego.js"></script>
+</body></html>
