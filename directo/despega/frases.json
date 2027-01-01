@@ -1,26 +1,400 @@
-{"hola":["¡Bienvenidos! Aquí hay dos equipos y dos cohetes. El que llegue más alto, ¡gana!","Si acabas de llegar: comenta rojo o azul, y te subes a la grada con tu nombre.","Aquí mandáis vosotros. Cada equipo decide qué le pone a su cohete.","Rojo, con la abuela. Azul, con Nico. ¿Tú con quién vas?"],
-"ronda":["¡Nueva ronda! Cohetes nuevos en la rampa.","¡Empezamos otra vez! Los dos cohetes, a cero.","¡Rampa limpia y cohetes nuevos! A ver quién gana esta."],
-"uneR":["¡Otro más para el equipo rojo!","¡El rojo ficha! Bienvenido a la grada.","¡La abuela tiene un ayudante nuevo!"],
-"uneA":["¡Otro más para el equipo azul!","¡El azul crece! Bienvenido a la grada.","¡Nico ya tiene refuerzos!"],
-"p0":["¡Decisión! ¿Una gallina de copiloto, o un racimo de globos? Comenta A o B."],
-"p1":["¡Toca elegir! ¿Croquetas de la abuela, o un camión de combustible? ¿A o B?"],
-"p2":["Cuidado con esta. ¿Un géiser de refresco, o un volcán debajo de la rampa? ¿A o B?"],
-"p3":["¿Montamos una discoteca, o quitamos la gravedad? Comenta A o B."],
-"p4":["¿Llamamos a un ovni, o a la mano gigante? ¡Rápido, A o B!"],
-"p5":["¡La gorda! ¿Que baje la Luna, o un cohete gigante de oro? ¿A o B?"],
-"gallina":["¡Una gallina copiloto! Carné no tiene, pero ganas, todas."],"globos":["¡Globos! Esto ya sube casi solo."],"croquetas":["¡Croquetas directas al depósito! Eso es gasolina de la buena."],"cisterna":["¡Llega el camión! Depósito hasta arriba."],"refresco":["¡Madre mía, qué chorro! Alguien ha agitado la botella."],"volcan":["¿Quién ha puesto un volcán ahí? ¡Esto se calienta!"],"gravedad":["¡Todos flotando! Que alguien agarre a la abuela."],"disco":["¡Se ha liado! Discoteca en la rampa."],"ovni":["¡Un ovni! Tranquilos, que luego los devuelve."],"mano":["¿De quién es esa mano? Da igual, ¡que siga echando gasolina!"],"luna":["¡Ha bajado la Luna a mirar! Hola, guapa."],"gigante":["¡Cohete de oro! Qué barbaridad."],
-"vaR":["Ahora mismo gana el rojo. Azules, espabilad.","El rojo va por delante. ¡Aún queda tiempo!","La abuela sonríe: el rojo llegaría más alto."],
-"vaA":["Ahora mismo gana el azul. Rojos, espabilad.","El azul va por delante. ¡Aún queda tiempo!","Nico está crecido: el azul llegaría más alto."],
-"igual":["¡Van casi empatados! Esto lo decide un solo voto.","Uf, qué igualado está esto."],
-"min":["¡Queda un minuto para el despegue!","¡Último minuto! Últimos retoques."],
-"cuenta":["¡Atención, que nos vamos!","¡Todos atrás! Empieza la cuenta atrás."],
-"sale":["¡Despegan! ¡Arriba, arriba, arriba!","¡Allá van los dos!"],
-"e0":["¡Cuidado, palomas!"],"e1":["¡Eso era la colada de alguien! Perdón, señora."],"e2":["¡La Torre Eiffel! Saluda, que nos ven."],"e3":["¿Una cabra? ¿Aquí arriba?"],"e4":["¡Rayos! Esto se pone feo."],"e5":["¡Estamos adelantando a un avión!"],"e6":["Ese es Paco, en globo. Y está enfadado."],"e7":["¡Estamos en el espacio! ¡Lo han conseguido!"],"e8":["¿Alguien haciendo autostop en la Estación Espacial?"],"e9":["¡Asteroides! ¡Agachaos!"],"e10":["No puede ser. ¡Nos ponen una multa en el espacio!"],"e11":["¡Vuelta a la Luna! Esto no lo ve nadie."],"e12":["¡Marte! ¡Hemos llegado a Marte, y hay fiesta!"],
-"fueraR":["¡El rojo se queda sin gasolina! Sigue el azul.","¡Se para el rojo! Paracaídas fuera."],
-"fueraA":["¡El azul se queda sin gasolina! Sigue el rojo.","¡Se para el azul! Paracaídas fuera."],
-"final":["¡Van igualados! ¡Último empujón!","¡Esto es de infarto! ¿Quién aguanta más?"],
-"ganaR":["¡Gana el rojo! La abuela está que no cabe en sí.","¡Victoria roja! ¿Quién se apunta a la revancha?","¡El rojo llega más alto! Punto para la abuela."],
-"ganaA":["¡Gana el azul! Nico no se lo cree.","¡Victoria azul! ¿Quién se apunta a la revancha?","¡El azul llega más alto! Punto para Nico."],
-"empate":["¡Empate! Exactamente a la misma altura. Increíble."],
-"record":["¡Récord! Nadie había llegado tan alto.","¡Récord batido! Apuntad esa altura."],
-"rato":["Dato: el primer cohete con combustible líquido voló solo dos segundos y medio. El nuestro, más.","La abuela dice que en sus tiempos los cohetes se hacían con botellas. Y mirad.","¿Con qué subirías tú al espacio? ¿En nevera, o en autobús? Te leo.","Nico lleva las gafas puestas por si acaso. Por si acaso, ¿qué? Nadie lo sabe.","Cada ronda salen dos cohetes distintos. El churro, de momento, es mi favorito.","El que más participa de cada equipo será el piloto de la próxima.","Si escribes un color, tu cohete cambia las aletas. Prueba.","¿Hasta dónde creéis que llegan esta vez? Yo digo que pasan las nubes."]}
+{
+"hola": [
+"¡Bienvenidos! Aquí hay dos equipos y dos cohetes. El que llegue más alto, ¡gana!",
+"Si acabas de llegar: comenta rojo o azul, y te subes a la grada con tu nombre.",
+"Aquí mandáis vosotros. Cada equipo decide qué le pone a su cohete.",
+"Rojo, con la abuela. Azul, con Nico. ¿Tú con quién vas?",
+"¡Hola, hola! Soy Leo, y hoy aquí vuela hasta la nevera.",
+"Si no sabes qué está pasando, tranquilo: nosotros casi tampoco.",
+"Esto es fácil: dos cohetes, dos equipos y muy poca seguridad.",
+"¿Eres de rojo o de azul? No vale decir verde.",
+"Llegas en buen momento. Todavía no ha explotado nada.",
+"Pasa, pasa, no te quedes en la puerta. ¿Rojo o azul?",
+"¡Qué bien que has venido! Nos falta gente en la grada.",
+"Te lo resumo: la abuela contra Nico, y tú eliges bando."
+],
+"ronda": [
+"¡Nueva ronda! Cohetes nuevos en la rampa.",
+"¡Empezamos otra vez! Los dos cohetes, a cero.",
+"¡Rampa limpia y cohetes nuevos! A ver quién gana esta.",
+"¡Otra carrera! La de antes ya no cuenta.",
+"Marcador nuevo, cohetes nuevos, los mismos nervios.",
+"¡Volvemos a la rampa! Esta vez, con más pegamento.",
+"Empieza otra. Quien perdió antes, que respire hondo.",
+"¡Cohetes a la pista! A ver qué nos han montado hoy.",
+"Nueva ronda. Yo no he dormido, pero estoy listo."
+],
+"uneR": [
+"¡Otro más para el equipo rojo!",
+"¡El rojo ficha! Bienvenido a la grada.",
+"¡La abuela tiene un ayudante nuevo!",
+"¡Uno más de rojo! La abuela saca otra silla.",
+"¡Sube gente al rojo! Esto se anima.",
+"Fichaje del rojo. Y sin pagar traspaso.",
+"¡Bienvenido al rojo! Aquí se cena bien.",
+"El rojo sigue creciendo. Cuidado, azules."
+],
+"uneA": [
+"¡Otro más para el equipo azul!",
+"¡El azul crece! Bienvenido a la grada.",
+"¡Nico ya tiene refuerzos!",
+"¡Uno más de azul! Nico choca los cinco.",
+"¡Sube gente al azul! Esto se anima.",
+"Fichaje del azul. Y sin pagar traspaso.",
+"¡Bienvenido al azul! Gafas obligatorias.",
+"El azul sigue creciendo. Cuidado, rojos."
+],
+"p0": [
+"¡Decisión! ¿Una gallina de copiloto, o un racimo de globos? Comenta A o B.",
+"¿Qué subimos a bordo? A, una gallina. B, un montón de globos.",
+"Elige con el corazón: ¿gallina con casco, o globos? ¿A o B?",
+"¿Quién pilota? A, la gallina. B, nadie, pero con globos."
+],
+"p1": [
+"¡Toca elegir! ¿Croquetas de la abuela, o un camión de combustible? ¿A o B?",
+"¿Con qué llenamos el depósito? A, croquetas. B, un camión entero.",
+"Hay hambre y hay prisa. ¿Croquetas, o camión cisterna? ¿A o B?",
+"Decisión seria: A, croquetas caseras. B, combustible de verdad."
+],
+"p2": [
+"Cuidado con esta. ¿Un géiser de refresco, o un volcán debajo de la rampa? ¿A o B?",
+"¿Cómo calentamos la rampa? A, géiser de refresco. B, volcán.",
+"Las dos son mala idea. ¿Refresco, o volcán? ¿A o B?",
+"Elige el desastre: A, refresco a presión. B, lava."
+],
+"p3": [
+"¿Montamos una discoteca, o quitamos la gravedad? Comenta A o B.",
+"¿Fiesta, o flotamos todos? A, discoteca. B, sin gravedad.",
+"Yo votaría las dos, pero no me dejan. ¿Discoteca, o gravedad cero?",
+"A, bola de espejos. B, los pies fuera del suelo. ¡Comenta!"
+],
+"p4": [
+"¿Llamamos a un ovni, o a la mano gigante? ¡Rápido, A o B!",
+"Necesitamos ayuda. ¿Un ovni, o una mano enorme? ¿A o B?",
+"¿En quién confías más? A, extraterrestres. B, una mano sin dueño.",
+"Una llamada y vienen. ¿Ovni, o mano gigante? ¿A o B?"
+],
+"p5": [
+"¡La gorda! ¿Que baje la Luna, o un cohete gigante de oro? ¿A o B?",
+"Última decisión, y es enorme. A, la Luna. B, el cohete de oro.",
+"¿Traemos la Luna, o sacamos el cohete de oro? ¡Esta lo cambia todo!",
+"¡La última! ¿Bajamos la Luna, o sacamos el oro? ¿A o B?"
+],
+"gallina": [
+"¡Una gallina copiloto! Carné no tiene, pero ganas, todas.",
+"¡La gallina se ha puesto el casco! Esto ya es oficial.",
+"Gallina a bordo. Si pone un huevo, cuenta como equipaje.",
+"La gallina dice que ella conduce. Yo no discuto."
+],
+"globos": [
+"¡Globos! Esto ya sube casi solo.",
+"¡Más globos! El cumpleaños de alguien se ha quedado sin nada.",
+"Globos puestos. Que nadie saque un alfiler, por favor.",
+"¡Mira cómo tira! Un racimo más y se va solo."
+],
+"croquetas": [
+"¡Croquetas directas al depósito! Eso es gasolina de la buena.",
+"¡Croquetas al motor! Huele de maravilla la rampa.",
+"La abuela ha frito para un regimiento. ¡Todo al depósito!",
+"Son de jamón. Qué lástima, y qué potencia."
+],
+"cisterna": [
+"¡Llega el camión! Depósito hasta arriba.",
+"¡Abran paso al camión! Viene cargado.",
+"Lleno, por favor. Y mírame las ruedas, que no tengo.",
+"El camión ha llegado a tiempo. Eso sí que es ciencia ficción."
+],
+"refresco": [
+"¡Madre mía, qué chorro! Alguien ha agitado la botella.",
+"¡Toma géiser! Ahora todo está pegajoso.",
+"¡Fuera el tapón! Mi sudadera era nueva.",
+"Mentolado y a presión. Los de la limpieza me odian."
+],
+"volcan": [
+"¿Quién ha puesto un volcán ahí? ¡Esto se calienta!",
+"¡Volcán en la rampa! Yo solo pedí un poco de calor.",
+"¡Lava, lava! Que nadie pise el suelo.",
+"Esto no estaba en los planos. ¡Corred!"
+],
+"gravedad": [
+"¡Todos flotando! Que alguien agarre a la abuela.",
+"¡Sin gravedad! Se me escapa el café.",
+"Arriba es abajo y yo me estoy mareando.",
+"¡Mis rizos! Esto no hay quien lo peine."
+],
+"disco": [
+"¡Se ha liado! Discoteca en la rampa.",
+"¡Suena la música! Los cohetes también bailan.",
+"¡Bola de espejos y a mover las aletas!",
+"Esto era una rampa seria. Era."
+],
+"ovni": [
+"¡Un ovni! Tranquilos, que luego los devuelve.",
+"¡Visita de arriba! ¿Alguien ha pedido un taxi raro?",
+"Se llevan algo. Espero que no sea mi coche.",
+"¡Ovni a la vista! Saludad despacio, por si acaso."
+],
+"mano": [
+"¿De quién es esa mano? Da igual, ¡que siga echando gasolina!",
+"¡Una mano enorme! Que alguien le corte las uñas.",
+"Nos echan una mano. Literalmente.",
+"Yo no pregunto de dónde sale. Solo digo gracias."
+],
+"luna": [
+"¡Ha bajado la Luna a mirar! Hola, guapa.",
+"¡La Luna aquí al lado! Se le ven hasta los cráteres.",
+"Ha bajado a por azúcar. Qué vecina más maja.",
+"¡Pero si cabe en la foto! Hola, Luna."
+],
+"gigante": [
+"¡Cohete de oro! Qué barbaridad.",
+"¡Es de oro y es gigante! No lo rayéis, por favor.",
+"¿Eso lo teníamos guardado en el garaje?",
+"¡Me ha dejado ciego! Cómo brilla el cohete."
+],
+"vaR": [
+"Ahora mismo gana el rojo. Azules, espabilad.",
+"El rojo va por delante. ¡Aún queda tiempo!",
+"La abuela sonríe: el rojo llegaría más alto.",
+"El rojo manda. El azul hace como que no mira.",
+"Si despegaran ya, ganaba el rojo.",
+"Ventaja roja. La abuela ya reparte croquetas.",
+"Rojo por delante. Azules, ¿estáis ahí?",
+"De momento, el rojo. Pero esto da muchas vueltas."
+],
+"vaA": [
+"Ahora mismo gana el azul. Rojos, espabilad.",
+"El azul va por delante. ¡Aún queda tiempo!",
+"Nico está crecido: el azul llegaría más alto.",
+"El azul manda. El rojo hace como que no mira.",
+"Si despegaran ya, ganaba el azul.",
+"Ventaja azul. Nico se ha limpiado las gafas de la emoción.",
+"Azul por delante. Rojos, ¿estáis ahí?",
+"De momento, el azul. Pero esto da muchas vueltas."
+],
+"igual": [
+"¡Van casi empatados! Esto lo decide un solo voto.",
+"Uf, qué igualado está esto.",
+"Están pegadísimos. No me atrevo ni a pestañear.",
+"Empate técnico. Una pieza más y se rompe.",
+"No sé quién va ganando, y eso que lo estoy mirando.",
+"Igualdad total. Mis nervios, no tanto.",
+"Ahora mismo lo decidiría una paloma."
+],
+"min": [
+"¡Queda un minuto para el despegue!",
+"¡Último minuto! Últimos retoques.",
+"¡Un minuto! Quien no haya elegido, que corra.",
+"Queda un minuto. Y todavía hay cinta adhesiva por poner.",
+"¡Sesenta segundos! Apretad los tornillos.",
+"Un minuto para despegar. Yo ya me estoy agachando.",
+"¡Entramos en el último minuto! Ahora sí que sí."
+],
+"cuenta": [
+"¡Atención, que nos vamos!",
+"¡Todos atrás! Empieza la cuenta atrás.",
+"¡Cinturones puestos! Cuenta atrás.",
+"¡Silencio en la rampa, que nos vamos!",
+"¡Manos fuera de los cohetes! Empezamos a contar.",
+"Llegó la hora. ¡Atentos a la cuenta!",
+"¡Ya no hay marcha atrás! Cuenta atrás, sí."
+],
+"sale": [
+"¡Despegan! ¡Arriba, arriba, arriba!",
+"¡Allá van los dos!",
+"¡Fuego! ¡Se van, se van!",
+"¡Despegue! Agarraos las gorras.",
+"¡Han salido los dos! Ya es más de lo que esperaba.",
+"¡Arriba! ¡No miréis abajo!",
+"¡Ahí van! Qué bonito y qué poco seguro."
+],
+"e0": [
+"¡Cuidado, palomas!",
+"¡Palomas a la vista! Perdonad, chicas.",
+"¡Uy, qué atasco de palomas!",
+"Las palomas no se apartan. Tienen preferencia."
+],
+"e1": [
+"¡Eso era la colada de alguien! Perdón, señora.",
+"¡Nos llevamos la ropa tendida!",
+"¡Unos calzoncillos en el morro! Vamos elegantes.",
+"Alguien hoy no se cambia de camiseta."
+],
+"e2": [
+"¡La Torre Eiffel! Saluda, que nos ven.",
+"¡París! No tenemos tiempo para la foto.",
+"Torre Eiffel a la derecha. ¡Esquivad al pintor!",
+"¡Bonjour y adiós! No podemos parar."
+],
+"e3": [
+"¿Una cabra? ¿Aquí arriba?",
+"¡Una cabra en la cima! Y nos mira mal.",
+"Esa cabra ha subido andando. Un respeto.",
+"¡Cabra a babor! Siempre quise decir eso."
+],
+"e4": [
+"¡Rayos! Esto se pone feo.",
+"¡Tormenta! Tapad los enchufes.",
+"¡Menudo calambrazo! Eso despeina a cualquiera.",
+"¡Relámpagos! Mi madre me dijo que no volara hoy."
+],
+"e5": [
+"¡Estamos adelantando a un avión!",
+"¡Un avión! Los pasajeros están flipando.",
+"Saludad a la ventanilla. Nos hacen fotos.",
+"Adelantamos por la izquierda. Con intermitente, claro."
+],
+"e6": [
+"Ese es Paco, en globo. Y está enfadado.",
+"¡Otra vez Paco! Este hombre vive en el globo.",
+"¡Perdón, Paco! Era con cariño.",
+"Paco nos grita algo. Mejor no lo traduzco."
+],
+"e7": [
+"¡Estamos en el espacio! ¡Lo han conseguido!",
+"¡Espacio! Se acabó el cielo azul.",
+"¡Hemos salido de la Tierra con cartón y cola!",
+"Mirad abajo: eso redondo es casa."
+],
+"e8": [
+"¿Alguien haciendo autostop en la Estación Espacial?",
+"¡Un autoestopista! Lo siento, vamos llenos.",
+"Estación Espacial. Próxima parada, ni idea.",
+"Ese lleva esperando el bus desde el martes."
+],
+"e9": [
+"¡Asteroides! ¡Agachaos!",
+"¡Piedras del tamaño de mi casa!",
+"¡Esquiva, esquiva, esquiva!",
+"¡Lluvia de asteroides! Y yo sin paraguas."
+],
+"e10": [
+"No puede ser. ¡Nos ponen una multa en el espacio!",
+"¡La policía espacial! Yo no conducía.",
+"Exceso de velocidad, dice. Pero si es un cohete.",
+"Multa pagada. Con croquetas, pero pagada."
+],
+"e11": [
+"¡Vuelta a la Luna! Esto no lo ve nadie.",
+"¡Le damos la vuelta a la Luna! Qué vistas.",
+"¡Por la cara oculta! Aquí no llega ni el wifi.",
+"Rodeamos la Luna. Que alguien avise a la abuela."
+],
+"e12": [
+"¡Marte! ¡Hemos llegado a Marte, y hay fiesta!",
+"¡Marte! Y han puesto música.",
+"¡Marcianos con gorritos de fiesta! Lo sabía.",
+"¡Hemos llegado a Marte! Llevad hielo."
+],
+"fueraR": [
+"¡El rojo se queda sin gasolina! Sigue el azul.",
+"¡Se para el rojo! Paracaídas fuera.",
+"¡Se apaga el rojo! Buen vuelo, abuela.",
+"Rojo sin combustible. ¡Todo para el azul!",
+"El rojo ha dicho basta. Baja en paracaídas.",
+"Hasta aquí el rojo. ¡Un aplauso!"
+],
+"fueraA": [
+"¡El azul se queda sin gasolina! Sigue el rojo.",
+"¡Se para el azul! Paracaídas fuera.",
+"¡Se apaga el azul! Buen vuelo, Nico.",
+"Azul sin combustible. ¡Todo para el rojo!",
+"El azul ha dicho basta. Baja en paracaídas.",
+"Hasta aquí el azul. ¡Un aplauso!"
+],
+"final": [
+"¡Van igualados! ¡Último empujón!",
+"¡Esto es de infarto! ¿Quién aguanta más?",
+"¡Van a la par! ¡No puedo mirar!",
+"¡Quien tenga una gota más, gana!",
+"¡Último turbo! ¡Empuja, empuja!",
+"¡Se decide ahora! ¡Cruzad los dedos!"
+],
+"ganaR": [
+"¡Gana el rojo! La abuela está que no cabe en sí.",
+"¡Victoria roja! ¿Quién se apunta a la revancha?",
+"¡El rojo llega más alto! Punto para la abuela.",
+"¡Rojo, rojo, rojo! ¡Qué carrera!",
+"¡Gana la abuela! Con un par de croquetas.",
+"¡Victoria del rojo! El azul pide repetición.",
+"¡El rojo se la lleva! Lo he visto con estos ojos verdes.",
+"¡Punto rojo! Azules, en la siguiente."
+],
+"ganaA": [
+"¡Gana el azul! Nico no se lo cree.",
+"¡Victoria azul! ¿Quién se apunta a la revancha?",
+"¡El azul llega más alto! Punto para Nico.",
+"¡Azul, azul, azul! ¡Qué carrera!",
+"¡Gana Nico! Hoy no hay quien le aguante.",
+"¡Victoria del azul! El rojo pide repetición.",
+"¡El azul se la lleva! Lo he visto con estos ojos verdes.",
+"¡Punto azul! Rojos, en la siguiente."
+],
+"empate": [
+"¡Empate! Exactamente a la misma altura. Increíble.",
+"¡Empate! Ni con regla se distinguen.",
+"¿Empate? ¡Anda ya! Pues sí, empate."
+],
+"record": [
+"¡Récord! Nadie había llegado tan alto.",
+"¡Récord batido! Apuntad esa altura.",
+"¡Récord nuevo! Esto va a la nevera, con un imán.",
+"¡Más alto que nunca! Qué barbaridad.",
+"¡Nuevo récord! El próximo lo tiene difícil.",
+"¡Hemos roto el récord! Y casi todo lo demás."
+],
+"rato": [
+"Dato: el primer cohete con combustible líquido voló solo dos segundos y medio. El nuestro, más.",
+"La abuela dice que en sus tiempos los cohetes se hacían con botellas. Y mirad.",
+"¿Con qué subirías tú al espacio? ¿En nevera, o en autobús? Te leo.",
+"Nico lleva las gafas puestas por si acaso. Por si acaso, ¿qué? Nadie lo sabe.",
+"Cada ronda salen dos cohetes distintos. El churro, de momento, es mi favorito.",
+"El que más participa de cada equipo será el piloto de la próxima.",
+"Si escribes un color, tu cohete cambia las aletas. Prueba.",
+"¿Hasta dónde creéis que llegan esta vez? Yo digo que pasan las nubes.",
+"Dato: en el espacio no se oye nada. Ahí no podría trabajar yo.",
+"Dato: en Marte los atardeceres son azules. Punto para Nico.",
+"Dato: en la Luna pesarías seis veces menos. Sin dieta.",
+"Dato: la Estación Espacial da una vuelta a la Tierra cada hora y media.",
+"Dato: las huellas de la Luna siguen ahí. No hay viento que las borre.",
+"Dato: los astronautas crecen unos centímetros en el espacio.",
+"Dato: la primera gata que fue al espacio era francesa. Se llamaba Félicette.",
+"Dato: la luz del Sol tarda ocho minutos en llegar. Siempre llega tarde, como yo.",
+"Dato: en Venus, un día dura más que un año. Qué lunes tan largos.",
+"Dato: en Júpiter hay una tormenta más grande que la Tierra.",
+"¿Qué llevarías al espacio? Yo, el café y el peine.",
+"¿Ventanilla o pasillo? En un cohete solo hay ventanilla.",
+"Pregunta rápida: ¿tortilla con cebolla, o sin? Cuidado con lo que decís.",
+"¿Quién aguantaría más en Marte, tú o tu mejor amigo?",
+"Si tu cohete tuviera nombre, ¿cuál sería? Os leo.",
+"¿Playa o montaña? En la Luna hay montaña, pero playa fatal.",
+"¿Qué comida meterías en el depósito? La abuela toma nota.",
+"¿Os subiríais a uno de estos? Yo tengo que lavarme el pelo.",
+"¿De dónde nos veis? Saludad a la grada.",
+"¿Qué es peor, un volcán en la rampa o un lunes?",
+"Estos cohetes están hechos con cinta adhesiva y mucha fe.",
+"Nico dice que lo ha calculado todo. Con los dedos, pero lo ha calculado.",
+"La abuela no usa casco. Dice que le aplasta el moño.",
+"Me han dicho que no toque el botón rojo. Yo ni lo miro.",
+"El tiburón cohete no muerde. Creo.",
+"La nevera vuela, pero sigue haciendo ruido por las noches.",
+"Viajar en autobús a la Luna: una parada, ningún asiento libre.",
+"La botella era de litro y medio. Ahora es de dos mil metros.",
+"He preguntado por las normas de seguridad. Se han reído.",
+"Esta perilla no se peina sola. Dadme un segundo.",
+"Si acabáis de entrar, comentad rojo o azul y subís a la grada.",
+"Cada equipo vota lo suyo. Si el rojo elige mal, es culpa del rojo.",
+"Ojo, que la altura de ahí arriba cambia con cada pieza.",
+"Las preguntas caen de golpe. Estad atentos.",
+"Para que salga tu nombre, basta con un comentario.",
+"Escribid verde, rosa o amarillo, y las aletas se pintan.",
+"Qué silencio. Se oye hasta pensar a Nico.",
+"Me encanta este trabajo. Nadie me ha pedido el título.",
+"Mirad la grada, qué elegancia. Todos con los brazos arriba.",
+"Yo no tengo favorito. Bueno, sí, pero no lo digo.",
+"Huele a pegamento y a victoria.",
+"Hoy tengo un presentimiento. Ayer también, y fallé.",
+"Mientras esperamos: postura recta y agua, que os veo encorvados.",
+"Tres, dos... No, todavía no. Era una prueba."
+]
+}
