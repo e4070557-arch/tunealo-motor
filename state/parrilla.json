@@ -95,7 +95,8 @@
    },
    "en": {
     "formato": "igual"
-   }
+   },
+   "estado": "Comprobado el 1-1 a las 8:50 (Windsor, Buffer y su página de estado). Buffer sigue sin publicar Shorts solos en el plan gratis (última nota, 30-12). TikTok TuDecides: los 8 vídeos del 30 y 31-12 se quedan en 225-275 visitas (lo normal, 710-790), también el que subió el usuario a mano; «Para ti» sigue en 91-98 % y el TikTok inglés va normal (698 y 524). No llegan a bajar de 100: no se aplica la regla del frenazo y Doomsday sale hoy. Se avisa al usuario."
   },
   "2027-01-02": {
    "13": "pueblo p02: solo existimos mientras nos miras (TikTok TuDecides, OPERACION_PUEBLO.md)",
@@ -137,12 +138,11 @@
    "18": "despega: cap. 12 en TikTok y cap. 4 en YouTube TuDecides (Windsor, OPERACION_COHETE.md §7)",
    "21": {
     "formato": "tendencia",
-    "notas": "Tema libre: algo que conozca todo el mundo, con una pregunta de dos bandos. Distinta franquicia que el 1-1 y el 3-1."
+    "notas": "Tema libre: algo que conozca todo el mundo, con una pregunta de dos bandos. Distinta franquicia que el 1-1 y el 3-1. Sin corto de las 15:30 (sería el cuarto TikTok del día): el roscón de Reyes puede ser tema del hueco de las 21:00 solo si da para misterio; si no, nada."
    },
    "en": {
     "formato": "igual"
-   },
-   "corto": "Víspera de Reyes: ¿el roscón, con nata o sin relleno?"
+   }
   },
   "2027-01-06": {
    "13": "pueblo (TikTok TuDecides, OPERACION_PUEBLO.md)",
@@ -165,6 +165,18 @@
    },
    "en": {
     "formato": "igual"
+   }
+  },
+  "2027-01-08": {
+   "13": "pueblo (TikTok TuDecides, OPERACION_PUEBLO.md)",
+   "18": "despega: cap. 15 en TikTok y cap. 7 en YouTube TuDecides (Windsor, OPERACION_COHETE.md §7)",
+   "21": {
+    "formato": "bola",
+    "notas": "SOLO TikTok TuDecides mientras Buffer no publique Shorts en el plan gratis (PARRILLA.md, «Publicar»)."
+   },
+   "en": {
+    "formato": "nada",
+    "notas": "La bola inglesa solo va a YouTube. El Director lo cambia a «igual» si Buffer vuelve."
    }
   }
  }
