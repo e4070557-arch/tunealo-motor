@@ -3,9 +3,9 @@ DESPEGA EN DIRECTO
 1. Descomprime la carpeta entera en el escritorio.
 2. Abre EMPEZAR.bat. La primera vez instala lo que falta y te pide tu usuario de TikTok.
    Si Windows avisa de que no conoce el archivo: Más información > Ejecutar de todas formas.
-3. Se abre el juego. A la derecha están los mandos; la tecla H los esconde o los enseña.
+3. Se abre el juego. Con «Probar regalos» salen los mandos; la tecla H los esconde del todo.
 4. En TikTok LIVE Studio, en vertical, añade la ventana «Despega en directo» como fuente
-   y recorta para que se vea solo el juego. Añade también tu micrófono.
+   y recorta el borde de arriba. Añade también tu micrófono.
 5. Empieza el directo. En unos segundos el juego dirá «Conectado».
 
 CÓMO SE JUEGA
@@ -18,6 +18,6 @@ Cada cuánto despega: 10 minutos. Para cambiarlo, abre http://localhost:8777/?mi
 Para probar sin directo: http://localhost:8777/?prueba=1
 
 - Al conectar, el juego coge de tu directo la imagen y el nombre de cada regalo. Si no puede, usa sus dibujos.
-- No minimices ni tapes del todo la ventana del juego: se pararía.
+- No minimices la ventana del juego: se pararía.
 - Solo lee tu directo con una librería no oficial (TikTokLive). No pide tu contraseña.
 - Quédate comentando: TikTok puede quitar los regalos a los directos sin nadie.

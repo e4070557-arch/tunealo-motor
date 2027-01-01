@@ -113,9 +113,11 @@ def main():
     threading.Thread(target=s.serve_forever, daemon=True).start()
     url = f"http://localhost:{PUERTO}/"
     if "--sin-ventana" not in sys.argv:
-        edge = [os.path.join(os.environ.get(v, ""), r"Microsoft\Edge\Application\msedge.exe") for v in ("ProgramFiles(x86)", "ProgramFiles")]
-        e = next((x for x in edge if os.path.exists(x)), None)
-        if e: subprocess.Popen([e, "--app=" + url, "--window-size=960,1000"])
+        rutas = [(v, r) for r in (r"Google\Chrome\Application\chrome.exe", r"Microsoft\Edge\Application\msedge.exe") for v in ("ProgramFiles", "ProgramFiles(x86)", "LOCALAPPDATA")]
+        nav = next((x for v, r in rutas if os.path.exists(x := os.path.join(os.environ.get(v, ""), r))), None)
+        # Ventana vertical propia, con su perfil aparte: así sigue dibujando aunque otra ventana la tape.
+        if nav: subprocess.Popen([nav, "--app=" + url, "--user-data-dir=" + os.path.join(AQUI, "perfil"), "--window-size=576,1010", "--window-position=0,0", "--no-first-run", "--no-default-browser-check", "--autoplay-policy=no-user-gesture-required",
+                                  "--disable-background-timer-throttling", "--disable-backgrounding-occluded-windows", "--disable-renderer-backgrounding", "--disable-features=CalculateNativeWinOcclusion"])
         else: webbrowser.open(url)
     print("Juego abierto en", url, "\nNo cierres esta ventana mientras dure el directo.\n")
     try: asyncio.run(tiktok(u))
