@@ -11,7 +11,7 @@ body{display:flex;justify-content:center;gap:20px}
 #escena{position:relative;height:100dvh;aspect-ratio:9/16;max-width:100vw;container-type:size;overflow:hidden;flex:none;background:#58b4ff}
 @media(max-aspect-ratio:9/16){#escena{width:100vw;height:auto}}
 #escena canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
-.h{position:absolute;text-shadow:0 .35cqw 0 var(--tinta),0 0 1cqw rgba(27,20,48,.6)}
+.h{pointer-events:none;position:absolute;text-shadow:0 .35cqw 0 var(--tinta),0 0 1cqw rgba(27,20,48,.6)}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style></head><body>
 <div id="escena"><canvas id="c"></canvas>
@@ -49,18 +49,18 @@ body{display:flex;justify-content:center;gap:20px}
 <div class="h" id="fin"><h1 id="f1"></h1><p id="f2"></p><div id="f3"></div></div>
 <style>
 #inicio{position:absolute;inset:0;border:0;background:rgba(21,16,38,.55);color:#fff;font:inherit;font-size:9cqw;line-height:1.1;cursor:pointer}#inicio small{display:block;font-size:4cqw;color:var(--sol);margin-top:2cqw}
-#abre{position:absolute;right:3cqw;bottom:2.5cqh;height:44px;padding:0 16px;border:0;border-radius:22px;background:var(--sol);color:var(--tinta);font:inherit}
+#abre{position:fixed;z-index:2;right:3cqw;bottom:2.5cqh;height:44px;padding:0 16px;border:0;border-radius:22px;background:var(--sol);color:var(--tinta);font:inherit}
 #panel{width:330px;padding:20px 16px;overflow-y:auto;font-size:16px;align-content:start;display:grid;gap:10px}
 #panel h2{font-weight:400;font-size:22px;margin:0}#panel p{margin:0;font-family:system-ui,sans-serif;font-size:14px;color:#cfc6ea}
 .bt{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.bt button{min-height:46px;border:0;border-radius:12px;background:#3a2f66;color:#fff;font:inherit;font-size:15px;line-height:1.1;cursor:pointer;padding:4px 8px}.bt button.g{background:var(--sol);color:var(--tinta)}.bt button.r{background:var(--rojo)}
 button:focus-visible{outline:3px solid #fff;outline-offset:2px}
 @media(max-width:900px){#panel{position:fixed;left:0;right:0;bottom:0;width:auto;max-height:52dvh;background:#1f1838;border-radius:20px 20px 0 0;transform:translateY(105%);transition:transform .25s;z-index:3}#panel.v{transform:none}.bt{grid-template-columns:repeat(3,minmax(0,1fr))}}
 #cierra{position:sticky;top:0;justify-self:end;width:44px;height:44px;margin-bottom:-54px;border:0;border-radius:50%;background:var(--rojo);color:#fff;font:28px/1 system-ui,sans-serif;cursor:pointer;z-index:2}
-@media(min-width:901px){#abre{display:none}#panel.x{display:none}}
+@media(min-width:901px){#abre{display:none}#abre.s{display:block}#panel.x{display:none}}
 </style>
-<button id="abre">Probar regalos</button>
 <button id="inicio">Toca para empezar<small>Con sonido</small></button>
 </div>
+<button id="abre">Probar regalos</button>
 <div id="panel"></div>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/"}}</script>
 <script type="module" src="juego.js"></script>
