@@ -16,39 +16,37 @@ body{display:flex;justify-content:center;gap:20px}
 </style></head><body>
 <div id="escena"><canvas id="c"></canvas>
 <style>
-#arriba{top:9.5cqh;left:4cqw;right:4cqw;display:flex;justify-content:space-between;align-items:flex-start;gap:2cqw}
-#reloj{font-size:11cqw;line-height:1;font-variant-numeric:tabular-nums}#reloj small{display:block;font-size:3.1cqw;color:var(--sol)}
-#altura{text-align:right;font-size:8cqw;line-height:1}#altura small{display:none;font-size:3.1cqw;color:var(--sol)}#alt{display:none}#altura.v small,#altura.v #alt{display:block}#altura.v #marca{display:none}#marca{font-size:5.6cqw}#marca b{font-weight:400}#record{font-size:3.5cqw;margin-top:.8cqw}
+#arriba{top:9.5cqh;left:4cqw;right:4cqw;border-radius:5cqw;overflow:hidden;box-shadow:0 .9cqw 0 rgba(27,20,48,.35);text-shadow:none}
+#marca{display:grid;grid-template-columns:1fr auto 1fr;align-items:stretch;height:15cqw}
+.eq{display:flex;align-items:center;justify-content:space-between;padding:0 4cqw;font-size:5.4cqw}.eq b{font-weight:400;font-size:10cqw;line-height:1}
+#marca.v .eq{justify-content:center;padding:0 2cqw}#marca.v b{display:none}.t0{background:#f0283c}.t1{background:#1f6dff}
+#rt{background:#fff;color:var(--tinta);display:grid;place-content:center;min-width:29cqw;padding:0 3cqw;font-size:8.4cqw;line-height:1;font-variant-numeric:tabular-nums;white-space:nowrap}
+#barra{position:relative;height:7.4cqw;background:#5c98ff;font-size:4.3cqw;line-height:7.4cqw}#tira{position:absolute;inset:0 auto 0 0;width:50%;background:#ff6470;border-right:.8cqw solid #fff;transition:width .5s}#tq0,#tq1{position:absolute;top:0}#tq0{left:4cqw}#tq1{right:4cqw}
 </style>
-<div class="h" id="arriba"><div id="reloj"><small id="rl">Despegue en</small><span id="rt">10:00</span></div><div id="altura"><small id="alt0">Altura</small><span id="alt">0 m</span><div id="marca"></div><div id="record">Récord: —</div></div></div>
+<div class="h" id="arriba"><div id="marca"><div class="eq t0"><span>Rojo</span><b id="g0">0</b></div><div id="rt">10:00</div><div class="eq t1"><b id="g1">0</b><span>Azul</span></div></div><div id="barra"><div id="tira"></div><span id="tq0">0 m</span><span id="tq1">0 m</span></div></div>
 <style>
-.tanque{top:33cqh;width:8.5cqw;height:24cqh;border:1cqw solid var(--papel);border-radius:5.5cqw;background:rgba(27,20,48,.55);overflow:hidden;box-shadow:0 .6cqw 0 var(--tinta)}
-.t0{left:4cqw}.t1{right:4cqw}.nivel{position:absolute;left:0;right:0;bottom:0;height:0;background:linear-gradient(#ff8a6a,#ff2a40);transition:height .25s}.t1 .nivel{background:linear-gradient(#6ad0ff,#1f74f0)}
-.nivel::before{content:"";position:absolute;left:-20%;right:-20%;top:-1.6cqw;height:3.2cqw;border-radius:50%;background:#ffc8b8}.t1 .nivel::before{background:#c8ecff}
-.tq{top:58cqh;font-size:4.2cqw;line-height:1.05}.tq small{display:block;font-size:3.3cqw}.tq.t0{left:3cqw}.tq.t1{right:3cqw;text-align:right}.tq.t0 small{color:#ff9a90}.tq.t1 small{color:#9ad0ff}
-#misterios{left:3cqw;right:3cqw;top:17.6cqh;display:grid;grid-template-columns:repeat(6,1fr);gap:1.2cqw;transition:opacity .4s}
-.m{background:rgba(27,20,48,.72);border-radius:2.4cqw;font-size:2.5cqw;line-height:1.1;text-shadow:none;text-align:center;overflow:hidden;transition:background .3s,transform .3s}
-.m b{display:grid;place-content:center;background:var(--papel)}.m img{width:8.6cqw;height:8.6cqw;object-fit:contain;display:block}.m small{display:block;color:#d8cff5;font-size:2.15cqw}
-.m span{display:block;padding:.6cqw .4cqw .9cqw}.m i{display:block;font-style:normal;color:var(--sol);font-size:3.8cqw;line-height:1;letter-spacing:.5cqw}.bajo{opacity:.1!important}.m.on{background:var(--rojo);transform:scale(1.06)}
+#misterios{left:0;right:0;top:24cqh;display:flex;justify-content:center;gap:2.6cqw;transition:opacity .4s}
+.m{position:relative;width:11.4cqw;height:11.4cqw;border-radius:50%;background:#fff;display:grid;place-content:center;box-shadow:0 .7cqw 0 rgba(27,20,48,.25);transition:transform .3s,background .3s}.m img{width:8cqw;height:8cqw;object-fit:contain;display:block}
+.m i{position:absolute;right:-1cqw;top:-1cqw;width:5cqw;height:5cqw;border-radius:50%;background:var(--sol);color:var(--tinta);font-style:normal;font-size:4cqw;line-height:5cqw;text-align:center;text-shadow:none}
+.bajo{opacity:0!important}.m.on{background:var(--sol);transform:scale(1.18)}
 </style>
-<div class="h tanque t0"><div class="nivel" id="nivel0"></div></div><div class="h tanque t1"><div class="nivel" id="nivel1"></div></div>
-<div class="h tq t0"><small>Rojo</small><span id="tq0">0 m</span></div><div class="h tq t1"><small>Azul</small><span id="tq1">0 m</span></div>
 <div class="h" id="misterios"></div>
 <style>
 #aviso{left:4cqw;right:4cqw;top:36cqh;text-align:center;opacity:0;transform:scale(.6);transition:opacity .2s,transform .25s cubic-bezier(.2,1.8,.4,1);pointer-events:none}
 #aviso.v{opacity:1;transform:none}#av1{font-size:6.4cqw;color:var(--sol);line-height:1.1;overflow-wrap:anywhere}#av2{font-size:11cqw;line-height:1}
 #gran{inset:0;display:grid;place-content:center;text-align:center;font-size:40cqw;line-height:1;padding-bottom:20cqh;pointer-events:none}
-#fin{left:6cqw;right:6cqw;top:18.5cqh;background:var(--papel);color:var(--tinta);text-shadow:none;border-radius:5cqw;padding:4cqw;text-align:center;box-shadow:0 1.6cqw 0 var(--tinta);display:none}
-#fin h1{font-weight:400;font-size:6.5cqw;margin:0;line-height:1.1}#fin p{margin:0;font-size:13cqw;line-height:1.1;color:var(--rojo)}#f3{font-size:3.9cqw;line-height:1.35;overflow-wrap:anywhere}
+#fin{left:6cqw;right:6cqw;top:24cqh;background:var(--papel);color:var(--tinta);text-shadow:none;border-radius:5cqw;padding:4cqw;text-align:center;box-shadow:0 1.6cqw 0 var(--tinta);display:none}
+#fin h1{font-weight:400;font-size:6.5cqw;margin:0;line-height:1.1}#fin p{margin:0;font-size:13cqw;line-height:1.1;color:var(--rojo)}#f3{font-size:5cqw;line-height:1.35;overflow-wrap:anywhere}
 #pieza{left:0;right:0;top:69cqh;text-align:center;font-size:3.9cqw;opacity:0;transition:opacity .3s}#pieza.v{opacity:1}
-#gratis{left:4cqw;right:4cqw;top:28.6cqh;text-align:center;font-size:3.4cqw;line-height:1.2}
-#repe{position:relative;margin:2cqw auto 0;width:46cqw}#repe #rc{position:static;width:100%;height:auto;aspect-ratio:1;border-radius:3cqw;border:1cqw solid var(--tinta);display:block}#repe span{position:absolute;left:2cqw;top:2cqw;background:var(--rojo);color:#fff;border-radius:1.5cqw;padding:.3cqw 1.8cqw;font-size:3cqw}
+#gratis{left:0;right:0;top:31.6cqh;text-align:center;font-size:6.2cqw;line-height:1.15;opacity:0;transition:opacity .3s}#gratis.v{opacity:1}#gratis b{font-weight:400;border-radius:2cqw;padding:0 2cqw;text-shadow:none}.ro{background:#f0283c}.az{background:#1f6dff}
+#fin.w0{background:#f0283c;color:#fff}#fin.w1{background:#1f6dff;color:#fff}#fin.h p{color:inherit}#f4{font-size:3.8cqw;margin-top:2cqw;overflow-wrap:anywhere}
+#repe{position:relative;margin:2.5cqw auto 0;width:52cqw}#repe #rc{position:static;width:100%;height:auto;aspect-ratio:1;border-radius:3cqw;border:1cqw solid #fff;display:block}#repe span{position:absolute;left:2cqw;top:2cqw;background:var(--rojo);color:#fff;border-radius:1.5cqw;padding:.3cqw 1.8cqw;font-size:3cqw}
 </style>
-<div class="h" id="gratis">Comenta ROJO o AZUL y elige equipo<br>Gratis: toca la pantalla y llenas su depósito</div>
-<style>#destello{position:absolute;inset:0;opacity:0;pointer-events:none}#hito{left:3cqw;right:3cqw;top:18cqh;text-align:center;opacity:0;pointer-events:none}#hito.v{animation:hi 3.4s both}#h1{font-size:5cqw;color:var(--sol);line-height:1.1}#h2{font-size:6.3cqw;line-height:1.05}@keyframes hi{0%{opacity:0;transform:scale(.5)}9%{opacity:1;transform:scale(1.08)}14%,85%{opacity:1;transform:none}100%{opacity:0}}</style>
-<div id="destello"></div><div class="h" id="hito"><div id="h1"></div><div id="h2"></div></div><div class="h" id="pieza"></div><div class="h" id="gran"></div>
+<div class="h" id="gratis"></div>
+<style>#destello{position:absolute;inset:0;opacity:0;pointer-events:none}#hito{left:3cqw;right:3cqw;top:24.5cqh;text-align:center;opacity:0;pointer-events:none}#hito.v{animation:hi 3.4s both}#h1{font-size:5cqw;color:var(--sol);line-height:1.1}#h2{font-size:6.3cqw;line-height:1.05}@keyframes hi{0%{opacity:0;transform:scale(.5)}9%{opacity:1;transform:scale(1.08)}14%,85%{opacity:1;transform:none}100%{opacity:0}}</style>
+<div id="destello"></div><div class="h" id="hito"><div id="h2"></div></div><div class="h" id="pieza"></div><div class="h" id="gran"></div>
 <div class="h" id="aviso"><div id="av1"></div><div id="av2"></div></div>
-<div class="h" id="fin"><h1 id="f1"></h1><p id="f2"></p><div id="f3"></div><div id="repe"><canvas id="rc" width="256" height="256"></canvas><span>Repetición</span></div></div>
+<div class="h" id="fin"><h1 id="f1"></h1><p id="f2"></p><div id="f3"></div><div id="repe"><canvas id="rc" width="256" height="256"></canvas><span>Repetición</span></div><div id="f4"></div></div>
 <style>
 #inicio{position:absolute;inset:0;border:0;background:rgba(21,16,38,.55);color:#fff;font:inherit;font-size:9cqw;line-height:1.1;cursor:pointer}#inicio small{display:block;font-size:4cqw;color:var(--sol);margin-top:2cqw}
 #abre{position:fixed;z-index:2;right:3cqw;bottom:2.5cqh;height:44px;padding:0 16px;border:0;border-radius:22px;background:var(--sol);color:var(--tinta);font:inherit}
