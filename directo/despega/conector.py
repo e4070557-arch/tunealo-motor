@@ -99,7 +99,7 @@ async def tiktok(usuario):
         try: await c.connect()
         except Exception as x:
             n = type(x).__name__
-            t = {"UserOfflineError": "Esperando a que empieces el directo", "UserNotFoundError": "No encuentro ese usuario: borra usuario.txt y abre EMPEZAR otra vez", "SignatureRateLimitError": "Demasiados intentos seguidos: espero un poco"}.get(n, f"No he podido conectar ({n})")
+            t = {"UserOfflineError": "Esperando a que empieces el directo", "UserNotFoundError": f"Esperando tu directo. TikTok aún no ve ninguno de @{usuario} (pasa si es el primero). Si no es tu usuario, borra usuario.txt", "SignatureRateLimitError": "Demasiados intentos seguidos: espero un poco"}.get(n, f"No he podido conectar ({n})")
             manda({"tipo": "estado", "texto": t + ". Lo intento otra vez en 30 segundos"})
         await asyncio.sleep(30)
 
