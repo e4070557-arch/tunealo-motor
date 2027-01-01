@@ -26,10 +26,10 @@ body{display:flex;justify-content:center;gap:20px}
 #nivel{position:absolute;left:0;right:0;bottom:0;height:0;background:linear-gradient(#ffb02a,#ff3b4e);transition:height .25s}
 #nivel::before{content:"";position:absolute;left:-20%;right:-20%;top:-1.6cqw;height:3.2cqw;border-radius:50%;background:#ffd98a}
 #tq{left:1cqw;top:55cqh;width:16cqw;text-align:center;font-size:3cqw;line-height:1.1}
-#misterios{right:3cqw;top:24cqh;width:30cqw;display:grid;gap:.9cqw}
-.m{display:grid;grid-template-columns:9.4cqw 1fr;align-items:center;background:rgba(27,20,48,.72);border-radius:2.4cqw;font-size:2.75cqw;line-height:1.1;text-shadow:none;min-height:7.2cqw;overflow:hidden;transition:background .3s,transform .3s}
-.m b{align-self:stretch;display:grid;place-content:center;text-align:center;background:var(--sol);color:var(--tinta);font-weight:400;font-size:3.8cqw;line-height:.92}.m b small{font-size:2cqw}
-.m span{padding:.6cqw 1.6cqw}.m i{font-style:normal;color:var(--sol);font-size:4.4cqw;letter-spacing:.6cqw}.bajo{opacity:.1!important}#misterios{transition:opacity .4s}.m.on{background:var(--rojo);transform:scale(1.06)}
+#misterios{right:3cqw;top:24cqh;width:32cqw;display:grid;gap:.8cqw}
+.m{display:grid;grid-template-columns:9.4cqw 1fr;align-items:center;background:rgba(27,20,48,.72);border-radius:2.4cqw;font-size:2.75cqw;line-height:1.1;text-shadow:none;min-height:8.8cqw;overflow:hidden;transition:background .3s,transform .3s}
+.m b{align-self:stretch;display:grid;place-content:center;background:var(--papel)}.m img{width:8.4cqw;height:8.4cqw;object-fit:contain;display:block}.m small{display:block;color:#d8cff5;font-size:2.35cqw}
+.m span{padding:.6cqw 1.6cqw}.m i{font-style:normal;color:var(--sol);font-size:4cqw;line-height:1;letter-spacing:.5cqw}.bajo{opacity:.1!important}#misterios{transition:opacity .4s}.m.on{background:var(--rojo);transform:scale(1.06)}
 </style>
 <div class="h" id="tanque"><div id="nivel"></div></div><div class="h" id="tq">Depósito 1<br><span id="pc">0 %</span></div>
 <div class="h" id="misterios"></div>
@@ -43,7 +43,8 @@ body{display:flex;justify-content:center;gap:20px}
 #gratis{left:4cqw;right:4cqw;top:18.6cqh;text-align:center;font-size:3.2cqw;line-height:1.2}
 </style>
 <div class="h" id="gratis">Gratis: toca la pantalla para llenar · comenta y entras en la grada<br>escribe un color y pintas el cohete</div>
-<div class="h" id="pieza"></div><div class="h" id="gran"></div>
+<style>#destello{position:absolute;inset:0;opacity:0;pointer-events:none}#hito{left:3cqw;right:3cqw;top:18cqh;text-align:center;opacity:0;pointer-events:none}#hito.v{animation:hi 3.4s both}#h1{font-size:5cqw;color:var(--sol);line-height:1.1}#h2{font-size:6.3cqw;line-height:1.05}@keyframes hi{0%{opacity:0;transform:scale(.5)}9%{opacity:1;transform:scale(1.08)}14%,85%{opacity:1;transform:none}100%{opacity:0}}</style>
+<div id="destello"></div><div class="h" id="hito"><div id="h1"></div><div id="h2"></div></div><div class="h" id="pieza"></div><div class="h" id="gran"></div>
 <div class="h" id="aviso"><div id="av1"></div><div id="av2"></div></div>
 <div class="h" id="fin"><h1 id="f1"></h1><p id="f2"></p><div id="f3"></div></div>
 <style>

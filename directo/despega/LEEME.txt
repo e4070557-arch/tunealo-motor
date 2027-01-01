@@ -12,6 +12,7 @@ Teclas:  H mandos  ·  L lanzar ya  ·  P pausa
 Cada cuánto despega: 10 minutos. Para cambiarlo, abre http://localhost:8777/?min=5
 Para probar sin directo: http://localhost:8777/?prueba=1
 
+- Al conectar, el juego coge de tu directo la imagen y el nombre de cada regalo. Si no puede, usa sus dibujos.
 - No minimices ni tapes del todo la ventana del juego: se pararía.
 - Solo lee tu directo con una librería no oficial (TikTokLive). No pide tu contraseña.
 - Quédate comentando: TikTok puede quitar los regalos a los directos sin nadie.
