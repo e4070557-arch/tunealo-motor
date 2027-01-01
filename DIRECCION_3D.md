@@ -123,6 +123,9 @@ Ejemplo completo: `cohete/episodes/ep01/shots.js`. Chapas: `hud:['DESPEGA',['CAP
 - Desde el cap. 5 (`cohete/episodes/ep05/shots.js`): `arruga(par)` (botella de hoy que se abolla, `.k(0-1)`), `cuerda()`/`ata()` (cohete atado a cuatro estacas), `motor()`,
   tarros de votos, interior de la botella con gente asomada, mano que tapa la cámara y lona. `flame()` se queda encendido al cambiar de plano: apágalo en la función que limpia el escenario.
 - Para enseñar PVC, cartón o cualquier material hay que quitar la pintura: `[...spec.rocket.after,{color:null},spec.options.A_patch]`; con `color` los dos tubos salen rojos iguales.
+- Desde la tendencia 4 (`tendencias/t04/shots.js`): `peg()` (muñeco de madera torneada con cara, brazos y pose), `rey()`, `soldado()` (`.paso(f)`), `casa()` (`.luz`, `.puerta`), `castillo()`, plaza (`tarde`/`dia`/`noche`), cine,
+  planetas que se parten, pueblo submarino, ciudad retrofuturista, torre con telescopio, salón del trono, casas de cartón con puntales y claqueta. Con `doblar()`, los textos propios van con `tx()` y los de `label()` se repiten en `textos`.
+- **Tampoco lances `render` con la voz a medias** (1-1: la inglesa se quedó parada 20 min): genera las dos voces primero.
 - No lances `stills` mientras se genera la voz JOVEN: juntos agotan la memoria (8 GB) y la voz se queda parada. Si pasa, corta `voice` y repite la orden: sigue donde estaba.
 
 - Desde el cap. 6 (`cohete/episodes/ep06/shots.js`): `bolsa()`/`conBolsa(cohete)` (la bolsita naranja de la abuela, `.abre(0-1)`), `para()` (paracaídas), `camara()` (`.led`), `tiende(t,golpe)`

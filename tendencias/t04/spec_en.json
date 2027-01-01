@@ -1,0 +1,203 @@
+{
+ "format": "tendencia",
+ "episode": 4,
+ "output_name": "TREND_04_en.mp4",
+ "voice": "JOVEN",
+ "kokoro_lang": "en-us",
+ "title": "THEORY",
+ "topic": "Vengadores: Doomsday: el país de Doom sin un solo vecino",
+ "sources": [
+  "https://www.yahoo.com/entertainment/movies/articles/marvel-fans-noticed-really-weird-184511764.html",
+  "https://gamersextra.com/news/avengers-doomsday-fans-are-questioning-where-all-the-civilians-went/",
+  "https://en.3dmgame.com/news/14072",
+  "https://geektyrant.com/news/marvel-fans-have-spotted-a-bizarre-problem-with-avengers-doomsday-thats-hard-to-unsee",
+  "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-directors-address-latverian-183000528.html",
+  "https://www.dexerto.com/tv-movies/russo-brothers-confirm-secret-wars-will-reveal-more-of-doctor-dooms-backstory-3439564/"
+ ],
+ "phrases": [
+  "He rules a whole country… and nobody's there.",
+  "It's in Avengers: Doomsday, which is in theaters right now.",
+  "Doctor Doom rules Latveria, a made-up country somewhere in Europe.",
+  "But only he seems to live there… with his army.",
+  "Not a single neighbor. So where is everybody?",
+  "And it's not just there.",
+  "In the destroyed worlds, the X-Men's one and another Spider-Man's, you see no regular people either.",
+  "Did they run out of extras? Well, Namor's underwater town and the Fantastic Four's world do have people.",
+  "Some fans defend it: those worlds were already damaged, so people would be hiding.",
+  "Others call it a mistake: he's a tyrant… with nobody to boss around.",
+  "And then there's the creepiest idea: that it's empty on purpose.",
+  "The directors promise more about Doom in Secret Wars: maybe this too.",
+  "So what do you think? Is it a MISTAKE… or ON PURPOSE?",
+  "Tell me in the comments, and if you watch it again, look for one neighbor."
+ ],
+ "scenes": [
+  {
+   "type": "3d",
+   "at": 0,
+   "bg": "plaza de un reino de juguete, tarde",
+   "cam": "grúa baja sobre sillas vacías",
+   "que": "un rey saluda desde la tarima a una plaza sin nadie"
+  },
+  {
+   "type": "3d",
+   "at": 1,
+   "bg": "cine",
+   "cam": "desde la butaca de atrás",
+   "que": "espectadores de madera y el título en la pantalla"
+  },
+  {
+   "type": "3d",
+   "at": 2,
+   "bg": "plató",
+   "cam": "giro alrededor",
+   "que": "el reino entero en miniatura con su banderín"
+  },
+  {
+   "type": "3d",
+   "at": 3,
+   "bg": "calle del reino, día",
+   "cam": "seguimiento a ras de suelo",
+   "que": "el rey pasea solo"
+  },
+  {
+   "type": "3d",
+   "at": 3,
+   "bg": "calle del reino, día",
+   "cam": "contrapicado",
+   "que": "desfila el ejército de hojalata"
+  },
+  {
+   "type": "3d",
+   "at": 4,
+   "bg": "portal de una casa",
+   "cam": "lateral",
+   "que": "llama a una puerta y dentro no hay nadie"
+  },
+  {
+   "type": "3d",
+   "at": 4,
+   "bg": "reino",
+   "cam": "cenital",
+   "que": "calles vacías"
+  },
+  {
+   "type": "3d",
+   "at": 5,
+   "bg": "torre del castillo, noche",
+   "cam": "plano medio",
+   "que": "el rey mira por un telescopio"
+  },
+  {
+   "type": "3d",
+   "at": 6,
+   "bg": "espacio",
+   "cam": "acercamiento",
+   "que": "primer planeta partido"
+  },
+  {
+   "type": "3d",
+   "at": 6,
+   "bg": "espacio",
+   "cam": "barrido",
+   "que": "segundo planeta partido"
+  },
+  {
+   "type": "3d",
+   "at": 6,
+   "bg": "superficie del planeta",
+   "cam": "ras de suelo",
+   "que": "casas vacías y una puerta que golpea"
+  },
+  {
+   "type": "3d",
+   "at": 7,
+   "bg": "plató",
+   "cam": "frontal",
+   "que": "cola de casting sin nadie"
+  },
+  {
+   "type": "3d",
+   "at": 7,
+   "bg": "pueblo submarino",
+   "cam": "travelling",
+   "que": "vecinos entre burbujas"
+  },
+  {
+   "type": "3d",
+   "at": 7,
+   "bg": "ciudad retrofuturista",
+   "cam": "grúa",
+   "que": "vecinos saludan"
+  },
+  {
+   "type": "3d",
+   "at": 8,
+   "bg": "plató",
+   "cam": "plano medio",
+   "que": "una fan defiende la película con un paraguas"
+  },
+  {
+   "type": "3d",
+   "at": 8,
+   "bg": "plaza, día",
+   "cam": "detalle de barriles",
+   "que": "ojos que se asoman de los barriles"
+  },
+  {
+   "type": "3d",
+   "at": 9,
+   "bg": "plató",
+   "cam": "plano medio",
+   "que": "otro fan marca el fallo"
+  },
+  {
+   "type": "3d",
+   "at": 9,
+   "bg": "salón del trono",
+   "cam": "general",
+   "que": "el rey da órdenes a bancos vacíos"
+  },
+  {
+   "type": "3d",
+   "at": 10,
+   "bg": "plaza, noche",
+   "cam": "la cámara rodea las casas",
+   "que": "las casas son decorados planos"
+  },
+  {
+   "type": "3d",
+   "at": 11,
+   "bg": "rodaje",
+   "cam": "acercamiento",
+   "que": "dos sillas de dirección vacías y una claqueta"
+  },
+  {
+   "type": "3d",
+   "at": 12,
+   "bg": "plató A/B",
+   "cam": "primer plano A",
+   "que": "un hueco con forma de vecino"
+  },
+  {
+   "type": "3d",
+   "at": 12,
+   "bg": "plató A/B",
+   "cam": "primer plano B",
+   "que": "el rey y su decorado"
+  },
+  {
+   "type": "3d",
+   "at": 13,
+   "bg": "plató A/B",
+   "cam": "general",
+   "que": "las dos tarjetas"
+  },
+  {
+   "type": "3d",
+   "at": 13,
+   "bg": "plaza, tarde",
+   "cam": "lupa",
+   "que": "alguien se asoma a una ventana"
+  }
+ ]
+}

@@ -71,6 +71,21 @@
     "https://www.slashfilm.com/2065657/stranger-things-series-finale-eleven-ending-explained-showrunners/",
     "https://www.sensacine.com/noticias/series/noticia-1000183308/"
    ]
+  },
+  {
+   "date": "2027-01-01",
+   "tema": "Vengadores: Doomsday",
+   "angulo": "Latveria sin un solo vecino a la vista: ¿FALLO o APOSTA?",
+   "video": "tendencias/t04",
+   "comprobado": "2027-01-01, páginas abiertas. En 3 fuentes (Total Film vía Yahoo, GamersExtra, 3DMGame): en Latveria solo se ven Doom y su ejército; sin civiles los mundos destruidos (X-Men y el otro Spider-Man); sí hay gente en Talokan y en el mundo de los 4 Fantásticos. Defensa de fans: mundos ya dañados, gente escondida. Crítica: se le llama dictador sin enseñar a quién oprime (GamersExtra). Los directores no lo han explicado; Anthony Russo dice que la historia de Doom se contará más en Secret Wars (EW, Dexerto, Comic Basics). «Aposta» es pregunta nuestra, no teoría con autor.",
+   "fuentes": [
+    "https://www.yahoo.com/entertainment/movies/articles/marvel-fans-noticed-really-weird-184511764.html",
+    "https://gamersextra.com/news/avengers-doomsday-fans-are-questioning-where-all-the-civilians-went/",
+    "https://en.3dmgame.com/news/14072",
+    "https://geektyrant.com/news/marvel-fans-have-spotted-a-bizarre-problem-with-avengers-doomsday-thats-hard-to-unsee",
+    "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-directors-address-latverian-183000528.html",
+    "https://www.dexerto.com/tv-movies/russo-brothers-confirm-secret-wars-will-reveal-more-of-doctor-dooms-backstory-3439564/"
+   ]
   }
  ],
  "ya_hechos": [
@@ -80,22 +95,7 @@
   "la receta de Ant-Man era un mensaje en clave",
   "GTA 6: quién es el hombre que planea (Gliding Man)",
   "Solo en casa: el billete de Kevin en la basura (accidente o aposta)",
-  "Stranger Things: la pista de los altavoces (¿sigue viva Once?)"
- ],
- "preparado": {
-  "para": "2027-01-01",
-  "tema": "Vengadores: Doomsday, el país sin habitantes",
-  "angulo": "Doom es el rey de Latveria, pero en la película no se ve ni un solo vecino: solo él y su ejército. ¿FALLO o APOSTA?",
-  "comprobado": "2026-12-31, páginas abiertas. HECHO en 2 o más fuentes (Yahoo/Total Film, GeekTyrant, 3DM): en Latveria solo salen Doom y su ejército; los mundos destruidos de los X-Men y del otro Spider-Man, sin civiles. EXCEPCIONES que hay que decir: sí sale gente en el pueblo submarino de Namor y en el universo de los 4 Fantásticos. Bam Smack Pow: en un piso se habla de evacuar a la gente, pero no se la ve. Defensa de algunos fans: la gente estaría huyendo o escondida.",
-  "cuidado": "No digas «nadie en toda la película» (hay excepciones, y Vandal cita público en la arena del mundo final) ni «primera vez en Marvel» (discutido). Ni los directores ni Marvel lo han explicado en lo que se ha leído. Ninguna fuente dice que sea una pista: plantéalo como pregunta, no como «teoría de fans» con autor. SPOILERS.",
-  "descartado": "Mística es una bruja disfrazada: hay titulares que dicen que Marvel ya ha confirmado su destino.",
-  "antes_de_guion": "Comprueba que el usuario no haya subido otra de Marvel desde el 25-12 y si los directores han dicho algo nuevo.",
-  "fuentes": [
-   "https://www.yahoo.com/entertainment/movies/articles/marvel-fans-noticed-really-weird-184511764.html",
-   "https://geektyrant.com/news/marvel-fans-have-spotted-a-bizarre-problem-with-avengers-doomsday-thats-hard-to-unsee",
-   "https://bamsmackpow.com/where-all-civilians-avengers-doomsday-why-cant-we-see-them",
-   "https://en.3dmgame.com/news/14072",
-   "https://vandal.elespanol.com/random/todos-los-secretos-referencias-guinos-y-teorias-de-vengadores-doomsday-el-principio-del-fin-del-ucm-y-una-nueva-era-marvel/45379.amp.html"
-  ]
- }
+  "Stranger Things: la pista de los altavoces (¿sigue viva Once?)",
+  "Doomsday: Latveria sin un solo vecino (fallo o aposta)"
+ ]
 }

@@ -6,7 +6,7 @@
   "verdadmentira": 6,
   "qc": 10,
   "divulgacion": 3,
-  "tendencia": 3
+  "tendencia": 4
  },
  "history": [
   {
@@ -2923,6 +2923,51 @@
     "duration": 63.33
    },
    "notes": "Especial Nochevieja, a las 20:00 por la parrilla (hueco de las 21:00). ARENA reloj, 2 agujas, meta 400, neon. Solo TikTok TuDecides: sin YouTube ni inglés."
+  },
+  {
+   "date": "2027-01-01",
+   "slot": "21:00",
+   "format": "tendencia",
+   "folder": "tendencias/t04",
+   "nn": 4,
+   "titles": {
+    "es": "Vengadores: Doomsday: el país donde no vive nadie 👀 (spoilers) #shorts",
+    "en": "Avengers: Doomsday: the country where nobody lives 👀 (spoilers) #shorts"
+   },
+   "urls": {
+    "es": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/tendencias/TENDENCIA_04_es.mp4",
+    "en": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/tendencias/TREND_04_en.mp4"
+   },
+   "buffer_ids": [
+    "6b3765721ce30ac4b7eb31da"
+   ],
+   "buffer_due": {
+    "tiktok_es": "21:00"
+   },
+   "details": {
+    "topic": "Vengadores: Doomsday: el país de Doom sin un solo vecino",
+    "sources": [
+     "https://www.yahoo.com/entertainment/movies/articles/marvel-fans-noticed-really-weird-184511764.html",
+     "https://gamersextra.com/news/avengers-doomsday-fans-are-questioning-where-all-the-civilians-went/",
+     "https://en.3dmgame.com/news/14072",
+     "https://geektyrant.com/news/marvel-fans-have-spotted-a-bizarre-problem-with-avengers-doomsday-thats-hard-to-unsee",
+     "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-directors-address-latverian-183000528.html",
+     "https://www.dexerto.com/tv-movies/russo-brothers-confirm-secret-wars-will-reveal-more-of-doctor-dooms-backstory-3439564/"
+    ],
+    "hook": "Manda en un país… y no hay nadie.",
+    "question": "FALLO / APOSTA",
+    "voice": "JOVEN",
+    "duration": {
+     "es": 66.66,
+     "en": 67.6
+    }
+   },
+   "a_mano": {
+    "youtube_es": "En Vengadores: Doomsday, el Doctor Doom manda en Latveria… y no se ve ni un solo vecino, solo su ejército. ¿Es un FALLO o está hecho APOSTA? Escríbelo en comentarios 👇\n\nSPOILERS. Debate de fans, nada confirmado.\nFuentes: Total Film, GamersExtra, 3DMGame y Dexerto.\n\n#doomsday #marvel #teorias #cine #shorts",
+    "youtube_en": "In Avengers: Doomsday, Doctor Doom rules Latveria… and you don't see a single neighbor, only his army. Is it a MISTAKE or ON PURPOSE? Tell me in the comments 👇\n\nSPOILERS. Fan debate, nothing confirmed.\nSources: Total Film, GamersExtra, 3DMGame and Dexerto.\n\n#doomsday #marvel #theory #movies #shorts",
+    "tiktok_en": "He rules a whole country… and you don't see a single neighbor 👀 Is it a MISTAKE or ON PURPOSE? Tell me 👇 SPOILERS for Avengers: Doomsday. Fan debate, nothing confirmed. Sources: Total Film, GamersExtra and Dexerto. #doomsday #marvel #theory #movies"
+   },
+   "notes": "YouTube ES y EN, y TikTok inglés, a mano: Buffer no publica Shorts en el plan gratis. La voz JOVEN no avanza si se renderiza a la vez (falta memoria): primero las dos voces y luego el render."
   },
   {
    "date": "2027-01-02",
