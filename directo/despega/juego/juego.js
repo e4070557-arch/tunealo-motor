@@ -24,7 +24,7 @@ const NOM={gallina:'Gallina copiloto',globos:'Racimo de globos',croquetas:'Croqu
 const cv=$('c'),R=new T.WebGLRenderer({canvas:cv,antialias:true});R.shadowMap.enabled=true;R.shadowMap.type=T.PCFShadowMap;R.toneMapping=T.NeutralToneMapping;R.toneMappingExposure=1.05;
 const S=new T.Scene(),cam=new T.PerspectiveCamera(44,9/16,.1,400);
 const P=piezas(S),{M,glow,RB,sph,sph8,cyl,cono,ico,add,caja,lienzo,CM,gente,gallina}=P;
-const sol=new T.DirectionalLight('#fff0d4',3);sol.position.set(-8,16,12);sol.castShadow=true;sol.shadow.mapSize.set(2048,2048);Object.assign(sol.shadow.camera,{left:-12,right:12,top:16,bottom:-6,near:1,far:60});sol.shadow.bias=-.0012;S.add(sol,sol.target);
+const sol=new T.DirectionalLight('#fff0d4',3);sol.position.set(-8,16,12);sol.castShadow=true;sol.shadow.mapSize.setScalar(U.has('movil')?1024:2048);Object.assign(sol.shadow.camera,{left:-12,right:12,top:16,bottom:-6,near:1,far:60});sol.shadow.bias=-.0012;S.add(sol,sol.target);
 const hemi=new T.HemisphereLight('#dcefff','#8a9a78',1.8);S.add(hemi);
 const fondoU={a:{value:new T.Color('#2f8cf0')},b:{value:new T.Color('#c4ecff')}};
 const domo=new T.Mesh(new T.SphereGeometry(180,24,16),new T.ShaderMaterial({side:T.BackSide,depthWrite:false,uniforms:fondoU,vertexShader:'varying vec3 p;void main(){p=position;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',fragmentShader:'varying vec3 p;uniform vec3 a,b;void main(){float k=clamp(normalize(p).y*1.6+.15,0.,1.);gl_FragColor=vec4(mix(b,a,k),1.);\n#include <colorspace_fragment>\n}'}));S.add(domo);
@@ -243,7 +243,7 @@ let fr=0,boc=null,bocT=6;const habla=()=>{let f=FR[fr++%FR.length];if(f[1].inclu
 
 // ---------- bucle ----------
 const c1=new T.Color(),c2=new T.Color();let camD=15,camX=0,ult=performance.now();
-const talla=()=>{const r=$('escena').getBoundingClientRect(),raiz=document.documentElement.style;raiz.setProperty('--cw',r.width/100+'px');raiz.setProperty('--ch',r.height/100+'px');const q=Math.min(devicePixelRatio||1,1080/Math.max(1,r.width),2);R.setPixelRatio(Math.max(q,1));R.setSize(r.width,r.height,false);cam.aspect=r.width/r.height;cam.updateProjectionMatrix()};new ResizeObserver(talla).observe($('escena'));
+let calidad=1.6;const talla=()=>{const r=$('escena').getBoundingClientRect(),raiz=document.documentElement.style;raiz.setProperty('--cw',r.width/100+'px');raiz.setProperty('--ch',r.height/100+'px');const q=Math.min(devicePixelRatio||1,1080/Math.max(1,r.width),2);R.setPixelRatio(U.has('movil')?Math.min(q,calidad):Math.max(q,1));R.setSize(r.width,r.height,false);cam.aspect=r.width/r.height;cam.fov=cam.aspect<.56?2*Math.atan(Math.tan(22*Math.PI/180)*.5625/cam.aspect)*180/Math.PI:44;cam.updateProjectionMatrix()};new ResizeObserver(talla).observe($('escena'));
 function tic(dt){if(lento>0){lento-=dt;dt*=.35}ahora+=dt;
  // tiempo
  if(!vuelo){G.t-=dt;if(G.t<=0&&!act)despega();else if(G.t<15&&cola.length&&!act&&G.t<1)despega()}
@@ -274,7 +274,7 @@ function tic(dt){if(lento>0){lento-=dt;dt*=.35}ahora+=dt;
  camX+=((ef?N[act.i].x0:0)-camX)*Math.min(1,dt*2.5);const gi=cu?1.15*Math.cos(Math.min(1,vuelo.t/5.2)*3.1416)*sm(0,.9,vuelo.t):vuelo&&vuelo.f=='sube'?-1.15*(1-sm(0,2.2,vuelo.t)):0;
  const a=gi+mix(.1*Math.sin(ahora*.17),.3*Math.sin(ahora*.45),sub),ly=y+mix(camD*.1,alt*.42,Math.max(sub,cu?.8:0))+Y0*.5+camD*.085*(1-sub)*(cu?.5:1),temb=tem*camD/14;cam.position.set(camX+Math.sin(a)*camD+temb*Math.sin(ahora*71),Math.max(.6,ly+camD*mix(cu?.3:.19,.02,sub)+temb*Math.cos(ahora*67)),Math.cos(a)*camD);cam.lookAt(camX,ly,0);
  if(!window.SINR){R.render(S,cam);captura()}}
-let pausa=false;const bucle=t=>{requestAnimationFrame(bucle);const dt=Math.min(.05,(t-ult)/1000);ult=t;if(!pausa)tic(dt)};
+let pausa=false,fps=[0,0];const bucle=t=>{requestAnimationFrame(bucle);if(U.has('movil')){if(!fps[1])fps[1]=t;fps[0]++;if(t-fps[1]>4000){const f=fps[0]/(t-fps[1])*1000;if(f<24&&f>1){if(calidad>.8){calidad-=.3;talla()}else if(R.shadowMap.enabled){R.shadowMap.enabled=false;S.traverse(o=>{if(o.material)[].concat(o.material).forEach(m=>m.needsUpdate=true)})}}fps=[0,t]}}const dt=Math.min(.05,(t-ult)/1000);ult=t;if(!pausa)tic(dt)};
 
 // ---------- mandos y conexión ----------
 const GENTE=['Lucía','Marcos','Sofi_23','Adri','Noa','Pablo.gm','Carla','Iker','Vera','Hugo','Alba','Dani'],azar=()=>{const n=uno(GENTE);return{nombre:n,id:n}};
@@ -286,10 +286,12 @@ let demo=false;setInterval(()=>{if(!demo||vuelo||pausa)return;const r=Math.rando
 const ancho=()=>innerWidth>900,verP=v=>{$('panel').classList.toggle(ancho()?'x':'v',ancho()?!v:v);$('abre').style.display=v?'none':'';$('abre').classList.toggle('s',!v)},cierraP=()=>{if(!ancho())verP(false)};
 $('abre').onclick=()=>verP(true);
 const empieza=()=>{arranca();$('inicio').remove()};$('inicio').onclick=empieza;
+// ?movil=1: juego a pantalla completa en el móvil, para emitirlo compartiendo pantalla. Más ligero y sin mandos.
+if(U.has('movil')){document.documentElement.classList.add('movil');for(const i of['panel','abre'])$(i).style.setProperty('display','none','important');$('inicio').onclick=()=>{document.documentElement.requestFullscreen?.({navigationUI:'hide'}).catch(()=>{});empieza()}}
 // ?directo=1: para la fuente «Enlace» de LIVE Studio. Empieza solo y sin mandos.
-if(U.has('directo')){for(const i of['panel','abre'])$(i).style.setProperty('display','none','important');empieza();setInterval(()=>{if(AC?.state=='suspended')AC.resume()},3000)}
-cv.onclick=()=>$('panel').classList.contains('v')?verP(false):suceso({tipo:'like',n:5,nombre:'Tú',id:'tu'});
+if(U.has('directo')&&!U.has('movil')){for(const i of['panel','abre'])$(i).style.setProperty('display','none','important');empieza();setInterval(()=>{if(AC?.state=='suspended')AC.resume()},3000)}
+cv.onclick=()=>U.has('movil')?document.fullscreenElement||document.documentElement.requestFullscreen?.({navigationUI:'hide'}).catch(()=>{}):$('panel').classList.contains('v')?verP(false):suceso({tipo:'like',n:5,nombre:'Tú',id:'tu'});
 addEventListener('keydown',e=>{const k=e.key.toLowerCase();if(k=='h'){const v=ancho()?!$('panel').classList.contains('x'):$('panel').classList.contains('v');verP(!v);$('abre').style.display='none'};if(k=='l'&&!vuelo)G.t=.01;if(k=='p')pausa=!pausa});
-if(['localhost','127.0.0.1'].includes(location.hostname)&&!U.has('prueba')){const es=new EventSource('/eventos');es.onmessage=m=>{const e=JSON.parse(m.data);if(e.tipo=='estado')$('estado').textContent=e.texto;else suceso(e)};es.onerror=()=>{$('estado').textContent='El programa de conexión se ha cerrado. Vuelve a abrir EMPEZAR.'}}else if(!U.get('min'))CFG.min=3;
+if(/^(localhost$|127\.|10\.|192\.168\.|172\.(1[6-9]|2\d|3[01])\.)/.test(location.hostname)&&!U.has('prueba')){const es=new EventSource('/eventos');es.onmessage=m=>{const e=JSON.parse(m.data);if(e.tipo=='estado')$('estado').textContent=e.texto;else suceso(e)};es.onerror=()=>{$('estado').textContent='El programa de conexión se ha cerrado. Vuelve a abrir EMPEZAR.'}}else if(!U.get('min'))CFG.min=3;
 await Promise.race([document.fonts.load('40px "Lilita One"'),new Promise(r=>setTimeout(r,2500))]);
 nueva();misterios();talla();window.JUEGO={N,suceso,tic,despega,get G(){return G},set pausa(v){pausa=v},act:()=>act,vuelo:()=>vuelo};requestAnimationFrame(bucle);

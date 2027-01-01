@@ -23,5 +23,5 @@ if not exist entorno\Scripts\python.exe (
   %PY% -m venv entorno
 )
 entorno\Scripts\python -c "import TikTokLive" >nul 2>&1 || entorno\Scripts\python -m pip install --disable-pip-version-check TikTokLive==7.0.1
-entorno\Scripts\python conector.py
+entorno\Scripts\python conector.py %1
 pause

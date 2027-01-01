@@ -10,6 +10,7 @@ html,body{margin:0;height:100%;background:#151026;color:#fff;font:16px/1.4 'Lili
 body{display:flex;justify-content:center;gap:20px}
 #escena{position:relative;height:100vh;height:100dvh;aspect-ratio:9/16;max-width:100vw;container-type:size;overflow:hidden;flex:none;background:#58b4ff}
 @media(max-aspect-ratio:9/16){#escena{width:100vw;height:auto}}
+.movil #escena{width:100vw!important;height:100vh!important;height:100dvh!important;aspect-ratio:auto!important;max-width:none}
 #escena canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
 .h{pointer-events:none;position:absolute;text-shadow:0 calc(.35*var(--cw)) 0 var(--tinta),0 0 calc(1*var(--cw)) rgba(27,20,48,.6)}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
