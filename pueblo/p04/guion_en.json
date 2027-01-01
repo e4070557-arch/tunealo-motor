@@ -1,0 +1,22 @@
+[
+["a1", "In this town, every time the video cuts, something changes.", 0.35],
+["a2", "And I'm the only one who notices.", 0.7],
+["b1", "My dad has amazing hair. Cut. Had.", 0.8],
+["b2", "This is Toby, my dog. Cut. This is Toby.", 0.8],
+["b3", "The mayor's speech had six cuts.", 0.35],
+["b4", "Nobody noticed a thing.", 0.6],
+["b5", "And Bob jumped. Cut. He's still up there. Since March.", 0.9],
+["c1", "But one day, the video cut, and my little sister turned into…", 0.6],
+["c2", "A cactus.", 1.0],
+["c3", "My mom says she eats better now.", 0.9],
+["d1", "So today, I have a plan: film without cutting.", 0.35],
+["d2", "If nobody cuts, nothing changes.", 0.3],
+["d3", "Look: seven seconds, and everything's the same.", 0.5],
+["d4", "It works!", 0.8],
+["d5", "But with no cuts, my sister stays a cactus.", 0.9],
+["e1", "Okay. One more cut. Just one. Three, two, one.", 0.5],
+["e2", "She's back!", 0.6],
+["e3", "Wait. Where's Mom?", 1.1],
+["e4", "Good thing nothing ever changes about me.", 0.6],
+["e5", "Cut.", 0.7]
+]

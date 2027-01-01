@@ -3010,6 +3010,26 @@
    "buffer_due": {
     "tiktok_es": "13:00"
    }
+  },
+  {
+   "date": "2027-01-04",
+   "slot": "13:00",
+   "format": "pueblo",
+   "folder": "pueblo/p04",
+   "nn": 4,
+   "titles": {
+    "es": "En este pueblo, cada vez que el vídeo corta, algo cambia",
+    "en": "In this town, every time the video cuts, something changes"
+   },
+   "urls": {
+    "es": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/pueblo/PUEBLO_04_es.mp4"
+   },
+   "buffer_ids": [
+    "6b37c91585d68a419c448ce5"
+   ],
+   "buffer_due": {
+    "tiktok_es": "13:00"
+   }
   }
  ]
 }

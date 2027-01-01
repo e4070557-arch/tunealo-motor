@@ -62,15 +62,34 @@
     "es": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/pueblo/PUEBLO_03_es.mp4",
     "en": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/pueblo/PUEBLO_03_en.mp4"
    }
+  },
+  {
+   "nn": "04",
+   "date": "2027-01-04",
+   "regla": "Cada vez que el vídeo corta, algo cambia, y solo lo nota el narrador",
+   "gags": [
+    "tijeras que parten la imagen",
+    "padre con pelazo y calvo",
+    "Toby, perro y vaca",
+    "discurso del alcalde con seis cortes: acaba en lavadora",
+    "Paco salta y sigue arriba desde marzo",
+    "hermana convertida en cactus",
+    "madre que da de comer al cactus",
+    "toma de 21 segundos sin cortes, con contador",
+    "vuelve la hermana y la madre es el cactus",
+    "el narrador cambia de ropa en cada corte y no se entera",
+    "bigote que enlaza el final con el principio"
+   ],
+   "comprobada": "vidIQ (1 búsqueda, hecha para «si giras el móvil, nos caemos») y 2 WebSearch propias el 1-1: ninguna con cortes.",
+   "buffer_id": "6b37c91585d68a419c448ce5",
+   "urls": {
+    "es": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/pueblo/PUEBLO_04_es.mp4"
+   }
   }
  ],
  "ideas": [
   {
    "regla": "La cámara es un vecino más y todos se pelean por salir en plano",
-   "comprobada": false
-  },
-  {
-   "regla": "Cada vez que hay un corte, algo ha cambiado de sitio y solo yo me doy cuenta",
    "comprobada": false
   },
   {
@@ -82,5 +101,8 @@
    "regla": "Todos se quedan congelados cuando alguien dice «espera»",
    "comprobada": false
   }
+ ],
+ "descartadas": [
+  "Si giras el móvil, nos caemos (gravedad según el teléfono): ya la hizo @insamcityy en Instagram el 22-12-2026"
  ]
 }
