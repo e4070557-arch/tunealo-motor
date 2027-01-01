@@ -3,6 +3,7 @@ import * as T from 'three';
 import {piezas} from './piezas.js';
 import escenas from './subida.js';
 import VOZ,{TROZO} from './voces.js';
+import crearLeo from './leo.js';
 const $=i=>document.getElementById(i),U=new URLSearchParams(location.search);
 const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),mix=(a,b,k)=>a+(b-a)*k,sm=(a,b,x)=>{x=cl((x-a)/(b-a));return x*x*(3-2*x)},az=(a,b)=>a+Math.random()*(b-a),uno=a=>a[Math.random()*a.length|0];
 const pop=u=>u<=0?0:u>=1?1:1+2.7*(u-1)**3+1.7*(u-1)**2;
@@ -121,23 +122,14 @@ const di=async(c,p=1)=>{dicho=ahora;const n=VOZ[c];if(!AC||!n)return;if(ahoraDic
 let paso=0;setInterval(()=>{if(!AC||document.hidden)return;const i=paso++,a=[45,45,41,43][(i>>4)%4],u=i%16;if(enDisco){if(u%4==0)nota(120,.16,{a:45,v:.4,w:'sine'});if(u%4==2)ruido(.06,{f:7000,v:.14});nota(440*2**((a-57+(u%2?12:0))/12),.12,{w:'sawtooth',v:.07});return}if(u%4==0)nota(440*2**((a-69)/12),.24,{v:.1});if([2,6,7,10,14].includes(u))nota(440*2**((a+[12,16,19,24][(u+(i>>4))%4]-57)/12),.16,{v:.032});if(u%8==4)ruido(.05,{f:5000,v:.04})},150);
 
 // ---------- Leo, el presentador ----------
-// Muñeco animado en su recuadro. La boca sale del volumen y del timbre de la voz en cada instante.
-const SP=new T.Scene(),camP=new T.PerspectiveCamera(30,1,.1,30);SP.background=new T.Color('#6a4fd8');SP.add(new T.HemisphereLight('#fff','#8a78d8',2.3));{const l=new T.DirectionalLight('#fff2dc',2.6);l.position.set(-3,4,6);SP.add(l)}
-const LEO=gente({p:'#e8b48c',cam:'#ffc42e',pan:'#2a2f48',pelo:'#33221a',tipo:'corto',det:c=>{caja(.12,.34,.1,'#fff',[-.14,.72,.27],c,.03);caja(.12,.34,.1,'#fff',[.14,.72,.27],c,.03)}});SP.add(LEO);
-{const h=LEO.o.cb,ng='#22203a';const t=add(new T.TorusGeometry(.56,.07,10,28,Math.PI),M(ng),[0,.5,-.02],h);t.castShadow=false;for(const q of[-1,1]){add(cyl,M(ng),[q*.52,.42,0],h,[.23,.18,.23],[0,0,1.57]);add(cyl,M('#ff5a7a'),[q*.62,.42,0],h,[.15,.06,.15],[0,0,1.57])}caja(.05,.05,.52,ng,[.5,.2,.24],h,.02,[.25,-.35,0]);add(sph8,M('#15131f'),[.36,.1,.52],h,[.1,.08,.08]);
- for(const [x,y,z,a] of[[0,2,-3,0],[-1.7,2.9,-3.4,.5],[1.8,2.7,-3.2,-.4]])add(new T.TorusGeometry(.5,.13,10,24),M(['#8a70f0','#5a40c4'][x?1:0]),[x,y,z],SP,[1,1,1],[0,a,0])}
-const LC={},caraLeo=(a,w,ojos)=>LC[`${a}${w}${ojos}`]??=new T.MeshPhongMaterial({transparent:true,shininess:5,polygonOffset:true,polygonOffsetFactor:-2,map:lienzo(256,256,x=>{const I='#1d1626';x.lineCap=x.lineJoin='round';x.strokeStyle=x.fillStyle=I;
- for(const q of[-1,1]){const X=128+q*46,g=ojos=='susto'?1.3:1;if(ojos=='cerrado'||ojos=='feliz'){x.lineWidth=10;x.beginPath();if(ojos=='feliz')x.arc(X,112,20,3.5,5.92);else{x.moveTo(X-18,104);x.lineTo(X+18,104)}x.stroke()}else{x.beginPath();x.ellipse(X,102,15*g,23*g,0,0,7);x.fill();x.fillStyle='#fff';x.beginPath();x.arc(X+5,93,6.5*g,0,7);x.fill();x.fillStyle=I}
-  const y=ojos=='susto'?42:ojos=='feliz'?58:62,d=ojos=='susto'?-8:3;x.lineWidth=12;x.beginPath();x.moveTo(128+q*68,y-d+4);x.lineTo(128+q*28,y+d);x.stroke()}
- if(!a){x.lineWidth=10;x.beginPath();x.arc(128,142,36,.45,2.7);x.stroke()}else{const h=[0,8,16,25,34][a],W=w?40-a*2:22+a*2;x.lineWidth=9;x.fillStyle='#7a1f34';x.beginPath();x.ellipse(128,172,W,h,0,0,7);x.fill();x.stroke();x.save();x.clip();x.fillStyle='#fff';x.fillRect(80,172-h-4,96,Math.min(11,h*.55)+4);if(a>2){x.fillStyle='#ff7f92';x.beginPath();x.ellipse(128,172+h*.75,W*.6,h*.5,0,0,7);x.fill()}x.restore()}})});
+// Busto aparte (leo.js). La boca sale del volumen y del timbre de la voz en cada instante.
+const LEO=crearLeo(U.has('movil'));
 const leo={b:0,w:1,an:null,d:null,gesto:0,sust:0,fel:0,pes:3},SUSTO=new Set(['volcan','gravedad','mano','e0','e3','e4','e9','fueraR','fueraA','final']),ALEGRE=new Set(['sale','ganaR','ganaA','record','e7','e11','e12','gigante','disco','ronda','hola']);
 const mueveLeo=dt=>{if(!leo.an&&vz){leo.an=AC.createAnalyser();leo.an.fftSize=1024;leo.an.smoothingTimeConstant=.2;vz.connect(leo.an);leo.d=new Float32Array(1024);leo.f=new Uint8Array(512)}
  let v=window.LEO_V??0;if(leo.an&&ahoraDice?.s){leo.an.getFloatTimeDomainData(leo.d);let q=0;for(const x of leo.d)q+=x*x;v=Math.sqrt(q/1024);leo.an.getByteFrequencyData(leo.f);let a=0,b=0;for(let i=4;i<20;i++)a+=leo.f[i];for(let i=28;i<75;i++)b+=leo.f[i];leo.w=b/47>a/16*.62?1:0}
- leo.b+=(Math.min(1,v*4.2)-leo.b)*Math.min(1,dt*28);const abre=leo.b<.07?0:leo.b<.24?1:leo.b<.45?2:leo.b<.7?3:4,hab=!!ahoraDice?.s||v>0,o=LEO.o,t=ahora;leo.sust-=dt;leo.fel-=dt;leo.pes-=dt;if(leo.pes<-.13)leo.pes=az(1.8,4.5);
- o.reset(t);o.cara.material=caraLeo(abre,leo.w,leo.sust>0?'susto':leo.fel>0&&(abre<2||leo.fel>1.6)?'feliz':leo.pes<0?'cerrado':'normal');
- o.cb.rotation.set(.05*Math.sin(t*1.9)+(hab?-.09*leo.b+.03*Math.sin(t*6.5):0),.16*Math.sin(t*.8)+(hab?.07*Math.sin(t*3.1):0),.05*Math.sin(t*1.3)+(hab?.05*Math.sin(t*4.3):0));o.cu.rotation.y=.1*Math.sin(t*.8);o.cu.position.y=1+.025*Math.sin(t*2)+.03*leo.b;
- const g=leo.gesto+=((hab?1:0)-leo.gesto)*Math.min(1,dt*6);if(leo.fel>1)o.br.forEach((b,i)=>b.rotation.set(0,0,(i?1:-1)*(2.55+.25*Math.sin(t*13+i))));else if(leo.sust>.6)o.br.forEach((b,i)=>b.rotation.set(-2.05,0,(i?-1:1)*.12));else{o.br[1].rotation.set(-1.5*g-.35*g*Math.sin(t*5.1),0,.35*g);o.br[0].rotation.set(-.9*g-.4*g*Math.sin(t*3.7+1),0,-.25*g)}};
-const pintaLeo=()=>{const c=$('leo'),x=c.getContext('2d'),z=Math.min(160,cv.clientHeight);R.setScissorTest(true);R.setViewport(0,0,z,z);R.setScissor(0,0,z,z);const so=R.shadowMap.enabled;camP.position.set(0,2.5,4.15);camP.lookAt(0,2.3,0);R.shadowMap.autoUpdate=false;R.render(SP,camP);R.shadowMap.autoUpdate=so;const p=z*R.getPixelRatio();x.drawImage(cv,0,cv.height-p,p,p,0,0,c.width,c.height);R.setScissorTest(false);R.setViewport(0,0,cv.clientWidth,cv.clientHeight)};
+ leo.b+=(Math.min(1,v*4.2)-leo.b)*Math.min(1,dt*28);const hab=!!ahoraDice?.s||v>0,t=ahora;leo.sust-=dt;leo.fel-=dt;leo.pes-=dt;if(leo.pes<-.13)leo.pes=az(1.8,4.5);
+ LEO.mueve({t,dt,boca:leo.b<.05?0:leo.b,ancho:leo.w,habla:hab,susto:leo.sust>0?1:0,feliz:leo.fel>0&&leo.sust<=0?1:0,parpadeo:leo.pes<0})};
+const pintaLeo=()=>{const c=$('leo'),x=c.getContext('2d'),z=Math.min(200,cv.clientHeight,Math.ceil(c.width/R.getPixelRatio()));R.setScissorTest(true);R.setViewport(0,0,z,z);R.setScissor(0,0,z,z);const so=R.shadowMap.enabled;R.shadowMap.autoUpdate=false;R.render(LEO.scene,LEO.cam);R.shadowMap.autoUpdate=so;const p=z*R.getPixelRatio();x.drawImage(cv,0,cv.height-p,p,p,0,0,c.width,c.height);R.setScissorTest(false);R.setViewport(0,0,cv.clientWidth,cv.clientHeight)};
 
 // ---------- partida ----------
 let ahora=0,enDisco=false,vuelo=null,fin=null,G,cola=[],act=null,record=lee('record',{m:0,q:''}),preN=lee('preN',0),pre=null,colorT=-9;
