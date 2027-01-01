@@ -1,0 +1,41 @@
+{
+ "after_patches": [
+  {
+   "fins": "plastico"
+  },
+  {
+   "nose": "plastico"
+  },
+  {
+   "color": [
+    0.86,
+    0.18,
+    0.18
+   ]
+  },
+  {
+   "engine": "modelismo_s"
+  },
+  {
+   "body": "pvc"
+  },
+  {
+   "chute": true
+  },
+  {
+   "pad": "metal"
+  }
+ ],
+ "winner_letter": "B",
+ "votes": {
+  "A": 3,
+  "B": 5,
+  "letter": "B",
+  "by": "votes"
+ },
+ "options": [
+  "RAYAS",
+  "CUADROS"
+ ],
+ "test": null
+}

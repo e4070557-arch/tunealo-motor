@@ -67,7 +67,8 @@ def votes(lang, ep, path):
         user = strip(c.get("user", ""))
         if user in own:
             continue
-        raw = set(re.findall(r"[A-Z0-9]+", strip(c.get("text", ""))))
+        raw = set(re.findall(r"[A-Z0-9]+", re.sub(r"([A-Z])\1{2,}", r"\1", strip(c.get("text", "")))))
+        # «maderaaa» cuenta como «madera»
         # la palabra exacta o su plural/género; las de 3 letras o menos solo exactas («con» no es CONO)
         toks = {stem(t) for t in raw if len(t) > 3}
         hits = [L for L, ws in zip("AB", names) if any(w in raw or (len(w) > 3 and stem(w) in toks) for w in ws)]
