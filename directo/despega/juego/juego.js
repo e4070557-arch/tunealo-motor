@@ -286,6 +286,8 @@ let demo=false;setInterval(()=>{if(!demo||vuelo||pausa)return;const r=Math.rando
 const ancho=()=>innerWidth>900,verP=v=>{$('panel').classList.toggle(ancho()?'x':'v',ancho()?!v:v);$('abre').style.display=v?'none':'';$('abre').classList.toggle('s',!v)},cierraP=()=>{if(!ancho())verP(false)};
 $('abre').onclick=()=>verP(true);
 const empieza=()=>{arranca();$('inicio').remove()};$('inicio').onclick=empieza;
+// ?directo=1: para la fuente «Enlace» de LIVE Studio. Empieza solo y sin mandos.
+if(U.has('directo')){for(const i of['panel','abre'])$(i).style.setProperty('display','none','important');empieza();setInterval(()=>{if(AC?.state=='suspended')AC.resume()},3000)}
 cv.onclick=()=>$('panel').classList.contains('v')?verP(false):suceso({tipo:'like',n:5,nombre:'Tú',id:'tu'});
 addEventListener('keydown',e=>{const k=e.key.toLowerCase();if(k=='h'){const v=ancho()?!$('panel').classList.contains('x'):$('panel').classList.contains('v');verP(!v);$('abre').style.display='none'};if(k=='l'&&!vuelo)G.t=.01;if(k=='p')pausa=!pausa});
 if(['localhost','127.0.0.1'].includes(location.hostname)&&!U.has('prueba')){const es=new EventSource('/eventos');es.onmessage=m=>{const e=JSON.parse(m.data);if(e.tipo=='estado')$('estado').textContent=e.texto;else suceso(e)};es.onerror=()=>{$('estado').textContent='El programa de conexión se ha cerrado. Vuelve a abrir EMPEZAR.'}}else if(!U.get('min'))CFG.min=3;
