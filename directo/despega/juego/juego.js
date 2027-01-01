@@ -137,12 +137,15 @@ const ayuda=(n,p)=>{if(vuelo&&(vuelo.f=='cuenta'||vuelo.f=='sube')){apunta(n,p);
 const MAL=/put[ao]|mierd|nazi|hitler|polla|coñ|zorra|marica|negrat|subnormal|violad|porn|sex|nigg|fuck|bitch/i;
 const nombre=s=>{s=String(s||'Alguien').normalize('NFKC').replace(/[\u0000-\u001f\u200b-\u200f\u202a-\u202e\u2066-\u2069<>]/g,'').trim();if(!s||MAL.test(s.replace(/[\s._\-*0]/g,'')))return'Alguien';return[...s].slice(0,14).join('')};
 let avT=0;const aviso=(a,b,d=2.6)=>{$('hito').classList.remove('v');$('av1').textContent=a;$('av2').textContent=b;$('aviso').classList.add('v');avT=ahora+d};
-let pzT=0;const linea=s=>{$('pieza').textContent=s;$('pieza').classList.add('v');pzT=ahora+2.4};
+let pzT=0;const linea=s=>{$('pieza').textContent=s;pzT=ahora+2.8};
+// Dice a qué equipo va lo que alguien manda; a quien no ha elegido le recuerda cómo cambiar.
+const ELIGE=new Set(),chapa=i=>{const b=document.createElement('b');b.className=i?'az':'ro';b.textContent=i?'AZUL':'ROJO';return b};
+const cartel=(n,q,i,id)=>{const p=$('pieza');p.replaceChildren(`${n}: ${q} para el `,chapa(i));if(!vuelo&&!ELIGE.has(id)){const d=document.createElement('div');d.append('Comenta ',chapa(1-i),' para cambiar');p.append(d)}pzT=ahora+3.4};
 const ROSA={de:1,reg:'Rosa',ico:'rosa'};
 const misterios=()=>{$('misterios').innerHTML='';[ROSA,...TRAMOS].forEach(l=>{const d=document.createElement('div');d.className='m';d.id='m'+l.de;const im=document.createElement('img');im.alt=l.reg;im.src=l.img||iconos[l.ico];if(l.img)im.onerror=()=>{im.onerror=null;im.src=iconos[l.ico]};const i=document.createElement('i');i.textContent=l.ef?'?':'+';d.append(im,i);$('misterios').append(d)})};
 // Una sola frase cada vez, grande.
 const ROJ='<b class="ro">ROJO</b>',AZU='<b class="az">AZUL</b>',TIPS=[()=>`Comenta ${ROJ} o ${AZU}`,()=>'Toca la pantalla: gasolina',()=>'Cada regalo, una sorpresa',()=>record.m?`Récord: ${fm(record.m)}`:'¿Hasta dónde llegarán?'];let tipN=-1;
-const consejo=()=>{const n=Math.floor(ahora/5)%8,i=[0,1,0,2,0,1,0,3][n],ve=!vuelo&&!act&&ahora>avT;if(n!=tipN){tipN=n;$('gratis').innerHTML=TIPS[i]()}$('gratis').classList.toggle('v',ve)};
+const consejo=()=>{const n=Math.floor(ahora/5)%8,i=[0,1,0,2,0,1,0,3][n],ve=!vuelo&&!act&&ahora>avT&&ahora>pzT;if(n!=tipN){tipN=n;$('gratis').innerHTML=TIPS[i]()}$('gratis').classList.toggle('v',ve)};
 const regalosReales=L=>{[ROSA,...TRAMOS].forEach(t=>{const x=L.find(g=>g.de==t.de);if(x){if(x.nombre)t.reg=String(x.nombre).slice(0,18);if(/^https:\/\//.test(x.img||''))t.img=x.img}});misterios()};
 
 // ---------- efectos ----------
@@ -166,7 +169,7 @@ const ZOOM={gallina:15,globos:19,cisterna:16,refresco:20,gravedad:16,disco:17,ov
 
 // ---------- sucesos ----------
 function suceso(e){if(e.tipo=='regalos')return regalosReales(e.lista||[]);if(!G)return;const n=nombre(e.nombre),id=String(e.id||n);
- if(e.tipo=='comentario'&&!vuelo){const w=String(e.texto||'').toLowerCase(),q=/(^|[^\p{L}])(roj[oa]|red)s?(?!\p{L})/u.test(w)?0:/(^|[^\p{L}])(azul|blue)(es)?(?!\p{L})/u.test(w)?1:null;if(q!=null&&EQU.get(id)!=q){EQU.set(id,q);linea(`${n} se va con el ${EQ[q].n.toLowerCase()}`)}}
+ if(e.tipo=='comentario'&&!vuelo){const w=String(e.texto||'').toLowerCase(),q=/(^|[^\p{L}])(roj[oa]|red)s?(?!\p{L})/u.test(w)?0:/(^|[^\p{L}])(azul|blue)(es)?(?!\p{L})/u.test(w)?1:null;if(q!=null)ELIGE.add(id);if(q!=null&&EQU.get(id)!=q){EQU.set(id,q);linea(`${n} se va con el ${EQ[q].n.toLowerCase()}`)}}
  con(N[equipo(id)],()=>{A.ids[n]=id;suceso1(e,n,id)})}
 function suceso1(e,n,id){
  if(e.tipo=='like'){const c=cl(Math.round(+e.n||1),1,500);G.likes+=c;ayuda(n,c*CFG.ptsLike);likeAc+=c;if(ahora-(suceso.l||0)>.12){suceso.l=ahora;suena('like');for(let i=0;i<Math.min(5,c);i++)corazon(vuelo?A.CO.position.y-3:undefined,A.x)}
@@ -175,13 +178,13 @@ function suceso1(e,n,id){
   const w=String(e.texto||'').toLowerCase().normalize('NFC').split(/[^\p{L}]+/u).find(w=>COL[w]);if(w&&!vuelo&&ahora-colorT>3){colorT=ahora;A.acen.color.set(COL[w]);humo(A.x0,A.CO.position.y+2,.6,1,COL[w]);linea(`${n} pone las aletas de color ${w}`);suena('hola')}}
  else if(e.tipo=='seguidor'){sienta(id,n);ayuda(n,25);linea(`${n} se une al equipo ${EQ[A.i].n.toLowerCase()}`)}
  else if(e.tipo=='regalo'){const v=Math.max(1,+e.monedas||1),c=cl(Math.round(+e.n||1),1,500);sienta(id,n).salta=ahora;
-  if(v<5){for(let i=0;i<c;i++)rosas.push({n,i:A.i});ayuda(n,v*c*CFG.ptsMoneda)}
+  if(v<5){for(let i=0;i<c;i++)rosas.push({n,i:A.i,id});if(vuelo&&vuelo.f!='cae')cartel(n,'turbo',A.viva?A.i:1-A.i,id);ayuda(n,v*c*CFG.ptsMoneda)}
   else{ayuda(n,v*c*CFG.ptsMoneda);const t=TRAMOS.findLast(t=>v>=t.de);for(let i=0;i<Math.min(c,4);i++)cola.push({t,n,i:A.i});}}}
 const rosas=[];let rosT=0;
 const corazon=(y,x=0)=>{const c=uno(['#ff3b4e','#ff7ac0','#ff5f7a']);chispa({geo:corazon.g??=(()=>{const s=new T.Shape();s.moveTo(0,-.8);s.bezierCurveTo(-1.6,.2,-.8,1.3,0,.5);s.bezierCurveTo(.8,1.3,1.6,.2,0,-.8);return new T.ExtrudeGeometry(s,{depth:.3,bevelEnabled:false})})(),c,p:[x+az(-1.6,1.6),y??A.CO.position.y+az(.3,1),az(1.5,3)],v:[az(-.4,.4),az(2.5,4)+(vuelo?.f=='sube'?6:0),0],s:.17,d:1.3})};
-const ponRosa=()=>{const q=rosas.shift();con(N[q.i],()=>ponPieza(q.n))},enAct=f=>{ox=EG.position.x=N[act.i].x;try{return con(N[act.i],f)}finally{ox=0}};
-const ponPieza=n=>{const i=A.piezas++;const [nom,f]=PIEZAS[i]||['Pegatina',pegatina];const g=mete(f());g.esN=n;linea(`${n} pone: ${nom.toLowerCase()}`);suena('pieza');NICO.trab=ahora};
-const lanzaEf=()=>{const {t,n,i}=cola.shift(),k=sig[t.de]||0,id=t.ef.find(e=>!visto[e])||t.ef[k%t.ef.length];sig[t.de]=(t.ef.indexOf(id)+1)%t.ef.length;guarda('sig',sig);misterios();const nuevo=!visto[id];act={id,i,q:n,t:0,fase:'previa',nuevo,tr:t.de};aviso(nuevo?`${n} abre un misterio`:`Gracias, ${n}`,nuevo?'???':NOM[id],nuevo?1.5:1.2);suena('misterio');$('m'+t.de)?.classList.add('on')};
+const ponRosa=()=>{const q=rosas.shift();con(N[q.i],()=>ponPieza(q.n,q.id))},enAct=f=>{ox=EG.position.x=N[act.i].x;try{return con(N[act.i],f)}finally{ox=0}};
+const ponPieza=(n,id)=>{const i=A.piezas++;const [nom,f]=PIEZAS[i]||['Pegatina',pegatina];const g=mete(f());g.esN=n;cartel(n,nom.toLowerCase(),A.i,id);suena('pieza');NICO.trab=ahora};
+const lanzaEf=()=>{const {t,n,i}=cola.shift(),k=sig[t.de]||0,id=t.ef.find(e=>!visto[e])||t.ef[k%t.ef.length];sig[t.de]=(t.ef.indexOf(id)+1)%t.ef.length;guarda('sig',sig);misterios();const nuevo=!visto[id];act={id,i,q:n,t:0,fase:'previa',nuevo,tr:t.de};aviso(nuevo?`${n} abre un misterio`:`Gracias, ${n}`,nuevo?'???':NOM[id],nuevo?1.5:1.2);$('av1').append(' para el ',chapa(i));suena('misterio');$('m'+t.de)?.classList.add('on')};
 
 // ---------- vuelo ----------
 let dest=0,lento=0;
@@ -257,7 +260,7 @@ function tic(dt){if(lento>0){lento-=dt;dt*=.35}ahora+=dt;
  if(act){act.t+=dt;if(act.fase=='previa'){tem=.04;if(act.t>(act.nuevo?1.5:1.1)){act.fase='ef';act.t=0;tem=0;aviso(act.nuevo?`${act.q} ha descubierto`:act.q,NOM[act.id],2.3);suena('tachan');if(act.nuevo){visto[act.id]=act.q;guarda('visto',visto);misterios()}$('m'+act.tr)?.classList.add('on');enAct(()=>EF[act.id].i(act))}}
   else{const k=cl(act.t/EF[act.id].d);enAct(()=>EF[act.id].u(act,k));if(k>=1){enAct(()=>EF[act.id].f(act));$('m'+act.tr)?.classList.remove('on');act=null;pinta()}}}
  if(vuelo)volar(dt);mueve(dt);dest=Math.max(0,dest-dt*2.4);$('destello').style.opacity=dest;
- if(ahora>avT)$('aviso').classList.remove('v');if(ahora>pzT)$('pieza').classList.remove('v');
+ if(ahora>avT)$('aviso').classList.remove('v');$('pieza').classList.toggle('v',ahora<pzT&&ahora>avT);
  $('misterios').classList.toggle('bajo',act?.fase=='ef'&&act.t>2.2);
  // bocadillos
  if(boc){boc.t+=dt;const k=pop(boc.t*4)*(1-sm(3.3,3.6,boc.t));const e=k*camD/15;boc.s.scale.set(3.4*e+.001,1.01*e+.001,1);boc.s.position.set((-.5+boc.g.position.x*.05)*camD/15,2.95,boc.g.position.z+.4);if(boc.t>3.6||vuelo||act){tierra.remove(boc.s);boc.s.material.map.dispose();boc=null;bocT=ahora+9}}
