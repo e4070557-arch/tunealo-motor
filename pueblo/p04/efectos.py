@@ -18,8 +18,8 @@ musica(modo)
 def hoja(d,a,b):t=T(d);return bp(rg.standard_normal(len(t)),a,b)*np.sin(np.pi*t/d)**1.5
 def tijera(c,g=1):
     for q in(0,.13):put(fx,hoja(.09,3000,11000),c-.28+q,.13*g);put(fx,camp(105+int(q*20),.08),c-.24+q,.02*g)
-    put(fx,hoja(.07,2000,9000),c-.03,.5*g);put(fx,camp(100,.16),c-.01,.09*g);put(fx,pum(.35),c,.3*g);put(fx,who(.3,500,5000),c+.01,.28*g)
-for c in CT:tijera(c,.85)
+    put(fx,hoja(.07,2000,9000),c-.03,.5*g);put(fx,camp(100,.16),c-.01,.09*g);put(fx,pum(.35),c,.3*g);put(fx,who(.3,500,5000),c-.02,.28*g)
+for c in CT:tijera(c,.3 if c==cc and not es else .85)
 put(fx,boing(300,.3),c1+.1,.14)
 # padre: brillo y caída
 [put(fx,camp(88+[0,4,7,12][i],.5),A('b1')+.35+i*.16,.07) for i in range(4)];t=T(.55);put(fx,np.sin(6.283*np.cumsum(900*.3**(t/.55))/SR)*np.minimum(1,t*20)*np.minimum(1,(.55-t)*12),Z('b1')-.02,.11)
