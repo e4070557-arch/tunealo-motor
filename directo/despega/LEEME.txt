@@ -8,6 +8,11 @@ DESPEGA EN DIRECTO
    y recorta para que se vea solo el juego. Añade también tu micrófono.
 5. Empieza el directo. En unos segundos el juego dirá «Conectado».
 
+CÓMO SE JUEGA
+- Quien comenta ROJO o AZUL elige equipo. Si no dice nada, el juego lo pone en el que tenga menos gente.
+- Likes, rosas y regalos ayudan al cohete de su equipo. Otros colores (verde, rosa...) lo pintan.
+- El que más ayuda de cada equipo pilota la ronda siguiente.
+
 Teclas:  H mandos  ·  L lanzar ya  ·  P pausa
 Cada cuánto despega: 10 minutos. Para cambiarlo, abre http://localhost:8777/?min=5
 Para probar sin directo: http://localhost:8777/?prueba=1
