@@ -1,5 +1,5 @@
 {
- "day_published": 29,
+ "day_published": 30,
  "patches": [
   {
    "finish": "primer",
@@ -123,6 +123,9 @@
   },
   {
    "scratch": false
+  },
+  {
+   "reveal": "lights"
   }
  ],
  "history": [
@@ -667,9 +670,25 @@
    ],
    "title": "Tunealo -- CAP 29 -- La última votación antes de la subasta",
    "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/ep29/CHATARRA_ep29_es.mp4",
+   "winner_letter": "B",
+   "tiktok_id": "7725514323380030753",
+   "youtube_id": "fgVpCBIsITc",
+   "votes": {
+    "A": 1,
+    "B": 8,
+    "letter": "B",
+    "by": "votes"
+   }
+  },
+  {
+   "day": 30,
+   "date": "2027-01-01",
+   "options": null,
+   "title": "Tunealo -- CAP 30 -- La subasta final: ¿cuánto vale?",
+   "video_url": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/ep30/CHATARRA_ep30_es.mp4",
    "winner_letter": null,
    "tiktok_id": null,
-   "youtube_id": "fgVpCBIsITc"
+   "youtube_id": "4PLtlGBgs8c"
   }
  ]
 }

@@ -1,0 +1,363 @@
+{
+ "day": 30,
+ "lang": "es",
+ "title": "CHATARRA",
+ "sign": "TALLER",
+ "voice": "M5",
+ "kokoro_lang": "es",
+ "output_name": "CHATARRA_ep30_es.mp4",
+ "hud": "EPISODIO 30  ·  DÍA 30/30  ·  176 $",
+ "badges": {
+  "day": "DÍA 30/30",
+  "money": "176 $"
+ },
+ "labels": {
+  "day1": "DÍA 1",
+  "today": "HOY",
+  "vote": "¡VOTA EN COMENTARIOS!"
+ },
+ "car": {
+  "before": {
+   "body": [
+    38,
+    40,
+    46
+   ],
+   "front_door": [
+    38,
+    40,
+    46
+   ],
+   "rear_door": [
+    38,
+    40,
+    46
+   ],
+   "finish": "gloss",
+   "rust": false,
+   "dents": false,
+   "smoke": false,
+   "hubcap_missing": false,
+   "rims": "chrome",
+   "tires": "slim",
+   "stance": "low",
+   "headlight": "round",
+   "glass": "tinted",
+   "bumper": "classic",
+   "spoiler": "big",
+   "decal": "stripes",
+   "exhaust": "double",
+   "neon": "blue",
+   "seats": "leather",
+   "scoop": true,
+   "mirrors": "black",
+   "plate": "RAMON",
+   "roof": "black",
+   "number": true,
+   "calipers": "red",
+   "fog": "yellow",
+   "rack": false,
+   "grille": "bars",
+   "engine": "original",
+   "emblem": "arrow",
+   "louvers": true,
+   "skirts": true,
+   "scratch": false
+  },
+  "after": {
+   "body": [
+    38,
+    40,
+    46
+   ],
+   "front_door": [
+    38,
+    40,
+    46
+   ],
+   "rear_door": [
+    38,
+    40,
+    46
+   ],
+   "finish": "gloss",
+   "rust": false,
+   "dents": false,
+   "smoke": false,
+   "hubcap_missing": false,
+   "rims": "chrome",
+   "tires": "slim",
+   "stance": "low",
+   "headlight": "round",
+   "glass": "tinted",
+   "bumper": "classic",
+   "spoiler": "big",
+   "decal": "stripes",
+   "exhaust": "double",
+   "neon": "blue",
+   "seats": "leather",
+   "scoop": true,
+   "mirrors": "black",
+   "plate": "RAMON",
+   "roof": "black",
+   "number": true,
+   "calipers": "red",
+   "fog": "yellow",
+   "rack": false,
+   "grille": "bars",
+   "engine": "original",
+   "emblem": "arrow",
+   "louvers": true,
+   "skirts": true,
+   "scratch": false,
+   "reveal": "lights"
+  }
+ },
+ "winner": {
+  "word": "FOCOS",
+  "letter": "B",
+  "by": "votes",
+  "votes": {
+   "A": 1,
+   "B": 8
+  },
+  "label": "VOSOTROS ELEGISTEIS"
+ },
+ "brief": {
+  "days_left": 1,
+  "budget": 176,
+  "money_text": "176 $",
+  "twist": "Subasta en directo: Marta abre la puja y la audiencia puja en comentarios.",
+  "chars": [
+   "leo",
+   "marta",
+   "bruno"
+  ],
+  "yesterday_options": [
+   "LONA",
+   "FOCOS"
+  ],
+  "yesterday_part": "presentación",
+  "winner_word": "FOCOS",
+  "today_part": null
+ },
+ "phrases": [
+  "¿Os acordáis de cómo era este coche?",
+  "Pues hoy sale así a la subasta.",
+  "Durante treinta días, vosotros elegisteis las piezas… y Leo las montó.",
+  "Hoy se vende: hacen falta diez mil dólares… y hay ciento setenta y seis.",
+  "Vosotros elegisteis FOCOS: ocho votos a uno.",
+  "La sala se queda a oscuras… y de golpe, la luz.",
+  "Marta abre la puja: mil. Tres mil. Cinco mil…",
+  "Y nadie más… salvo Bruno: «Seis mil, y es mío».",
+  "Marta alza el martillo. A la una… a las dos…",
+  "Y Leo gira la llave.",
+  "El motor ruge… como en el setenta y nueve.",
+  "Al fondo, un anciano se levanta: él vio ganar a La Flecha.",
+  "«Diez mil». Bruno sube. El anciano, más.",
+  "Doce mil quinientos dólares… ¡Vendido!",
+  "Y el anciano le devuelve la llave: «Condúcelo tú».",
+  "El abuelo tenía razón: valía más de lo que parecía.",
+  "Y lo habéis construido vosotros. Gracias.",
+  "¿Qué coche debería rehacer Leo ahora?",
+  "Escríbelo en los comentarios."
+ ],
+ "scenes": [
+  {
+   "type": "3d",
+   "at": 0,
+   "bg": "subasta, telón rojo que cruza",
+   "cam": "frontal desde el público, coche hacia la izquierda",
+   "que": "la chatarra del día 1 en la tarima; el telón la tapa; rótulo DÍA 1"
+  },
+  {
+   "type": "3d",
+   "at": 1,
+   "bg": "subasta, telón rojo que cruza",
+   "cam": "mismo encuadre",
+   "que": "pasa el telón y aparece el coche de hoy bajo los focos; rótulo HOY"
+  },
+  {
+   "type": "3d",
+   "at": 2,
+   "bg": "plató",
+   "cam": "travelling ante seis coches en fila",
+   "que": "la fila de la evolución: cada coche con una pieza más; al final, Leo con la llave inglesa"
+  },
+  {
+   "type": "3d",
+   "at": 3,
+   "bg": "subasta, termómetro gigante",
+   "cam": "de arriba abajo del termómetro",
+   "que": "10.000 $ en lo alto, 176 $ abajo del todo"
+  },
+  {
+   "type": "3d",
+   "at": 4,
+   "bg": "subasta, parrilla de focos",
+   "cam": "frontal",
+   "que": "ocho focos se encienden uno a uno; la lona, con un voto"
+  },
+  {
+   "type": "3d",
+   "at": 5,
+   "bg": "subasta a oscuras",
+   "cam": "cenital",
+   "que": "solo el neón azul; de golpe, los focos"
+  },
+  {
+   "type": "3d",
+   "at": 5,
+   "bg": "sala, palcos",
+   "cam": "contraplano del público",
+   "que": "las caras se iluminan"
+  },
+  {
+   "type": "3d",
+   "at": 6,
+   "bg": "subasta, atril",
+   "cam": "plano medio",
+   "que": "Marta abre la puja"
+  },
+  {
+   "type": "3d",
+   "at": 6,
+   "bg": "sala, palcos",
+   "cam": "tres golpes",
+   "que": "paletas de 1.000, 3.000 y 5.000; sube el termómetro"
+  },
+  {
+   "type": "3d",
+   "at": 7,
+   "bg": "sala en penumbra",
+   "cam": "general",
+   "que": "todos se miran y nadie puja"
+  },
+  {
+   "type": "3d",
+   "at": 7,
+   "bg": "sala",
+   "cam": "contrapicado",
+   "que": "Bruno asoma y levanta la paleta de 6.000"
+  },
+  {
+   "type": "3d",
+   "at": 8,
+   "bg": "subasta, atril",
+   "cam": "detalle del mazo",
+   "que": "a la una"
+  },
+  {
+   "type": "3d",
+   "at": 8,
+   "bg": "subasta",
+   "cam": "primer plano de Leo",
+   "que": "suda y mira la llave que tiene en la mano; a las dos"
+  },
+  {
+   "type": "3d",
+   "at": 9,
+   "bg": "salpicadero",
+   "cam": "macro",
+   "que": "la llave del 7 gira y el cuentavueltas salta"
+  },
+  {
+   "type": "3d",
+   "at": 10,
+   "bg": "subasta",
+   "cam": "a ras de suelo, de frente",
+   "que": "el coche ruge y vuelan papeles"
+  },
+  {
+   "type": "3d",
+   "at": 10,
+   "bg": "rally de 1979",
+   "cam": "mismo encuadre",
+   "que": "el mismo coche en 1979"
+  },
+  {
+   "type": "3d",
+   "at": 11,
+   "bg": "sala",
+   "cam": "acercamiento",
+   "que": "un anciano se levanta con una foto"
+  },
+  {
+   "type": "3d",
+   "at": 11,
+   "bg": "sala",
+   "cam": "primer plano",
+   "que": "la foto: La Flecha cruzando la meta"
+  },
+  {
+   "type": "3d",
+   "at": 12,
+   "bg": "sala",
+   "cam": "izquierda",
+   "que": "el anciano, 10.000: el termómetro llega arriba"
+  },
+  {
+   "type": "3d",
+   "at": 12,
+   "bg": "sala",
+   "cam": "plano torcido",
+   "que": "Bruno, 11.000, sudando"
+  },
+  {
+   "type": "3d",
+   "at": 12,
+   "bg": "sala",
+   "cam": "plano torcido al otro lado",
+   "que": "el anciano, 12.000"
+  },
+  {
+   "type": "3d",
+   "at": 13,
+   "bg": "subasta, termómetro",
+   "cam": "contrapicado",
+   "que": "el termómetro revienta: 12.500 $"
+  },
+  {
+   "type": "3d",
+   "at": 13,
+   "bg": "subasta, atril",
+   "cam": "plano medio",
+   "que": "golpe de mazo: ¡VENDIDO! y Leo salta"
+  },
+  {
+   "type": "3d",
+   "at": 14,
+   "bg": "subasta",
+   "cam": "dos personajes ante el coche",
+   "que": "el anciano le devuelve la llave a Leo"
+  },
+  {
+   "type": "3d",
+   "at": 15,
+   "bg": "taller",
+   "cam": "la nota en primer término",
+   "que": "detrás de la nota, la chatarra se convierte en el coche de hoy"
+  },
+  {
+   "type": "3d",
+   "at": 16,
+   "bg": "calle de tarde",
+   "cam": "travelling lateral",
+   "que": "Leo conduce y los vecinos lo celebran"
+  },
+  {
+   "type": "3d",
+   "at": 17,
+   "bg": "taller de noche",
+   "cam": "general",
+   "que": "otro coche bajo una lona"
+  },
+  {
+   "type": "3d",
+   "at": 18,
+   "bg": "plató",
+   "cam": "frontal",
+   "que": "tres siluetas tapadas: deportivo, furgoneta, todoterreno"
+  }
+ ]
+}

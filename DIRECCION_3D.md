@@ -151,6 +151,10 @@ Ejemplo completo: `cohete/episodes/ep01/shots.js`. Chapas: `hud:['DESPEGA',['CAP
   `telon()` (cortinas), butacas y paleta «TU VOTO», mazo que cae sobre la cámara, urna de cristal, reloj gigante, `mano` que se abre (`mano.d`, `mano.p`), etiquetas de precio y aros de luz que transforman el coche.
   El rótulo SUBASTA choca con las tarjetas a y≈450: `rot.visible=false`. Con `fl` mayor de .045 la imagen se vela.
 
+- Desde el cap. 30 (`episodes/ep30/shots.js`, final de Tunealo): `Z` (sala de subasta con tres filas de palcos y `publico(t,f)`), `termo(par)` (termómetro de dinero gigante: `.pon(0-1)`), `telon` que cruza la
+  tarima y cambia el coche, `lamp` (parrilla de focos que se encienden uno a uno), `pal()`/`puja()`/`agarra()` (paletas de puja en la mano), `mangoM` y `bloq` (mazo y bloque), `sal` (salpicadero con cuentavueltas y llave que gira),
+  nota del abuelo, `pape()`/`llueve()` (confeti de papel), fila de coches de la evolución y Leo asomado a la ventanilla (personaje recortado con `clippingPlanes`). Con el público de espaldas, baja `U.heads.position.y` a -.42 para no tapar el coche.
+
 ## Reglas de dirección
 1. **Un plano nuevo cada 2-5 s, 16-22 por episodio.** Alterna tamaños: detalle, primer plano, plano medio, general.
 2. **Se ve lo que se cuenta, en la palabra en que se cuenta.** Nada de «coche de fondo mientras habla la voz».
