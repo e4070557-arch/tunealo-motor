@@ -97,5 +97,69 @@
   "Solo en casa: el billete de Kevin en la basura (accidente o aposta)",
   "Stranger Things: la pista de los altavoces (¿sigue viva Once?)",
   "Doomsday: Latveria sin un solo vecino (fallo o aposta)"
+ ],
+ "preparado": [
+  {
+   "para": "2027-01-03",
+   "tema": "Harry Potter: la primera pregunta de Snape",
+   "angulo": "En su primera clase le pregunta a Harry por el asfódelo y el ajenjo. En el lenguaje victoriano de las flores, ¿le estaba pidiendo perdón por Lily? ¿MENSAJE o CASUALIDAD?",
+   "comprobado": "2027-01-02, páginas abiertas",
+   "por_que": "La serie de HBO se estrenó el 25-12 (caps. 1 y 2) y vuelve el domingo 3-1. Su director, Mark Mylod, ha dicho que el cap. 3 presenta a Snape en el aula de Pociones (Collider, que cita a The Hollywood Reporter).",
+   "hechos": [
+    "Asfódelo: «mis remordimientos te siguen hasta la tumba» (Bustle, CBR, harrypotter.com)",
+    "Ajenjo: ausencia y amargura (Bustle, Heart, harrypotter.com)",
+    "Las cuatro llaman al asfódelo «un tipo de lirio»; Lily significa lirio",
+    "Las dos plantas hacen el Filtro de Muertos en Vida (Bustle, Heart)",
+    "Calendario: cap. 3 el 3-1, cap. 4 el 10-1 (Sin Embargo, MDZ)"
+   ],
+   "teoria": "Juntas dirían «lamento amargamente la muerte de Lily». Es de fans; circula al menos desde 2015 (Bustle la atribuye a una usuaria de Tumblr).",
+   "en_contra": "Bustle: puede ser casualidad, las dos plantas ya se asociaban a la muerte y pegan con la poción. CBR: no está confirmada. Ninguna página abierta recoge que la autora la confirme ni la desmienta: di solo «sin confirmar».",
+   "avisos": [
+    "SPOILERS de la saga en rótulo, chapa y texto; sin destripar en el título que Snape quería a Lily",
+    "No se sabe si la serie mantiene la pregunta: no lo afirmes. La emisión en España a las 2:00 del lunes es cálculo propio desde las 20:00 ET: di «esta noche» solo si se comprueba",
+    "No leas la frase del libro tal cual: cuéntala",
+    "Nada de varitas, uniformes, escudos, castillo reconocible, gafas redondas ni cicatriz; ni los actores. Una botica inventada con flores, frascos, un libro antiguo de flores, una carta y una tumba sin nombre"
+   ],
+   "esquema": [
+    "¿Y si su primera pregunta era una disculpa?",
+    "qué es: el profesor más odiado de Harry Potter, primera clase",
+    "pregunta por dos plantas y nadie la entiende",
+    "pista 1: hace más de un siglo las flores eran mensajes",
+    "pista 2: el ajenjo es ausencia y amargura",
+    "mejor pista: el asfódelo, pariente del lirio, es remordimiento hasta la tumba; y Lily quiere decir lirio",
+    "en contra: con ellas se hace una poción para dormir como un muerto, así que pegan sin más",
+    "nadie lo ha confirmado",
+    "¿MENSAJE o CASUALIDAD?"
+   ],
+   "fuentes": [
+    "https://www.harrypotter.com/features/lily-potter-petunia-and-the-language-of-flowers",
+    "https://www.bustle.com/articles/123103-the-heartbreaking-truth-behind-snapes-first-words-to-harry-in-harry-potter",
+    "https://www.cbr.com/snape-lily-harry-potter-theory/",
+    "https://www.heart.co.uk/showbiz/tv-movies/harry-potter-snape-hinted-love-lily-first-potions-class/",
+    "https://collider.com/harry-potter-episode-3-book-chapters-read-hbo/",
+    "https://www.mdzol.com/mdz-show/2026/12/30/harry-potter-en-hbo-max-el-calendario-completo-de-los-estrenos-2005319.html"
+   ]
+  },
+  {
+   "para": "2027-01-05",
+   "tema": "One Piece: el secreto hundido en el mar",
+   "angulo": "Su autor escribió en un papel qué es el One Piece, lo metió en un cofre y lo hundió de verdad. ¿Es un OBJETO o una IDEA?",
+   "comprobado": "2027-01-02, páginas abiertas; son de marzo de 2026: antes de hacerlo, mira si ha cambiado algo",
+   "hechos": [
+    "Celebra más de 600 millones de copias (El Financiero, Hipertextual, Tomos y Grapas)",
+    "Papel sellado en un cofre, a 651 m (El Financiero, Crónica; Tomos y Grapas dice 600: di «a más de 600 metros» o cita 651)",
+    "Se recuperará cuando acabe la historia (El Financiero, Tomos y Grapas)",
+    "Lugar secreto; los fans apuntan a la bahía de Suruga (Crónica, Tomos y Grapas): es conjetura"
+   ],
+   "avisos": [
+    "Sin sombreros de paja, barcos, banderas ni frutas de la serie. Nada de Jolly Roger parecidos"
+   ],
+   "fuentes": [
+    "https://www.elfinanciero.com.mx/entretenimiento/2026/03/03/eiichiro-oda-creador-de-one-piece-escribe-el-secreto-del-tesoro-en-papel-y-lo-hunde-en-el-mar/",
+    "https://www.tomosygrapas.com/el-one-piece-existe-y-se-esconde-en-el-fondo-del-mar/",
+    "https://www.cronica.com.mx/tendencias/2026/03/04/ya-encontraron-el-one-piece-fans-aseguran-tener-las-pistas-para-localizar-el-cofre-con-el-mayor-secreto-de-la-serie/",
+    "https://hipertextual.com/cine-television/el-final-de-one-piece-ya-esta-escrito-despues-de-30-anos-pero-su-creador-lo-ha-tirado-al-fondo-del-mar/"
+   ]
+  }
  ]
 }

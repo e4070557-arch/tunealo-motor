@@ -116,7 +116,8 @@
    "18": "despega: cap. 10 en TikTok y cap. 2 en YouTube TuDecides (Windsor, OPERACION_COHETE.md §7)",
    "21": {
     "formato": "tendencia",
-    "notas": "Tema libre: algo que conozca todo el mundo, con una pregunta de dos bandos. No Marvel."
+    "tema": "Harry Potter: la primera pregunta de Snape (¿MENSAJE o CASUALIDAD?)",
+    "notas": "El 3.er episodio de la serie de HBO se estrena esa misma noche (20:00 ET, 2:00 del lunes en España) y su director ha dicho que sale Snape en clase de Pociones. SPOILERS de la saga. Datos, avisos y esquema en state/tendencias.json, «preparado»."
    },
    "en": {
     "formato": "igual"
@@ -139,7 +140,8 @@
    "18": "despega: cap. 12 en TikTok y cap. 4 en YouTube TuDecides (Windsor, OPERACION_COHETE.md §7)",
    "21": {
     "formato": "tendencia",
-    "notas": "Tema libre: algo que conozca todo el mundo, con una pregunta de dos bandos. Distinta franquicia que el 1-1 y el 3-1. Sin corto de las 15:30 (sería el cuarto TikTok del día): el roscón de Reyes puede ser tema del hueco de las 21:00 solo si da para misterio; si no, nada."
+    "tema": "One Piece: el secreto está escrito y hundido en el mar de verdad",
+    "notas": "Conocido por todos, hecho real y dos bandos (¿OBJETO o IDEA?). Datos en state/tendencias.json, «preparado». Comprueba antes que siga sin abrirse. Sin corto de las 15:30 (sería el cuarto TikTok del día)."
    },
    "en": {
     "formato": "igual"
@@ -162,7 +164,7 @@
    "18": "despega: cap. 14 en TikTok y cap. 6 en YouTube TuDecides (Windsor, OPERACION_COHETE.md §7)",
    "21": {
     "formato": "tendencia",
-    "notas": "Tema libre: algo que conozca todo el mundo, con una pregunta de dos bandos. Distinta franquicia que el 3-1 y el 5-1."
+    "notas": "Tema libre: algo que conozca todo el mundo, con una pregunta de dos bandos. Ni Harry Potter ni One Piece."
    },
    "en": {
     "formato": "igual"
@@ -185,7 +187,7 @@
    "18": "despega: cap. 16 en TikTok y cap. 8 en YouTube TuDecides (Windsor, OPERACION_COHETE.md §7)",
    "21": {
     "formato": "tendencia",
-    "notas": "Tema libre: algo que conozca todo el mundo, con una pregunta de dos bandos. Distinta franquicia que el 5-1 y el 7-1."
+    "notas": "Tema libre: algo que conozca todo el mundo, con una pregunta de dos bandos. Ni One Piece ni la franquicia del 7-1. Harry Potter, desde el 10-1."
    },
    "en": {
     "formato": "igual"
