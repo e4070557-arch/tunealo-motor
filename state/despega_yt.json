@@ -7,7 +7,13 @@
   "2": "Despega CAP 2: Su cohete de botella cayó en casa del vecino 🚀 #shorts",
   "3": "Despega CAP 3: ¿Cuánto sube un cohete hecho con una botella? 🚀 #shorts"
  },
- "publicados": [],
+ "publicados": [
+  {
+   "ep": 1,
+   "date": "2027-01-02",
+   "video_id": "Q54K6CUP1mU"
+  }
+ ],
  "videos": {
   "2": "https://raw.githubusercontent.com/e4070557-arch/tunealo-motor/main/cohete/youtube/ep02/DESPEGA_YT_ep02_es.mp4",
   "3": "https://raw.githubusercontent.com/e4070557-arch/tunealo-motor/main/cohete/youtube/ep03/DESPEGA_YT_ep03_es.mp4"
