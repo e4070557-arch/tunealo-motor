@@ -3084,6 +3084,26 @@
     "duration": 63.33
    },
    "notes": "ARENA pincers (la que más llevaba sin usarse en ES; el anterior fue reloj, s18). Meta 500, retro. Solo TikTok TuDecides por la parrilla: sin YouTube ni inglés."
+  },
+  {
+   "date": "2027-01-05",
+   "slot": "13:00",
+   "format": "pueblo",
+   "folder": "pueblo/p05",
+   "nn": 5,
+   "titles": {
+    "es": "En este pueblo, todos oyen al narrador",
+    "en": "In this town, everyone can hear the narrator"
+   },
+   "urls": {
+    "es": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/pueblo/PUEBLO_05_es.mp4"
+   },
+   "buffer_ids": [
+    "6b391a2785d68a419cdbae93"
+   ],
+   "buffer_due": {
+    "tiktok_es": "13:00"
+   }
   }
  ]
 }

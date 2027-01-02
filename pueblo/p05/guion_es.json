@@ -1,0 +1,21 @@
+[
+["a1", "En este pueblo, todos oyen al narrador.", 0.35],
+["a2", "Soy yo. Hola.", 1.0],
+["a3", "Por eso no puedo contar nada de nadie.", 0.35],
+["b1", "El alcalde lleva peluca.", 1.0],
+["b2", "Perdón. Tiene un pelo precioso.", 0.7],
+["b3", "Mi vecina canta fatal. Fenomenal. Canta fenomenal.", 0.7],
+["b4", "Mi padre está a dieta. No miréis detrás del árbol.", 0.9],
+["b5", "Y al escondite siempre gano. Paco está en el buzón.", 0.8],
+["b6", "Y hay una palabra que no puedo decir.", 0.5],
+["b7", "Paseo.", 1.3],
+["c1", "Hoy le hacemos una fiesta sorpresa a mi abuela.", 1.3],
+["c2", "Vaya.", 0.7],
+["c3", "Bueno. Ya está ensayando la cara de sorpresa.", 0.8],
+["d1", "Así que tengo un plan: seguir sin voz. Solo con subtítulos.", 5.6],
+["e1", "Vale. Plan B. Atención: en el pueblo de al lado regalan croquetas.", 1.2],
+["e2", "Por fin. Estamos solos.", 0.6],
+["e3", "Acércate, que te cuento un secreto.", 0.5],
+["e4", "No hay croquetas.", 1.5],
+["e5", "Ay. Se me olvidaba una cosa.", 0.45]
+]

@@ -1,0 +1,21 @@
+[
+["a1", "In this town, everyone can hear the narrator.", 0.35],
+["a2", "That's me. Hi.", 1.0],
+["a3", "So I can't say anything about anyone.", 0.35],
+["b1", "The mayor wears a wig.", 1.0],
+["b2", "Sorry. He has beautiful hair.", 0.7],
+["b3", "My neighbor's singing is awful. Awesome. I said awesome.", 0.7],
+["b4", "My dad is on a diet. Do not look behind the tree.", 0.9],
+["b5", "And I always win at hide and seek. Bob's in the mailbox.", 0.8],
+["b6", "And there's one word I can never say.", 0.5],
+["b7", "Walk.", 1.3],
+["c1", "Today, we're throwing my grandma a surprise party.", 1.3],
+["c2", "Oops.", 0.7],
+["c3", "It's fine. She's practicing her surprised face.", 0.8],
+["d1", "So I have a plan: no more voice. Just captions.", 5.6],
+["e1", "Okay. Plan B. Attention: free pizza in the next town.", 1.2],
+["e2", "Finally. We're alone.", 0.6],
+["e3", "Come closer. I'll tell you a secret.", 0.5],
+["e4", "There is no pizza.", 1.5],
+["e5", "Oh. I forgot one thing.", 0.45]
+]

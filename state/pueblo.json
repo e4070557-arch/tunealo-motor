@@ -86,6 +86,30 @@
     "es": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/pueblo/PUEBLO_04_es.mp4",
     "en": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/pueblo/PUEBLO_04_en.mp4"
    }
+  },
+  {
+   "nn": "05",
+   "date": "2027-01-05",
+   "regla": "Todos oyen al narrador: la voz en off sale por los altavoces del pueblo",
+   "gags": [
+    "todos contestan «¡HOLA!»",
+    "alcalde con peluca rosa",
+    "fatal / fenomenal",
+    "padre a dieta detrás del árbol con la tarta",
+    "Paco en el buzón",
+    "«Paseo.» y estampida de perros",
+    "fiesta sorpresa contada en voz alta",
+    "abuela ensayando la cara de sorpresa",
+    "plan A: callarse y seguir solo con subtítulos: «SABEMOS LEER»",
+    "plan B: croquetas gratis en el pueblo de al lado",
+    "«No hay croquetas», por los altavoces",
+    "«Se me olvidaba una cosa»: enlaza con la primera frase"
+   ],
+   "comprobada": "vidIQ (1 búsqueda) y 2 WebSearch el 2-1: ninguna con narrador oído por el pueblo. Lo más cerca: thetwiststory (un boli gigante escribe lo que pasa).",
+   "buffer_id": "6b391a2785d68a419cdbae93",
+   "urls": {
+    "es": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/pueblo/PUEBLO_05_es.mp4"
+   }
   }
  ],
  "ideas": [
