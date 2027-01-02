@@ -1,0 +1,367 @@
+{
+ "ep": 9,
+ "day": 9,
+ "lang": "es",
+ "voice": "JOVEN",
+ "kokoro_lang": "es",
+ "output_name": "DESPEGA_ep09_es.mp4",
+ "series": "Despega",
+ "rocket": {
+  "before": [
+   {
+    "fins": "plastico"
+   },
+   {
+    "nose": "plastico"
+   },
+   {
+    "color": [
+     0.86,
+     0.18,
+     0.18
+    ]
+   },
+   {
+    "engine": "modelismo_s"
+   },
+   {
+    "body": "pvc"
+   },
+   {
+    "chute": true
+   },
+   {
+    "pad": "metal"
+   }
+  ],
+  "after": [
+   {
+    "fins": "plastico"
+   },
+   {
+    "nose": "plastico"
+   },
+   {
+    "color": [
+     0.86,
+     0.18,
+     0.18
+    ]
+   },
+   {
+    "engine": "modelismo_s"
+   },
+   {
+    "body": "pvc"
+   },
+   {
+    "chute": true
+   },
+   {
+    "pad": "metal"
+   },
+   {
+    "pattern": "cuadros"
+   }
+  ]
+ },
+ "winner": {
+  "word": "CUADROS",
+  "letter": "B",
+  "by": "votes",
+  "votes": {
+   "A": 3,
+   "B": 6
+  },
+  "part": "dibujo",
+  "other": "RAYAS",
+  "groups": [
+   "paint"
+  ],
+  "label": "VOSOTROS ELEGISTEIS"
+ },
+ "record_before": 50.5,
+ "accent": "morado",
+ "options": {
+  "part": "aletas",
+  "A": "TRES",
+  "B": "CUATRO",
+  "leo": 1,
+  "A_patch": {
+   "fin_count": 3
+  },
+  "B_patch": {
+   "fin_count": 4
+  },
+  "groups": [
+   "fins"
+  ]
+ },
+ "test": {
+  "alt": 20.0,
+  "alt_text": "20 m",
+  "mishap": "tumble",
+  "record": false,
+  "record_after": 50.5,
+  "chart": [
+   {
+    "ep": 1,
+    "alt": 3.8
+   },
+   {
+    "ep": 3,
+    "alt": 7.3
+   },
+   {
+    "ep": 6,
+    "alt": 50.5
+   },
+   {
+    "ep": 9,
+    "alt": 20.0
+   }
+  ],
+  "world": "patio",
+  "final": false,
+  "launch_time": null
+ },
+ "brief": {
+  "premise": "Nico (19 años) le promete a su abuela Carmen, que de joven trabajó en una estación de antenas que seguía satélites y siempre soñó con el espacio, llevar su foto al espacio —100 km de altura— en 30 capítulos, con un cohete que empieza siendo una botella de manualidades. Cada capítulo la gente vota la siguiente pieza; de vez en cuando hay lanzamiento de prueba y se ve cuántos metros sube.",
+  "twist": "Prueba con mucho viento: el cohete sale torcido y no bate el récord. Nico se queda serio.",
+  "chars": [
+   "nico",
+   "carmen",
+   "paco"
+  ],
+  "eps_left": 21,
+  "record_text": "50 m",
+  "goal": "100 km",
+  "safety": "Nunca se explica cómo fabricar motores, combustible ni explosivos: los motores se compran o los presta el club, y desde el motor de modelismo grande se lanza solo en el campo del club. No hay heridos, fuego descontrolado ni nada que imitar en casa.",
+  "name": null,
+  "winner_word": "CUADROS",
+  "options": [
+   "TRES",
+   "CUATRO"
+  ],
+  "test": "20 m (contratiempo: tumble)"
+ },
+ "phrases": [
+  "Esto era una botella de refresco.",
+  "Ahora es este cohete… y tiene que llegar al espacio.",
+  "Vosotros decidís cómo se construye.",
+  "Dentro llevará la foto de la abuela de Nico: se lo prometió.",
+  "Hoy toca lanzarlo… con un viento terrible.",
+  "Vosotros elegisteis CUADROS: seis votos a tres.",
+  "Paco se agarra la gorra… y la abuela, a Paco.",
+  "Tres… dos… uno… ¡despega!",
+  "Sube recto… ¡y el viento lo tumba!",
+  "Veinte metros. El récord son cincuenta.",
+  "Menos mal que votasteis paracaídas: baja flotando.",
+  "Nico se queda serio. La abuela señala las aletas.",
+  "Lo mantienen recto… y solo lleva tres.",
+  "¿Seguimos con TRES, más ligero…",
+  "o ponemos CUATRO, más firme contra el viento?",
+  "Escribe TRES o CUATRO en los comentarios.",
+  "Aprovecha ahora que hay pocos votos: tu voto puede decidir la historia.",
+  "Mañana, alguien con casco llama a la puerta."
+ ],
+ "scenes": [
+  {
+   "type": "3d",
+   "at": 0,
+   "bg": "garaje-noche-bombilla",
+   "cam": "a la altura del banco",
+   "que": "la botella del día 1 bajo una bombilla que se balancea"
+  },
+  {
+   "type": "3d",
+   "at": 1,
+   "bg": "garaje-noche-bombilla",
+   "cam": "mismo encuadre",
+   "que": "se va la luz y al volver está el cohete de hoy"
+  },
+  {
+   "type": "3d",
+   "at": 1,
+   "bg": "orbita",
+   "cam": "desde el ojo de buey de una nave",
+   "que": "el cohete llega al espacio desde la Tierra"
+  },
+  {
+   "type": "3d",
+   "at": 2,
+   "bg": "plato",
+   "cam": "frontal con pulsador en primer término",
+   "que": "cada manotazo cambia una pieza"
+  },
+  {
+   "type": "3d",
+   "at": 3,
+   "bg": "patio-amanecer",
+   "cam": "de media a detalle",
+   "que": "se abre una compuerta del tubo y dentro está la foto"
+  },
+  {
+   "type": "3d",
+   "at": 4,
+   "bg": "patio-dia",
+   "cam": "lateral",
+   "que": "Nico lleva el cohete a la rampa"
+  },
+  {
+   "type": "3d",
+   "at": 4,
+   "bg": "patio-dia",
+   "cam": "a ras de suelo",
+   "que": "vendaval: vuelan paraguas, lechugas y calzoncillos"
+  },
+  {
+   "type": "3d",
+   "at": 5,
+   "bg": "plato",
+   "cam": "frontal",
+   "que": "una bandera barre el cohete rojo y lo deja a cuadros"
+  },
+  {
+   "type": "3d",
+   "at": 5,
+   "bg": "plato",
+   "cam": "picado sobre la meta",
+   "que": "carrera de coches: seis a cuadros y tres a rayas"
+  },
+  {
+   "type": "3d",
+   "at": 6,
+   "bg": "patio-dia",
+   "cam": "media",
+   "que": "Paco se agarra la gorra"
+  },
+  {
+   "type": "3d",
+   "at": 6,
+   "bg": "patio-dia",
+   "cam": "general",
+   "que": "la abuela se agarra a Paco y el viento los arrastra"
+  },
+  {
+   "type": "3d",
+   "at": 7,
+   "bg": "patio-dia",
+   "cam": "barrido de cara en cara",
+   "que": "Paco, Carmen y Nico tras la valla en la cuenta atrás"
+  },
+  {
+   "type": "3d",
+   "at": 7,
+   "bg": "patio-dia",
+   "cam": "a ras de suelo, sube con él",
+   "que": "despegue"
+  },
+  {
+   "type": "3d",
+   "at": 8,
+   "bg": "cielo",
+   "cam": "contrapicado",
+   "que": "sube recto"
+  },
+  {
+   "type": "3d",
+   "at": 8,
+   "bg": "cielo",
+   "cam": "frontal",
+   "que": "una nube sopla y lo tumba"
+  },
+  {
+   "type": "3d",
+   "at": 9,
+   "bg": "cielo",
+   "cam": "pegada al cohete, el mundo gira",
+   "que": "veinte metros"
+  },
+  {
+   "type": "3d",
+   "at": 9,
+   "bg": "cielo",
+   "cam": "retroceso",
+   "que": "el listón del récord, muy arriba, a cincuenta"
+  },
+  {
+   "type": "3d",
+   "at": 10,
+   "bg": "cielo",
+   "cam": "cenital",
+   "que": "se abre el paracaídas"
+  },
+  {
+   "type": "3d",
+   "at": 10,
+   "bg": "patio-dia",
+   "cam": "general",
+   "que": "baja flotando hasta Nico"
+  },
+  {
+   "type": "3d",
+   "at": 11,
+   "bg": "patio-tarde",
+   "cam": "acercamiento",
+   "que": "Nico se queda serio"
+  },
+  {
+   "type": "3d",
+   "at": 11,
+   "bg": "patio-tarde",
+   "cam": "detalle",
+   "que": "el dedo de la abuela en las aletas"
+  },
+  {
+   "type": "3d",
+   "at": 12,
+   "bg": "plato",
+   "cam": "de frente a debajo de la cola",
+   "que": "una, dos y tres aletas"
+  },
+  {
+   "type": "3d",
+   "at": 13,
+   "bg": "plato",
+   "cam": "frontal, cola a cámara",
+   "que": "tres aletas entre plumas"
+  },
+  {
+   "type": "3d",
+   "at": 14,
+   "bg": "plato",
+   "cam": "frontal, cola a cámara",
+   "que": "cuatro aletas contra un ventilador"
+  },
+  {
+   "type": "3d",
+   "at": 15,
+   "bg": "plato",
+   "cam": "frontal",
+   "que": "los dos cohetes y las tarjetas"
+  },
+  {
+   "type": "3d",
+   "at": 16,
+   "bg": "plato",
+   "cam": "frontal",
+   "que": "dos pulsadores, A y B, y el cohete que cambia"
+  },
+  {
+   "type": "3d",
+   "at": 17,
+   "bg": "garaje-noche-puerta",
+   "cam": "media",
+   "que": "llaman a la puerta y Nico se gira"
+  },
+  {
+   "type": "3d",
+   "at": 17,
+   "bg": "garaje-noche-puerta",
+   "cam": "acercamiento al cristal",
+   "que": "la sombra de alguien con casco"
+  }
+ ],
+ "title": "DESPEGA"
+}

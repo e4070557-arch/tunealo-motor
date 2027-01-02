@@ -142,6 +142,11 @@ Ejemplo completo: `cohete/episodes/ep01/shots.js`. Chapas: `hud:['DESPEGA',['CAP
   Nico ondeando como una bandera, `visor()` (vídeo grabado con el móvil), pared de móviles con contador, piruletas y bastones, banderas a cuadros (`.onda(t)`), un cohete con dos dibujos separados por
   un plano horizontal y `manga()` (manga de viento). `calle()`: la acera está a y=.16 para z<-3,7. Si un personaje sujeta un papel, que le quede por debajo de la barbilla.
 
+- Desde el cap. 9 (`cohete/episodes/ep09/shots.js`): `bombi()` (bombilla que se balancea y se apaga), `ojo` (ojo de buey pegado a la cámara), `mano(par,piel,manga,ind)` (mano en 3D; `ind` = solo el índice), `pulsa()` (pulsador gigante,
+  `.pon(0-1)`), compuerta en el tubo con la foto dentro, vendaval (`par` paraguas, `lec` lechugas, `cal` calzoncillos), bandera que barre la pantalla, carrera de cochecitos-voto, nube que sopla (`nub`, `cara`), cámara que gira con el cohete,
+  `lis` (listón de salto de altura para comparar con el récord), `ven` (ventilador), plumas y puerta con una sombra tras el cristal. `cola(r,x,y,z,escala,giro,-1.1)` enseña la cola para contar aletas: con giro `Math.PI` se ven las tres y con
+  `Math.PI*13/12` las cuatro; en esos planos baja `Q.light('',t,.65)` o los cuadros blancos se queman.
+
 - Desde el cap. 28 (`episodes/ep28/shots.js`): `RAYA` (`car.js`) son los puntos de la raya del sabotaje, por si hay que seguirla con una luz o una herramienta; se pinta sola con `scratch:true`
   (así está el coche si gana DEJAR). También: `corte(coche,x,lado)` (raya que se abre o se borra a lo largo del coche), `puerta()` (una puerta suelta recortada del coche), escenario
   giratorio, cinta transportadora, `gemelo()`, corcho de detective, calendario, torre de billetes, paletas de puja, `pistola()` de pintura y dormitorio visto desde arriba.

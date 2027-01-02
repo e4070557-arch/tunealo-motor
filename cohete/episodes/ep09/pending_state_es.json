@@ -1,0 +1,71 @@
+{
+ "after_patches": [
+  {
+   "fins": "plastico"
+  },
+  {
+   "nose": "plastico"
+  },
+  {
+   "color": [
+    0.86,
+    0.18,
+    0.18
+   ]
+  },
+  {
+   "engine": "modelismo_s"
+  },
+  {
+   "body": "pvc"
+  },
+  {
+   "chute": true
+  },
+  {
+   "pad": "metal"
+  },
+  {
+   "pattern": "cuadros"
+  }
+ ],
+ "winner_letter": "B",
+ "votes": {
+  "A": 3,
+  "B": 6,
+  "letter": "B",
+  "by": "votes"
+ },
+ "options": [
+  "TRES",
+  "CUATRO"
+ ],
+ "test": {
+  "alt": 20.0,
+  "alt_text": "20 m",
+  "mishap": "tumble",
+  "record": false,
+  "record_after": 50.5,
+  "chart": [
+   {
+    "ep": 1,
+    "alt": 3.8
+   },
+   {
+    "ep": 3,
+    "alt": 7.3
+   },
+   {
+    "ep": 6,
+    "alt": 50.5
+   },
+   {
+    "ep": 9,
+    "alt": 20.0
+   }
+  ],
+  "world": "patio",
+  "final": false,
+  "launch_time": null
+ }
+}
