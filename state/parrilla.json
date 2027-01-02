@@ -108,7 +108,8 @@
    "en": {
     "formato": "nada",
     "notas": "La bola inglesa solo va a YouTube. El Director lo cambia a «igual» si Buffer vuelve."
-   }
+   },
+   "estado": "Comprobado el 2-1 a las 8:50 (Windsor y Buffer). TikTok TuDecides sigue a un tercio de lo normal: los tres del 1-1, 238-245 visitas (ya son 11 seguidos entre 234 y 279), con «Para ti» en 92-100 %. No bajan de 100: no se aplica la regla del frenazo, la bola sale hoy como estaba previsto. Retienen bien: Despega caps. 7 y 8, 14,2 y 15,2 s. Buffer: su página de estado sigue con la nota del 30-12, sin Shorts automáticos en el plan gratis; no cambia nada en YouTube."
   },
   "2027-01-03": {
    "13": "pueblo (TikTok TuDecides, OPERACION_PUEBLO.md)",
@@ -177,6 +178,17 @@
    "en": {
     "formato": "nada",
     "notas": "La bola inglesa solo va a YouTube. El Director lo cambia a «igual» si Buffer vuelve."
+   }
+  },
+  "2027-01-09": {
+   "13": "pueblo (TikTok TuDecides, OPERACION_PUEBLO.md)",
+   "18": "despega: cap. 16 en TikTok y cap. 8 en YouTube TuDecides (Windsor, OPERACION_COHETE.md §7)",
+   "21": {
+    "formato": "tendencia",
+    "notas": "Tema libre: algo que conozca todo el mundo, con una pregunta de dos bandos. Distinta franquicia que el 5-1 y el 7-1."
+   },
+   "en": {
+    "formato": "igual"
    }
   }
  }
