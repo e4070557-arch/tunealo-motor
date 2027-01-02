@@ -1,0 +1,21 @@
+{
+ "seed": 1364,
+ "params": {
+  "ARENA": "pincers",
+  "CAP": 500,
+  "BR": 16.2,
+  "HUE0": 0.522,
+  "NPINZ": 1,
+  "PER": 2.31,
+  "AMAX": 0.945,
+  "SEED": 1364,
+  "OMEGA": 0.607,
+  "KICK": 576,
+  "G": 247
+ },
+ "theme": "retro",
+ "t1": 0.753,
+ "t_cap": 56.893,
+ "dur": 63.333,
+ "nframes": 1900
+}

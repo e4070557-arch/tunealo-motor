@@ -1,7 +1,7 @@
 {
  "counters": {
   "race": 2,
-  "multiball": 18,
+  "multiball": 19,
   "queprefieres": 10,
   "verdadmentira": 6,
   "qc": 10,
@@ -3031,6 +3031,59 @@
    "buffer_due": {
     "tiktok_es": "13:00"
    }
+  },
+  {
+   "date": "2027-01-02",
+   "slot": "21:00",
+   "format": "multiball",
+   "folder": "satisfying/s19",
+   "nn": 19,
+   "theme": "retro",
+   "theme_en": "",
+   "ARENA": "pincers",
+   "titles": {
+    "es": "No hay escapatoria: las pinzas que hacen 500 bolas 🔴 #satisfying",
+    "en": ""
+   },
+   "hooks": {
+    "es": {
+     "title": "NO HAY ESCAPATORIA",
+     "sub": "LA PILLAN LAS PINZAS Y SALEN DOS. ¿LLEGA A 500?",
+     "end1": "¿A CUÁL SEGUISTE TÚ?"
+    }
+   },
+   "urls": {
+    "es": "https://raw.githubusercontent.com/e4070557-arch/tunealo-videos/main/satisfying/MULTIPLICA_19_es.mp4",
+    "en": ""
+   },
+   "buffer_ids": [
+    "6b38bdef4ded4d9c916cc945"
+   ],
+   "buffer_due": {
+    "tiktok_es": "21:00"
+   },
+   "details": {
+    "engine": "burbujas",
+    "seed": 1364,
+    "day_seed": 70121,
+    "params": {
+     "ARENA": "pincers",
+     "CAP": 500,
+     "BR": 16.2,
+     "HUE0": 0.522,
+     "NPINZ": 1,
+     "PER": 2.31,
+     "AMAX": 0.945,
+     "SEED": 1364,
+     "OMEGA": 0.607,
+     "KICK": 576,
+     "G": 247
+    },
+    "params_en": {},
+    "t_cap": 56.893,
+    "duration": 63.33
+   },
+   "notes": "ARENA pincers (la que más llevaba sin usarse en ES; el anterior fue reloj, s18). Meta 500, retro. Solo TikTok TuDecides por la parrilla: sin YouTube ni inglés."
   }
  ]
 }
